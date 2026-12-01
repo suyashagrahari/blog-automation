@@ -6,10 +6,11 @@ Read before Phase 1. Overrides the skill and your task prompt where they conflic
 later by the orchestrator. **Do not spawn agents.**
 
 ## A. Live notes from finished writers (read first)
-- **FULL — do not cite:** `nrf.com`, `opm.gov`, `en.wikipedia.org`, `pewresearch.org` (3 posts each); gottman.com bids article at its 2-post cap; paper Holt-Lunstad 2010 (PMC2910600) at its 2-post cap. Always run capcheck BEFORE choosing sources; it is the live truth.
+- **FULL — do not cite:** `nrf.com`, `opm.gov`, `en.wikipedia.org`, `pewresearch.org`, `onlinelibrary.wiley.com`, `aclanthology.org`, `cambridge.org` (3 posts each); DoPT PDF on utilities.cept.gov.in at its 2-post cap; gottman.com bids article at its 2-post cap; paper Holt-Lunstad 2010 (PMC2910600) at its 2-post cap. Always run capcheck BEFORE choosing sources; it is the live truth.
 - Verified by sibling writers: Galentine's episode aired 11 Feb 2010 (Parks and Recreation). US Presidents' Day is
   Mon 15 Feb 2027, so 13–15 Feb is a long weekend in the US. Super Bowl LXI is Sun 14 Feb 2027 at SoFi Stadium
   (verified by a sibling; sofistadium.com). Vasant Panchami falls on Promise Day 2027 per one sibling — verify. The "145M Valentine cards" stat has no public source — do not use it.
+- capcheck counts a paper's Europe PMC "PMC" and "MED" URLs as two papers — check by title/DOI too. Papers at 2 posts already: DiDonato & Jakubiak 2016, Nakamine 2017, Holt-Lunstad 2010.
 - Valentine Week origin: NO documented inventor or date. PLAN's "gift/card retail 1990s" is unsourced — say only "post-1990s, shaped by retail and media" unless you find a source.
 - India holiday status: a sibling found India's 2027 central-government holiday list (DoPT order) at utilities.cept.gov.in; US federal holidays are in 5 U.S.C. § 6103 (law.cornell.edu). Each URL is capped at 2 posts, so check capcheck first.
 - The `/love-gf` 29.7%-of-views line is already used by several siblings; prefer a different facts.md line if one fits.

@@ -31,7 +31,7 @@ Top 3 for the exact keyword: geeksforgeeks (English, now 404), patrika (Hindi), 
 | 10 | knowledge.digirake.com Valentine wishes 2027 | yes | ~1,223 | English wife H2 | first para | 2027 | none | freshness (2027), FAQ | English; Hindi limited to two greeting phrases; return-gift retailer = competitor |
 
 ### Weak count (dated observation, 1 Dec 2026)
-Of the 10 pages above: **0 of 10 attribute any classical couplet to a named poet with a source**; 5 are English-only for a Hindi query (gfg, adobe, theknot, yahoo, digirake); 4 stamp 2024/2025 (gfg, patrika, successcds, aajtak); 1 is a 404; 1 repeats identical lines. None of the 6 I could fetch gives Devanagari + transliteration + gloss together.
+Of the 10 pages above: **0 of the 6 pages I could open attribute any classical couplet to a named poet with a source** (the other 4: two 403, one 404, one syndicated page not fetched); 5 are English-only for a Hindi query (gfg, adobe, theknot, yahoo, digirake); 4 stamp 2024/2025 (gfg, patrika, successcds, aajtak); 1 is a 404; 1 repeats identical lines. None of the 6 I could fetch gives Devanagari + transliteration + gloss together.
 
 ### Overlap with sibling
 Expected overlap with `valentine-day-wishes-for-wife-in-hindi` (same intent family): patrika, tring, successcds, theknot, digirake, aajtak — **≥4 shared top-10 URLs** (sibling file not on disk at write time; count is from this SERP). Sharpened to a different sub-intent: two-line verse craft + sourced classical couplets + delivery format, not wishes by marriage length.
@@ -44,7 +44,7 @@ Expected overlap with `valentine-day-wishes-for-wife-in-hindi` (same intent fami
 - **Unanswered questions:** Is "कोट" the same as "शायरी"? Which famous couplet is safe to send a wife? What to send after a fight? Voice note or text?
 - **Fan-out sub-queries → H2s:** what is shayari vs quote · romantic 2-line shayari for wife · funny shayari for wife · emotional/thank-you quotes for wife · after-a-fight lines · Ghalib/Mir couplets for wife with meaning · how to send (WhatsApp/voice/card/page) · when shayari is the wrong choice.
 
-**Angle:** This post wins by being the only one that pairs 16 original two-line shayari with 5 classical couplets carrying poet, verse number and an open scholarly edition, and that explains delivery with SubhSandesh's own data (48.3% of pages opened on a phone; 88-word median letter; 13.6% voice-note rate).
+**Angle:** This post wins by being the only one that pairs 10 original two-line shayari with 4 classical couplets carrying poet, verse number and an open scholarly edition, and that explains delivery with SubhSandesh's own data (48.3% of pages opened on a phone; 88-word median letter; 13.6% voice-note rate).
 
 ## Phase 3 — Sources (all fetched 1 Dec 2026)
 
