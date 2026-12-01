@@ -327,7 +327,8 @@
       "Pala and Güler (2026) is a qualitative study of 14 people in Turkey; the 41 vs 22 figures are code frequencies, not rates, and the body says so. Leanderz et al. is Swedish and shows association, not causation; the body says so. No study of Valentine Week itself was found (searches: 'relationship maintenance rituals in marriage', 'couple rituals marital satisfaction', 'expressed gratitude spouses marital quality', 'couple time parents children marital satisfaction', 'shared novel activities couples relationship quality', 'gratitude romantic partners daily', 'affectionate touch couples daily diary', 'time spent together couples children time use').",
       "Aron and Tomlinson (2026, self-expansion, PMC13203665) fit the angle but were already cited by two b1 posts, so they were deliberately not used.",
       "The 51.7% off-phone figure in the body is derived from the 48.3% phone-open line (100 − 48.3), not a separate measurement.",
-      "Public-holiday status (India, US) and Valentine Week having no documented origin are taken from the BRIEF's b1-verified facts, not re-fetched for this post."
+      "Public-holiday status (India, US) and Valentine Week having no documented origin are taken from the BRIEF's b1-verified facts, not re-fetched for this post.",
+      "Phase 8 (2026-12-01): verify-batch flags the price-adjacent '₹400–900' in the opening; reviewed — it is a labelled December 2026 estimate for home rituals (roses, chocolate, breakfast), not a SubhSandesh price, and the table states 'No product price is stated here' for the page row. Left as is."
     ],
     "auditReport": {
       "passed": [
@@ -382,18 +383,18 @@
       "failed": [
         {
           "item": "Target keyword in H1, metaTitle, slug, and first 100 words",
-          "why": "The exact keyword 'valentine week in february 2027' is in the H1, metaTitle and first sentence, but the PLAN.json-assigned slug (valentine-week-for-married-couples) carries none of it. Structural: the slug is fixed by the batch plan to keep this post off batch 1's valentine-week-list-2027 and the b2 long-distance sibling; changing it needs an orchestrator decision."
+          "why": "The exact keyword 'valentine week in february 2027' is in the H1, metaTitle (first five words) and first sentence, but the PLAN.json row 58 slug valentine-week-for-married-couples carries none of it. Structural: the slug keeps this post off b1's valentine-week-list-2027 and the b2 long-distance sibling, and is locked once published; it closes only if the orchestrator re-slugs before publish (e.g. valentine-week-2027-married-couples)."
         },
         {
           "item": "Slug short, hyphenated, lowercase, no stop words",
-          "why": "The slug carries the stop word 'for' (34 characters). Structural: assigned verbatim by PLAN.json row 58; 'valentine-week-married-couples' would need an orchestrator decision before publish."
+          "why": "The slug carries the stop word 'for' (34 characters). Structural: assigned verbatim by PLAN.json row 58 and locked once published; closes only on an orchestrator decision before publish (e.g. valentine-week-married-couples)."
         },
         {
           "item": "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
-          "why": "Worldwide Marriage Encounter's World Marriage Day page could sit unchanged in any married-couple Valentine post in this batch (wishes for husband/wife rows), and Pala and Güler's long-marriage interview study could too. Kept because the 2027 coincidence of World Marriage Day and Valentine's Day, and the routines-vs-special-days code counts, carry this post's argument. The Lassen (promise/agreements) and Leanderz (parents after childbirth) papers pass the swap test."
+          "why": "Pala and Güler (BMC Psychology 2026, PMC13072604) demonstrably swaps: b2's valentines-day-wishes-for-husband, valentines-day-wishes-for-wife and valentines-day-gifts-for-husband-2027 also reference it, and it is at its 2-post URL cap. The World Marriage Day page could also sit in any married-couple Valentine 2027 post, though only this one uses it. Both stay because the 2027 coincidence and the routines (41) vs special days (22) code counts carry the argument; Lassen (change agreements) and Leanderz (parents after childbirth) pass. Remediation searched Europe PMC on 2026-12-01 for open-access couple-ritual / date-night / parents' couple-time studies: the only on-topic hit (Journal of Social and Personal Relationships 2021, date-night planning) is SAGE and banned. Closes when a non-banned open-access study of rituals among married parents is found to replace Pala and Güler."
         }
       ],
-      "honestAssessment": "Of the ten date pages measured on 1 December 2026, none addresses married couples or parents, none gives a per-day plan with costs, and none explains that World Marriage Day falls on Valentine's Day 2027; this post does all three and backs the 'small rituals over big nights' line with three 2026 open-access marriage and parenting studies plus SubhSandesh's everyday-page share. It cannot overcome the calendar sites' exact-match authority for a date-intent keyword, and it shares six top-10 URLs with the long-distance sibling, so it may compete with it; expect months, not weeks, and no ranking is predicted."
+      "honestAssessment": "Of the ten date pages measured on 1 December 2026, none addresses married couples or parents, none gives a per-day plan with costs, and none notes that World Marriage Day falls on Valentine's Day 2027; this post does all three and backs 'small rituals over big nights' with three 2026 open-access marriage and parenting studies plus SubhSandesh's 96.3% everyday-page share. It cannot overcome the calendar sites' exact-match authority for a date-intent keyword, its slug omits the keyword, one of its studies is shared with three sibling posts, and it shares six top-10 URLs with the long-distance sibling, so the two may compete; no ranking is predicted."
     },
     "generatedAt": "2026-12-01T14:04:20.523Z"
   }

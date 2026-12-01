@@ -31,8 +31,14 @@ Rules:
   describe the post as it now stands.
 - Also run `node content/batches/2026-12-01-valentine-b2/jcheck.mjs` (journal caps) if you add or swap a paper.
 - Per-quote source links in quote/poem posts may exceed the 3–6 band (structural, orchestrator ruling).
+- Keyword fields: `batchMeta.keyword` = the query the post truly targets (its H1/slug); the PLAN anchor goes in `batchMeta.anchorKeyword`. Do not change `article.slug`. The orchestrator syncs PLAN/batch.json afterwards.
+- **Re-check the paragraph item even if it is in `passed`:** remediators found 4–7-sentence and 1-sentence paragraphs mis-recorded as passed in 3 of the first 4 posts.
+- Batch-2 overlap: never add content, lines or sources from batch 1 posts (`content/batches/2026-12-01-valentine-b1/blogs/`).
 - Specific notes:
   - Language rows: check sender/recipient gendered forms in every line.
+  - `valentines-day-photo-wish-ideas`: a WhatsApp HD/Standard claim was checked only against a search snippet — fetch faq.whatsapp.com (or remove the claim).
+  - `valentines-day-wishes-for-girlfriend-in-bangla`: Wikipedia is cited for a factual date (Pohela Falgun) — replace with a primary/government or news source, or keep Wikipedia only for disambiguation.
+  - `valentines-day-countdown-ideas`, `last-minute-valentines-gifts-for-her`, `sorry-message-on-valentines-day`: keyword fields — apply the rule above (anchor in `anchorKeyword`).
   - Devanagari FAQ~heading verifier false-positives (Hindi rows): record as a verifier limitation, never mangle
     headings.
 
