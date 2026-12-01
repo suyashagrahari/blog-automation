@@ -1,0 +1,478 @@
+{
+ "batchId": "2026-12-01-valentine-b2",
+ "source": "content/keywords/2026-10-21-valentine-week/batches/valentine-batch-2.md",
+ "why": "Batch-2 keywords largely duplicate batch 1's 50 posts (13 marked secondary; several near-identical such as 2027 date / days until / shayari for wife). Each keyword is kept as the ANCHOR; every row targets a distinct sub-intent no existing post covers (Diwali b2 pattern).",
+ "batch1Slugs": [
+  "valentine-week-list-2027",
+  "valentines-day-2027",
+  "happy-valentines-day-in-different-languages",
+  "when-is-valentines-day-2027",
+  "valentines-day-ideas",
+  "valentines-day-cards",
+  "valentines-day-quotes",
+  "valentines-day-messages",
+  "valentine-day-wishes",
+  "galentines-day",
+  "how-to-reply-to-happy-valentines-day",
+  "valentine-week",
+  "valentines-day-history",
+  "valentines-day-gifts",
+  "valentines-day-pick-up-lines-to-ask-a-girl",
+  "valentines-day-pick-up-lines-for-her",
+  "valentines-day-pick-up-lines-for-friends",
+  "valentines-day-pick-up-lines-for-him",
+  "funny-valentines-pick-up-lines-for-friends",
+  "valentines-day-pick-up-lines",
+  "valentines-day-gifts-for-him-2027",
+  "valentines-day-date-ideas-2027",
+  "valentines-day-gifts-for-her-2027",
+  "valentines-day-pick-up-lines-tagalog",
+  "valentines-day-pick-up-lines-malayalam",
+  "valentine-day-wishes-for-wife-in-hindi",
+  "funny-valentines-day-pick-up-lines",
+  "valentines-day-tinder-pick-up-lines",
+  "valentine-day-shayari-for-wife",
+  "valentines-day-2027-uk",
+  "cheesy-valentines-day-pick-up-lines-for-him",
+  "valentines-day-pick-up-lines-in-spanish",
+  "valentine-day-wishes-for-husband-in-marathi",
+  "valentine-week-list-2027-image",
+  "valentines-day-2027-day-of-the-week",
+  "valentines-day-wishes-for-boyfriend-in-kannada",
+  "valentines-day-wishes-for-girlfriend-in-kannada",
+  "valentines-day-ideas-at-home",
+  "how-long-until-valentines-day-2027",
+  "valentine-day-wishes-for-girlfriend-in-hindi",
+  "is-valentines-day-a-holiday",
+  "how-many-days-is-valentine-week",
+  "valentine-week-in-hindi",
+  "valentine-week-list-2027-7-to-21",
+  "inspirational-valentines-day-quotes",
+  "valentine-day-wishes-for-husband-in-hindi",
+  "valentines-day-quotes-in-english",
+  "valentine-day-shayari-for-husband",
+  "valentines-day-quotes-for-husband-in-tamil",
+  "funny-valentines-day-quotes"
+ ],
+ "existingValentinePosts": [
+  "will-you-be-my-valentine-link-with-button-selection",
+  "will-you-be-my-valentine-custom-audio-link-maker",
+  "how-to-ask-a-girl-to-be-your-valentine-via-text-link",
+  "valentines-day-countdown-website-builder-with-music",
+  "interactive-valentines-day-e-card-templates-with-song",
+  "valentine-virtual-flowers",
+  "valentines-day-digital-bouquet",
+  "virtual-flowers-for-valentines-day",
+  "valentine-flowers-for-girlfriend-online",
+  "send-valentine-flowers-online-free",
+  "surprise-gift-for-girlfriend-on-valentines-week",
+  "surprise-gifts-for-girlfriend-on-valentines-day",
+  "romantic-gift-for-boyfriend-on-valentines-day",
+  "online-valentine-gift-for-girlfriend",
+  "virtual-valentine-gift-for-boyfriend",
+  "personalized-valentine-digital-scratch-card-link-free",
+  "valentines-day-virtual-note-drop-board-free-access"
+ ],
+ "rows": [
+  {
+   "n": 51,
+   "keyword": "valentine's day 2027 wishes for husband",
+   "slug": "valentines-day-wishes-for-husband",
+   "angle": "English wishes for a husband by situation (working late, away for work, new dad, after 10+ years, after a hard year) — English counterpart to b1's Hindi/Marathi husband posts; no line reused.",
+   "phenomenon": "verbal affection and marital satisfaction in long marriages",
+   "language": "en"
+  },
+  {
+   "n": 52,
+   "keyword": "galentines day 2027",
+   "slug": "galentines-day-gifts",
+   "angle": "Galentine's gifts for friends by budget and group size (Sat 13 Feb 2027) — b1 galentines-day owns the explainer/ideas; this owns gifts.",
+   "phenomenon": "gift exchange among friends (reciprocity norms)",
+   "language": "en"
+  },
+  {
+   "n": 53,
+   "keyword": "try not to laugh valentine's day pick up lines",
+   "slug": "try-not-to-laugh-valentines-pick-up-lines",
+   "angle": "A playable 'try not to laugh' challenge: rules, rounds, scoring, for parties/classrooms/video calls, with original lines in escalating tiers.",
+   "phenomenon": "laughter contagion and shared laughter in groups",
+   "language": "en"
+  },
+  {
+   "n": 54,
+   "keyword": "valentine week 2027",
+   "slug": "valentine-week-for-long-distance-couples",
+   "angle": "Day-by-day plan for all 8 days of Valentine Week 2027 (7–14 Feb) when you live apart — what to send/do each day across time zones.",
+   "phenomenon": "long-distance relationship maintenance",
+   "language": "en"
+  },
+  {
+   "n": 55,
+   "keyword": "valentine day 2027 wishes images",
+   "slug": "valentines-day-photo-wish-ideas",
+   "angle": "Turning your own photos into wish images: 8 formats (polaroid, then-and-now, collage, map pin), what text to put on each, and how WhatsApp compresses images — b1's week-list image post owns the calendar graphic.",
+   "phenomenon": "photo sharing and relationship visibility",
+   "language": "en"
+  },
+  {
+   "n": 56,
+   "keyword": "valentine day wishes for wife in hindi",
+   "slug": "valentine-day-love-letter-for-wife-in-hindi",
+   "angle": "A full prem patra (love letter) for a wife in Hindi, with a fill-in structure and 3 sample letters — b1 owns short wishes and shayari for wife.",
+   "phenomenon": "expressive writing and love letters",
+   "language": "hi"
+  },
+  {
+   "n": 57,
+   "keyword": "valentine day wishes for wife in marathi",
+   "slug": "valentine-day-wishes-for-wife-in-marathi",
+   "angle": "Marathi wishes from a husband to his wife (masculine verb forms), Devanagari + transliteration + gloss, by tone.",
+   "phenomenon": "Marathi spousal address and endearment",
+   "language": "mr"
+  },
+  {
+   "n": 58,
+   "keyword": "valentine week in february 2027",
+   "slug": "valentine-week-for-married-couples",
+   "angle": "How married couples (and parents) can do each of the 8 Valentine Week days in Feb 2027 without dates or big spends.",
+   "phenomenon": "relationship maintenance rituals in marriage",
+   "language": "en"
+  },
+  {
+   "n": 59,
+   "keyword": "valentine's day 2027 wishes for wife",
+   "slug": "valentines-day-wishes-for-wife",
+   "angle": "English wishes for a wife by situation (new mom, working, after a fight, 25 years in) — no line reused from b1 Hindi wife posts.",
+   "phenomenon": "appreciation/gratitude expressed by husbands",
+   "language": "en"
+  },
+  {
+   "n": 60,
+   "keyword": "valentine's day ideas for him 2027",
+   "slug": "valentines-day-ideas-for-him",
+   "angle": "Experience ideas for him (not gifts) for Sun 14 Feb 2027 — sorted by what he enjoys, with time and cost.",
+   "phenomenon": "men's preferences for shared activities / male friendship-romance overlap",
+   "language": "en"
+  },
+  {
+   "n": 61,
+   "keyword": "best valentines day gifts for husband 2027",
+   "slug": "valentines-day-gifts-for-husband-2027",
+   "angle": "Gifts for a husband by marriage stage and his routine, dated ₹/$ bands — distinct from b1 gifts-for-him (hobbies).",
+   "phenomenon": "long-term couples' gift-giving",
+   "language": "en"
+  },
+  {
+   "n": 62,
+   "keyword": "valentine day wishes for wife in nepali",
+   "slug": "valentine-day-wishes-for-wife-in-nepali",
+   "angle": "Nepali wishes for a wife in Devanagari + transliteration + gloss; Valentine's in Nepal.",
+   "phenomenon": "Nepali language romantic expression / Valentine's in Nepal",
+   "language": "ne"
+  },
+  {
+   "n": 63,
+   "keyword": "valentine day wishes 2027",
+   "slug": "valentines-day-wishes-for-crush",
+   "angle": "Wishes for a crush you haven't confessed to — low-risk lines by how well you know them, and what each signals.",
+   "phenomenon": "romantic disclosure and fear of rejection",
+   "language": "en"
+  },
+  {
+   "n": 64,
+   "keyword": "valentine's day 2027 australia",
+   "slug": "valentines-day-2027-australia",
+   "angle": "Australia-specific: Sun 14 Feb 2027 (summer), not a public holiday, AU spending data, AusPost send-by, outdoor summer dates.",
+   "phenomenon": "Australian consumer/seasonal behaviour",
+   "language": "en"
+  },
+  {
+   "n": 65,
+   "keyword": "valentine's day 2027 calendar",
+   "slug": "february-2027-calendar-for-couples",
+   "angle": "A February 2027 calendar of every love-related date (Valentine Week, Galentine's, Lunar New Year, Ramadan start, Presidents' Day, Basant Panchami) with what to plan when — b1 owns the week list.",
+   "phenomenon": "festival clustering and calendar planning",
+   "language": "en"
+  },
+  {
+   "n": 66,
+   "keyword": "valentine's day captions bengali",
+   "slug": "valentines-day-captions-in-bengali",
+   "angle": "Bengali Instagram/WhatsApp captions in Bengali script + transliteration + gloss, with character counts.",
+   "phenomenon": "Bengali language social media use",
+   "language": "bn"
+  },
+  {
+   "n": 67,
+   "keyword": "valentine's day messages in marathi",
+   "slug": "valentines-day-messages-in-marathi",
+   "angle": "Marathi messages for a girlfriend/boyfriend (dating couples), verb forms by sender gender.",
+   "phenomenon": "Marathi-English code-mixing among youth",
+   "language": "mr"
+  },
+  {
+   "n": 68,
+   "keyword": "valentines day 2027 date",
+   "slug": "valentines-day-2027-time-zones",
+   "angle": "When Valentine's Day 2027 actually starts in each time zone, and when to send a midnight wish to someone abroad (IST↔US/UK/AU/Gulf table) — b1 owns the date itself.",
+   "phenomenon": "time-zone differences in long-distance communication",
+   "language": "en"
+  },
+  {
+   "n": 69,
+   "keyword": "valentines day 2027 events",
+   "slug": "valentines-day-2027-events",
+   "angle": "What kinds of Valentine's 2027 events happen (India cities, US, UK), how to find and vet them, booking lead times and red flags — no invented event listings.",
+   "phenomenon": "event attendance and shared novel experiences",
+   "language": "en"
+  },
+  {
+   "n": 70,
+   "keyword": "valentines day 2027 trends",
+   "slug": "valentines-day-2027-trends",
+   "angle": "Trends going into Valentine's 2027 with dated data: spending, experiences over things, digital gifts, galentine/self-love, AI-written messages.",
+   "phenomenon": "consumer trend data for Valentine's",
+   "language": "en"
+  },
+  {
+   "n": 71,
+   "keyword": "happy valentine's day 2027 date",
+   "slug": "valentines-day-and-lunar-new-year-2027",
+   "angle": "Lunar New Year 2027 falls a week before Valentine's (verify date) — how couples in Chinese/Korean/Vietnamese families combine both.",
+   "phenomenon": "Lunar New Year customs and couples",
+   "language": "en"
+  },
+  {
+   "n": 72,
+   "keyword": "valentine's day messages in malayalam",
+   "slug": "valentines-day-messages-in-malayalam",
+   "angle": "Malayalam messages for partner/crush in script + Manglish + gloss — b1 Malayalam post owns pick-up lines.",
+   "phenomenon": "Malayalam romantic texting / Manglish",
+   "language": "ml"
+  },
+  {
+   "n": 73,
+   "keyword": "happy valentines day wishes urdu",
+   "slug": "valentines-day-wishes-in-urdu",
+   "angle": "Urdu wishes in Nastaliq + Roman Urdu + gloss, with attributed public-domain couplets (Ghalib/Mir) not used in b1.",
+   "phenomenon": "Urdu ghazal and romantic idiom",
+   "language": "ur"
+  },
+  {
+   "n": 74,
+   "keyword": "valentine day poem in nepali",
+   "slug": "valentine-day-poem-in-nepali",
+   "angle": "Original Nepali poems for Valentine's in Devanagari + transliteration + gloss; Nepali poetic forms; public-domain poets with source.",
+   "phenomenon": "Nepali poetry tradition",
+   "language": "ne"
+  },
+  {
+   "n": 75,
+   "keyword": "valentine day shayari for wife in hindi",
+   "slug": "valentine-day-shayari-for-wife-long-distance",
+   "angle": "Hindi shayari for a wife who is far away (posted, working abroad, at her parents') — b1 owns general wife shayari.",
+   "phenomenon": "separation and longing in Hindi-Urdu poetry (viraha)",
+   "language": "hi"
+  },
+  {
+   "n": 76,
+   "keyword": "valentine day msg for wife in marathi",
+   "slug": "valentine-ukhane-in-marathi",
+   "angle": "Marathi ukhane (name-rhymes) for Valentine's — mostly husbands saying the wife's name, plus wives — tradition explained, originals.",
+   "phenomenon": "ukhane tradition in Marathi weddings",
+   "language": "mr"
+  },
+  {
+   "n": 77,
+   "keyword": "valentine day quotes in hindi",
+   "slug": "valentine-day-quotes-in-hindi",
+   "angle": "Hindi love quotes from Hindi literature in the public domain (author + source) plus originals — partner-neutral; no couplet reused from b1.",
+   "phenomenon": "Hindi literary tradition on love (Premchand, Bhakti poets)",
+   "language": "hi"
+  },
+  {
+   "n": 78,
+   "keyword": "best valentine's day pick up lines",
+   "slug": "nerdy-valentines-day-pick-up-lines",
+   "angle": "Nerdy/science/maths/coding pick up lines grouped by subject — b1 hub owns the master list; reuse no line from any b1 pick-up post.",
+   "phenomenon": "STEM identity and humour",
+   "language": "en"
+  },
+  {
+   "n": 79,
+   "keyword": "valentine day wife ke liye shayari",
+   "slug": "wife-ke-liye-valentine-shayari",
+   "angle": "Two-line Hinglish (Roman-script Hindi) shayari for a wife, sized for WhatsApp status — b1 wife shayari is Devanagari.",
+   "phenomenon": "Romanised Hindi in digital communication",
+   "language": "hi-latn"
+  },
+  {
+   "n": 80,
+   "keyword": "valentine day wishes for girlfriend bangla",
+   "slug": "valentines-day-wishes-for-girlfriend-in-bangla",
+   "angle": "Bangla wishes for a girlfriend in Bengali script + transliteration + gloss, by stage.",
+   "phenomenon": "Bengali romantic expression",
+   "language": "bn"
+  },
+  {
+   "n": 81,
+   "keyword": "valentine's day gifts for wife 2027",
+   "slug": "valentines-day-gifts-for-wife-2027",
+   "angle": "Gifts for a wife by her current life (new mom, working, studying, homemaker, far away), dated ₹/$ bands — b1 for-her is by dating stage.",
+   "phenomenon": "gift-giving and perceived partner responsiveness",
+   "language": "en"
+  },
+  {
+   "n": 82,
+   "keyword": "what is valentine's day 2027",
+   "slug": "valentines-day-for-kids",
+   "angle": "What Valentine's Day is, explained for kids (and for parents/teachers to explain), with classroom-safe activities — b1 history owns the adult history.",
+   "phenomenon": "children's understanding of holidays / classroom kindness",
+   "language": "en"
+  },
+  {
+   "n": 83,
+   "keyword": "kailan ang valentine's day 2027",
+   "slug": "kailan-ang-valentines-day-2027",
+   "angle": "Tagalog body: Valentine's 2027 date in the Philippines (Linggo), PH traditions, mass weddings, flower prices.",
+   "phenomenon": "Philippine Valentine customs",
+   "language": "tl"
+  },
+  {
+   "n": 84,
+   "keyword": "valentine's day date ideas 2027 usa",
+   "slug": "valentines-day-date-ideas-usa",
+   "angle": "US date ideas by region/city type and winter weather on Sun 14 Feb 2027 with booking lead times and $ costs — b1 date-ideas is US+India general.",
+   "phenomenon": "winter seasonal activities / US regional",
+   "language": "en"
+  },
+  {
+   "n": 85,
+   "keyword": "valentine's day gifts for boyfriend 2027",
+   "slug": "first-valentines-day-gifts-for-boyfriend",
+   "angle": "Gifts for a boyfriend when it's your FIRST Valentine's together (weeks/months in) — how much to spend, what signals what.",
+   "phenomenon": "early-relationship gift signalling",
+   "language": "en"
+  },
+  {
+   "n": 86,
+   "keyword": "valentine's day gifts for girlfriend 2027",
+   "slug": "first-valentines-day-gifts-for-girlfriend",
+   "angle": "Gifts for a girlfriend on your FIRST Valentine's together — must differ from existing surprise-gifts-for-girlfriend-on-valentines-day (improve-existing target) and online-valentine-gift-for-girlfriend.",
+   "phenomenon": "early-relationship gift signalling (recipient side)",
+   "language": "en"
+  },
+  {
+   "n": 87,
+   "keyword": "valentine's day ideas 2027 for couples",
+   "slug": "valentines-day-couple-activities",
+   "angle": "Activities couples do together (games, quizzes, challenges, projects) with time and cost — b1 ideas owns by-stage, at-home owns home ideas.",
+   "phenomenon": "shared play and couple satisfaction",
+   "language": "en"
+  },
+  {
+   "n": 88,
+   "keyword": "valentines day gifts for husband 2027",
+   "slug": "handmade-valentines-gifts-for-husband",
+   "angle": "Handmade/DIY gifts for a husband with materials, time and ₹/$ cost.",
+   "phenomenon": "handmade vs bought gifts (perceived effort)",
+   "language": "en"
+  },
+  {
+   "n": 89,
+   "keyword": "best valentines day gifts for her 2027",
+   "slug": "last-minute-valentines-gifts-for-her",
+   "angle": "Last-minute gifts for her (12–14 Feb 2027): what can still arrive, same-day options, digital — delivery cutoffs.",
+   "phenomenon": "procrastination in gift buying",
+   "language": "en"
+  },
+  {
+   "n": 90,
+   "keyword": "best valentines day gifts for him 2027",
+   "slug": "last-minute-valentines-gifts-for-him",
+   "angle": "Last-minute gifts for him (12–14 Feb 2027), distinct from the for-her sibling.",
+   "phenomenon": "last-minute decision making",
+   "language": "en"
+  },
+  {
+   "n": 91,
+   "keyword": "days until valentine's day 2027",
+   "slug": "valentines-day-countdown-ideas",
+   "angle": "A 14-day (or 7-day) countdown of small surprises leading to 14 Feb 2027 — b1 how-long-until owns the days-left answer.",
+   "phenomenon": "anticipation and savouring",
+   "language": "en"
+  },
+  {
+   "n": 92,
+   "keyword": "valentine day 2027 tanggal berapa",
+   "slug": "valentine-2027-tanggal-berapa",
+   "angle": "Indonesian body: Valentine 2027 tanggal 14 Februari (Minggu), Indonesian context including religious debate, ide aman.",
+   "phenomenon": "Valentine's in Indonesia (religious/cultural debate)",
+   "language": "id"
+  },
+  {
+   "n": 93,
+   "keyword": "valentine day wishes in marathi",
+   "slug": "valentine-day-wishes-in-marathi-for-friends-and-family",
+   "angle": "Marathi Valentine wishes for parents, siblings, friends (non-romantic).",
+   "phenomenon": "Marathi family address terms",
+   "language": "mr"
+  },
+  {
+   "n": 94,
+   "keyword": "valentine's day messages 2027",
+   "slug": "sorry-message-on-valentines-day",
+   "angle": "Apology messages for a fight before/on Valentine's 2027 — what makes an apology work (research), examples by situation.",
+   "phenomenon": "apology effectiveness research",
+   "language": "en"
+  },
+  {
+   "n": 95,
+   "keyword": "valentine's day quotes in malayalam",
+   "slug": "valentines-day-quotes-in-malayalam",
+   "angle": "Malayalam love quotes from public-domain literature (Kumaran Asan etc.) with source + originals.",
+   "phenomenon": "Malayalam literary love poetry",
+   "language": "ml"
+  },
+  {
+   "n": 96,
+   "keyword": "valentines day for him 2027",
+   "slug": "valentines-day-love-letter-for-boyfriend",
+   "angle": "How to write a Valentine's love letter to a boyfriend: structure, 3 samples, what to avoid.",
+   "phenomenon": "written affection and relationship quality",
+   "language": "en"
+  },
+  {
+   "n": 97,
+   "keyword": "when valentine's day 2027",
+   "slug": "valentines-day-2027-in-india",
+   "angle": "Valentine's 2027 in India: Sun 14 Feb, Valentine Week, regional differences, city plans, safety/moral-policing context, Basant Panchami overlap — b1 owns global date posts.",
+   "phenomenon": "Valentine's Day in Indian society",
+   "language": "en"
+  },
+  {
+   "n": 98,
+   "keyword": "valentine day quotes in marathi",
+   "slug": "valentine-day-quotes-in-marathi",
+   "angle": "Marathi love quotes from public-domain Marathi literature (Bahinabai, sant poets) + originals.",
+   "phenomenon": "Marathi literary tradition",
+   "language": "mr"
+  },
+  {
+   "n": 99,
+   "keyword": "valentine's day poem in tamil",
+   "slug": "valentines-day-poem-in-tamil",
+   "angle": "Original Tamil poems + public-domain Sangam love poems (Kuruntokai) with translation and source — b1 Tamil post used Thirukkural.",
+   "phenomenon": "Sangam akam poetry",
+   "language": "ta"
+  },
+  {
+   "n": 100,
+   "keyword": "valentine's day wishes in kannada",
+   "slug": "valentines-day-wishes-in-kannada-for-husband-and-wife",
+   "angle": "Kannada wishes between spouses (husband↔wife) in script + transliteration + gloss — b1 owns boyfriend/girlfriend.",
+   "phenomenon": "Kannada spousal address",
+   "language": "kn"
+  }
+ ]
+}
