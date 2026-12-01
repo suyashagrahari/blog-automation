@@ -6,7 +6,7 @@ Read before Phase 1. Overrides the skill and your task prompt where they conflic
 later by the orchestrator. **Do not spawn agents.**
 
 ## A. Live notes from finished writers (read first)
-- **FULL — do not cite:** `nrf.com`, `opm.gov`, `en.wikipedia.org` (3 posts each); paper Holt-Lunstad 2010 (PMC2910600) at its 2-post cap. Always run capcheck BEFORE choosing sources; it is the live truth.
+- **FULL — do not cite:** `nrf.com`, `opm.gov`, `en.wikipedia.org`, `pewresearch.org` (3 posts each); gottman.com bids article at its 2-post cap; paper Holt-Lunstad 2010 (PMC2910600) at its 2-post cap. Always run capcheck BEFORE choosing sources; it is the live truth.
 - Verified by sibling writers: Galentine's episode aired 11 Feb 2010 (Parks and Recreation). US Presidents' Day is
   Mon 15 Feb 2027, so 13–15 Feb is a long weekend in the US. Super Bowl LXI is Sun 14 Feb 2027 at SoFi Stadium
   (verified by a sibling; sofistadium.com). Vasant Panchami falls on Promise Day 2027 per one sibling — verify. The "145M Valentine cards" stat has no public source — do not use it.
