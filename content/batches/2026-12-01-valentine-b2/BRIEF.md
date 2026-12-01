@@ -15,6 +15,7 @@ later by the orchestrator. **Do not spawn agents.**
   (grep `content/batches/2026-12-01-valentine-b1/blogs/*.json` for a URL/DOI before citing it).
 - **Journal cap is now checked:** run `node content/batches/2026-12-01-valentine-b2/jcheck.mjs [candidatePMCID]`
   before adding a paper — it resolves journals via Europe PMC (capcheck only counts hosts; in b1 BMC Psychol hit 5).
+- **Firecrawl MCP is available again (2026-12-01, after a re-login):** `firecrawl_search` (location India or US) and `firecrawl_scrape` may be used for the SERP and for fetching pages that 403 the plain fetcher. Never cite a page you only saw in a search snippet.
 - **WebSearch is nearly exhausted for this session.** Budget: **1 WebSearch for your SERP**, none for sources (use
   findpapers.mjs). If WebSearch errors: `ctx_fetch_and_index("https://html.duckduckgo.com/html/?q=<keyword>", "<slug>-serp")`
   (often captcha), then `https://www.bing.com/search?q=<keyword>` via ctx_fetch_and_index; label it lower confidence

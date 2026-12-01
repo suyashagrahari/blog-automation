@@ -1,0 +1,448 @@
+{
+  "kind": "blog-automation/batch-blog",
+  "version": 1,
+  "article": {
+    "title": "Valentine's Day Captions in Bengali, With Real Character Counts",
+    "slug": "valentines-day-captions-in-bengali",
+    "excerpt": "22 original Valentine's Day captions in Bengali plus two sourced Tagore lines, each in Bengali script, Roman transliteration and English, with the code-point count Instagram and X actually see, and Valentine Week 2027 dates.",
+    "metaTitle": "Valentine's Day Captions in Bengali: 24 With True Counts",
+    "metaDescription": "Valentine's Day captions in Bengali: 22 original lines and 2 sourced Tagore lines in script, Roman and English, each with the code-point count X really counts.",
+    "keywords": "valentine's day captions bengali, bengali valentine captions, bangla valentine caption instagram, valentine's day captions in bengali, banglish valentine caption",
+    "canonicalURL": "https://subhsandesh.in/blog/valentines-day-captions-in-bengali",
+    "ogType": "article",
+    "tags": [
+      "valentines-day",
+      "bengali",
+      "captions",
+      "instagram",
+      "language"
+    ],
+    "keyTakeaways": [
+      "ভালোবাসা (love) shows as 4 letter blocks but counts as 8 code points; across our 20 Bengali-script lines the ratio ran 1.3 to 2.0, median near 1.7.",
+      "On X, Bengali counts 1 per code point, not 2: twitter-text weights code points 0-4351 as 1, and the Bengali block sits inside that range, so posts get the full 280.",
+      "Instagram allows 2,200 characters and 30 hashtags per caption (Meta, updated 28 September 2026); all 24 lines here are under 50 code points.",
+      "48.3% of SubhSandesh shared pages are opened on a phone, and 38.5% of creators password-protect their page before sharing it.",
+      "Saraswati Puja (Vasant Panchami) falls on Thursday 11 February 2027, the same day as Promise Day."
+    ],
+    "faqs": [
+      {
+        "question": "What do Bengalis call Valentine's Day?",
+        "answer": "In Bengali it is usually ভালোবাসা দিবস (bhalobasha dibosh), literally 'love day'. A short greeting is শুভ ভালোবাসা দিবস (shubho bhalobasha dibosh), 'happy Valentine's Day', which is 17 code points long."
+      },
+      {
+        "question": "Does Instagram count Bengali letters differently from English?",
+        "answer": "Meta's documentation gives the caption limit as 2,200 characters and 30 hashtags but does not say how it counts Bengali. Counting code points, as this page does, is the safe assumption, and every caption here is under 50."
+      },
+      {
+        "question": "Is a Bengali post on X limited to 140 characters, like Chinese or Japanese?",
+        "answer": "No. X's twitter-text rules weight every code point from 0 to 4351 as 1, and Bengali sits in that range, so you get the full 280. Chinese, Japanese and Korean count 2 each."
+      },
+      {
+        "question": "My phone shows 12 letters but the app says 18. Which is right?",
+        "answer": "Both. Your eye counts letter blocks; the app counts Unicode code points, and Bengali vowel signs, the hasanta and the nukta are separate code points. শুধু তুমি, চিরকাল। is 12 blocks and 18 code points."
+      },
+      {
+        "question": "Should I write my caption in Bengali script or in Banglish?",
+        "answer": "Use Bengali script if your followers read it, and Banglish if most type in Roman letters. A 2025 study of 120,000 tokens from Bangladeshi social media found Bangla stays the base language with English words inserted, so mixed captions read naturally."
+      },
+      {
+        "question": "Are the Tagore lines on this page really by Tagore?",
+        "answer": "Yes. Both are opening lines of songs in Gitabitan, Prem 142 and Prem 62, and each links to the Bengali Wikisource text we checked on 1 December 2026. The English glosses are our own."
+      },
+      {
+        "question": "When is Saraswati Puja in 2027?",
+        "answer": "Saraswati Puja, observed on Vasant Panchami, falls on Thursday 11 February 2027, the same day as Promise Day in Valentine Week. That puts it three days before Valentine's Day on Sunday 14 February."
+      },
+      {
+        "question": "How many characters does an emoji add to a Bengali caption?",
+        "answer": "On X every emoji counts 2, whatever script surrounds it, so শুধু তুমি 💛 weighs 12 even though it is 11 code points. Instagram's documentation states no emoji rule."
+      },
+      {
+        "question": "Has a native Bengali speaker checked these captions?",
+        "answer": "No. Each Bengali word was checked against Wiktionary on 1 December 2026 and words we could not find were cut, but no native speaker reviewed the lines. Read them aloud before posting."
+      },
+      {
+        "question": "Can I post the same Bengali caption on Instagram and X?",
+        "answer": "Yes. Every line here is under 50 code points, far inside Instagram's 2,200 and X's 280, so any of them fits both without trimming."
+      }
+    ],
+    "coverImageQuery": "bengali couple valentine phone caption",
+    "coverImagePrompt": "A warm, photorealistic close-up of a young Bengali couple's hands holding a phone over a clay cup of tea on a wooden table, a single red rose beside it. Soft late-afternoon light, shallow depth of field, a hint of a yellow sari border in the background. Clean negative space at the top for a title overlay, 16:9. No text except a small subtle \"subhsandesh.in\" watermark bottom-right.",
+    "contentMarkdown": "# Valentine's Day Captions in Bengali, With Real Character Counts\n\nHere are 22 original Valentine's Day captions in Bengali, plus two sourced Tagore lines, each in Bengali script with a Roman transliteration, an English gloss and its true character count. That count matters more in Bengali than in English: **ভালোবাসা** (*bhalobasha*, love) looks like four letter blocks but is stored as eight characters, and apps count the eight. On SubhSandesh, 48.3% of shared pages are opened on a phone, so short lines matter. And 38.5% of our creators password-protect their page before sharing it, a reminder that not every Valentine line belongs on a public feed.\n\nBelow: how Bengali counts on Instagram and X, captions by length and mood, a Banglish set, Valentine Week 2027 lines, and when a caption is the wrong place.\n\n## Why does a Bengali caption count more characters than you can see?\n\nA Bengali \"character\", to an app, is a Unicode code point, not a letter block on screen. Vowel signs, the hasanta (virama) and the nukta dot are each a separate code point, so one visible syllable can cost two, three or more.\n\nThe W3C's [Bengali Script Resources](https://www.w3.org/TR/beng-lreq/) (Group Note Draft, 20 March 2026) explains why: consonant clusters are normally written with a virama between the consonants, which produces a large number of stacked and joined conjunct forms. So **ক্ষ** (*kkho*) is three code points: ক, the virama ্ and ষ.\n\nWe measured these on 1 December 2026:\n\n- **ভালোবাসা** (*bhalobasha*, love): 4 visible blocks, 8 code points.\n- **প্রিয়** (*priyo*, dear): 2 visible blocks, 6 code points, because প্র carries a virama and য় is য plus a nukta.\n- **হৃদয়ে** (*hridoye*, in the heart): 3 visible blocks, 6 code points.\n\nAcross the 20 Bengali-script lines below, the ratio ran from 1.3 to 2.0 code points per visible block, with a median near 1.7. The number in brackets after each caption is its code-point count, spaces and punctuation included. None of the top five pages we read on 1 December 2026 gives a count at all.\n\n## How Instagram and X count Bengali captions\n\nMeta's [Instagram media reference](https://developers.facebook.com/docs/instagram-platform/instagram-graph-api/reference/ig-user/media) (updated 28 September 2026) caps a caption at 2,200 characters, 30 hashtags and 20 @ tags. Every caption here is under 50, so Instagram's limit only bites if you add a long story underneath.\n\nX is stricter, and its documentation is misleading for Bengali. The [Counting Characters page](https://docs.x.com/fundamentals/counting-characters) (checked 1 December 2026) says posts allow 280 characters, that text is normalised to NFC, and that \"Other Unicode\" counts 2 by default. But the counting rules in X's open-source [twitter-text configuration](https://github.com/twitter/twitter-text/blob/master/config/v3.json) give a weight of 1 to every code point from 0 to 4351, and the Bengali block (2432 to 2559) sits inside that range.\n\nSo on X, Bengali counts 1 per code point, not 2, and you get the full 280. The catch is the code points themselves: at our median ratio, about 165 visible blocks of Bengali already fill 280. Emojis count 2 each on X whatever the script.\n\n## 22 Valentine's Day captions in Bengali, by length and mood\n\nEvery line is original, written for this page: Bengali script, Roman transliteration as people type it, English gloss, code points.\n\n### 1. Under 20 characters: one-glance captions\n\nThese suit a single photo with no story, or a profile status for the day.\n\n- **শুধু তুমি।** · *shudhu tumi* · \"Only you.\" (10)\n- **হাতে হাত, ব্যস।** · *hate hat, byas* · \"Hand in hand. That's it.\" (15)\n- **আজ, কাল, চিরকাল।** · *aj, kal, chirokal* · \"Today, tomorrow, always.\" (16)\n- **দুই হাত, এক আকাশ।** · *dui hat, ek akash* · \"Two hands, one sky.\" (17)\n\n### 2. 20 to 30 characters: couple-photo captions\n\nThese work as the opening line of an Instagram post under a picture from Sunday 14 February 2027.\n\n- **তুমি পাশে থাকলেই হবে।** · *tumi pashe thaklei hobe* · \"You beside me is enough.\" (21)\n- **এক পেয়ালা চা, তুমি আর আমি।** · *ek peyala cha, tumi ar ami* · \"One cup of tea, you and me.\" (27)\n- **ছবিটা সুন্দর, কারণ তুমি আছ।** · *chhobita shundor, karon tumi achho* · \"The photo is lovely because you are in it.\" (27)\n- **গোলাপ শুকোবে, এই ছবিটা নয়।** · *golap shukobe, ei chhobita noy* · \"The rose will dry up. This photo won't.\" (27)\n- **বৃষ্টি হোক বা রোদ, তুমি আমার।** · *brishti hok ba rod, tumi amar* · \"Rain or sun, you are mine.\" (29)\n- **তোমার হাসিটাই আমার প্রিয় ছবি।** · *tomar hashitai amar priyo chhobi* · \"Your smile is my favourite photo.\" (30)\n\n### 3. 30 to 40 characters: married, long-term and long-distance\n\nLonger lines for couples past the first year, or apart on the day.\n\n- **এবার ভালোবাসা দিবস দুই শহরে।** · *ebar bhalobasha dibosh dui shohore* · \"This year, Valentine's Day in two cities.\" (28)\n- **দূরত্ব শুধু কিলোমিটারে, মনে নয়।** · *durotto shudhu kilomitare, mone noy* · \"The distance is only in kilometres, not in the heart.\" (32)\n- **এত বছর পরেও তুমিই আমার প্রথম পছন্দ।** · *eto bochhor poreo tumii amar prothom pochhondo* · \"After all these years, you are still my first choice.\" (35)\n- **ঝগড়া হয়, অভিমান হয়, ভালোবাসা কমে না।** · *jhogra hoy, obhiman hoy, bhalobasha kome na* · \"We fight, we sulk, the love doesn't shrink.\" (39)\n\n### 4. Banglish captions: Bangla words in Roman letters\n\nMany Bengali speakers caption in Roman script. A 12-month study of 120,000 tokens from Facebook, Twitter, YouTube and Instagram in Bangladesh, [Banglalish on social media](https://www.castledown.com/journals/dal/article/view/dal.v3.103118) (Digital Applied Linguistics, September 2025), found Bangla usually stays the base language with English words slotted in, as in \"ei app\" or \"share korbo\".\n\nThese four follow that pattern. Character counts here match what you see, because Roman letters are one code point each.\n\n- **Tumi + ami = perfect Sunday.** · \"You + me = perfect Sunday.\" (28)\n- **14 Feb e ami busy. Tomar sathe.** · \"Busy on 14 Feb. With you.\" (31)\n- **Selfie ta amar, heart ta tomar.** · \"The selfie is mine, the heart is yours.\" (31)\n- **Valentine's plan: tumi, ami ar ek plate phuchka.** · \"Valentine's plan: you, me and a plate of phuchka.\" (48)\n\n### 5. Valentine Week 2027 captions, 7 to 14 February\n\nValentine Week has no official origin, but it is widely followed in India. In 2027 it runs from Rose Day on Sunday 7 February to Valentine's Day on Sunday 14 February. Saraswati Puja, celebrated as [Vasant Panchami](https://www.timeanddate.com/holidays/india/vasant-panchami?year=2027), falls on Thursday 11 February 2027, the same day as Promise Day.\n\n- Rose Day, Sun 7 Feb: **একটা গোলাপ, অনেকটা মন।** · *ekta golap, onekta mon* · \"One rose, a lot of heart.\" (22)\n- Promise Day, Thu 11 Feb: **কথা দিলাম, পাশে থাকব।** · *kotha dilam, pashe thakbo* · \"I promise: I'll stay beside you.\" (21)\n- Saraswati Puja, Thu 11 Feb: **অঞ্জলির পরে তোমার সাথে একটু হাঁটা।** · *onjolir pore tomar sathe ektu hNata* · \"A short walk with you after the anjali.\" (34)\n- Hug Day, Fri 12 Feb: **একবার জড়িয়ে ধরো, সব অভিমান শেষ।** · *ekbar joriye dhoro, shob obhiman shesh* · \"Hold me once and every sulk is over.\" (33)\n\n### 6. Two Tagore lines, with their source\n\nOf the top five pages we read on 1 December 2026, three quote Rabindranath Tagore (1861 to 1941) and none links to where the line comes from. These two are from his song collection Gitabitan, checked word for word against the Bengali Wikisource text on 1 December 2026. The English glosses are ours.\n\n- **আমার পরান যাহা চায় তুমি তাই, তুমি তাই গো।** · *amar poran jaha chay tumi tai, tumi tai go* · \"What my heart longs for is you, only you.\" (42) Source: [Gitabitan, Prem 142](https://bn.wikisource.org/wiki/%E0%A6%97%E0%A7%80%E0%A6%A4%E0%A6%AC%E0%A6%BF%E0%A6%A4%E0%A6%BE%E0%A6%A8/%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%AE/%E0%A7%A7%E0%A7%AA%E0%A7%A8).\n- **তুমি রবে নীরবে হৃদয়ে মম** · *tumi robe nirobe hridoye momo* · \"You will stay, silent, in my heart.\" (24) Source: [Gitabitan, Prem 62](https://bn.wikisource.org/wiki/%E0%A6%97%E0%A7%80%E0%A6%A4%E0%A6%AC%E0%A6%BF%E0%A6%A4%E0%A6%BE%E0%A6%A8/%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%AE/%E0%A7%AC%E0%A7%A8).\n\n## One caption, four ways: what each script costs\n\nThis table writes one idea, \"only you, always\", four ways, to show what the script does to the count.\n\n| Version | Visible blocks | Code points | Weighted count on X |\n|---|---|---|---|\n| শুধু তুমি, চিরকাল। (Bengali script) | 12 | 18 | 18 of 280 |\n| Shudhu tumi, chirokal. (Banglish) | 22 | 22 | 22 of 280 |\n| Only you, always. (English) | 17 | 17 | 17 of 280 |\n| শুধু তুমি 💛 (Bengali plus one emoji) | 7 | 11 | 12 of 280 |\n\nThe takeaway: in this example the Bengali line costs about the same as the English one, because Bengali words are short. What changes is the gap between what you see (12 blocks) and what is counted (18).\n\n## How we checked the Bengali words\n\nEach Bengali word was checked against its Wiktionary entry on 1 December 2026, and any word we could not find was cut. **কাপ** (*kap*, cup) had no Bengali entry, so the tea caption uses **পেয়ালা** (*peyala*, cup) instead.\n\nInflected forms like **শুকোবে** (*shukobe*, will dry) and **থাকলেই** (*thaklei*, if [you] stay) are built from verified roots (শুকানো, থাকা) with standard endings. **ভ্যালেন্টাইন** has no dictionary entry, so we used **ভালোবাসা দিবস** (*bhalobasha dibosh*), the common Bengali name for the day. No native speaker has reviewed these lines.\n\n## When a caption is the wrong place for your words\n\nFor most people searching this, a caption is the whole answer, and you need no tool, SubhSandesh included, to post one. A caption carries a feeling, not a letter.\n\nIf you want to say more than a line, a private page fits better than a public post. Our [romantic I love you page](https://subhsandesh.in/love-gf) holds a letter, couple photos and a playlist behind one link, and it is the most-viewed template on the site, with 29.7% of all page views. For Rose Day, the [digital bouquet builder](https://subhsandesh.in/bouquet-gf) lets you pick from 12 blooms and write a card. Both are labelled for a girlfriend, but the words are yours, in Bengali or any script.\n\nA page is the wrong choice if your partner rarely opens links, or if you are together on the day. Say **শুধু তুমি** out loud; it is nine code points, and nobody is counting.\n\n## Sources\n\n- W3C, [Bengali Script Resources](https://www.w3.org/TR/beng-lreq/), Group Note Draft, 20 March 2026.\n- X Developer Platform, [Counting Characters](https://docs.x.com/fundamentals/counting-characters), checked 1 December 2026.\n- X, [twitter-text config v3.json](https://github.com/twitter/twitter-text/blob/master/config/v3.json), checked 1 December 2026.\n- Meta for Developers, [IG User Media reference](https://developers.facebook.com/docs/instagram-platform/instagram-graph-api/reference/ig-user/media), updated 28 September 2026.\n- Sweet, Emon, Mim, Mahim, Hosen and Masum, [Banglalish on social media](https://www.castledown.com/journals/dal/article/view/dal.v3.103118), Digital Applied Linguistics, 27 September 2025. Open access; abstract read.\n- Rabindranath Tagore, Gitabitan, [Prem 142](https://bn.wikisource.org/wiki/%E0%A6%97%E0%A7%80%E0%A6%A4%E0%A6%AC%E0%A6%BF%E0%A6%A4%E0%A6%BE%E0%A6%A8/%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%AE/%E0%A7%A7%E0%A7%AA%E0%A7%A8) and [Prem 62](https://bn.wikisource.org/wiki/%E0%A6%97%E0%A7%80%E0%A6%A4%E0%A6%AC%E0%A6%BF%E0%A6%A4%E0%A6%BE%E0%A6%A8/%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%AE/%E0%A7%AC%E0%A7%A8), Bengali Wikisource.\n- SubhSandesh platform data, measured 24 September 2026.",
+    "readingTime": 8,
+    "structuredData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "@id": "https://subhsandesh.in/blog/valentines-day-captions-in-bengali#post",
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Valentine's Day",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Valentine%27s_Day",
+              "https://www.wikidata.org/wiki/Q37587"
+            ]
+          },
+          {
+            "@type": "Language",
+            "name": "Bengali",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Bengali_language",
+              "https://www.wikidata.org/wiki/Q9610"
+            ]
+          }
+        ],
+        "mentions": [
+          {
+            "@type": "Thing",
+            "name": "Bengali alphabet",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Bengali_alphabet",
+              "https://www.wikidata.org/wiki/Q756802"
+            ]
+          },
+          {
+            "@type": "Person",
+            "name": "Rabindranath Tagore",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Rabindranath_Tagore",
+              "https://www.wikidata.org/wiki/Q7241"
+            ]
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Gitabitan",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Gitabitan",
+              "https://www.wikidata.org/wiki/Q13057745"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Vasant Panchami",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Vasant_Panchami",
+              "https://www.wikidata.org/wiki/Q220281"
+            ]
+          },
+          {
+            "@type": "Organization",
+            "name": "Instagram",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Instagram",
+              "https://www.wikidata.org/wiki/Q209330"
+            ]
+          },
+          {
+            "@type": "Organization",
+            "name": "X (social network)",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/X_(social_network)",
+              "https://www.wikidata.org/wiki/Q918"
+            ]
+          }
+        ],
+        "citation": [
+          {
+            "@type": "CreativeWork",
+            "name": "Bengali Script Resources (W3C Group Note Draft)",
+            "url": "https://www.w3.org/TR/beng-lreq/",
+            "publisher": {
+              "@type": "Organization",
+              "name": "World Wide Web Consortium (W3C)"
+            },
+            "datePublished": "2026-03-20"
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Counting Characters — X Developer Platform",
+            "url": "https://docs.x.com/fundamentals/counting-characters",
+            "publisher": {
+              "@type": "Organization",
+              "name": "X Corp."
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "twitter-text config v3.json",
+            "url": "https://github.com/twitter/twitter-text/blob/master/config/v3.json",
+            "publisher": {
+              "@type": "Organization",
+              "name": "X Corp. (twitter-text, GitHub)"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "IG User Media — Instagram Platform reference",
+            "url": "https://developers.facebook.com/docs/instagram-platform/instagram-graph-api/reference/ig-user/media",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Meta Platforms"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Banglalish on social media: A corpus-based study of Bangla–English code-mixing across four platforms in Bangladesh",
+            "url": "https://www.castledown.com/journals/dal/article/view/dal.v3.103118",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Castledown Publishers"
+            },
+            "datePublished": "2025-09-27"
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Gitabitan, Prem 142 (Rabindranath Tagore)",
+            "url": "https://bn.wikisource.org/wiki/%E0%A6%97%E0%A7%80%E0%A6%A4%E0%A6%AC%E0%A6%BF%E0%A6%A4%E0%A6%BE%E0%A6%A8/%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%AE/%E0%A7%A7%E0%A7%AA%E0%A7%A8",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Wikisource"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Gitabitan, Prem 62 (Rabindranath Tagore)",
+            "url": "https://bn.wikisource.org/wiki/%E0%A6%97%E0%A7%80%E0%A6%A4%E0%A6%AC%E0%A6%BF%E0%A6%A4%E0%A6%BE%E0%A6%A8/%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%AE/%E0%A7%AC%E0%A7%A8",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Wikisource"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Vasant Panchami 2027 in India",
+            "url": "https://www.timeanddate.com/holidays/india/vasant-panchami?year=2027",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Time and Date AS"
+            }
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "name": "22 Valentine's Day captions in Bengali, by length and mood",
+        "itemListOrder": "https://schema.org/ItemListOrderAscending",
+        "numberOfItems": 6,
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Under 20 characters: one-glance captions",
+            "description": "4 lines, 10-17 code points"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "20 to 30 characters: couple-photo captions",
+            "description": "6 lines, 21-30 code points"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "30 to 40 characters: married, long-term and long-distance",
+            "description": "4 lines, 28-39 code points"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Banglish captions: Bangla words in Roman letters",
+            "description": "4 Roman-script Bangla-English lines, 28-48 characters"
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "name": "Valentine Week 2027 captions, 7 to 14 February",
+            "description": "4 lines for Rose Day, Promise Day, Saraswati Puja and Hug Day, 21-34 code points"
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "name": "Two Tagore lines, with their source",
+            "description": "Gitabitan Prem 142 and Prem 62, 42 and 24 code points, sourced to Bengali Wikisource"
+          }
+        ]
+      }
+    ]
+  },
+  "batchMeta": {
+    "keyword": "valentine's day captions bengali",
+    "angle": "Wins by being the only post that gives original Bengali Valentine captions in script, Roman transliteration and English gloss with each line's measured code-point count, and explains, from W3C and X's own twitter-text rules, why Bengali counts more than it looks yet still gets X's full 280 — using SubhSandesh's 48.3% phone-open share to justify short lines.",
+    "categorySlug": "modern-romance",
+    "templateUrls": [
+      "https://subhsandesh.in/love-gf",
+      "https://subhsandesh.in/bouquet-gf"
+    ],
+    "sources": [
+      {
+        "url": "https://www.w3.org/TR/beng-lreq/",
+        "stat": "W3C Bengali Script Resources (Group Note Draft, 20 March 2026): consonant clusters are normally indicated using a virama (hasant) between consonants, producing a large number of conjunct forms; the note lists character counts among segmentation questions. Full page read.",
+        "publishedDate": "2026-03-20"
+      },
+      {
+        "url": "https://docs.x.com/fundamentals/counting-characters",
+        "stat": "Posts allow up to 280 characters; text length is calculated after Unicode NFC normalisation; emojis count 2; the summary table lists 'Other Unicode' at a default weight of 2 (which the twitter-text config shows does not apply to Bengali). No publication date on the page; checked 2026-12-01."
+      },
+      {
+        "url": "https://github.com/twitter/twitter-text/blob/master/config/v3.json",
+        "stat": "twitter-text config v3: maxWeightedTweetLength 280, scale 100, defaultWeight 200, and weight 100 for code points 0-4351 — a range that contains the Bengali block U+0980-U+09FF (2432-2559). No publication date; checked 2026-12-01 (raw file fetched)."
+      },
+      {
+        "url": "https://developers.facebook.com/docs/instagram-platform/instagram-graph-api/reference/ig-user/media",
+        "stat": "Instagram caption: maximum 2,200 characters, 30 hashtags and 20 @ tags (page states 'Updated: Sep 28, 2026'; no publication date, so publishedDate omitted)."
+      },
+      {
+        "url": "https://www.castledown.com/journals/dal/article/view/dal.v3.103118",
+        "stat": "Sweet et al., Banglalish on social media (Digital Applied Linguistics vol. 3, published 2025-09-27, CC BY-NC 4.0): 12-month, 120,000-token corpus across Facebook, Twitter, YouTube and Instagram in Bangladesh; Bangla is the matrix language with insertional English (e.g. 'share korbo', 'ei app'); Facebook supports longer mixed turns, Twitter compresses mixing, Instagram integrates multilingual tags. Abstract read; full PDF not read.",
+        "publishedDate": "2025-09-27"
+      },
+      {
+        "url": "https://bn.wikisource.org/wiki/%E0%A6%97%E0%A7%80%E0%A6%A4%E0%A6%AC%E0%A6%BF%E0%A6%A4%E0%A6%BE%E0%A6%A8/%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%AE/%E0%A7%A7%E0%A7%AA%E0%A7%A8",
+        "stat": "Rabindranath Tagore, Gitabitan, Prem 142 (Gitabitan 1993 ed., pp. 326-327): opening line 'আমার পরান যাহা চায় তুমি তাই, তুমি তাই গো।' Text read on Bengali Wikisource 2026-12-01."
+      },
+      {
+        "url": "https://bn.wikisource.org/wiki/%E0%A6%97%E0%A7%80%E0%A6%A4%E0%A6%AC%E0%A6%BF%E0%A6%A4%E0%A6%BE%E0%A6%A8/%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%AE/%E0%A7%AC%E0%A7%A8",
+        "stat": "Rabindranath Tagore, Gitabitan, Prem 62 (Gitabitan 1993 ed., p. 297): opening line 'তুমি রবে নীরবে হৃদয়ে মম'. Text read on Bengali Wikisource 2026-12-01."
+      },
+      {
+        "url": "https://www.timeanddate.com/holidays/india/vasant-panchami?year=2027",
+        "stat": "Date/festival reference: Vasant Panchami 2027 is Thursday 11 February 2027 (restricted holiday in India). Date check only; no publication date."
+      }
+    ],
+    "generatedAt": "2026-12-01T14:24:24.145Z",
+    "auditReport": {
+      "passed": [
+        "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
+        "The post contains at least one claim none of the top 5 pages make",
+        "The angle statement is honestly answerable: \"wins by being the only post that ___\"",
+        "No section closely mirrors a competitor page's structure or framing",
+        "Direct answer in the first 150 words, before any context-setting",
+        "Every H2 section answerable standalone in 2–3 sentences",
+        "Paragraphs 2–3 sentences throughout",
+        "At least one specific number, date, price or named source per H2 section",
+        "One comparison table with real values, 3–5 rows",
+        "FAQ with 8–12 naturally phrased questions",
+        "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
+        "H2s map to the fan-out sub-queries identified in Phase 2",
+        "Target keyword in H1, metaTitle, slug, and first 100 words",
+        "metaTitle 50–60 characters, exact keyword in the first five words (hard cap 70)",
+        "metaTitle differs from the H1, uses one separator, and carries a differentiator no competitor could claim",
+        "No banned booster in metaTitle (Best, Top, Ultimate, Complete Guide, Everything You Need to Know)",
+        "No year-stamp on an evergreen title; no brand suffix; one keyword only",
+        "metaDescription 150–160 characters (hard cap 170)",
+        "metaDescription leads with the answer, carries the keyword near the start and at least one number, and has no CTA cliché",
+        "excerpt under 300 characters",
+        "Exactly one H1; no skipped heading levels",
+        "1,500–1,800 words in contentMarkdown excluding FAQs, no padding",
+        "Slug short, hyphenated, lowercase, no stop words",
+        "Slug is not already taken in Strapi",
+        "Every outbound fact passes the \"would it stay without the link\" test",
+        "Zero competitor links",
+        "Wikipedia links: 0–2, entities only",
+        "2–4 internal links with descriptive anchor text, placed after value is established",
+        "Every internal link is a real URL from TEMPLATE_LINKS",
+        "At least 2 sources pass the **subject test** — about siblings / ritual / distance / the language / the platform behaviour, not merely about India or the internet",
+        "At least 1 of those is peer-reviewed or scholarly, and open-access",
+        "At most 1 generic context statistic (PIB / TRAI / Census / MEA)",
+        "No source URL appears in more than 2 posts in this batch; no domain in more than 3. **One exception: the date/festival reference** (e.g. a panchang for the festival date and muhurat). Every post in a festival batch may verify the same date — that is a fact-check, not a citation, and it has no cap. It only earns a place in `citation` where the post actually states the time; a post that merely mentions the date keeps it out of `sources` and `citation` entirely.",
+        "Any paywalled citation records that only the abstract was read",
+        "No figure, chart, table or substantial passage reproduced from a source",
+        "Sources list with publication dates, omitted where the source publishes none",
+        "At least one section naming a downside, limit, or case where SubhSandesh loses",
+        "keyTakeaways present, 3–5 bullets, each standalone with a number where possible",
+        "structuredData contains no type the renderer already builds, except an @id-matched enrichment block on <canonicalURL>#post",
+        "The enrichment block carries citation mirroring batchMeta.sources one-to-one, plus about and mentions",
+        "Every sameAs in about/mentions verified against the Wikipedia API with its Wikidata QID paired",
+        "An ItemList is present if the body ranks or numbers things, mirroring the H3s in the same order",
+        "No AggregateRating, Review or HowTo anywhere in structuredData",
+        "article.faqs drives the FAQPage the renderer builds, and matches it exactly",
+        "categorySlug matches a real Strapi category slug",
+        "templateUrls all exist in TEMPLATE_LINKS",
+        "Batch JSON validates against references/article-json-schema.md"
+      ],
+      "failed": [
+        {
+          "item": "At least one table column uses first-party data",
+          "why": "The comparison table compares scripts (visible blocks, code points, X weighted count); facts.md has no language-, script- or caption-level data, so no column can be first-party without forcing an irrelevant platform figure into it. Structural: closes only if SubhSandesh measures the script or language of the text written on its pages."
+        },
+        {
+          "item": "3–6 outbound links, all fetched and verified to contain the cited fact",
+          "why": "8 outbound URLs, all fetched and verified. The overrun is the BRIEF §A quote rule (a source link per quoted public-domain line: two Gitabitan pages on Bengali Wikisource) plus the cap-exempt date reference (timeanddate) and the twitter-text config, which is the only primary source for Bengali's weight on X (the X docs page alone implies the opposite). Structural per the b1 orchestrator ruling."
+        },
+        {
+          "item": "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
+          "why": "The Instagram caption-limit reference (developers.facebook.com) would fit any caption or quote post unchanged; b1's valentines-day-quotes-in-english already cites it. It stays because the 2,200-character limit is load-bearing for a caption post, but it is a swap-test failure. The W3C Bengali note, the twitter-text Bengali weight, the Banglalish corpus study and the Gitabitan pages are specific to this post."
+        }
+      ],
+      "honestAssessment": "An answer engine asked about Bengali Valentine captions or Bengali character limits gets something here none of the top five we read on 1 December 2026 offers: per-line code-point counts, the documented reason Bengali counts more than it looks, the twitter-text evidence that Bengali still gets X's full 280, transliteration plus gloss on every line, and Tagore lines linked to their Gitabitan source. It cannot overcome the Bengali-language news and gifting domains that hold the SERP (IGP, Times Now Bangla, Asianet Bangla, Aaj Tak Bangla), its English body against a mostly Bengali-script top 3, or the absence of native-speaker review and Valentine-specific first-party data."
+    },
+    "serp": {
+      "measuredOn": "2026-12-01",
+      "method": "1 WebSearch (US-localised) returned no Bengali caption pages; India SERP measured with firecrawl_search (location India, top 10). Top 7 fetched in full with a plain fetch (all HTTP 200); Pinterest pin is a thin image page (123 words).",
+      "top5": [
+        {
+          "rank": 1,
+          "url": "https://www.igp.com/blog/valentine-day-wishes-bengali/",
+          "type": "Gifting-retailer blog, Bengali-script wishes and quotes (~1,280 words)",
+          "whyRanks": "Bengali-script content with English+Bengali title; retailer domain authority; exact 'Bengali' intent match",
+          "lags": "'২০২৫' in H1, modified 18 Feb 2025; wishes not captions; no character counts; no transliteration or gloss; 6 Tagore mentions with no source link; no FAQ"
+        },
+        {
+          "rank": 2,
+          "url": "https://bengali.timesnownews.com/lifestyle/75-plus-happy-valentines-day-wishes-in-bengali-heartfelt-quotes-messages-images-for-girlfriends-boyfriends-and-lovebirds-article-118206919",
+          "type": "Bengali news listicle, 75+ wishes in 13 Bengali H2 groups (~1,660 words)",
+          "whyRanks": "news-domain authority; republished 13 Feb 2026; many audience segments (partner, spouse, long distance, friends)",
+          "lags": "wishes not captions; median line ~56 characters with no counts; no transliteration/gloss; no Instagram or X guidance; no sources"
+        },
+        {
+          "rank": 3,
+          "url": "https://in.pinterest.com/pin/bengali-love-quotes-for-cards--584412489166863376/",
+          "type": "Pinterest image pin (2023)",
+          "whyRanks": "Pinterest domain authority; image intent",
+          "lags": "no copyable text (0 Bengali characters in HTML); 2023"
+        },
+        {
+          "rank": 4,
+          "url": "https://bongquotes.com/bengali-valentines-day-wishes/",
+          "type": "Bengali quotes site, long list with a 'Romantic captions in Bengali' H2 (~4,180 words)",
+          "whyRanks": "only top-5 page with a caption-labelled section; length; Bengali script",
+          "lags": "its 'captions' run 140-270 characters (paragraph-length, not captions); first published Jan 2020, modified Feb 2025; no counts, no transliteration, no sources"
+        },
+        {
+          "rank": 5,
+          "url": "https://bengalimasti.com/happy-valentine-day-bangla-sms/",
+          "type": "Bengali status/SMS site (~1,400 words)",
+          "whyRanks": "'status Bangla' exact match; shortest lines in the top 5 (median ~33 characters); published 13 Feb 2026",
+          "lags": "'2026' in H1 (12 mentions); lines attributed to Tagore with no source; no counts, transliteration or gloss"
+        }
+      ],
+      "rest": [
+        "bangla.asianetnews.com Valentine wishes 2026 (partner/spouse H3s, 14 Feb 2026)",
+        "instagram.com/popular/bangla-captions-for-valentines-day (aggregated Instagram posts)",
+        "bangla.aajtak.in Valentine Day wishes 2026 (~550 words)",
+        "tipsinbangla.com 2026 Valentine SMS",
+        "pngmagic.com image download"
+      ],
+      "weakCount": "10 of 10 India results checked give no character count and no Roman transliteration + English gloss per line; 6 of the top 7 fetched print 2025 or 2026 in the title/H1 (none 2027); 3 of the top 5 quote Tagore and none links a source; only 1 (bongquotes) has a 'captions' section, and its lines are 140-270 characters.",
+      "b1Overlap": "0 of the India top 10 appear in any b1 batchMeta.serp (grep, 2026-12-01)."
+    },
+    "structuralLimitations": [
+      "SERP: the 1 WebSearch allowed (US-localised) returned no Bengali caption pages at all (English roundups from boldsky, adobe express, theknot, romper, medium; Indonesian liputan6/popbela; Mamata Banerjee/Tagore news on millenniumpost and oneindia). The India SERP was measured with firecrawl_search (location India), and that top 10 is the one analysed.",
+      "Language: the India top 3 are Bengali-script pages (IGP, Times Now Bangla, Pinterest). The body is English with lines in Bengali script + Roman + gloss, per the row's angle and BRIEF §6 (Bengali is not a hi row); this may lose Bengali-script queries to the incumbents.",
+      "No native speaker reviewed the Bengali lines. Every content word was checked on en.wiktionary on 2026-12-01; কাপ (no Bengali entry) was replaced with পেয়ালা; ভ্যালেন্টাইন (no entry) was replaced with ভালোবাসা দিবস. দুজন/দুজনে (no entry) were cut. Inflected forms (শুকোবে, থাকলেই, দিলাম, জড়িয়ে, ধরো, হাসিটাই, ছবিটা) rest on verified lemmas (শুকানো, থাকা, দেওয়া, জড়ানো, ধরা, হাসি, ছবি, -টা) plus standard endings, not on a linked inflection table.",
+      "Character counts are Unicode code points after NFC, measured in Node 22 (ICU 77, Unicode 16). 'Visible blocks' are Intl.Segmenter grapheme clusters, which in ICU 77 treat a virama conjunct as one cluster; older devices may segment differently. Instagram does not document how it counts Bengali; X's counting is documented via twitter-text.",
+      "Brief/source contradiction found: X's Counting Characters page lists 'Other Unicode' at weight 2 by default, which read alone implies Bengali counts double; the twitter-text v3 config X points to gives weight 1 to code points 0-4351, which includes Bengali. The post follows the config.",
+      "The Banglalish paper (Digital Applied Linguistics 2025) was read at abstract level only; the full PDF was not read. It studies Bangladesh, not West Bengal; the body says Bangladesh.",
+      "No Valentine's-specific usage data exists in facts.md; first-party lines are platform-wide (phone-open share, password share, love-gf view share) and the comparison table carries none.",
+      "Cannibalisation gate: 0 of the measured India top 10 appear in any b1 post's serp (grep for igp valentine-day-wishes-bengali, bongquotes, bengalimasti, timesnow Bengali, asianet Bangla, aajtak Bangla, tipsinbangla returned nothing). Sibling row 80 (Bangla wishes for girlfriend) is left to wishes; this post keeps to captions.",
+      "1 WebSearch used (US), plus 1 firecrawl_search (India), per BRIEF §A."
+    ],
+    "factsUsed": [
+      "48.3% of shared pages are opened on a phone (27,725 of 57,456 views) — measured 2026-09-24",
+      "38.5% of creators password-protect their page before sharing it (2,000 of 5,199) — measured 2026-09-24",
+      "Most-viewed template: love-gf — 17,093 views, 29.7% of all page views — measured 2026-09-24"
+    ]
+  }
+}
