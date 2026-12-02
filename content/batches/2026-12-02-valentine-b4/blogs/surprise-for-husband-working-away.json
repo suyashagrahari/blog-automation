@@ -306,7 +306,7 @@
       "Time gaps (UAE/Oman UTC+4, Saudi/Qatar/Kuwait/Bahrain UTC+3, India UTC+5:30, US EST until DST on 14 March 2027) are stated without a link to avoid the capped timeanddate.com domain.",
       "Price bands (₹, AED, $) are dated estimates, not quotes; no retailer named.",
       "No WebSearch budget left to verify an MEA overseas-Indians figure (mea.gov.in returned 403 directly and via r.jina.ai), so no population statistic is used.",
-      "Slug and metaTitle keyword-position failures follow from the PLAN.json slug and the eight-word keyword."
+      "Slug failures (missing 'valentine day', stop word 'for') follow from the PLAN.json-assigned slug, which only the orchestrator can change. The metaTitle keyword-position item passes under the orchestrator's ruling (an eight-word keyword that starts at word one counts as inside the first five words)."
     ],
     "auditReport": {
       "passed": [
@@ -323,6 +323,7 @@
         "FAQ with 8–12 naturally phrased questions",
         "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
         "H2s map to the fan-out sub-queries identified in Phase 2",
+        "metaTitle 50–60 characters, exact keyword in the first five words (hard cap 70)",
         "metaTitle differs from the H1, uses one separator, and carries a differentiator no competitor could claim",
         "No banned booster in metaTitle (Best, Top, Ultimate, Complete Guide, Everything You Need to Know)",
         "No year-stamp on an evergreen title; no brand suffix; one keyword only",
@@ -361,18 +362,14 @@
       "failed": [
         {
           "item": "Target keyword in H1, metaTitle, slug, and first 100 words",
-          "why": "The exact keyword is in the H1, metaTitle and first sentence, but the slug surprise-for-husband-working-away (assigned by PLAN.json row 198) drops 'valentine day'. Structural: changing the slug is the orchestrator's call; closes if the plan approves valentine-surprise-husband-working-away."
-        },
-        {
-          "item": "metaTitle 50–60 characters, exact keyword in the first five words (hard cap 70)",
-          "why": "The metaTitle is 60 characters and opens with the keyword at word one, but the keyword is eight words long, so the exact phrase cannot sit inside the first five words. Structural to the keyword's length."
+          "why": "The exact keyword is in the H1, metaTitle (word one) and the first sentence, but the PLAN.json row 198 slug surprise-for-husband-working-away omits 'valentine day'. Structural: a slug is locked once assigned and changing it is an orchestrator decision; closes if the orchestrator approves valentine-surprise-husband-working-away before publish."
         },
         {
           "item": "Slug short, hyphenated, lowercase, no stop words",
-          "why": "The assigned slug contains the stop word 'for'. Structural: slug set by PLAN.json; dropping 'for' (surprise-husband-working-away) would close it if the orchestrator agrees."
+          "why": "The PLAN.json-assigned slug contains the stop word 'for'. Structural: slug changes need an orchestrator decision; closes if the orchestrator approves surprise-husband-working-away (or the keyword-bearing variant above) before publish."
         }
       ],
-      "honestAssessment": "An answer engine has a reason to cite this: it is the only result in the measured top 10 that gives 14 Feb 2027 time gaps for Gulf and deployment postings, matches surprises to rotation types with dated research (95%/93% reserve-spouse survey, FIFO roster data) and carries first-party miss-you field rates. The live competition is weak (8 of 10 dead, blocked or dated), but domain authority is low and theknot's authority keeps it ahead on the broader 'husband' intent; ranking takes months."
+      "honestAssessment": "An answer engine has a specific reason to cite this: it is the only page in the top 10 we measured on 2 Dec 2026 that gives 14 Feb 2027 time gaps for Gulf and deployment postings, matches each surprise to a rotation type with fetched research (Military OneSource's 95%/93% reserve-spouse figures, BMJ Open FIFO roster data, a Nepal migrant-wives survey) and carries first-party miss-you field rates (n = 214, platform-wide, not Valentine's data). It will not outrank theknot on the broader 'husband' intent on authority alone, the slug still drops 'valentine day', and Gulf parcel and military mail rules are framed as checks rather than verified facts; ranking takes months."
     },
     "generatedAt": "2026-12-02T12:00:00.000Z"
   }
