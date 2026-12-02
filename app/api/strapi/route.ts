@@ -48,14 +48,26 @@ export async function GET(req: Request) {
   }
 }
 
+/**
+ * Strapi caps pageSize at 100 whatever we ask for, so a single request silently
+ * dropped every template past the 100th (109 live on 2026-12-02 — the nine
+ * Valentine Ultra pages went missing from the picker and from publish-time
+ * resolution). Walk every page.
+ */
 async function fetchTemplates(url: string, headers: Record<string, string>): Promise<TemplateItem[]> {
-  const res = await fetch(url, { headers });
-  const data = await res.json().catch(() => null);
-  if (!res.ok) {
-    const d = data as { error?: { message?: string } } | null;
-    throw new Error(`Strapi ${res.status}: ${d?.error?.message || res.statusText}`);
+  const list: unknown[] = [];
+  for (let page = 1, pageCount = 1; page <= pageCount && page <= 20; page++) {
+    const pageUrl = `${url.replace(/pagination\[pageSize\]=\d+/, "pagination[pageSize]=100")}&pagination[page]=${page}`;
+    const res = await fetch(pageUrl, { headers });
+    const data = await res.json().catch(() => null);
+    if (!res.ok) {
+      const d = data as { error?: { message?: string } } | null;
+      throw new Error(`Strapi ${res.status}: ${d?.error?.message || res.statusText}`);
+    }
+    const body = data as { data?: unknown[]; meta?: { pagination?: { pageCount?: number } } } | null;
+    list.push(...(body?.data || []));
+    pageCount = body?.meta?.pagination?.pageCount ?? 1;
   }
-  const list = (data as { data?: unknown[] })?.data || [];
   return list
     .map((raw) => {
       const o = raw as Record<string, unknown>;
