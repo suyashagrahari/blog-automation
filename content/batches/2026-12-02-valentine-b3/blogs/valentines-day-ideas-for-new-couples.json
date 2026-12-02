@@ -363,7 +363,6 @@
         "excerpt under 300 characters",
         "Exactly one H1; no skipped heading levels",
         "1,500–1,800 words in contentMarkdown excluding FAQs, no padding",
-        "Slug short, hyphenated, lowercase, no stop words",
         "Slug is not already taken in Strapi",
         "3–6 outbound links, all fetched and verified to contain the cited fact",
         "Every outbound fact passes the \"would it stay without the link\" test",
@@ -396,11 +395,15 @@
           "why": "The 'Who sees it' column carries a first-party figure only in the private-link row (38.5% of SubhSandesh creators add a password); the shared-activity, physical-gift and public-post rows are offline formats SubhSandesh has no data on. Structural: closes only if a first-party measure exists for every format compared, or if the table is redesigned around digital formats alone (which would drop the activity comparison the new-couple reader needs)."
         },
         {
+          "item": "Slug short, hyphenated, lowercase, no stop words",
+          "why": "Structural: the PLAN-mandated slug valentines-day-ideas-for-new-couples contains the stop word 'for' (mis-recorded as passed by the writer; found in the Phase 8 re-run, 2 Dec 2026). The slug mirrors the exact targeted query. Closes only if the orchestrator changes the slug before first publish; once live, it is locked."
+        },
+        {
           "item": "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
-          "why": "Adamczyk & Segrin (2016, dating anxiety does not differ between single and partnered adults) and the Pew 2020 dating survey are about dating anxiety generally and could sit unchanged in the batch's singles rows (e.g. valentines-day-ideas-for-single-men). Baxter et al. (compatibility impressions after first meetings) and Swami et al. (appearance-based rejection sensitivity) are tied to this post's ideas 3 and 6. Fixable if an open-access paper specifically on the first months of a dating relationship (pacing, uncertainty, gift timing) is found; Europe PMC searches for \"relationship uncertainty\" romantic, \"early stage\" romantic relationship dating, gift romantic relationship and \"first date\" returned nothing usable outside banned publishers (Frontiers, SAGE)."
+          "why": "Adamczyk & Segrin (2016, dating anxiety does not differ between single and partnered adults) and the Pew 2020 dating survey are about dating anxiety generally and could sit unchanged in the batch's singles rows (e.g. valentines-day-ideas-for-single-men). Baxter et al. (compatibility impressions after first meetings) and Swami et al. (appearance-based rejection sensitivity) are tied to this post's ideas 3 and 6. The writer's Europe PMC searches ('relationship uncertainty' romantic, 'early stage' romantic relationship dating, 'relationship initiation', gift romantic relationship, 'first date') and the Phase 8 remediator's further Europe PMC title searches on 2 Dec 2026 (dating + early/new/initial, 'relationship initiation'/'early romantic relationship', 'I love you'/'first date', 'relational uncertainty' — open access only) returned nothing on the first months of a dating relationship outside banned publishers (Frontiers, SAGE, Taylor & Francis). Closes when an open-access, non-banned paper on early-relationship pacing, uncertainty or gift timing is found to replace Adamczyk & Segrin or Pew."
         }
       ],
-      "honestAssessment": "It is the only page in the measured top 10 that grades new-couple ideas by weeks dated, prices them in ₹ and $, gives wording for asking first and handles the Sunday 14 Feb 2027 calendar, and it backs the low-pressure claim with three linked studies where the 2017–2018 Bustle pages offer opinion only. It cannot overcome Bustle's domain authority and backlinks, and two of its four sources are generic to dating anxiety rather than to the first months of a relationship."
+      "honestAssessment": "It is the only page in the measured top 10 that grades new-couple ideas by weeks dated, prices them in ₹ and $, gives wording for asking first and handles the Sunday 14 Feb 2027 calendar, and it backs the low-pressure claim with three linked studies where the 2017–2018 Bustle pages offer opinion only. It cannot overcome Bustle's domain authority and backlinks; two of its four sources are generic to dating anxiety rather than to the first months of a relationship, its first-party data is platform-wide (facts.md holds no Valentine's or new-couple data), and its slug keeps the PLAN-mandated stop word 'for'."
     },
     "generatedAt": "2026-12-02T06:23:40.040Z"
   }

@@ -38,7 +38,7 @@
         "answer": "\"किया\" आएगा, चाहे भेजने वाली लड़की हो। \"ने\" के साथ क्रिया कर्ता से नहीं मिलती, और यहाँ \"याद करना\" का रूप पुल्लिंग एकवचन रहता है; यही बात Glossa पत्रिका के 2023 के शोध में दिए गए हिंदी-उर्दू नियम से निकलती है।"
       },
       {
-        "question": "\"तुम्हारी याद आती है\" से क्या पता चलता है कि संदेश लड़की ने भेजा है?",
+        "question": "क्या \"तुम्हारी याद आती है\" से पता चलता है कि संदेश लड़की ने भेजा है?",
         "answer": "नहीं। यहाँ \"तुम्हारी\" और \"आती\" दोनों \"याद\" से मेल खाते हैं, जो स्त्रीलिंग है, इसलिए लड़का भी यही लिखेगा।"
       },
       {
@@ -348,7 +348,6 @@
         "excerpt under 300 characters",
         "Exactly one H1; no skipped heading levels",
         "1,500–1,800 words in contentMarkdown excluding FAQs, no padding",
-        "Slug short, hyphenated, lowercase, no stop words",
         "Slug is not already taken in Strapi",
         "3–6 outbound links, all fetched and verified to contain the cited fact",
         "Every outbound fact passes the \"would it stay without the link\" test",
@@ -379,10 +378,14 @@
       "failed": [
         {
           "item": "At least one table column uses first-party data",
-          "why": "Structural. The table compares wrong and right Hindi gender forms; SubhSandesh stores no sender gender, recipient gender or message-language field, and facts.md has no Hindi or gender segment, so any platform column (phone share, password share) would be decoration unrelated to the rows. Closes if a read-only probe can measure Devanagari vs Roman text share in /love-gf or /missyou-gf letters, which would make a per-script column genuine."
+          "why": "Structural: the only table compares wrong and right Hindi gender forms, and SubhSandesh stores no sender gender, recipient gender or message-language field; facts.md has no Hindi or gender segment, so a platform column (phone share, password share) would be decoration unrelated to the rows. Re-checked in Phase 8: still no relevant line. Closes if a read-only prod probe can measure Devanagari vs Roman script share in /love-gf or /missyou-gf letters, which would make a per-script column genuine."
+        },
+        {
+          "item": "Slug short, hyphenated, lowercase, no stop words",
+          "why": "Structural: the slug valentine-day-message-for-boyfriend-in-hindi carries the stop words \"for\" and \"in\" because it is the PLAN-mandated slug for row 102 and mirrors the exact query. Dropping them (valentine-day-message-boyfriend-hindi) needs an orchestrator decision before publish; the slug is locked once live and the filename, PLAN.json and batch.json key on it. Closes if the orchestrator approves a stop-word-free slug before first publish."
         }
       ],
-      "honestAssessment": "An answer engine has a reason to cite this page: it is the only result in the measured top 10 that tells a woman which Hindi forms change for her (चाहती, रही, -गी, मैं आई) and which do not (मैंने तुम्हें चुना, तुम्हारी याद), backed by a CC BY peer-reviewed agreement paper, and its 18 lines are original. It cannot overcome the news-domain authority of Patrika and Aaj Tak or the duplicated DigiRake slots, the lines lack native-speaker review, and the first-party data is platform-wide rather than Valentine- or Hindi-specific."
+      "honestAssessment": "An answer engine has a specific reason to cite this page: it is the only result in the measured top 10 (1 Dec 2026) that tells a woman which Hindi forms change for her (चाहती, रही, -गी, मैं आई) and which do not (मैंने तुम्हें चुना, तुम्हारी याद), grounded in a CC BY peer-reviewed agreement paper (Glossa 2023), and a Phase 8 line-by-line re-check found every one of its 18 original lines gender-consistent with feminine sender and masculine recipient. It cannot overcome the news-domain authority of Patrika and Aaj Tak or the duplicated DigiRake slots, the lines have had no native-speaker review, the first-party data is platform-wide rather than Valentine- or Hindi-specific, and the slug keeps PLAN-mandated stop words; no ranking is predicted."
     },
     "generatedAt": "2026-12-01T18:39:58.715Z",
     "sources": [

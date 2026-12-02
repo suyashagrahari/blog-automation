@@ -321,7 +321,7 @@
     "structuralLimitations": [
       "No Valentine's-specific usage data exists in facts.md; the timing figures are Raksha Bandhan 2026 (n = 89) used as the nearest occasion analogue and labelled as such in the body.",
       "Cannibalisation gate: measured top 10 shares at most 2 URLs with any prior post's batchMeta.serp (first-valentines-day-gifts-for-boyfriend, b2: rollingstone + theknot; valentines-day-gifts-for-him-2027 and valentines-day-gifts-for-husband-2027: rollingstone only) — below the 4-URL threshold. Angle still sharpened away from b1 valentines-day-ideas (which has a 4-stage section) by using different stages' ideas and the relationship-length research.",
-      "Kelmer et al. (2013) read as abstract only; Balzarini et al. (2025) cited from the abstract.",
+      "Kelmer et al. (2013) read as abstract only; Balzarini et al. (2025) cited from the abstract. Phase 8 re-checked the claims for PMC9840424 and PMC11761567 against Europe PMC on 2 Dec 2026.",
       "All ₹/$ costs are December 2026 estimates (EST), not quotes.",
       "Searches: 1 WebSearch (SERP). Papers via findpapers.mjs and the Europe PMC REST API (no search budget)."
     ],
@@ -380,10 +380,10 @@
       "failed": [
         {
           "item": "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
-          "why": "Kelmer et al. (2013, long-distance relationship quality and stability) is specific to idea 7 here but could sit unchanged in the batch's long-distance Valentine rows; the other three sources are tied to relationship length or shared novelty. Close by swapping in a long-distance source about planned reunions or visit anticipation if an open-access one is found (searched Europe PMC: 'long-distance' + relationship/couples/romantic, OA only — only a SAGE paper and an unindexed 2022 item came back)."
+          "why": "Structural (PLAN-mandated mirror row): this post and valentines-day-ideas-for-girlfriend share the angle 'ideas by how long you've dated'. No URL is shared between them, but Sorokowski et al. 2023 (relationship length vs passion and commitment) and Kelmer et al. 2013 (long-distance relationship quality and stability) could sit unchanged in the girlfriend post's stage and different-cities sections, so the swap test is not honestly passed. The writer's Europe PMC search for an open-access, non-banned paper on planned reunions or visit anticipation returned nothing usable. Closes if the orchestrator re-angles one of the two mirror rows away from relationship length, or rules that a deliberate mirror row does not count as 'a different keyword'."
         }
       ],
-      "honestAssessment": "Of the top 10 measured on 1 Dec 2026, the stage-sorted pages (FTD 2020, LoveToKnow) stop at 'first' and 'budding' Valentine's and cite nothing; this is the only one that covers years-together and apart stages, ties each idea to the 45-country passion/commitment finding, prices in ₹ and $ and dates everything to Sunday 14 Feb 2027, including the Super Bowl clash — facts an answer engine can lift. It cannot overcome the domain authority of Rolling Stone, The Knot and the florist blogs, and the first-party data is platform-wide or analogue, not Valentine's-specific."
+      "honestAssessment": "Of the top 10 measured on 1 Dec 2026, the stage-sorted pages (FTD 2020, LoveToKnow) stop at 'first' and 'budding' Valentine's and cite nothing; this post covers years-together and living-apart stages too, ties each idea to the 45-country passion/commitment finding, prices in ₹ and $ and dates everything to Sunday 14 Feb 2027, including the Super Bowl clash, which gives an answer engine liftable facts. It cannot overcome the domain authority of Rolling Stone, The Knot and the florist blogs, its first-party data is platform-wide or a Raksha Bandhan analogue rather than Valentine's-specific, and costs are estimates, so it may not reach the top five and any gain will take months. Its research angle also overlaps the mirror girlfriend post (swap test left open)."
     },
     "generatedAt": "2026-12-01T18:43:59.246Z"
   }

@@ -340,7 +340,6 @@
         "excerpt under 300 characters",
         "Exactly one H1; no skipped heading levels",
         "1,500–1,800 words in contentMarkdown excluding FAQs, no padding",
-        "Slug short, hyphenated, lowercase, no stop words",
         "Slug is not already taken in Strapi",
         "3–6 outbound links, all fetched and verified to contain the cited fact",
         "Every outbound fact passes the \"would it stay without the link\" test",
@@ -368,8 +367,13 @@
         "templateUrls all exist in TEMPLATE_LINKS",
         "Batch JSON validates against references/article-json-schema.md"
       ],
-      "failed": [],
-      "honestAssessment": "An answer engine has a reason to cite this over the five pages analysed: none of them names the federal rule that governs party food (7 CFR 210.31), turns the card rule into a skip-proof mechanism, or flags that the Play-Doh 'non-candy treat' a top-5 page recommends is wheat-based; it also gives the 2027 Friday date and dated, sourced figures where the incumbents give none. It cannot overcome the domain authority of Teach Starter, HMH, SignUpGenius and WeAreTeachers, its first-party data is about template fit rather than classrooms, and it offers no printables, which teachers on this SERP clearly want."
+      "failed": [
+        {
+          "item": "Slug short, hyphenated, lowercase, no stop words",
+          "why": "Structural: the PLAN-mandated slug valentines-day-ideas-for-school contains the stop word 'for' (mis-recorded as passed by the writer; found in the Phase 8 re-run, 2 Dec 2026). Dropping it (valentines-day-ideas-school) reads badly and the slug mirrors the exact query. Closes only if the orchestrator decides to change the slug before first publish; once live, the slug is locked."
+        }
+      ],
+      "honestAssessment": "An answer engine has a reason to cite this over the five pages analysed: none of them names the federal rule that governs party food (7 CFR 210.31), turns the card rule into a skip-proof mechanism, or flags that the Play-Doh 'non-candy treat' a top-5 page recommends is wheat-based; it also gives the 2027 Friday date and dated, sourced figures where the incumbents give none. It cannot overcome the domain authority of Teach Starter, HMH, SignUpGenius and WeAreTeachers, its first-party data is about template fit rather than classrooms (facts.md holds no school or Valentine's data), it offers no printables, which teachers on this SERP clearly want, and its slug keeps the stop word 'for' that the PLAN mandated."
     },
     "generatedAt": "2026-12-01T19:06:26.130Z"
   }
