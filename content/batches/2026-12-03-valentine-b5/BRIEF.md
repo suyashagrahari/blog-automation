@@ -10,7 +10,7 @@ later by the orchestrator. **Do not spawn agents.**
   top 5 ranking pages in full, record per page its main points, how it is written (structure, answer position, formats,
   tone), WHY it ranks, and WHAT IT MISSES. Your post must contain everything they do well AND close every gap you found,
   with at least one peer-reviewed / scholarly paper on your row's `phenomenon` (read it; cite what it says).
-- **Caps live in b5:** **support.apple.com, support.google.com, en.wikipedia.org, faq.whatsapp.com FULL (3 posts). Journals FULL: PLOS ONE, Behavioral Sciences (Basel), Scientific Reports.** timeanddate.com FULL. nrf.com, doi.org, ecfr.gov, pe.usps.com at 2 (one slot left each). Prefer sources batches 1–4 did not use.
+- **Caps live in b5:** **support.apple.com, support.google.com, en.wikipedia.org, faq.whatsapp.com FULL (3 posts). Journals FULL: PLOS ONE, Behavioral Sciences (Basel), Scientific Reports, BMC Psychology.** timeanddate.com FULL. nrf.com, doi.org, ecfr.gov, pe.usps.com at 2 (one slot left each). Prefer sources batches 1–4 did not use.
   Europe PMC search is flaky (503): query its REST API directly with retries. Days to Valentine's: 73 from 3 Dec 2026.
 - **Batches 1–4 exist:** 200 Valentine posts in `content/batches/2026-12-0*-valentine-b{1,2,3,4}/blogs/` (slugs in
   PLAN.json `priorSlugs`; your row's likely overlaps are in its `priorOverlap`) plus 17 older live Valentine posts.

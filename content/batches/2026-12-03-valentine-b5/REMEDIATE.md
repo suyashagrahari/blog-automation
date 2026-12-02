@@ -41,6 +41,9 @@ Rules:
   - `batchMeta.categorySlug` must be `valentines-day`.
   - Quote/poem/letter posts: every quoted public-domain line must be verifiable at its linked gutenberg/archive/wikisource
     source; remove any attribution you cannot verify (no fake Rumi, no "Unknown").
+  - `valentines-day-captions` says Instagram allows 30 hashtags (Meta developer reference); sibling `valentines-captions-for-instagram` cites Instagram's Help Center, which now says 5. Reconcile: state the Help Center's current limit and note the developer reference still lists 30.
+  - `valentine-card-online-privacy`: owner flagged a product privacy issue; keep the post from describing the password as real protection, and do not describe any bypass.
+  - `schedule-valentines-message-online`: re-verify the WhatsApp scheduled-message claim on faq.whatsapp.com; soften if it cannot be re-fetched.
   - Ruling: "keyword inside the first five words" of the metaTitle passes if the keyword STARTS within the first five words.
   - Devanagari FAQ~heading verifier false-positives (Hindi rows): record as a verifier limitation, never mangle
     headings.
