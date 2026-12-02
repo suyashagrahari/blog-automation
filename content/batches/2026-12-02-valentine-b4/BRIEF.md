@@ -6,7 +6,7 @@ Read before Phase 1. Overrides the skill and your task prompt where they conflic
 later by the orchestrator. **Do not spawn agents.**
 
 ## A. Batch-4 overrides (read first; they win over anything below)
-- **Journals FULL in b4 (live):** none yet — the orchestrator broadcasts FULL notices. Days to Valentine's: 74 from
+- **Caps live in b4:** en.wikipedia.org, timeanddate.com, opm.gov at 2 posts (one slot left — avoid; Wikipedia is never a factual source). opm.gov federal-holidays URL FULL. **PLOS ONE FULL (3 posts). Behavioral Sciences (Basel) FULL (3 posts). Scientific Reports FULL (3 posts). ncei.noaa.gov FULL (3 posts) — city rows use the NWS office climate pages on weather.gov instead. usps.com FULL (3 posts). doi.org FULL (3 posts) — link papers via europepmc or the publisher. mdpi.com at 2.** sofistadium.com Super Bowl URL FULL. Aron 2000 (novel activities) paper FULL (2 posts). hko.gov.hk lunar-calendar URL FULL. nrf.com 2026 Valentine release URL FULL (nrf.com domain 1 slot left). Row 182 (other calendars) must not repeat 169's Julian-equivalent / Orthodox / Tu B'Av / Qixi content — focus on Hindu, Nepali, Hijri, Persian, Chinese conversion of 14 Feb 2027 itself. Europe PMC search is flaky (503): query its REST API directly with retries. Days to Valentine's: 74 from
   2 Dec 2026. Run jcheck before adding a paper.
 - **Batches 1–3 exist:** 150 Valentine posts in `content/batches/2026-12-01-valentine-b1/blogs/`,
   `content/batches/2026-12-01-valentine-b2/blogs/` and `content/batches/2026-12-02-valentine-b3/blogs/` (slugs in

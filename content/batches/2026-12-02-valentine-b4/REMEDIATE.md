@@ -38,6 +38,11 @@ Rules:
   - Language rows (ne, hi, fr): check every non-English word against a dictionary; check sender/recipient gendered forms.
   - City rows: every venue/event/price must link to or be verifiable on its own site or a .gov/tourism page; unverifiable venue claims are removed, not softened.
   - Gift rows: no retailer names or links.
+  - `galentines-day-origin`, `what-comes-after-valentines-day`: Wikipedia is cited for facts — replace with primary sources (episode credits: the network/press or the Library of Congress/copyright record; Singles Awareness Day: a dated news source) or keep Wikipedia only as disambiguation.
+  - `order-valentine-gift-online-safely`: re-verify the "G.S.R. 789(E), 9 Sep 2026, in force 1 Jan 2027" E-Commerce Rules amendment on consumeraffairs.gov.in / egazette.gov.in; if it cannot be re-fetched, soften to what the fetched page says.
+  - metaTitle differentiators flagged weak (`valentines-date-ideas-for-parents` ": 7 Slots", `valentines-day-date-ideas-for-wife` "5 Nostalgia Dates", `valentines-date-ideas-girlfriend-india` ": 7 Cities"): replace with a copy-proof specific (a first-party number, a dated 2027 fact, a method name).
+  - Caps FULL in b4 (do not add): PLOS ONE, Behavioral Sciences, Scientific Reports, ncei.noaa.gov, usps.com, doi.org. If you swap a doi.org link for europepmc/publisher, that is welcome.
+  - `valentines-date-night-top`: the SERP reads the query as "top date night ideas" — record as structural intent mismatch; do not rewrite the post's angle.
   - Devanagari FAQ~heading verifier false-positives (Hindi rows): record as a verifier limitation, never mangle
     headings.
 
