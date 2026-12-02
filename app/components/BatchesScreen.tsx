@@ -146,7 +146,10 @@ export default function BatchesScreen({
   onReloadTaxonomy,
   taxonomyLoading,
   taxonomyError,
+  initialBatchId,
 }: {
+  /** Open this batch straight away (set when entering from a `batch:<id>` project card). */
+  initialBatchId?: string;
   settings: Settings;
   categories: TaxonomyItem[];
   authors: TaxonomyItem[];
@@ -158,7 +161,7 @@ export default function BatchesScreen({
   taxonomyError?: string;
 }) {
   const [batches, setBatches] = useState<BatchManifest[]>([]);
-  const [openId, setOpenId] = useState<string | null>(null);
+  const [openId, setOpenId] = useState<string | null>(initialBatchId ?? null);
   /**
    * The loaded batch, tagged with the id it was loaded for. Derived below rather
    * than cleared in an effect: tagging means a stale batch can never be rendered

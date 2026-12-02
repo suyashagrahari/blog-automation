@@ -138,11 +138,34 @@ export default function Home() {
 
   // Batches live on disk, not per-project, so this runs once and never depends
   // on which project is open. A failure just leaves the badge at 0.
+  //
+  // Every batch on disk also gets a `batch:<id>` project card, so a batch shows
+  // up on the Projects screen as soon as it is merged — not only after its first
+  // post is published (BatchesScreen creates the same project on publish, so the
+  // id and shape must stay in step with it).
   useEffect(() => {
     fetchBatches()
-      .then((bs) => setBatchCount(bs.length))
+      .then(async (bs) => {
+        setBatchCount(bs.length);
+        let added = 0;
+        for (const b of bs) {
+          const id = `batch:${b.id}`;
+          if (await getProject(id)) continue;
+          const created = b.createdAt || new Date().toISOString();
+          await saveProject({
+            id,
+            name: b.name,
+            description: `Claude Code batch — ${b.keywords.length} keyword(s)`,
+            type: "batch",
+            createdAt: created,
+            updatedAt: created,
+          });
+          added++;
+        }
+        if (added) await refreshProjects();
+      })
       .catch(() => setBatchCount(0));
-  }, []);
+  }, [refreshProjects]);
 
   // Open a project: load its sheet, blogs, and pick a sensible starting view.
   async function openProject(id: string, s: Settings = settings) {
@@ -163,8 +186,9 @@ export default function Home() {
     setModalId(null);
 
     const hasKey = s.keys.openai || s.keys.gemini || s.keys.anthropic;
-    setView("generate");
-    setSettingsOpen(!hasKey); // nudge new users to add a key first
+    // A batch card has no keyword sheet of its own — open straight onto Batches.
+    setView(p.type === "batch" ? "batches" : "generate");
+    setSettingsOpen(!hasKey && p.type !== "batch"); // nudge new users to add a key first
   }
 
   function backToProjects() {
@@ -824,6 +848,12 @@ export default function Home() {
           {/* ── BATCHES (Claude-Code-authored posts from content/batches/) ── */}
           {inProject && !settingsOpen && view === "batches" && (
             <BatchesScreen
+              key={activeProjectId ?? "none"}
+              initialBatchId={
+                activeProject?.type === "batch" && activeProject.id.startsWith("batch:")
+                  ? activeProject.id.slice("batch:".length)
+                  : undefined
+              }
               settings={settings}
               categories={categories}
               authors={authors}
