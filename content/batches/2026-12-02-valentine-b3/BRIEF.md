@@ -6,6 +6,7 @@ Read before Phase 1. Overrides the skill and your task prompt where they conflic
 later by the orchestrator. **Do not spawn agents.**
 
 ## A. Batch-3 overrides (read first; they win over anything below)
+- **Journals FULL in b3 (live):** PLOS ONE, Behavioral Sciences (3 posts each). Run jcheck before adding a paper.
 - **Batches 1 and 2 exist:** 100 Valentine posts in `content/batches/2026-12-01-valentine-b1/blogs/` and
   `content/batches/2026-12-01-valentine-b2/blogs/` (slugs in PLAN.json `priorSlugs`) plus 17 older live Valentine
   posts (`existingValentinePosts`). Batch 3's keywords are mostly 'ideas / surprise / free / week list' variants, so
