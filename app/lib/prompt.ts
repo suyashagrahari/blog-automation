@@ -107,6 +107,27 @@ export const TEMPLATE_LINKS: { url: string; what: string }[] = [
   // Not yet seeded into the CMS template picker — run scripts/add-template.mjs for it, else relatedTemplates shows an amber "missing" warning.
   { url: `${SITE_ROOT}/happy-diwali`, what: "Interactive Diwali card they play: light a diya at their door, light a row of wish diyas, colour a rangoli, write with a sparkler, light a tray of crackers, open a red-and-gold liffafa and a box of mithai" },
   { url: `${SITE_ROOT}/legal-notice`, what: "Legal Notice — a mock formal notice served on your person; they must accept or contest every demand, with seven days to comply" },
+  // ── Valentine Week (7–14 Feb). Added 2026-12-02. All 16 verified HTTP 200 and
+  // present in the CMS template picker (category "Valentine"); `what` is taken
+  // from each template's own config.ts description. Standard ($2) then ✦ Premium
+  // ($4) per day. NOT /valentine-gf or /valentine-bestfriend — both still 307 to
+  // /love-gf, so they are not separate pages.
+  { url: `${SITE_ROOT}/happy-rose-day`, what: "Rose Day page: press and hold to grow a rose in your colour, pluck loves-me-not, open a wax-sealed letter" },
+  { url: `${SITE_ROOT}/happy-rose-day-premium`, what: "Rose Day ✦ Premium (The Rose Garden): they tear open a seed packet with their name, water the sprout, pick its colour, play loves-me-loves-me-not, untie your letter, hear your voice, arrange your photos into a bouquet and say yes as roses bloom on your song" },
+  { url: `${SITE_ROOT}/happy-propose-day`, what: "Propose Day page: a velvet ring box, your speech, a scratch-to-reveal question and a No button that runs away — you hear the YES" },
+  { url: `${SITE_ROOT}/happy-propose-day-premium`, what: "Propose Day ✦ Premium (The Little Proposal): they knock on a little door, swipe your story cards, laugh at your rehearsal comic, find the ring in a gift box, hear your voice and say yes as your song's chorus lands, then sign an 'Officially Taken' certificate" },
+  { url: `${SITE_ROOT}/happy-chocolate-day`, what: "Chocolate Day page: unwrap a box of chocolates — every piece hides a sweet reason, and the last one melts into your letter" },
+  { url: `${SITE_ROOT}/happy-chocolate-day-premium`, what: "Chocolate Day ✦ Premium (The Sweetheart Chocolate Factory): a golden ticket to scratch, a box she fills with six reasons, her photo inside a giant chocolate bar, your photos dipped like strawberries, a catch game, a heart that melts into your letter, your voice, and a chocolate fountain on your song's chorus" },
+  { url: `${SITE_ROOT}/happy-teddy-day`, what: "Teddy Day page: a claw machine rigged to win the teddy you named and dressed — it brings your letter" },
+  { url: `${SITE_ROOT}/happy-teddy-day-premium`, what: "Teddy Day ✦ Premium (The Teddy House): a teddy arrives in a box and moves into a pastel house; they wake him with a heart, name and dress him, squeeze him to hear your letter, feed and tuck him in, and teddies rain into a heart around your photo on your song's chorus" },
+  { url: `${SITE_ROOT}/happy-promise-day`, what: "Promise Day page: pinky swear, a jar of promises, and a love letter they sign as a stamp-paper contract" },
+  { url: `${SITE_ROOT}/happy-promise-day-premium`, what: "Promise Day ✦ Premium (The Pinky Promise Club): they hook your pinky, pull promises from a jar of paper stars, sign the club rules, string a bracelet and open your diary; on your song's chorus a love lock clicks shut and every promise floats up as a lantern" },
+  { url: `${SITE_ROOT}/happy-hug-day`, what: "Hug Day page: a cosy café with a Hug Menu, a squishy first hug and tear-off hug coupons" },
+  { url: `${SITE_ROOT}/happy-hug-day-premium`, what: "Hug Day ✦ Premium (The Hug Passport): they collect every kind of hug — bear, back, twirl, pat-pat, long-distance — each stamped with one of your photos, then read your letter, hear your voice, redeem hug coupons and say yes as the last stamp lands on your song" },
+  { url: `${SITE_ROOT}/happy-kiss-day`, what: "Kiss Day page (cute and family-safe): fill a kiss jar until it overflows, open a lipstick-sealed letter, scratch kiss coupons" },
+  { url: `${SITE_ROOT}/happy-kiss-day-premium`, what: "Kiss Day ✦ Premium (Mwah Booth): a cute kissing booth — they kiss your photo, flip a kiss menu, decorate a photo strip of you two, catch flying kisses and say yes when a heart of lipstick prints fills the screen on your song's chorus" },
+  { url: `${SITE_ROOT}/happy-valentines-day`, what: "Valentine's Day page (Our Valentine Night): a ticket, seven lanterns for the week, your Love Wrapped stats, a gift-box letter and the forever question" },
+  { url: `${SITE_ROOT}/happy-valentines-day-premium`, what: "Valentine's Day ✦ Premium (Be My Valentine Carnival): a pastel funfair — she tears her ticket, pops balloons that spell your line, breaks a love meter, wins your photos from a gacha machine, rides a Ferris wheel of you two, reads your letter, hears your voice, and her YES lands on your song's chorus with heart fireworks" },
 ];
 
 // ─────────────────────────────────────────────────────────────────────────────

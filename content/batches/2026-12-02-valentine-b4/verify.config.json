@@ -17,7 +17,23 @@
     "/rewind",
     "/streak",
     "/templates",
-    "/apology-dashboard"
+    "/apology-dashboard",
+    "/happy-rose-day",
+    "/happy-rose-day-premium",
+    "/happy-propose-day",
+    "/happy-propose-day-premium",
+    "/happy-chocolate-day",
+    "/happy-chocolate-day-premium",
+    "/happy-teddy-day",
+    "/happy-teddy-day-premium",
+    "/happy-promise-day",
+    "/happy-promise-day-premium",
+    "/happy-hug-day",
+    "/happy-hug-day-premium",
+    "/happy-kiss-day",
+    "/happy-kiss-day-premium",
+    "/happy-valentines-day",
+    "/happy-valentines-day-premium"
   ],
   "_why": "Valentine b4 (copied from b3) (2026-12-01): SubhSandesh has no dedicated Valentine template (/valentine-gf 307-redirects to /love-gf, verified 2026-12-01). Every post links 2-3 templates that fit its reader; at least one from oneOfLinks. All verified HTTP 200 on 2026-12-01. /apology-dashboard added for the sorry-message row (HTTP 200 2026-12-01).",
   "capExemptDomains": [
@@ -132,5 +148,5 @@
     "aa.usno.navy.mil",
     "usno.navy.mil"
   ],
-  "_capExemptWhy": "Inherited from the Navratri batches: reference instruments and repositories, not publishers. The per-URL cap still applies to a PAPER on those hosts (capcheck keys papers by PMC id / DOI). 2026-10-22: aa.usno.navy.mil added \u2014 US Naval Observatory astronomical data (sun/moon times) is a reference instrument like a dictionary; the per-URL cap still applies."
+  "_capExemptWhy": "Inherited from the Navratri batches: reference instruments and repositories, not publishers. The per-URL cap still applies to a PAPER on those hosts (capcheck keys papers by PMC id / DOI). 2026-10-22: aa.usno.navy.mil added — US Naval Observatory astronomical data (sun/moon times) is a reference instrument like a dictionary; the per-URL cap still applies."
 }
