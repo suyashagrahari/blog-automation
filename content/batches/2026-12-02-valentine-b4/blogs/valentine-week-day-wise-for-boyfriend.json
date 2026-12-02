@@ -346,11 +346,11 @@
       "failed": [
         {
           "item": "Target keyword in H1, metaTitle, slug, and first 100 words",
-          "why": "Keyword is in the H1, metaTitle and first sentence, but the PLAN-assigned slug valentine-week-day-wise-for-boyfriend drops \"list\". Structural: changing the slug is outside the writer's remit; close by renaming the slug at publish if the orchestrator agrees."
+          "why": "Keyword is in the H1, metaTitle and first sentence, but the PLAN-assigned slug valentine-week-day-wise-for-boyfriend drops \"list\". Structural: the slug is locked once published and article.slug must not be changed by the remediator; closes only if the orchestrator renames it before publish (e.g. valentine-week-list-day-wise-boyfriend)."
         },
         {
           "item": "Slug short, hyphenated, lowercase, no stop words",
-          "why": "The PLAN-assigned slug contains the stop word \"for\". Structural for the writer; dropping it (valentine-week-day-wise-boyfriend) is an orchestrator decision."
+          "why": "The PLAN-assigned slug contains the stop word \"for\". Structural: the slug is locked once published and changing it needs an orchestrator decision; closes if the orchestrator renames it before publish (e.g. valentine-week-day-wise-boyfriend)."
         },
         {
           "item": "At least one table column uses first-party data",
@@ -358,7 +358,7 @@
         },
         {
           "item": "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
-          "why": "Sorokowska 2023 (touch and love) could sit in a hug-focused post and Uğur 2026 (love languages) in a love-language post. They are used here for their gender findings, which is specific to this boyfriend angle, but the papers themselves are not unique to it."
+          "why": "Sorokowska 2023 (touch and love) could sit in a hug-focused post and Uğur 2026 (love languages) in a love-language post. They are used here for their gender findings, which are specific to this boyfriend angle, but the papers themselves are not unique to it. Closes if an open-access study of what men report wanting from a partner on a dated occasion (or of gender differences in gift or gesture preference) is found with cap room; none was found in the remediation pass."
         }
       ],
       "honestAssessment": "It is the only page in the measured top 10 written for a boyfriend specifically, with 2027 weekdays, an original line and a capped cost for each day, and three cited studies whose gender findings justify the touch and quality-time choices; the phone-open and lead-time figures are first-party. It will still be outranked for months by high-authority news and shopping domains (NDTV, Free Press Journal, marriage.com), and the research supports the plan's emphasis only by correlation, not by measuring what boyfriends want."

@@ -5,7 +5,7 @@
     "title": "Valentine's Day Date Ideas for Girlfriend in India, by City",
     "slug": "valentines-date-ideas-girlfriend-india",
     "excerpt": "Seven-city plan for Sunday 14 February 2027: an outdoor start around 4 pm, dinner by 8 pm and her ride home by 10:30 pm, with IMD February weather, ₹ costs for two and a comparison of ways home.",
-    "metaTitle": "Valentine's Day Date Ideas for Girlfriend in India: 7 Cities",
+    "metaTitle": "Valentine's Day Date Ideas for Girlfriend in India: IMD Data",
     "metaDescription": "Valentine's day date ideas for girlfriend in India, city by city: IMD February weather, ₹ costs for two and a ride home by 10:30 pm on Sunday 14 Feb 2027.",
     "keywords": "valentine's day date ideas for girlfriend in india, valentine's day date ideas for girlfriend, valentine date ideas delhi mumbai bengaluru, valentine's day weather india february, safe ride home after date india",
     "canonicalURL": "https://subhsandesh.in/blog/valentines-date-ideas-girlfriend-india",
@@ -371,19 +371,16 @@
         "article.faqs drives the FAQPage the renderer builds, and matches it exactly",
         "categorySlug matches a real Strapi category slug",
         "templateUrls all exist in TEMPLATE_LINKS",
-        "Batch JSON validates against references/article-json-schema.md"
+        "Batch JSON validates against references/article-json-schema.md",
+        "metaTitle differs from the H1, uses one separator, and carries a differentiator no competitor could claim"
       ],
       "failed": [
         {
           "item": "At least one table column uses first-party data",
-          "why": "The only table compares ways home (metro, cab, auto, own two-wheeler) by EST cost, late-evening catch and a safety step. SubhSandesh holds no transport, city or Valentine's data, so no first-party column fits without forcing an irrelevant platform figure into a transport table. Closes if a city-segmented or Valentine's-period usage measure is added to facts.md."
-        },
-        {
-          "item": "metaTitle differs from the H1, uses one separator, and carries a differentiator no competitor could claim",
-          "why": "metaTitle differs from the H1 and uses one separator, but the exact keyword is 50 characters, leaving 10 for the differentiator; '7 Cities' is a count, not something no competitor could claim (LBB runs per-city pages). The stronger differentiators (IMD normals, verified last-train times) do not fit under 60 characters."
+          "why": "Structural: the only table compares ways home (metro, cab, auto, own two-wheeler) by EST cost, late-evening catch and a safety step. facts.md holds no transport, city-segmented or Valentine's-period data, so any first-party column would force an irrelevant platform-wide figure into a transport table. Closes if a city-segmented or Valentine's-period usage measure (e.g. a Feb 2026 Valentine page probe by city) is added to facts.md."
         }
       ],
-      "honestAssessment": "An answer engine has a reason to cite this over the five analysed pages: none of them gives February weather normals, a ride-home plan or a verified last-train time, and the two readable ones are undated 2025 listicles. It cannot overcome the domain authority of igp, MakeMyTrip and LBB, and only one of seven cities has operator-verified transit times, so its edge is narrow and ranking will take months if it comes at all."
+      "honestAssessment": "An answer engine has a reason to cite this over the five analysed pages: none gives IMD 1991–2020 February normals per city (now named in the metaTitle), a ride-home plan or an operator-verified last-train time, and the two readable ones are undated 2025 listicles. It cannot overcome the domain authority of igp, MakeMyTrip and LBB; only Hyderabad of the seven cities has operator-verified transit times, the costs are estimates, and the first-party figures are platform-wide rather than Valentine's data, so its edge is narrow and ranking will take months if it comes at all."
     },
     "generatedAt": "2026-12-02T10:46:56.286Z"
   }

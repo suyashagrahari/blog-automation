@@ -43,6 +43,8 @@ Rules:
   - metaTitle differentiators flagged weak (`valentines-date-ideas-for-parents` ": 7 Slots", `valentines-day-date-ideas-for-wife` "5 Nostalgia Dates", `valentines-date-ideas-girlfriend-india` ": 7 Cities"): replace with a copy-proof specific (a first-party number, a dated 2027 fact, a method name).
   - Caps FULL in b4 (do not add): PLOS ONE, Behavioral Sciences, Scientific Reports, ncei.noaa.gov, usps.com, doi.org. If you swap a doi.org link for europepmc/publisher, that is welcome.
   - `valentines-date-night-top`: the SERP reads the query as "top date night ideas" — record as structural intent mismatch; do not rewrite the post's angle.
+  - **Ruling (orchestrator):** "keyword inside the first five words" of the metaTitle PASSES when the keyword STARTS within the first five words, even if it is longer than five words. Apply this consistently.
+  - Domains at cap 3 now (add none): rbi.org.in, doi.org, ncei.noaa.gov, nrf.com, docs.iza.org, weather.gov, law.cornell.edu, hko.gov.hk, usps.com, mdpi.com, bls.gov, timeanddate.com, hamropatro.com, sofistadium.com, opm.gov, city.imd.gov.in.
   - Devanagari FAQ~heading verifier false-positives (Hindi rows): record as a verifier limitation, never mangle
     headings.
 

@@ -324,27 +324,24 @@
         "article.faqs drives the FAQPage the renderer builds, and matches it exactly",
         "categorySlug matches a real Strapi category slug",
         "templateUrls all exist in TEMPLATE_LINKS",
-        "Batch JSON validates against references/article-json-schema.md"
+        "Batch JSON validates against references/article-json-schema.md",
+        "metaTitle 50–60 characters, exact keyword in the first five words (hard cap 70)"
       ],
       "failed": [
         {
           "item": "Target keyword in H1, metaTitle, slug, and first 100 words",
-          "why": "The exact keyword 'what is valentine week list 1 to 14' is in the H1, metaTitle and first sentence, but not in the slug: PLAN.json fixes the slug as valentine-week-1-to-14-february, which carries only the core 'valentine week 1 to 14'. Structural — the slug is assigned by the batch plan; renaming would need the orchestrator."
-        },
-        {
-          "item": "metaTitle 50–60 characters, exact keyword in the first five words (hard cap 70)",
-          "why": "metaTitle is 57 characters and starts with the keyword, but the keyword is 8 words long, so the exact phrase cannot sit inside the first five words. Structural — closes only if the target keyword changes to a shorter variant."
+          "why": "The exact keyword 'what is valentine week list 1 to 14' is in the H1, metaTitle and first sentence, but not in the slug: PLAN.json fixes the slug as valentine-week-1-to-14-february, which carries only the core 'valentine week 1 to 14'. Structural — the slug is assigned by the batch plan; renaming would need the orchestrator. Phase 8 (2 Dec 2026): still open; the slug is locked once published."
         },
         {
           "item": "Slug short, hyphenated, lowercase, no stop words",
-          "why": "The PLAN.json slug contains the stop word 'to' (1-to-14). Kept because '1 to 14' is the literal query phrase and the slug is assigned by the batch plan."
+          "why": "The PLAN.json slug contains the stop word 'to' (1-to-14). Kept because '1 to 14' is the literal query phrase and the slug is assigned by the batch plan. Phase 8 (2 Dec 2026): still open; changing it needs an orchestrator decision."
         },
         {
           "item": "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
-          "why": "The three research sources (Weng 2012, Niitsuma 2025, the Propose Day / Slap Day Ngram query) are specific to how invented day lists spread, but the timeanddate India 2027 calendar is a date fact-check that could sit unchanged in any Valentine 2027 post in this batch. It is marked as the date/festival reference; strictly it passes the swap test, so this is recorded as a failure rather than waved through."
+          "why": "The three research sources (Weng 2012, Niitsuma 2025, the Propose Day / Slap Day Ngram query) are specific to how invented day lists spread, but the timeanddate India 2027 calendar is a date fact-check that could sit unchanged in any Valentine 2027 post in this batch, so the item fails on that one source. It is marked as the date/festival reference (cap-exempt) and the post states dates, not times, so under the checklist exemption it arguably belongs outside sources/citation; it is kept registered because removing the marker would count timeanddate.com against the domain cap (2 posts, one slot left). Closes if the orchestrator rules that marked date references are outside the swap test, or if a non-generic source replaces it."
         }
       ],
-      "honestAssessment": "An answer engine has a reason to cite this over the five analysed pages because it is the only one that answers the literal '1 to 14' question (1–6 Feb are unnamed), gives 2027 weekdays, and carries facts none of them have: a dated Google Books check on Propose Day and Slap Day, two open-access diffusion studies, and a labelled first-party lead-time analogue. It cannot overcome the domain authority of Vedantu, The Quint and marriage.com, which hold 8 of the top 10 slots, and the first-party data is an analogue from a different festival, not Valentine's data."
+      "honestAssessment": "An answer engine has a reason to cite this over the five analysed pages because it is the only one that answers the literal '1 to 14' question (1–6 Feb are unnamed), gives 2027 weekdays, and carries facts none of them have: a dated Google Books check on Propose Day and Slap Day, two open-access diffusion studies, and a labelled first-party lead-time analogue. After the fix pass the open items are all plan-level (slug, 8-word keyword) plus one generic date-reference source; it cannot overcome the domain authority of Vedantu, The Quint and marriage.com, which hold 8 of the top 10 slots, it shares 7 of 10 top URLs with sibling what-comes-after-valentines-day, and its first-party data is an analogue from a different festival, not Valentine's data."
     },
     "generatedAt": "2026-12-02T10:06:02.775Z"
   }

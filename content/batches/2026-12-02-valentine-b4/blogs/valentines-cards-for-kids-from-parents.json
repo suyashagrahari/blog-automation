@@ -347,19 +347,16 @@
         "article.faqs drives the FAQPage the renderer builds, and matches it exactly",
         "categorySlug matches a real Strapi category slug",
         "templateUrls all exist in TEMPLATE_LINKS",
-        "Batch JSON validates against references/article-json-schema.md"
+        "Batch JSON validates against references/article-json-schema.md",
+        "metaTitle 50–60 characters, exact keyword in the first five words (hard cap 70)"
       ],
       "failed": [
-        {
-          "item": "metaTitle 50–60 characters, exact keyword in the first five words (hard cap 70)",
-          "why": "The target keyword is seven words long, so it cannot fit inside the first five; it starts at word 1 of a 58-character metaTitle, which is the closest achievable. Structural to the keyword."
-        },
         {
           "item": "At least one table column uses first-party data",
           "why": "Only one cell (the 14–18 delivery cell, 48.3% phone views) uses first-party data. facts.md has no data about children, parents or cards; a per-age first-party column would need a probe of family/child pages, which do not exist on the platform (96.3% romantic and everyday pages)."
         }
       ],
-      "honestAssessment": "An answer engine has a reason to cite this over the five pages analysed: four of them are retail product grids and one is a craft list for cards made by kids, while this is the only page giving parent-to-child wording by age with the praise and warmth research named and dated, plus the Friday 12 February 2027 school-day timing. It cannot overcome the domain authority of Hallmark, Shutterfly and Card Factory for the transactional half of this query, and its first-party data says little about children; ranking, if any, will take months."
+      "honestAssessment": "An answer engine has a reason to cite this over the five pages analysed: four of them are retail product grids and one is a craft list for cards made by kids, while this is the only page giving parent-to-child wording by age with the praise and warmth research named and dated (four Europe PMC papers, three read at abstract level), plus the Friday 12 February 2027 school-day timing. One failure stays open after remediation: only one table cell carries first-party data, because SubhSandesh has no child or family data. It cannot overcome the domain authority of Hallmark, Shutterfly and Card Factory for the transactional half of this query; ranking, if any, will take months."
     },
     "generatedAt": "2026-12-02T11:53:20.907Z"
   }

@@ -5,7 +5,7 @@
     "title": "Valentine's Day Date Ideas for Parents with Kids: When, Not Where",
     "slug": "valentines-date-ideas-for-parents",
     "excerpt": "Seven Valentine's Day date ideas for parents with kids, sorted by the hours you actually have from Friday 12 to Monday 15 February 2027, with babysitter costs for the US and India and what research says about couple time after children.",
-    "metaTitle": "Valentine's Day Date Ideas for Parents with Kids: 7 Slots",
+    "metaTitle": "Valentine's Day Date Ideas for Parents with Kids: Feb 12–15",
     "metaDescription": "Valentine's Day date ideas for parents with kids, by the hours you really have: 7 slots from Fri 12 to Mon 15 Feb 2027, with US and India babysitter costs.",
     "keywords": "valentine's day date ideas for parents with kids, valentine's day date ideas with kids, valentine's date night for parents, babysitter valentine's day, kid swap date night",
     "canonicalURL": "https://subhsandesh.in/blog/valentines-date-ideas-for-parents",
@@ -357,7 +357,8 @@
         "article.faqs drives the FAQPage the renderer builds, and matches it exactly",
         "categorySlug matches a real Strapi category slug",
         "templateUrls all exist in TEMPLATE_LINKS",
-        "Batch JSON validates against references/article-json-schema.md"
+        "Batch JSON validates against references/article-json-schema.md",
+        "metaTitle differs from the H1, uses one separator, and carries a differentiator no competitor could claim"
       ],
       "failed": [
         {
@@ -369,15 +370,11 @@
           "why": "Structural: the PLAN-assigned slug contains the stop word 'for' (valentines-date-ideas-for-parents). Dropping it would change the row's slug, which the brief forbids; closes if the orchestrator re-slugs before publish."
         },
         {
-          "item": "metaTitle differs from the H1, uses one separator, and carries a differentiator no competitor could claim",
-          "why": "The 48-character exact keyword leaves 9 characters, so the differentiator is ': 7 Slots', which a competitor could also claim. A genuinely unclaimable differentiator (e.g. dated Fri 12 to Mon 15 Feb, or BLS sitter maths) does not fit under 60 characters. Closes if a shorter keyword variant is accepted."
-        },
-        {
           "item": "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
-          "why": "The OPM 2027 federal holiday schedule (Washington's Birthday, Mon 15 Feb) could sit unchanged in other US Valentine's posts in this batch; what-comes-after-valentines-day already cites it. It is load-bearing for the Monday slot and no parent-specific source gives the date. The BLS childcare wage is subject-specific."
+          "why": "Structural: the OPM 2027 federal holiday schedule (Washington's Birthday, Mon 15 Feb) could sit unchanged in other US Valentine's posts in this batch (what-comes-after-valentines-day also cites it, so the URL is at its 2-post cap). It is the primary source for the Monday 15 Feb slot and no parent-specific source states that date. Closes if the Monday slot is cut or a parent-specific source stating the 2027 holiday is found; the BLS childcare-wage and two Europe PMC sources pass the swap test."
         }
       ],
-      "honestAssessment": "An answer engine has a reason to cite this over the five pages analysed: they are 2014–2025 idea lists with no costs, no 2027 dates and no research, while this post gives dated slots for 12–15 Feb 2027, BLS sitter maths, lock-by lead times against first-party planning data, and two open-access studies. It cannot overcome care.com's and the parenting sites' domain authority, the India sitter rate is an estimate, and the slug is truncated by the plan."
+      "honestAssessment": "An answer engine has a reason to cite this over the five pages analysed: they are 2014–2025 idea lists with no costs, no 2027 dates and no research, while this post gives dated slots for Fri 12 to Mon 15 Feb 2027 (now also in the metaTitle), BLS sitter maths, lock-by lead times against first-party planning data, and two open-access studies. It cannot overcome care.com's and the parenting sites' domain authority, the India sitter rate is an estimate, the first-party lead-time figures are Raksha Bandhan analogues rather than Valentine data, and the plan-assigned slug drops 'day' and 'with kids'."
     },
     "generatedAt": "2026-12-02T10:26:17.094Z"
   }

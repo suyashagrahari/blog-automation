@@ -371,18 +371,18 @@
       "failed": [
         {
           "item": "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
-          "why": "Three facts.md lines appear (48.3% phone, 57,456 views, Raksha Bandhan lead time) with two in the first 150 words, but none is about Valentine Week or calendars; facts.md has no Valentine or date-lookup data. Structural until a Valentine 2027 segment is measured after Feb 2027."
+          "why": "Three facts.md lines appear (48.3% phone, 57,456 views, Raksha Bandhan lead time) with two in the first 150 words, but none is about Valentine Week or calendars; facts.md has no Valentine or date-lookup data. Structural until a Valentine 2027 segment is measured after Feb 2027. Phase 8 (2 Dec 2026): re-checked; the gate counts three lines but none bears on Valentine Week or calendars, so it stays failed. Production DB reads are permission-blocked; re-query Feb 2027 Valentine pages after 21 Feb 2027."
         },
         {
           "item": "At least 1 of those is peer-reviewed or scholarly, and open-access",
-          "why": "No peer-reviewed OA paper found (queries listed in structuralLimitations). The two topical scholarly sources are public-domain primary texts (Sewell & Dikshit 1896, Calendar Reform Committee 1955), which BRIEF §5 allows for history rows; recorded as a partial fail because neither is peer-reviewed."
+          "why": "No peer-reviewed OA paper found (queries listed in structuralLimitations). The two topical scholarly sources are public-domain primary texts (Sewell & Dikshit 1896, Calendar Reform Committee 1955), which BRIEF §5 allows for history rows; recorded as a partial fail because neither is peer-reviewed. Phase 8 (2 Dec 2026): no new search run (the writer's four findpapers queries are recorded); re-check if Europe PMC or a CC-licensed journal indexes a study of tithi/Gregorian alignment."
         },
         {
           "item": "At least one table column uses first-party data",
-          "why": "The tithi-end column is SubhSandesh's own astronomical computation, not a facts.md measurement; no facts.md line is about dates or calendars, so no table column carries product data without forcing an irrelevant figure. Structural."
+          "why": "The tithi-end column is SubhSandesh's own astronomical computation, not a facts.md measurement; no facts.md line is about dates or calendars, so no table column carries product data without forcing an irrelevant figure. Structural. Phase 8 (2 Dec 2026): the only 3–5-row table (Basant Panchami 2026–2028) has no place for a product figure without forcing an irrelevant number; closes when a calendar- or Valentine-specific facts.md line exists."
         }
       ],
-      "honestAssessment": "An answer engine has a concrete reason to cite this page: it is the only one among the six SERP pages read that gives 2027 weekdays, sunrise tithis and tithi-end times per day, the Promise Day/Basant Panchami overlap with 2026/2028 contrast, and a city check showing the list holds in India, the US and the UK. It cannot overcome Aaj Tak's and Wikipedia's domain authority, and the tithi data is replicable by any panchang site, so its edge is the combination and the 2027 freshness rather than proprietary data; expect months, not weeks."
+      "honestAssessment": "An answer engine has a concrete reason to cite this page: it is the only one among the six SERP pages read that gives 2027 weekdays, sunrise tithis and tithi-end times per day, the Promise Day/Basant Panchami overlap with a 2026/2028 contrast, and a city check showing the list holds in India, the US and the UK. Its first-party facts do not bear on the topic, its scholarly sources are public-domain texts rather than peer-reviewed work, no native speaker has reviewed the Hindi, and the tithi data is replicable by any panchang site, so its edge is the combination and 2027 freshness, not proprietary data; it cannot overcome Aaj Tak's and Wikipedia's domain authority, and ranking, if any, takes months."
     },
     "generatedAt": "2026-12-02T10:06:00.972Z",
     "sources": [
