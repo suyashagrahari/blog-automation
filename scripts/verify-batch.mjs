@@ -272,7 +272,13 @@ for (const f of files) {
   if ((CFG.oneOfLinks || []).length && !CFG.oneOfLinks.some((l) => bodyInternal.includes(l))) {
     P(slug, `needs at least one of ${CFG.oneOfLinks.join(" or ")} in body`);
   }
-  if (bodyInternal.length < 2 || bodyInternal.length > 4) P(slug, `${bodyInternal.length} internal links in body, need 2-4: ${bodyInternal.join(" ")}`);
+  // Owner rule (2026-12-02): a Valentine Week post that links all eight day
+  // templates (Rose → Valentine's) may carry up to 10 body links — the eight days,
+  // the ✦ Premium mention and one other. Every other post stays at 2–4.
+  const WEEK_DAYS = ["rose", "propose", "chocolate", "teddy", "promise", "hug", "kiss", "valentines"].map((d) => `/happy-${d}-day`);
+  const linksWholeWeek = WEEK_DAYS.every((d) => bodyInternal.includes(d));
+  const maxLinks = linksWholeWeek ? 10 : 4;
+  if (bodyInternal.length < 2 || bodyInternal.length > maxLinks) P(slug, `${bodyInternal.length} internal links in body, need 2-${maxLinks}: ${bodyInternal.join(" ")}`);
   for (const p of internal) {
     if (DEAD.includes(p)) P(slug, `links REMOVED redirect slug ${p}`);
     else if (!TEMPLATES.has("https://subhsandesh.in" + p)) P(slug, `link not in TEMPLATE_LINKS: ${p}`);
