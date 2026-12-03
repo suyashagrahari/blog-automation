@@ -372,7 +372,6 @@
         "excerpt under 300 characters",
         "Exactly one H1; no skipped heading levels",
         "1,500–1,800 words in contentMarkdown excluding FAQs, no padding",
-        "Slug short, hyphenated, lowercase, no stop words",
         "Slug is not already taken in Strapi",
         "3–6 outbound links, all fetched and verified to contain the cited fact",
         "Every outbound fact passes the \"would it stay without the link\" test",
@@ -412,9 +411,13 @@
         {
           "item": "Target keyword in H1, metaTitle, slug, and first 100 words",
           "why": "The exact keyword \"valentines day poems for kids\" is in the H1, metaTitle and first sentence, but the slug fixed in PLAN.json (valentines-poems-for-kids) drops \"day\". The slug is an orchestrator decision the writer may not change; recorded rather than altered."
+        },
+        {
+          "item": "Slug short, hyphenated, lowercase, no stop words",
+          "why": "Structural: the PLAN-fixed slug valentines-poems-for-kids contains the stop word 'for'; the writer cannot change article.slug. Closes only if the orchestrator renames it (e.g. valentines-day-poems-kids)."
         }
       ],
-      "honestAssessment": "It is the only page in the measured top 5 that pairs genuinely new, age-banded poems with a job for the child, a fill-in frame, and a cited, specific account of what rhyme does and does not do for early reading, plus a dated 1795 source for 'roses are red'; poets.org and Poetry4Kids carry far more authority and Nesbitt's originals are strong, so this may take months to compete if it does at all. The first-party numbers describe SubhSandesh pages generally, not children's poems."
+      "honestAssessment": "It is the only page in the measured top 5 that pairs genuinely new, age-banded poems with a job for the child, a fill-in frame, and a cited, specific account of what rhyme does and does not do for early reading, plus a 1795 source for 'roses are red' re-checked against the archive.org scan on 3 Dec 2026. Still open: the PLAN-fixed slug drops 'day' and keeps 'for', and the first-party numbers describe SubhSandesh pages generally, not children's poems. poets.org and Poetry4Kids carry far more authority and Nesbitt's originals are strong, so this may take months to compete if it does at all."
     },
     "generatedAt": "2026-12-02T20:55:05.755Z"
   }

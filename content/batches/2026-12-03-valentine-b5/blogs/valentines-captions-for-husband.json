@@ -336,7 +336,6 @@
         "Paragraphs 2–3 sentences throughout",
         "At least one specific number, date, price or named source per H2 section",
         "One comparison table with real values, 3–5 rows",
-        "At least one table column uses first-party data",
         "FAQ with 8–12 naturally phrased questions",
         "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
         "H2s map to the fan-out sub-queries identified in Phase 2",
@@ -378,18 +377,22 @@
       "failed": [
         {
           "item": "Target keyword in H1, metaTitle, slug, and first 100 words",
-          "why": "The exact keyword is in the H1, metaTitle and first sentence, but the slug fixed in PLAN.json (valentines-captions-for-husband) drops \"day\" and the apostrophe. Structural: the orchestrator set the slug; changing it would break the batch plan. Close by re-slugging only if the owner wants the exact phrase in the URL."
+          "why": "Structural (slug rule, recorded the same way across every b5 post): the PLAN.json slug valentines-captions-for-husband drops \"day\" and the apostrophe relative to the target keyword \"valentine's day captions for husband\". The exact keyword is in the H1, metaTitle and first 100 words, but not the slug. The slug is locked by the batch plan (and once published); closes only if the orchestrator re-slugs before publish."
         },
         {
           "item": "Slug short, hyphenated, lowercase, no stop words",
-          "why": "The PLAN.json slug contains the stop word \"for\" (valentines-captions-for-husband). Structural: slug is fixed by the batch plan, and \"for husband\" carries the recipient intent; dropping it would yield an ambiguous slug."
+          "why": "Structural (slug rule, recorded the same way across every b5 post): the PLAN.json slug valentines-captions-for-husband contains the stop word \"for\", which carries the recipient intent. The slug is locked by the batch plan (and once published); closes only if the orchestrator re-slugs before publish."
         },
         {
           "item": "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
           "why": "Pew Research Center's Dating and Relationships in the Digital Age already appears in b5 posting-valentine-wishes-on-social-media (and b4 valentines-surprise-for-her) citing the same married-posting figure, so it demonstrably sits unchanged in other keywords' posts. Kept because the 24% married-poster figure is the only nationally representative number on spouses posting about their relationship; it is within the 2-posts-per-URL cap. Close by replacing it with a spouse-specific posting survey if one is found."
+        },
+        {
+          "item": "At least one table column uses first-party data",
+          "why": "Moved from passed in Phase 8: only 3 of the 5 table rows carry first-party data (11.1 average views per shared page, 48.3% phone views, 38.5% password-protect); the travel and long-married rows use Toma and Choi (2015) and Pew (2019), and none of the figures is Valentine- or husband-specific. Structural: facts.md has no per-recipient or Valentine data; closes when a prod-DB probe of Feb 2027 Valentine pages yields a figure per row."
         }
       ],
-      "honestAssessment": "It is the only page among those measured that sorts husband captions by the photo being posted and tells the reader who should see each one, backed by couple-posting research (Toma & Choi, Papp et al., Bowe), a sharenting study for family photos and two SubhSandesh figures no rival can print; the top results are generic, unsourced lists, several written for wives, cards or every relationship at once. It cannot overcome the domain authority of The Knot, LoveToKnow and Adobe, and its two most on-topic papers were read as abstracts only and study dating couples rather than spouses, so expect months, not weeks."
+      "honestAssessment": "It is the only page among those measured that sorts husband captions by the photo being posted and tells the reader who should see each one, backed by couple-posting research (Toma & Choi, Papp et al., Bowe), a sharenting study for family photos and two SubhSandesh figures no rival can print; the top results are generic, unsourced lists, several written for wives, cards or every relationship at once. It cannot overcome the domain authority of The Knot, LoveToKnow and Adobe, and its two most on-topic papers were read as abstracts only and study dating couples rather than spouses, so expect months, not weeks. Phase 8 (3 Dec 2026): templateUrls match PLAN with all three Valentine's Day tiers linked, the paragraph rule was re-checked by hand and holds, and the first-party table column was re-classed as failed because two rows use outside data. Still open: slug items, the partial first-party column and the reused Pew source."
     },
     "generatedAt": "2026-12-02T21:05:27.237Z"
   }

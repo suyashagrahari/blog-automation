@@ -308,7 +308,6 @@
         "Paragraphs 2–3 sentences throughout",
         "At least one specific number, date, price or named source per H2 section",
         "One comparison table with real values, 3–5 rows",
-        "At least one table column uses first-party data",
         "FAQ with 8–12 naturally phrased questions",
         "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
         "H2s map to the fan-out sub-queries identified in Phase 2",
@@ -356,9 +355,13 @@
         {
           "item": "Slug short, hyphenated, lowercase, no stop words",
           "why": "Structural: the PLAN-fixed slug contains the stop word 'for'. Closes only if PLAN.json changes the slug (e.g. valentine-wishes-husband-hard-year)."
+        },
+        {
+          "item": "At least one table column uses first-party data",
+          "why": "Partial: the 'Measured figure' column carries SubhSandesh data in 3 of 4 rows (48.3% phone opens, 88-word median letter, 11.1 views and 38.5% password use); the 'Said aloud' row reads '0 views; nothing is stored', which is not a measurement. Closes if a first-party figure for spoken or in-person delivery exists; none does in facts.md."
         }
       ],
-      "honestAssessment": "It is the only page in the measured top 10 that sorts Valentine wishes for a husband by what made the year hard and says what to leave out (pity, vow-as-duty, overprotection), backed by four open-access papers and SubhSandesh's own privacy and phone-open figures; the measured SERP is weak (all 10 off-angle, three are New Year pages). It cannot overcome The Knot's and Reader's Digest's domain authority, and the research is small or non-Indian (n=18 MS interviews, 187 Canadian couples), so expect months, not weeks, and no guarantee."
+      "honestAssessment": "It is the only page in the measured top 10 that sorts Valentine wishes for a husband by what made the year hard and says what to leave out (pity, vow-as-duty, overprotection), backed by four open-access papers and SubhSandesh's privacy and phone-open figures; the measured SERP is weak (all 10 off-angle). Still open: the PLAN-fixed slug omits 'after a hard year' and keeps 'for', and the table's first-party column covers only 3 of 4 rows. It cannot overcome The Knot's and Reader's Digest's domain authority, and the research is small or non-Indian (n=18 MS interviews, 187 Canadian couples), so expect months, not weeks, and no guarantee."
     },
     "generatedAt": "2026-12-02T20:39:11.119Z"
   }

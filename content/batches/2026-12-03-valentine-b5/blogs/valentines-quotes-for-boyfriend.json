@@ -396,7 +396,6 @@
         "Paragraphs 2–3 sentences throughout",
         "At least one specific number, date, price or named source per H2 section",
         "One comparison table with real values, 3–5 rows",
-        "At least one table column uses first-party data",
         "FAQ with 8–12 naturally phrased questions",
         "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
         "H2s map to the fan-out sub-queries identified in Phase 2",
@@ -447,9 +446,13 @@
         {
           "item": "3–6 outbound links, all fetched and verified to contain the cited fact",
           "why": "Structural: 8 outbound links, all fetched and verified (5 Gutenberg texts, 2 Internet Archive editions, 1 peer-reviewed paper). BRIEF §A allows a source link per quoted work on quote posts; dropping one would leave a quoted work unlinked. Closes only if the post drops a writer or a work."
+        },
+        {
+          "item": "At least one table column uses first-party data",
+          "why": "The 'Share of 88 words' column divides each quote's length by the median miss-you letter (facts.md, /missyou-gf, n=214). That is a first-party yardstick applied to every row, not first-party data about quotes, boyfriends or Valentine pages; facts.md has no Valentine data. Closes when a prod-DB query of Feb 2027 Valentine pages gives per-page letter length."
         }
       ],
-      "honestAssessment": "It is the only page in this SERP whose quotes for a boyfriend are all by women writers and each traced to a chapter or letter postmark in a public-domain edition, and it flags three women-writer lines the ranking pages misread, which an answer engine can lift as a verifiable correction. It cannot overcome the domain authority of The Knot, LoveToKnow and the Yahoo syndications, and a reader wanting 60 cute one-liners is better served by them; expect months, not weeks."
+      "honestAssessment": "It is the only page in this SERP whose boyfriend quotes are all by women writers, each traced to a chapter or letter postmark, and it corrects three women-writer lines the ranking pages misread; all 12 quotes and the 3 corrections were re-matched against the Gutenberg and Internet Archive texts on 3 Dec 2026, which gives an answer engine a verifiable reason to cite it. Still open: the PLAN-fixed slug drops 'day' and keeps 'for', and the first-party data is platform-wide (its table column is only an 88-word yardstick). It cannot overcome The Knot's, LoveToKnow's and the Yahoo syndications' domain authority, and a reader wanting 60 cute one-liners is better served by them; expect months, not weeks."
     },
     "generatedAt": "2026-12-02T20:45:21.892Z"
   }

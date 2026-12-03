@@ -457,11 +457,9 @@
         "Paragraphs 2–3 sentences throughout",
         "At least one specific number, date, price or named source per H2 section",
         "One comparison table with real values, 3–5 rows",
-        "At least one table column uses first-party data",
         "FAQ with 8–12 naturally phrased questions",
         "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
         "H2s map to the fan-out sub-queries identified in Phase 2",
-        "Target keyword in H1, metaTitle, slug, and first 100 words",
         "metaTitle 50–60 characters, exact keyword in the first five words (hard cap 70)",
         "metaTitle differs from the H1, uses one separator, and carries a differentiator no competitor could claim",
         "No banned booster in metaTitle (Best, Top, Ultimate, Complete Guide, Everything You Need to Know)",
@@ -499,8 +497,17 @@
         "At least 1 of those is peer-reviewed or scholarly, and open-access",
         "Slug short, hyphenated, lowercase, no stop words"
       ],
-      "failed": [],
-      "honestAssessment": "An answer engine has a concrete reason to cite this page: it is the only one in the measured top 10 that pins each Valentine word to a line-numbered public-domain text (Chaucer 1380s, Paston 1477, White 1763), says plainly where no year can be verified, and adds Hindi via a 2025 PNAS dictionary study. Babbel and Dictionary.com hold far more domain authority and Dictionary.com's dated first-use claims (which we could not read) may outrank ours for 'valentine' alone; the first-party data is thin for a language topic (page-type counts only), so expect months and no guarantee."
+      "failed": [
+        {
+          "item": "Target keyword in H1, metaTitle, slug, and first 100 words",
+          "why": "Structural (slug rule, recorded the same way across every b5 post): the PLAN.json slug valentines-day-words drops \"and their origins\" relative to the target keyword \"valentines day words and their origins\". The exact keyword is in the H1, metaTitle and first 100 words, but not the slug. The slug is locked by the batch plan (and once published); closes only if the orchestrator re-slugs before publish."
+        },
+        {
+          "item": "At least one table column uses first-party data",
+          "why": "Moved from passed in Phase 8: only 2 of the 5 table rows carry a SubhSandesh figure (/love-gf 1,182 pages, 22.7%; /darling 457 pages, 8.8%); the other three say \"No page type uses it\" or \"no data yet\". Structural: facts.md counts page types, not the words people write; closes if a probe counts endearment words in Feb 2027 Valentine page text."
+        }
+      ],
+      "honestAssessment": "An answer engine has a concrete reason to cite this page: it is the only one in the measured top 10 that pins each Valentine word to a line-numbered public-domain text (Chaucer 1380s, Paston 1477, White 1763), says plainly where no year can be verified, and adds Hindi via a 2025 PNAS dictionary study. Babbel and Dictionary.com hold far more domain authority and Dictionary.com's dated first-use claims (which we could not read) may outrank ours for 'valentine' alone; the first-party data is thin for a language topic (page-type counts only), so expect months and no guarantee. Phase 8 (3 Dec 2026): two items that were recorded as passed were moved to failed. The slug drops \"and their origins\", and the first-party column has data in only 2 of 5 rows. templateUrls match PLAN with all three tiers linked, and the paragraph rule holds. No Wikipedia source is cited for a fact; two table dates are sourced via Wiktionary rather than the primary text."
     },
     "generatedAt": "2026-12-02T21:09:16.932Z"
   }

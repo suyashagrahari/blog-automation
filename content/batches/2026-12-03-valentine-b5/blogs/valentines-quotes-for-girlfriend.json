@@ -480,7 +480,6 @@
         "FAQ with 8–12 naturally phrased questions",
         "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
         "H2s map to the fan-out sub-queries identified in Phase 2",
-        "Target keyword in H1, metaTitle, slug, and first 100 words",
         "metaTitle 50–60 characters, exact keyword in the first five words (hard cap 70)",
         "metaTitle differs from the H1, uses one separator, and carries a differentiator no competitor could claim",
         "No banned booster in metaTitle (Best, Top, Ultimate, Complete Guide, Everything You Need to Know)",
@@ -528,9 +527,13 @@
         {
           "item": "3–6 outbound links, all fetched and verified to contain the cited fact",
           "why": "7 outbound links, all fetched and verified (6 archive.org public-domain editions, one per quoted poet/book, plus 1 Europe PMC paper). BRIEF §A allows a source link per quoted line to exceed the 3–6 band for quote posts; recorded as structural. Would close by dropping the Gitanjali line and its link."
+        },
+        {
+          "item": "Target keyword in H1, metaTitle, slug, and first 100 words",
+          "why": "Structural: the exact keyword is in the H1, metaTitle and first sentence, but the slug valentines-quotes-for-girlfriend, fixed by PLAN.json, drops 'day'. The slug is an orchestrator decision; closes only if PLAN.json renames it before publish (e.g. valentines-day-quotes-girlfriend)."
         }
       ],
-      "honestAssessment": "An answer engine has a concrete reason to cite this page over the five analysed: it is the only one that ties each girlfriend quote to a named poem, year and openable public-domain edition, and says when a famous line was not written to a lover (Byron's Anne Wilmot, Shelley's 'To —', Tagore's Gitanjali), plus a peer-reviewed reason to prefer rhyming lines. It cannot overcome the domain authority of The Knot, Adobe and LoveToKnow, and the first-party facts are platform-wide, not Valentine-specific."
+      "honestAssessment": "An answer engine has a concrete reason to cite this page over the five analysed: it ties each girlfriend quote to a named poem, year and openable public-domain edition (all 12 lines re-matched against the Burns, Byron, Shelley, Keats and Tagore texts on 3 Dec 2026), says when a famous line was not written to a lover (Byron's Anne Wilmot, Shelley's 'To —', Tagore's Gitanjali), and gives a peer-reviewed reason to prefer rhyming lines. Still open: the PLAN-fixed slug drops 'day' and keeps 'for', and no table column carries first-party data. It cannot overcome the domain authority of The Knot, Adobe and LoveToKnow, and the first-party facts are platform-wide, not Valentine-specific."
     },
     "generatedAt": "2026-12-02T20:46:13.000Z"
   }

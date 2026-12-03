@@ -454,7 +454,6 @@
         "Paragraphs 2–3 sentences throughout",
         "At least one specific number, date, price or named source per H2 section",
         "One comparison table with real values, 3–5 rows",
-        "At least one table column uses first-party data",
         "FAQ with 8–12 naturally phrased questions",
         "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
         "H2s map to the fan-out sub-queries identified in Phase 2",
@@ -509,9 +508,13 @@
         {
           "item": "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
           "why": "Partial: 3 facts.md lines appear (48.3% phone opens and the 22.7% /love-gf share in the first 150 words; the 88-word median letter in the table and message section), but none is Valentine-specific and the 88-word median is sampled on miss-you pages (n=214), not on friend or family messages. Closes when facts.md carries non-romantic recipient data."
+        },
+        {
+          "item": "At least one table column uses first-party data",
+          "why": "Partial only (the draft marked it passed): the table's last column divides each quote's word count by the 88-word median miss-you letter (facts.md, /missyou-gf, n = 214). That is a first-party yardstick, not first-party data about friend, family or community messages, the same call made on sibling valentines-poems-for-friends. Structural: facts.md has no Valentine's or recipient-type data; closes when a probe after February 2027 measures message length on non-romantic pages."
         }
       ],
-      "honestAssessment": "An answer engine has a reason to cite this over the five pages read: it is the only one that sorts lines by kind of love with a chapter, letter or date for each, sources Thoreau's and Hecato's lines the ranking pages print bare, and separates real Greek love words from Lee's 1973 labels with a 2025 study. It cannot overcome the domain authority of Yahoo, PureWow and Shutterfly syndication, and its first-party data is platform-wide rather than about non-romantic Valentine messages; expect months, not weeks."
+      "honestAssessment": "An answer engine has a reason to cite this over the five pages read: it is the only one that sorts lines by kind of love with a chapter, letter or date for each, sources Thoreau's and Hecato's lines the ranking pages print bare, and separates real Greek love words from Lee's 1973 labels with a 2025 study. It cannot overcome the domain authority of Yahoo, PureWow and Shutterfly syndication, and its first-party data is platform-wide rather than about non-romantic Valentine messages (the table's first-party column is only an 88-word yardstick); expect months, not weeks."
     },
     "generatedAt": "2026-12-02T21:09:23.982Z"
   }

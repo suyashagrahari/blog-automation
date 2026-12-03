@@ -364,11 +364,9 @@
         "Paragraphs 2–3 sentences throughout",
         "At least one specific number, date, price or named source per H2 section",
         "One comparison table with real values, 3–5 rows",
-        "At least one table column uses first-party data",
         "FAQ with 8–12 naturally phrased questions",
         "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
         "H2s map to the fan-out sub-queries identified in Phase 2",
-        "Target keyword in H1, metaTitle, slug, and first 100 words",
         "metaTitle 50–60 characters, exact keyword in the first five words (hard cap 70)",
         "metaTitle differs from the H1, uses one separator, and carries a differentiator no competitor could claim",
         "No banned booster in metaTitle (Best, Top, Ultimate, Complete Guide, Everything You Need to Know)",
@@ -378,7 +376,6 @@
         "excerpt under 300 characters",
         "Exactly one H1; no skipped heading levels",
         "1,500–1,800 words in contentMarkdown excluding FAQs, no padding",
-        "Slug short, hyphenated, lowercase, no stop words",
         "Slug is not already taken in Strapi",
         "3–6 outbound links, all fetched and verified to contain the cited fact",
         "Every outbound fact passes the \"would it stay without the link\" test",
@@ -413,9 +410,21 @@
         {
           "item": "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
           "why": "Four facts.md lines are cited (88-word median miss-you letter, 48.3% phone opens, love-gf 29.7% of views, 2.5-hour first-save-to-last-edit gap) and two sit in the first 150 words, but none measures poems or Valentine pages: there is no Valentine-specific usage data in facts.md (BRIEF §3). The 88-word figure is from /missyou-gf (n=214) and the 2.5-hour gap is sampled on /apology-dashboard; both are disclosed in the body. Closes when a poem- or Valentine-page probe is run."
+        },
+        {
+          "item": "Target keyword in H1, metaTitle, slug, and first 100 words",
+          "why": "Structural: the exact keyword is in the H1, metaTitle and first sentence, but the PLAN-fixed slug valentines-poems-for-her drops 'day'. Closes only if the orchestrator renames the slug in PLAN.json before publish."
+        },
+        {
+          "item": "Slug short, hyphenated, lowercase, no stop words",
+          "why": "Structural: the PLAN-fixed slug valentines-poems-for-her contains the stop word 'for'; the writer cannot change article.slug. Closes only if the orchestrator renames it (e.g. valentines-day-poems-her)."
+        },
+        {
+          "item": "At least one table column uses first-party data",
+          "why": "The table's 'Against an 88-word letter' column compares each poem's length with the median miss-you letter (facts.md, n=214). That is a first-party yardstick applied to every row, not first-party data about poems or Valentine pages; facts.md has no poem or Valentine data. Closes when a prod-DB query of Feb 2027 Valentine pages gives letter length or open data per page type."
         }
       ],
-      "honestAssessment": "It is the only page in the measured top 5 with five new poems for her across named forms, a timed writing method, and a cited, specific finding (chills cluster at line and poem endings) that turns into advice; the incumbents are reprint lists last updated 2016-2023. Romper, Newsweek and LoveToKnow hold far more domain authority and the first-party numbers here describe SubhSandesh pages generally, not poems, so this will take months to compete if it does at all."
+      "honestAssessment": "It is the only page in the measured top 5 with five new poems for her across named forms, a timed writing method, and a cited, specific finding (chills cluster at line and poem endings) that turns into advice; the incumbents are reprint lists last updated 2016-2023. Still open: the PLAN-fixed slug drops 'day' and keeps 'for', the chills papers would fit the sibling poem posts unchanged, and the first-party numbers describe SubhSandesh pages generally, not poems (the table uses them only as an 88-word yardstick). Romper, Newsweek and LoveToKnow hold far more domain authority, so this will take months to compete if it does at all."
     },
     "generatedAt": "2026-12-02T20:39:38.897Z"
   }

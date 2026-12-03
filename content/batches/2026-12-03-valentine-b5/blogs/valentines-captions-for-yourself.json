@@ -400,7 +400,6 @@
         "FAQ with 8–12 naturally phrased questions",
         "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
         "H2s map to the fan-out sub-queries identified in Phase 2",
-        "Target keyword in H1, metaTitle, slug, and first 100 words",
         "metaTitle 50–60 characters, exact keyword in the first five words (hard cap 70)",
         "metaTitle differs from the H1, uses one separator, and carries a differentiator no competitor could claim",
         "No banned booster in metaTitle (Best, Top, Ultimate, Complete Guide, Everything You Need to Know)",
@@ -440,14 +439,18 @@
       "failed": [
         {
           "item": "At least one table column uses first-party data",
-          "why": "The table's \"number that matters\" column carries SubhSandesh data (38.5% password-protect, 2,000 of 5,199; 2.5-hour median edit gap, sampled on apology pages) in only one of four rows; the other rows use Instagram Help Center and peer-reviewed figures. Structural: facts.md holds no data on self-directed or solo-Valentine posting, and Valentine pages are built for couples; closes only if a probe measures something like private vs public sharing of pages, which is not in facts.md."
+          "why": "Only 1 of the 4 table rows carries SubhSandesh data (38.5% password-protect, 2,000 of 5,199; 2.5-hour median edit gap, apology pages, n = 1,396); the other rows use Instagram Help Center and peer-reviewed figures, so the column is partial. Structural: facts.md holds no data on self-directed or solo-Valentine posting; closes if a probe counts pages made by and for the same person (e.g. /capsule letters to self) after Feb 2027."
         },
         {
           "item": "Slug short, hyphenated, lowercase, no stop words",
-          "why": "The slug valentines-captions-for-yourself is fixed by PLAN.json and contains the stop word \"for\". Structural: dropping it would break the batch plan and the natural keyword phrasing."
+          "why": "Structural (slug rule, recorded the same way across every b5 post): the PLAN.json slug valentines-captions-for-yourself contains the stop word \"for\", which carries the recipient intent. The slug is locked by the batch plan (and once published); closes only if the orchestrator re-slugs before publish."
+        },
+        {
+          "item": "Target keyword in H1, metaTitle, slug, and first 100 words",
+          "why": "Structural (slug rule, recorded the same way across every b5 post): the PLAN.json slug valentines-captions-for-yourself drops \"day\" and the apostrophe relative to the target keyword \"valentine's day captions for yourself\". The exact keyword is in the H1, metaTitle and first 100 words, but not the slug. The slug is locked by the batch plan (and once published); closes only if the orchestrator re-slugs before publish."
         }
       ],
-      "honestAssessment": "It is the only page in the measured top 10 built specifically for captions about yourself: 36 original lines sorted by mood (including a healing set none of the top 5 offers), backed by a 2026 RCT (N = 739) on kind acts versus kind thoughts, Neff and Vonk's 2,187-person self-compassion vs self-esteem study and the 9-study humblebrag paper, with a self-promotion test. Against Adobe, The Knot and Bustle on domain authority it starts far behind, two of its three papers were read as abstracts only, and the first-party data is platform-wide rather than Valentine-specific, so expect months, not weeks."
+      "honestAssessment": "It is the only page in the measured top 10 built specifically for captions about yourself: 36 original lines sorted by mood (including a healing set none of the top 5 offers), backed by a 2026 RCT (N = 739) on kind acts versus kind thoughts, Neff and Vonk's 2,187-person self-compassion vs self-esteem study and the 9-study humblebrag paper, with a self-promotion test. Against Adobe, The Knot and Bustle on domain authority it starts far behind, two of its three papers were read as abstracts only, and the first-party data is platform-wide rather than Valentine-specific, so expect months, not weeks. Phase 8 (3 Dec 2026): templateUrls match PLAN (/capsule and /templates, both linked, with a plain note that the Valentine pages are built for couples), the paragraph rule was re-checked by hand and holds, and the keyword-in-slug item was re-classed as failed because the slug drops \"day\". Still open: slug items and the partial first-party column."
     },
     "generatedAt": "2026-12-02T20:50:47.484Z"
   }

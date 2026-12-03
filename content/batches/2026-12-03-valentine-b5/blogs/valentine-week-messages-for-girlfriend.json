@@ -270,7 +270,6 @@
         "Paragraphs 2–3 sentences throughout",
         "At least one specific number, date, price or named source per H2 section",
         "One comparison table with real values, 3–5 rows",
-        "At least one table column uses first-party data",
         "FAQ with 8–12 naturally phrased questions",
         "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
         "H2s map to the fan-out sub-queries identified in Phase 2",
@@ -316,14 +315,18 @@
         },
         {
           "item": "Slug short, hyphenated, lowercase, no stop words",
-          "why": "The slug valentine-week-messages-for-girlfriend is fixed by PLAN.json row 236 and contains the stop word 'for'. Dropping it would break the exact-match keyword in the slug; the slug is not mine to change."
+          "why": "Structural (slug rule, recorded the same way across every b5 post): the PLAN.json slug valentine-week-messages-for-girlfriend contains the stop word \"for\", which carries the recipient intent. The slug is locked by the batch plan (and once published); closes only if the orchestrator re-slugs before publish."
         },
         {
           "item": "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
           "why": "PMC8053415 (daily positive support, 54 couples) has been cited in 10 earlier posts across batches and PMC12070146 in 3, including Valentine b2–b4 wishes and countdown posts, so both demonstrably sit in other keywords' posts. They are within the b5 per-batch cap (0 b5 uses each). Only PMC11904024 (Affective Science) is new to this cluster's framing of affection in pleasant conversation; a Valentine-Week-specific study does not exist in Europe PMC (searched 'small gestures', 'experience sampling affection', 'daily diary positive behaviors couples' on 3 Dec 2026)."
+        },
+        {
+          "item": "At least one table column uses first-party data",
+          "why": "Moved from passed in Phase 8: only 3 of the 4 table rows carry first-party data (48.3% phone views, 2.5-hour first-save-to-last-edit gap, Raksha Bandhan 2026 49.4% same-day builds, n = 89); the handwritten-cards row says \"No platform data\", and none of the figures is Valentine-specific. Structural: facts.md holds no Valentine Week page data; closes when a prod-DB probe of Feb 2027 Valentine Week pages gives a per-day figure for every row."
         }
       ],
-      "honestAssessment": "The top 5 pages for this query answer it as a 14 February message list; this is the only page in that set giving a dated original line for each of the eight Valentine Week 2027 days with the matching page, plus first-party lead-time data and three couple studies, which is a genuine gap an answer engine can lift. Against it: the incumbents (The Knot, Adobe, Good Housekeeping via AOL) have far more domain authority, the research is on married couples, and the 'messages' intent is the most saturated in the batch, so expect months, not weeks, and no guarantee."
+      "honestAssessment": "The top 5 pages for this query answer it as a 14 February message list; this is the only page in that set giving a dated original line for each of the eight Valentine Week 2027 days with the matching page, plus first-party lead-time data and three couple studies, which is a genuine gap an answer engine can lift. Against it: the incumbents (The Knot, Adobe, Good Housekeeping via AOL) have far more domain authority, the research is on married couples, and the 'messages' intent is the most saturated in the batch, so expect months, not weeks, and no guarantee. Phase 8 (3 Dec 2026): templateUrls match PLAN (all eight day templates, plus ✦ Premium and ✦ Ultra linked in the body), the paragraph rule was re-checked by hand and holds, and the first-party table column was re-classed as failed because one row has no data. Still open: the mandated 10 internal links, the \"for\" slug, the partial first-party column and the reused couple-support papers."
     },
     "generatedAt": "2026-12-02T20:53:36.465Z"
   }

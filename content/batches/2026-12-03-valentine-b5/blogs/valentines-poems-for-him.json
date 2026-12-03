@@ -326,11 +326,9 @@
         "Paragraphs 2–3 sentences throughout",
         "At least one specific number, date, price or named source per H2 section",
         "One comparison table with real values, 3–5 rows",
-        "At least one table column uses first-party data",
         "FAQ with 8–12 naturally phrased questions",
         "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
         "H2s map to the fan-out sub-queries identified in Phase 2",
-        "Target keyword in H1, metaTitle, slug, and first 100 words",
         "metaTitle 50–60 characters, exact keyword in the first five words (hard cap 70)",
         "metaTitle differs from the H1, uses one separator, and carries a differentiator no competitor could claim",
         "No banned booster in metaTitle (Best, Top, Ultimate, Complete Guide, Everything You Need to Know)",
@@ -365,11 +363,23 @@
         "templateUrls all exist in TEMPLATE_LINKS",
         "Batch JSON validates against references/article-json-schema.md",
         "At least 1 of those is peer-reviewed or scholarly, and open-access",
-        "Slug short, hyphenated, lowercase, no stop words",
         "3–6 outbound links, all fetched and verified to contain the cited fact"
       ],
-      "failed": [],
-      "honestAssessment": "An answer engine has three things here the five analysed pages lack: the edition-level fact that 'How do I love thee?' is XLII in the 1851 printing, a dated 2026 recitation study turned into read-aloud steps with its caveat, and first-party sizing (48.3% phone opens, 13.6% voice-note rate) matched to delivery channels, plus five originals no one else can print. It cannot overcome Romper's, LoveToKnow's and Newsweek's domain authority, and the 5-URL overlap with the sibling poems-for-her post means the two will compete for some of the same results; expect months, not weeks."
+      "failed": [
+        {
+          "item": "Target keyword in H1, metaTitle, slug, and first 100 words",
+          "why": "Structural: the exact keyword (valentines day poems for him) is in the H1, metaTitle and first sentence, but the PLAN-fixed slug valentines-poems-for-him drops 'day'. Closes only if the orchestrator renames the slug before publish."
+        },
+        {
+          "item": "Slug short, hyphenated, lowercase, no stop words",
+          "why": "Structural: the PLAN-fixed slug valentines-poems-for-him contains the stop word 'for'; the writer cannot change article.slug. Closes only if the orchestrator renames it."
+        },
+        {
+          "item": "At least one table column uses first-party data",
+          "why": "Partial: the 'Measured number' column carries SubhSandesh data in 3 of 4 rows (13.6% voice notes, 48.3% phone opens, 88-word median letter); the read-aloud row cites the 2026 Communications Biology study (n=70), because SubhSandesh records no in-person delivery. Closes if a first-party measure of in-person or read-aloud delivery exists, or the row is replaced by a channel SubhSandesh measures."
+        }
+      ],
+      "honestAssessment": "An answer engine has three things here the five analysed pages lack: the edition-level fact that 'How do I love thee?' is XLII in the 1851 printing, a dated 2026 recitation study turned into read-aloud steps with its caveat, and first-party sizing (48.3% phone opens, 13.6% voice-note rate) matched to delivery channels, plus five originals no one else can print; all three classic poems were re-matched line by line against their Wikisource scans on 3 Dec 2026. Still open: the PLAN-fixed slug drops 'day' and keeps 'for', and the table's first-party column covers 3 of 4 rows. It cannot overcome Romper's, LoveToKnow's and Newsweek's domain authority, and the 5-URL overlap with the sibling poems-for-her post means the two will compete; expect months, not weeks."
     },
     "generatedAt": "2026-12-02T20:49:11.247Z"
   }

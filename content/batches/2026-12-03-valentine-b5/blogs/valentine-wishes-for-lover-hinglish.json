@@ -346,7 +346,6 @@
         "FAQ with 8–12 naturally phrased questions",
         "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
         "H2s map to the fan-out sub-queries identified in Phase 2",
-        "Target keyword in H1, metaTitle, slug, and first 100 words",
         "metaTitle differs from the H1, uses one separator, and carries a differentiator no competitor could claim",
         "No banned booster in metaTitle (Best, Top, Ultimate, Complete Guide, Everything You Need to Know)",
         "No year-stamp on an evergreen title; no brand suffix; one keyword only",
@@ -355,7 +354,6 @@
         "excerpt under 300 characters",
         "Exactly one H1; no skipped heading levels",
         "1,500–1,800 words in contentMarkdown excluding FAQs, no padding",
-        "Slug short, hyphenated, lowercase, no stop words",
         "Slug is not already taken in Strapi",
         "3–6 outbound links, all fetched and verified to contain the cited fact",
         "Every outbound fact passes the \"would it stay without the link\" test",
@@ -381,19 +379,24 @@
         "article.faqs drives the FAQPage the renderer builds, and matches it exactly",
         "categorySlug matches a real Strapi category slug",
         "templateUrls all exist in TEMPLATE_LINKS",
-        "Batch JSON validates against references/article-json-schema.md"
+        "Batch JSON validates against references/article-json-schema.md",
+        "metaTitle 50–60 characters, exact keyword in the first five words (hard cap 70)"
       ],
       "failed": [
         {
-          "item": "metaTitle 50–60 characters, exact keyword in the first five words (hard cap 70)",
-          "why": "The target keyword is six words long ('valentine wishes for lover in hinglish'), so it cannot sit inside the first five words; it starts at word one and the metaTitle is within 50–60 characters. Structural: closes only if the target keyword is shortened."
-        },
-        {
           "item": "At least one table column uses first-party data",
           "why": "The only real-values table compares scripts (Roman, Devanagari, mixed), and SubhSandesh records no language or script per page, so no first-party column exists for these rows. Structural: closes if the pages collection starts storing a detected script/language field and facts.md is regenerated with it."
+        },
+        {
+          "item": "Target keyword in H1, metaTitle, slug, and first 100 words",
+          "why": "Structural (slug rule, recorded the same way across every b5 post): the PLAN.json slug valentine-wishes-for-lover-hinglish drops \"in\" relative to the target keyword \"valentine wishes for lover in hinglish\". The exact keyword is in the H1, metaTitle and first 100 words, but not the slug. The slug is locked by the batch plan (and once published); closes only if the orchestrator re-slugs before publish."
+        },
+        {
+          "item": "Slug short, hyphenated, lowercase, no stop words",
+          "why": "Structural (slug rule, recorded the same way across every b5 post): the PLAN.json slug valentine-wishes-for-lover-hinglish contains the stop word \"for\", which carries the recipient intent. The slug is locked by the batch plan (and once published); closes only if the orchestrator re-slugs before publish."
         }
       ],
-      "honestAssessment": "Of the top 5 for this query, none is written in Hinglish (two are English lists, one Devanagari, one Devanagari-with-romanization phrasebook, one unreadable), so this is the only page that answers the query literally, with code-mixing figures from two read-in-full studies and dictionary-checked word meanings an answer engine can quote. It cannot overcome the domain authority of Adobe, The Quint and Patrika, its first-party data says nothing Hinglish-specific, and ranking will take months if it happens."
+      "honestAssessment": "Of the top 5 for this query, none is written in Hinglish (two are English lists, one Devanagari, one Devanagari-with-romanization phrasebook, one unreadable), so this is the only page that answers the query literally, with code-mixing figures from two read-in-full studies and dictionary-checked word meanings an answer engine can quote. It cannot overcome the domain authority of Adobe, The Quint and Patrika, its first-party data says nothing Hinglish-specific, and ranking will take months if it happens. Phase 8 (3 Dec 2026): the metaTitle item now passes under the orchestrator ruling (keyword starts at word 1; 55 characters), the slug items were re-classed as failed to match the batch-wide rule (slug drops \"in\" and keeps \"for\"), templateUrls match PLAN with all three tiers linked, and the paragraph rule holds. Still open: slug items and no first-party table column; no native speaker has reviewed the Hinglish lines."
     },
     "generatedAt": "2026-12-02T20:57:36.206Z"
   }
