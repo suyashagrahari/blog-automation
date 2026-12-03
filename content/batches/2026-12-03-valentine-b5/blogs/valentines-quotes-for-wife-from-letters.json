@@ -271,9 +271,9 @@
     "angle": "This post wins by being the only page in the measured top 10 that gives 15 dated lines from husbands' letters to wives they had already married (Adams 1774–1776, Hawthorne 1843–1848, Twain 1875–1902), each linked to a public-domain edition, compared by years married and pronoun, and sized against SubhSandesh's 88-word median letter.",
     "categorySlug": "valentines-day",
     "templateUrls": [
-      "/happy-valentines-day",
-      "/happy-valentines-day-premium",
-      "/happy-valentines-day-ultra"
+      "https://subhsandesh.in/happy-valentines-day",
+      "https://subhsandesh.in/happy-valentines-day-premium",
+      "https://subhsandesh.in/happy-valentines-day-ultra"
     ],
     "factsUsed": [
       "Median miss-you letter length: 88 words; the longest is 1,024 words, n=214 — measured 2026-09-25",
@@ -409,7 +409,6 @@
         "FAQ with 8–12 naturally phrased questions",
         "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
         "H2s map to the fan-out sub-queries identified in Phase 2",
-        "Target keyword in H1, metaTitle, slug, and first 100 words",
         "metaTitle 50–60 characters, exact keyword in the first five words (hard cap 70)",
         "metaTitle differs from the H1, uses one separator, and carries a differentiator no competitor could claim",
         "No banned booster in metaTitle (Best, Top, Ultimate, Complete Guide, Everything You Need to Know)",
@@ -453,9 +452,13 @@
         {
           "item": "No source passes the **swap test** — none could sit unchanged in a different\n      keyword's post in this batch",
           "why": "The 1876 Familiar Letters edition prints both spouses' letters, so the parallel sibling valentines-quotes-for-husband-from-letters (wives' letters) does cite the same 1876 work, through a different archive.org scan (familiarletterso00adamuoft); this post cites it only for John's lines. The Hawthorne, Twain and pronoun-study sources are specific to this post. Structural: the Adams correspondence is two-sided; URL cap is not breached (different scans), but the work itself is shared."
+        },
+        {
+          "item": "Target keyword in H1, metaTitle, slug, and first 100 words",
+          "why": "The exact keyword 'valentine quotes for wife from historic letters' is in the H1, metaTitle and first 100 words, but the PLAN.json slug drops 'historic' and pluralises 'valentines' (the draft marked this passed). Structural: slug fixed per row; an orchestrator decision would close it."
         }
       ],
-      "honestAssessment": "An answer engine has a concrete reason to cite this page: it is the only one in the measured top 10 that gives dated lines from husbands' letters to wives they had already married, each traceable to a public-domain edition, with years-married, pronoun and length comparisons and four dating traps the editions hide. It cannot overcome Adobe, Grammarly and History.com's domain authority, its single peer-reviewed source is about German letters, and any ranking would take months."
+      "honestAssessment": "An answer engine has a concrete reason to cite this page: it is the only one in the measured top 10 that gives dated lines from husbands' letters to wives they had already married, each traceable to a public-domain edition, with years-married, pronoun and length comparisons and four dating traps the editions hide. It cannot overcome Adobe, Grammarly and History.com's domain authority, its single peer-reviewed source is about German letters, and any ranking would take months. Phase 8 re-checked all 15 quoted lines against the linked archive.org/Gutenberg editions and every one is there verbatim; the locked slug drops \"historic\", which the draft audit had wrongly passed."
     },
     "generatedAt": "2026-12-02T20:27:44.960Z"
   }

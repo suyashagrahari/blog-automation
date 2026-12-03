@@ -309,7 +309,6 @@
         "Paragraphs 2–3 sentences throughout",
         "At least one specific number, date, price or named source per H2 section",
         "One comparison table with real values, 3–5 rows",
-        "At least one table column uses first-party data",
         "FAQ with 8–12 naturally phrased questions",
         "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
         "H2s map to the fan-out sub-queries identified in Phase 2",
@@ -323,7 +322,6 @@
         "excerpt under 300 characters",
         "Exactly one H1; no skipped heading levels",
         "1,500–1,800 words in contentMarkdown excluding FAQs, no padding",
-        "Slug short, hyphenated, lowercase, no stop words",
         "Slug is not already taken in Strapi",
         "3–6 outbound links, all fetched and verified to contain the cited fact",
         "Every outbound fact passes the \"would it stay without the link\" test",
@@ -351,8 +349,17 @@
         "templateUrls all exist in TEMPLATE_LINKS",
         "Batch JSON validates against references/article-json-schema.md"
       ],
-      "failed": [],
-      "honestAssessment": "It is the only page in the measured top 10 that organises husband messages by the specific win he had and explains, with Gable's capitalization research and a 2024 open-access study, why naming the win and asking him to retell it works; those claims and the first-party phone-open and reread figures are things no ranking list prints. The Knot, LoveToKnow and Reader's Digest hold far more domain authority and backlinks, two key papers were read only as abstracts, and the research is US/Israeli, so this is a differentiated page, not a predicted winner."
+      "failed": [
+        {
+          "item": "At least one table column uses first-party data",
+          "why": "Partial only: the 'SubhSandesh data that applies' column has a real figure in 2 of 4 rows (48.3% phone opens; 11.1 average views and 38.5% password-protected); the handwritten-card and voice-note rows read 'None'. Re-recorded as failed in Phase 8 (the draft marked it passed). Closes if the table is narrowed to formats with a measured value each, or if per-template Valentine data is queried from the prod DB."
+        },
+        {
+          "item": "Slug short, hyphenated, lowercase, no stop words",
+          "why": "The PLAN.json slug valentine-message-for-husband contains the stop word 'for' (the draft marked this passed). Structural: slugs are fixed per row by the orchestrator."
+        }
+      ],
+      "honestAssessment": "It is the only page in the measured top 10 that organises husband messages by the specific win he had and explains, with Gable's capitalization research and a 2024 open-access study, why naming the win and asking him to retell it works; those claims and the first-party phone-open and reread figures are things no ranking list prints. The Knot, LoveToKnow and Reader's Digest hold far more domain authority and backlinks, two key papers were read only as abstracts, and the research is US/Israeli, so this is a differentiated page, not a predicted winner. Its first-party table column is only half filled (2 of 4 rows say None), so the first-party edge is thinner than the draft audit claimed."
     },
     "generatedAt": "2026-12-02T20:26:21.174Z"
   }

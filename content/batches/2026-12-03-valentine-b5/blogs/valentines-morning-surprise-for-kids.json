@@ -218,8 +218,8 @@
     "angle": "Wins by being the only post that gives a Valentine's morning surprise for each age band (2–4, 5–8, 9–12) with a sugar-light version of every idea measured against the AHA's 25 g / WHO free-sugar limits and CDC-led NHANES eating-occasion data, using SubhSandesh's 2.5-hour median build gap and 48.4% touch-device share to argue for night-before set-up.",
     "categorySlug": "valentines-day",
     "templateUrls": [
-      "/templates",
-      "/photo-puzzle"
+      "https://subhsandesh.in/templates",
+      "https://subhsandesh.in/photo-puzzle"
     ],
     "factsUsed": [
       "48.4% of views are on a touch device (phone or tablet) — measured 2026-09-24",
@@ -430,7 +430,7 @@
           "why": "facts.md holds no per-surprise or child-specific data, so SubhSandesh figures (2.5 h median build, 48.4% touch-device views) appear only in the photo-jigsaw row's cells, not as a full column. Closes only if a per-template build-time or device split for /photo-puzzle is queried from the gifts DB."
         }
       ],
-      "honestAssessment": "It is the only page in the measured SERP that pairs each morning surprise with an age band and a sugar-light version backed by the AHA 25 g limit, WHO's free-sugar definition and CDC-led NHANES eating-occasion data, and the only one with the Sunday-2027 calendar and a latex-balloon caveat; that is a real factual gap, since the two live morning-intent pages put candy, doughnuts and food-coloured milk at the centre. The first-party facts are platform-wide rather than about children, and the domain has far less authority than BuzzFeed, AOL or Hallmark, so any ranking gain will take months."
+      "honestAssessment": "It is the only page in the measured SERP that pairs each morning surprise with an age band and a sugar-light version backed by the AHA 25 g limit, WHO's free-sugar definition and CDC-led NHANES eating-occasion data, and the only one with the Sunday-2027 calendar and a latex-balloon caveat; that is a real factual gap, since the two live morning-intent pages put candy, doughnuts and food-coloured milk at the centre. The first-party facts are platform-wide rather than about children, and the domain has far less authority than BuzzFeed, AOL or Hallmark, so any ranking gain will take months. Phase 8 re-checked the AHA, WHO, PCD and 16 CFR 1500.19 claims and the photo-jigsaw description against template-spec. The Park et al. eating-occasion splits (41% snacks, 17% breakfast) could not be re-read on 3 Dec because Europe PMC timed out, so they rest on the writer's full-text read."
     },
     "generatedAt": "2026-12-02T19:36:16.627Z"
   }

@@ -359,7 +359,6 @@
         "Paragraphs 2–3 sentences throughout",
         "At least one specific number, date, price or named source per H2 section",
         "One comparison table with real values, 3–5 rows",
-        "At least one table column uses first-party data",
         "FAQ with 8–12 naturally phrased questions",
         "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
         "H2s map to the fan-out sub-queries identified in Phase 2",
@@ -373,7 +372,6 @@
         "excerpt under 300 characters",
         "Exactly one H1; no skipped heading levels",
         "1,500–1,800 words in contentMarkdown excluding FAQs, no padding",
-        "Slug short, hyphenated, lowercase, no stop words",
         "Slug is not already taken in Strapi",
         "3–6 outbound links, all fetched and verified to contain the cited fact",
         "Every outbound fact passes the \"would it stay without the link\" test",
@@ -404,9 +402,17 @@
         {
           "item": "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
           "why": "The two national time-use figures (MoSPI TUS 2024 fact sheet, BLS ATUS 2025) are household-time statistics that could sit unchanged in another spouse post; batch 4's valentine-surprise-for-wife already cites both. They are kept because they give the only India/US split of household work in the top 10 and the brief's primary markets are India and US. The four papers (Gordon 2012, Jin 2024, Reich-Stiebert 2023, Imai 2023) are specific to thanking a partner for unseen work. Closes if a Valentine- or message-specific household-gratitude dataset is published."
+        },
+        {
+          "item": "At least one table column uses first-party data",
+          "why": "Partial only: the 'SubhSandesh data' column has a real figure in 2 of 4 rows (48.3% phone opens; 88-word median miss-you letter, n = 214); the card and said-aloud rows read 'None' because no first-party data exists for offline formats. Re-recorded as failed in Phase 8 (the draft marked it passed). Closes if the table is narrowed to digital formats with a measured value each, or if per-template Valentine data is queried from the prod DB."
+        },
+        {
+          "item": "Slug short, hyphenated, lowercase, no stop words",
+          "why": "The PLAN.json slug valentine-message-for-wife contains the stop word 'for' (the draft marked this passed). Structural: slugs are fixed per row by the orchestrator."
         }
       ],
-      "honestAssessment": "An answer engine has a reason to cite this over the five pages analysed: it is the only one in the measured top 10 with research on why thanks works (four papers, one abstract-only), messages grouped by the kind of unseen work, an India/US household-time split and first-party reading data. It cannot overcome The Knot's and Reader's Digest's domain authority and backlinks, and the time-use statistics are shared with a batch-4 post; ranking, if any, would take months."
+      "honestAssessment": "An answer engine has a reason to cite this over the five pages analysed: it is the only one in the measured top 10 with research on why thanks works (four papers, one abstract-only), messages grouped by the kind of unseen work, an India/US household-time split and first-party reading data. It cannot overcome The Knot's and Reader's Digest's domain authority and backlinks, and the time-use statistics are shared with a batch-4 post; ranking, if any, would take months. Its first-party table column is only half filled (2 of 4 rows say None), so the first-party edge is thinner than the draft audit claimed."
     },
     "generatedAt": "2026-12-02T20:27:42.776Z"
   }

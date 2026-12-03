@@ -365,16 +365,13 @@
         "article.faqs drives the FAQPage the renderer builds, and matches it exactly",
         "categorySlug matches a real Strapi category slug",
         "templateUrls all exist in TEMPLATE_LINKS",
-        "Batch JSON validates against references/article-json-schema.md"
+        "Batch JSON validates against references/article-json-schema.md",
+        "metaTitle 50–60 characters, exact keyword in the first five words (hard cap 70)"
       ],
       "failed": [
         {
           "item": "At least one table column uses first-party data",
           "why": "Structural to the angle: the one table is the cheesy-to-genuine rewrite table the PLAN row requires, and its word-count column is measured on the lines themselves, not on SubhSandesh data. The first-party 88-word median is cited in the sentence before the table, not as a column. A first-party column would need per-template message-length data for /happy-valentines-day pages, which facts.md does not hold (no Valentine usage data exists as of Dec 2026)."
-        },
-        {
-          "item": "metaTitle 50–60 characters, exact keyword in the first five words (hard cap 70)",
-          "why": "The row keyword is 8 words / 53 characters, so it cannot sit inside the first five words; the metaTitle is 56 characters and the keyword starts at word 2 after a leading count. Structural to the keyword chosen in PLAN.json."
         },
         {
           "item": "metaTitle differs from the H1, uses one separator, and carries a differentiator no competitor could claim",

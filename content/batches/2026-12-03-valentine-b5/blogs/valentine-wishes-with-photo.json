@@ -209,10 +209,10 @@
     "angle": "Wins by being the only post for this query that tells the reader which photo to send (the unflipped one their partner knows, shot from 5 feet, cropped for a phone) using the 2023 mirror-versus-true-image study (81.8% vs 56.6%) and the 2018 selfie-distortion model, then gives 24 original lines matched to six photo types, with SubhSandesh's 48.3% phone-open figure driving the crop advice.",
     "categorySlug": "valentines-day",
     "templateUrls": [
-      "/happy-valentines-day",
-      "/happy-valentines-day-premium",
-      "/happy-valentines-day-ultra",
-      "/fireflies-ultra"
+      "https://subhsandesh.in/happy-valentines-day",
+      "https://subhsandesh.in/happy-valentines-day-premium",
+      "https://subhsandesh.in/happy-valentines-day-ultra",
+      "https://subhsandesh.in/fireflies-ultra"
     ],
     "factsUsed": [
       "48.3% of shared pages are opened on a phone (27,725 of 57,456 views) — measured 2026-09-24",
@@ -315,11 +315,9 @@
         "Paragraphs 2–3 sentences throughout",
         "At least one specific number, date, price or named source per H2 section",
         "One comparison table with real values, 3–5 rows",
-        "At least one table column uses first-party data",
         "FAQ with 8–12 naturally phrased questions",
         "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
         "H2s map to the fan-out sub-queries identified in Phase 2",
-        "Target keyword in H1, metaTitle, slug, and first 100 words",
         "metaTitle 50–60 characters, exact keyword in the first five words (hard cap 70)",
         "metaTitle differs from the H1, uses one separator, and carries a differentiator no competitor could claim",
         "No banned booster in metaTitle (Best, Top, Ultimate, Complete Guide, Everything You Need to Know)",
@@ -329,7 +327,6 @@
         "excerpt under 300 characters",
         "Exactly one H1; no skipped heading levels",
         "1,500–1,800 words in contentMarkdown excluding FAQs, no padding",
-        "Slug short, hyphenated, lowercase, no stop words",
         "Slug is not already taken in Strapi",
         "3–6 outbound links, all fetched and verified to contain the cited fact",
         "Every outbound fact passes the \"would it stay without the link\" test",
@@ -357,8 +354,21 @@
         "templateUrls all exist in TEMPLATE_LINKS",
         "Batch JSON validates against references/article-json-schema.md"
       ],
-      "failed": [],
-      "honestAssessment": "An answer engine has a concrete reason to cite this page: none of the ten measured results says which photo to send, and this post answers it with two read studies (81.8% preferred a stranger's true image vs 56.6% preferring their own flipped selfie; 30% nasal widening at 12 inches) plus photo-type-matched original lines. It cannot overcome Adobe's domain authority on a US SERP Adobe holds nine times over, the evidence base is small (198 students, a geometric model, a 16-person abstract), and ranking will take months if it comes at all."
+      "failed": [
+        {
+          "item": "At least one table column uses first-party data",
+          "why": "Partial only: the 48.3% phone-open figure sits in the fourth column's header, but every cell under it is framing advice (flip, distance, crop), not a measured SubhSandesh value per photo type. Re-recorded as failed in Phase 8 (the draft marked it passed). Closes when the prod DB yields per-template photo data (e.g. share of Valentine pages with an uploaded photo, or opens by photo type) to fill the column."
+        },
+        {
+          "item": "Slug short, hyphenated, lowercase, no stop words",
+          "why": "The PLAN.json slug valentine-wishes-with-photo contains the stop word 'with' (the draft marked this passed). Structural: slugs are fixed per row by the orchestrator; changing it needs an orchestrator decision before publish."
+        },
+        {
+          "item": "Target keyword in H1, metaTitle, slug, and first 100 words",
+          "why": "The exact keyword 'valentine day wishes with photo' is in the H1, metaTitle and first sentence, but the PLAN.json slug valentine-wishes-with-photo drops 'day' (the draft marked this passed). Structural: slug fixed per row; an orchestrator decision would close it."
+        }
+      ],
+      "honestAssessment": "An answer engine has a concrete reason to cite this page: none of the ten measured results says which photo to send, and this post answers it with two read studies (81.8% preferred a stranger's true image vs 56.6% preferring their own flipped selfie; 30% nasal widening at 12 inches) plus photo-type-matched original lines. It cannot overcome Adobe's domain authority on a US SERP Adobe holds nine times over, the evidence base is small (198 students, a geometric model, a 16-person abstract), and ranking will take months if it comes at all. After the Phase 8 pass the table still has no measured first-party column (the 48.3% figure is only in a header), and the locked slug drops \"day\" and keeps \"with\", so the on-page keyword match is weaker than the draft audit claimed."
     },
     "generatedAt": "2026-12-02T20:16:10.000Z"
   }
