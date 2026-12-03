@@ -1,0 +1,427 @@
+{
+  "kind": "blog-automation/batch-blog",
+  "version": 1,
+  "article": {
+    "title": "Rose Day Quotes With Images That Stay Readable on a Phone",
+    "slug": "rose-day-quotes-with-images",
+    "excerpt": "Rose Day quotes with images that read on a phone: 72 px text on a 1,080 px image, 13–26 characters a line, 4.5:1 contrast, measured ratios for rose colours, and 12 original quotes already laid out.",
+    "metaTitle": "Rose Day Quotes With Images: Font Size and Contrast Ratios",
+    "metaDescription": "Rose Day quotes with images stay readable on a phone at 72 px on a 1,080 px canvas, 13–26 characters a line and 4.5:1 contrast. 12 original quotes, laid out.",
+    "keywords": "rose day quotes with images, rose day quote image, rose day text on photo, readable quote image phone, rose day whatsapp status image, text contrast on photo",
+    "canonicalURL": "https://subhsandesh.in/blog/rose-day-quotes-with-images",
+    "ogType": "article",
+    "tags": [
+      "rose day",
+      "valentine week",
+      "quotes",
+      "image design",
+      "accessibility"
+    ],
+    "keyTakeaways": [
+      "Set a Rose Day quote at about 72 px on a 1,080 px-wide image, never below about 56 px, because phones show it at roughly 360–412 CSS px wide.",
+      "Keep each line between 13 and 26 characters: a PNAS study of 30 readers found 13 characters per line is the minimum for 80% of top reading speed.",
+      "White on bright rose red measures 4.96:1, gold on red 2.36:1 and white on pink 1.69:1; a 50% black band behind white text lifts red to 12.00:1.",
+      "Roughly half of SubhSandesh pages are read on a phone (48.3% of 57,456 views), so test every quote image as a phone thumbnail before sending."
+    ],
+    "faqs": [
+      {
+        "question": "What font size should I use for a Rose Day quote on an image?",
+        "answer": "On a 1,080-pixel-wide image, set the quote at about 72 pixels and never below about 56. A phone shows the image at roughly 360 to 412 CSS pixels wide, so 72 canvas pixels lands near the 24-pixel size the W3C treats as large text."
+      },
+      {
+        "question": "Is white text on a red rose readable?",
+        "answer": "Only just. White on a bright rose red (#D7263D) measures 4.96:1, which passes the 4.5:1 level for large text but not the 7:1 level for smaller text. Add a 50% black band behind the words and the ratio rises to 12.00:1."
+      },
+      {
+        "question": "Why does gold text look bad on my rose picture?",
+        "answer": "Gold is close in brightness to both red and cream, so the contrast is low: 2.36:1 on rose red and 2.00:1 on cream in our December 2026 calculations. It fails the W3C thresholds at every size, so keep gold for small decorations, not words."
+      },
+      {
+        "question": "How long should a Rose Day quote be for WhatsApp status?",
+        "answer": "Up to four lines of 13 to 26 characters each, so roughly 60 to 90 characters in total. Two-line quotes of about 35 characters are the only ones that stay readable as a small chat thumbnail without tapping."
+      },
+      {
+        "question": "Which part of a rose photo should the words cover?",
+        "answer": "On the quiet part of the photo, such as empty wall or sky, not across the petals. With the rose in the lower third, put the quote in the top 40% of a portrait image, and keep it out of the top and bottom 250 pixels of a 1,080 by 1,920 status."
+      },
+      {
+        "question": "Can I use these Rose Day quotes on my own images?",
+        "answer": "Yes. All 12 quotes were written for this guide in December 2026 and are not taken from any other site, so you can put them on a photo you took yourself and send them to anyone."
+      },
+      {
+        "question": "Does a drop shadow fix low contrast?",
+        "answer": "Not really. A thin shadow helps the edges a little, but the measured contrast ratio between the letters and the petals stays the same. A semi-transparent dark band or a plain cream card behind the text is what changes the ratio."
+      },
+      {
+        "question": "What image size is best for a Rose Day quote?",
+        "answer": "We suggest 1,080 by 1,080 for a square post, 1,080 by 1,350 for a portrait post and 1,080 by 1,920 for a status or story. These are working sizes, not platform rules, and all three keep the font-size maths the same because the width is 1,080 pixels."
+      },
+      {
+        "question": "Should I also send the quote as text?",
+        "answer": "Yes, if the person uses a screen reader or has low vision. Words baked into a picture cannot be read aloud, so a plain-text copy of the quote under the image makes sure nobody misses it."
+      },
+      {
+        "question": "Is a Rose Day page better than a quote image?",
+        "answer": "For most people on Sunday 7 February 2027, a quote image is enough. A page is worth it for one person you want to surprise, because it can hold your quote, a rose they grow or pick and a letter, and pages on SubhSandesh average 11.1 views each."
+      }
+    ],
+    "coverImageQuery": "red rose quote card phone screen",
+    "coverImagePrompt": "A photorealistic overhead shot of a smartphone lying on a cream linen surface beside a single red rose, the phone screen showing a rose photo with a short white quote on a dark translucent band. Soft daylight from the left, shallow depth of field, calm negative space at the top for a title overlay, 16:9. No readable text on the screen except abstract lines, and a small subtle \"subhsandesh.in\" watermark bottom-right.",
+    "contentMarkdown": "# Rose Day Quotes With Images That Stay Readable on a Phone\n\nRose day quotes with images only work if the words survive a phone screen: set the quote at about 72 pixels tall on a 1,080-pixel-wide image, keep every line between 13 and 26 characters, and give the text a contrast ratio of at least 4.5:1 against the rose behind it. On SubhSandesh, 48.3% of shared pages are opened on a phone (27,725 of 57,456 views, measured September 2026), and 48.4% of views come from a touch device. Plan for the small screen first, because that is where roughly half your quote will be read on Sunday 7 February 2027.\n\nBelow are the numbers, a table of measured contrast ratios for rose colours, and 12 original quotes already broken into phone-length lines. Every quote was written for this guide in December 2026, so you can put it on your own photo.\n\n## How big should the text be on a Rose Day quote image?\n\nAim for letters about 72 pixels tall on a 1,080-pixel-wide image, and never smaller than about 56 pixels. The W3C counts text as \"large\" at 18 point, and its [Understanding page for contrast](https://www.w3.org/WAI/WCAG22/Understanding/contrast-enhanced.html) converts that to roughly 24 CSS pixels, or 18.5 pixels for 14-point bold.\n\nA phone showing a full-screen photo is typically 360 to 412 CSS pixels wide (our estimate for common phones, December 2026), so a 1,080-pixel image shrinks by a factor of 2.6 to 3. Multiply 24 by 3 and you get 72 canvas pixels; anything below 56 drops under the 18.5-pixel bold threshold on the narrowest phones.\n\n- **Headline quote:** 72–90 px on a 1,080 px canvas, bold or semi-bold.\n- **Small sign-off (\"Happy Rose Day, Riya\"):** at least 48 px, bold, and keep it short.\n- **Never:** thin script fonts below 90 px, because their strokes vanish once WhatsApp compresses the file.\n\nThe [CSS units specification](https://www.w3.org/TR/css-values-3/) fixes 1 point as 1/72 of an inch and 1 CSS pixel as 1/96, hence 1.333 pixels per point. The practical lesson: text that looks big in your editor is often small in a chat thumbnail.\n\n## What contrast does a quote need over a rose photo?\n\nUse at least 4.5:1 for large quote text and 7:1 for anything smaller than about 72 canvas pixels. Those are the W3C's Level AAA thresholds, calculated from luminance rather than hue, so a red quote on a pink rose can look different and still be unreadable.\n\nW3C exempts text inside a picture with \"significant other visual content\", which technically covers a rose photo. Treat the numbers as a yardstick anyway, because the reader's eyes ignore the exemption.\n\nEye-tracking research shows what low contrast costs. Yu, Shamsi and Kwon (Journal of Vision, 2022) had 14 adults read passages at text contrasts from 2.6% to 100%, and as contrast fell, [fixations got longer, the eyes jumped back more often and saccades shrank](https://europepmc.org/article/PMC/PMC9465940). Those three measures together explained 90% of the variance in reading speed, and the paper notes earlier work finding reading speed drops rapidly once contrast falls below 10%.\n\n## Contrast ratios for common Rose Day colour pairs\n\nThe ratios below were calculated on 3 December 2026 with the W3C relative-luminance formula, using flat sample colours: rose red #D7263D, deep red #8B0A1A, blush pink #F7B6C2, cream #FFF8F0, maroon #4A0D17 and gold #D4AF37. Real petals vary across the flower, so test your own photo with any contrast checker before sending.\n\n| Where the quote sits | Text colour | Ratio | Smallest safe size on a 1,080 px canvas | Verdict |\n|---|---|---|---|---|\n| Over bright red petals | White | 4.96:1 | 72 px | Passes for large text only |\n| Over bright red petals | Gold | 2.36:1 | None | Fails at any size |\n| Over blush pink petals | White | 1.69:1 | None | Fails; switch to maroon (9.13:1) |\n| Over red with a 50% black band | White | 12.00:1 | 56 px | Passes comfortably |\n| On a cream card beside the rose | Maroon | 14.65:1 | 48 px | Best for long quotes |\n\nGold lettering measures 2.00:1 even on cream and 2.36:1 on red, so it fails at every size. White on pale pink is worse at 1.69:1.\n\nThe fix costs one extra layer. A black band at 50% opacity behind the words turns 4.96:1 into 12.00:1 while the rose still shows through, and at 60% it reaches 14.22:1.\n\n## How many characters should each line of a quote have?\n\nKeep each line between 13 and 26 characters, and break the quote yourself instead of letting an app wrap it. Atilgan, Xiong and Legge (PNAS, 2020) measured 30 normally sighted readers on laptop, tablet and cellphone displays and found that readers need at least [13 characters per line to reach 80% of their maximum reading speed](https://europepmc.org/article/PMC/PMC7720185), almost regardless of font or device.\n\nThat 13 is a floor: participants averaged 12.8 characters and read at about 300 words per minute in Times New Roman once lines were long enough. A quote stacked one word per line makes the reader work.\n\nThe 26-character ceiling is our own estimate: at 72 pixels on a 1,080-pixel canvas with margins, a typical sans-serif fits roughly 24 to 28 characters. Break at natural pauses, after a comma or before \"and\", never inside a name.\n\n## Where should the quote go on a rose photo?\n\nPut the quote where the photo is quiet, not over the flower. A rose in the lower third with empty wall or sky above gives an even background, while text across petals fights every shadow.\n\n- **Square post (1,080 × 1,080):** rose bottom-right, quote top-left in 2 lines.\n- **Portrait post (1,080 × 1,350):** rose in the lower half, quote in the top 40%, 3 lines.\n- **Status or story (1,080 × 1,920):** keep words out of the top and bottom 250 px, where names, reply bars and buttons sit.\n\nThese are working sizes we recommend, not platform rules. A thin drop shadow helps a little but does not change the measured ratio.\n\n## 12 original Rose Day quotes, laid out for images\n\nEach quote is broken where the line should end, with each line's character count in brackets. All 12 sit inside the 13–26 window.\n\n### Short quotes for a square image (2 lines)\n\n> You are the reason / I believe in roses. (18, 19)\n\n> One rose today. / One reason: you. (15, 16)\n\n> Thorns and all, / I'd pick you again. (15, 19)\n\n> Seventh of February, / still choosing you. (20, 19)\n\n### Medium quotes for a portrait image (3 lines)\n\n> A dozen roses would / still run out of ways / to say I'm glad of you. (19, 21, 23)\n\n> This rose fades by Friday. / What I feel for you / has no such deadline. (26, 19, 21)\n\n> Roses for the person / who makes plain Sundays / feel like an occasion. (20, 23, 22)\n\n> If petals could talk, / this one would only / ever say your name. (21, 19, 19)\n\n### Longer quotes for a status or story (4 lines)\n\n> Before the chocolates, / before the teddy, / before the big day: / a rose, and the truth. (22, 17, 19, 22)\n\n> I picked the reddest rose / in the whole market. / It still looked pale / next to how I feel. (25, 20, 20, 19)\n\n> Miles apart this Rose Day, / so here is a rose / made of pixels and / every word I mean. (26, 17, 18, 18)\n\n> No grand gesture, / just a rose and a promise: / I will keep showing up / long after February. (17, 26, 22, 20)\n\nPair the 4-line quotes with the cream card or black band, since long text over petals fails first. The 2-line quotes read best as a small chat thumbnail without tapping.\n\n## A 4-step check before you send it\n\nRun these on the finished image; together they take about a minute. Each catches a failure the editor screen hides.\n\n1. **Thumbnail test:** zoom out until the image is about 5 cm wide; if you cannot read the quote, nobody scrolling a chat will.\n2. **Greyscale test:** switch the photo to black and white; if the words disappear, the contrast was hue alone.\n3. **Arm's-length test:** hold the phone at full arm's length in daylight; screen glare cuts contrast further.\n4. **Name test:** check the recipient's name is spelled right and sits on one line.\n\n## Turning a quote into a Rose Day page\n\nAn image is one moment in a chat; a page holds the quote, the rose and the reveal together. SubhSandesh records 11.1 views per created page on average (measured September 2026), so pages tend to be reopened rather than scrolled past.\n\nSubhSandesh has three Rose Day styles. The [Rose Day page](https://subhsandesh.in/happy-rose-day) lets them press and hold to grow a rose in your colour, pluck loves-me-not and open a wax-sealed letter where your quote can live. [Rose Day ✦ Premium, The Rose Garden](https://subhsandesh.in/happy-rose-day-premium) has them tear open a seed packet with their name, hear your voice and arrange your photos into a bouquet as roses bloom on your song.\n\n[Rose Day ✦ Ultra, Seven Stems, Pressed for Keeps](https://subhsandesh.in/happy-rose-day-ultra) suits quote lovers best. They pull seven stems at an illustrated rose stall and read your line on each tag, so seven of the short quotes above fit naturally, then press their favourite rose in a journal.\n\n## When a quote image is the wrong choice\n\nA quote image is the right tool for most people on Rose Day, and a page is only a side option. For a status seen by 50 contacts, a well-made image beats a link nobody opens.\n\nA screen reader cannot read words baked into a picture, so for anyone with low vision send the quote as plain text too. And for a crush you barely know, a full page can feel like too much where one short line feels right.\n\n## Sources\n\n- Atilgan N, Xiong Y-Z, Legge GE. \"Reconciling print-size and display-size constraints on reading.\" PNAS 117(48), 2020.\n- Yu H, Shamsi F, Kwon M. \"Altered eye movements during reading under degraded viewing conditions: Background luminance, text blur, and text contrast.\" Journal of Vision 22(10), 2022.\n- W3C. \"Understanding Success Criterion 1.4.6: Contrast (Enhanced).\" WCAG 2.2.\n- W3C. \"CSS Values and Units Module Level 3.\" Candidate Recommendation Draft, 22 March 2024.\n",
+    "readingTime": 8,
+    "structuredData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "@id": "https://subhsandesh.in/blog/rose-day-quotes-with-images#post",
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Legibility",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Legibility",
+              "https://www.wikidata.org/wiki/Q1820694"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Contrast (vision)",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Contrast_(vision)",
+              "https://www.wikidata.org/wiki/Q690182"
+            ]
+          }
+        ],
+        "mentions": [
+          {
+            "@type": "Thing",
+            "name": "Rose",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Rose",
+              "https://www.wikidata.org/wiki/Q34687"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Web Content Accessibility Guidelines",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Web_Content_Accessibility_Guidelines",
+              "https://www.wikidata.org/wiki/Q5364439"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Valentine's Day",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Valentine's_Day",
+              "https://www.wikidata.org/wiki/Q37587"
+            ]
+          }
+        ],
+        "citation": [
+          {
+            "@type": "ScholarlyArticle",
+            "name": "Reconciling print-size and display-size constraints on reading",
+            "url": "https://europepmc.org/article/PMC/PMC7720185",
+            "datePublished": "2020-11-09",
+            "publisher": {
+              "@type": "Organization",
+              "name": "National Academy of Sciences (PNAS)"
+            }
+          },
+          {
+            "@type": "ScholarlyArticle",
+            "name": "Altered eye movements during reading under degraded viewing conditions: Background luminance, text blur, and text contrast",
+            "url": "https://europepmc.org/article/PMC/PMC9465940",
+            "datePublished": "2022-09-07",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Association for Research in Vision and Ophthalmology (Journal of Vision)"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Understanding Success Criterion 1.4.6: Contrast (Enhanced)",
+            "url": "https://www.w3.org/WAI/WCAG22/Understanding/contrast-enhanced.html",
+            "publisher": {
+              "@type": "Organization",
+              "name": "W3C"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "CSS Values and Units Module Level 3",
+            "url": "https://www.w3.org/TR/css-values-3/",
+            "datePublished": "2024-03-22",
+            "publisher": {
+              "@type": "Organization",
+              "name": "W3C"
+            }
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "name": "Original Rose Day quotes laid out for images",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Short quotes for a square image (2 lines)"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Medium quotes for a portrait image (3 lines)"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Longer quotes for a status or story (4 lines)"
+          }
+        ]
+      }
+    ]
+  },
+  "batchMeta": {
+    "keyword": "rose day quotes with images",
+    "anchorKeyword": "rose day quotes with images",
+    "angle": "Wins by being the only top-10 \"rose day quotes with images\" page that explains how to make the quote readable on a phone, with measured contrast ratios for rose colours, a 72 px / 13–26 character rule grounded in WCAG and a PNAS reading study, and 12 original quotes pre-broken into phone-length lines, set against SubhSandesh's 48.3% phone-open rate.",
+    "categorySlug": "valentines-day",
+    "templateUrls": [
+      "https://subhsandesh.in/happy-rose-day",
+      "https://subhsandesh.in/happy-rose-day-premium",
+      "https://subhsandesh.in/happy-rose-day-ultra"
+    ],
+    "factsUsed": [
+      "48.3% of shared pages are opened on a phone (27,725 of 57,456 views) — measured 2026-09-24",
+      "48.4% of views are on a touch device (phone or tablet) — measured 2026-09-24",
+      "Average views per created page: 11.1 — measured 2026-09-24"
+    ],
+    "sources": [
+      {
+        "url": "https://europepmc.org/article/PMC/PMC7720185",
+        "stat": "Atilgan, Xiong & Legge (PNAS 117(48), peer-reviewed, open access, read in full text): reading speed was measured on laptop, tablet and cellphone displays for 30 normally sighted and 10 low-vision participants; a minimum of 13 characters per line (8 for low vision) is needed to reach 80% of maximum reading speed, nearly constant across font and display; average critical count 12.8 characters; maximum reading speed 300–306 wpm in Times New Roman.",
+        "publishedDate": "2020-11-09"
+      },
+      {
+        "url": "https://europepmc.org/article/PMC/PMC9465940",
+        "stat": "Yu, Shamsi & Kwon (Journal of Vision 22(10), ARVO, peer-reviewed, open access, read in full text): 14 young adults read text at contrasts of 2.6%–100%; lower text contrast significantly increased fixation duration, number of fixations and regressive saccades and reduced saccade amplitude; saccade amplitude, fixation duration and regressions together explained 90% of variance in reading speed; cites Legge et al. (1987) that reading speed decreased rapidly below 10% contrast.",
+        "publishedDate": "2022-09-07"
+      },
+      {
+        "url": "https://www.w3.org/WAI/WCAG22/Understanding/contrast-enhanced.html",
+        "stat": "WCAG 2.2 SC 1.4.6 (Level AAA): contrast ratio of at least 7:1, or 4.5:1 for large-scale text (18 point, or 14 point bold); 14pt and 18pt are approximately 18.5px and 24px; text that is part of a picture containing significant other visual content has no contrast requirement; relative luminance L = 0.2126R + 0.7152G + 0.0722B with the sRGB linearisation used for the table."
+      },
+      {
+        "url": "https://www.w3.org/TR/css-values-3/",
+        "stat": "CSS Values and Units Level 3 (W3C Candidate Recommendation Draft): 1in = 96px; 1pt = 1/72nd of 1in; 1px = 1/96th of 1in.",
+        "publishedDate": "2024-03-22"
+      }
+    ],
+    "serp": {
+      "query": "rose day quotes with images",
+      "measuredOn": "2026-12-03",
+      "engine": "WebSearch (US-located, standard), 1 call. No AI Overview or featured snippet is exposed by this tool, so none is recorded.",
+      "top10": [
+        {
+          "pos": 1,
+          "url": "https://www.geeksforgeeks.org/?p=1123788",
+          "read": false,
+          "weak": true,
+          "note": "Title '40+ Happy Rose Day Quotes 2024: Best Wishes, Messages & Images'. Fetch redirected to the GfG homepage, so judged from title and search summary: stale 2024 year, sections by recipient, no layout or legibility guidance."
+        },
+        {
+          "pos": 2,
+          "url": "https://www.thequint.com/lifestyle/happy-rose-day-wishes-quotes-images",
+          "read": true,
+          "weak": true,
+          "note": "6 Feb 2021. ~150-word intro then 4 blockquoted wishes; the 'images' are embedded cards with no guidance. Ranks on domain authority and exact 'Wishes, Quotes, Images' title."
+        },
+        {
+          "pos": 3,
+          "url": "https://www.thequint.com/lifestyle/rose-day-2023-shayari-wishes-quotes-images-and-whatsapp-status-quotes",
+          "read": true,
+          "weak": true,
+          "note": "7 Feb 2023. Colour-meaning intro, image gallery, 10 bullets mixing generic wishes with famous attributed quotes (Buscaglia, Therese of Lisieux, Bryant) with no sources."
+        },
+        {
+          "pos": 4,
+          "url": "https://www.thequint.com/lifestyle/rose-day-2020-wishes-greetings-images-quotes",
+          "read": true,
+          "weak": true,
+          "note": "7 Feb 2020. Same 4 wishes as the 2021 page, recycled verbatim; claims Rose Day is 'celebrated all around the world'."
+        },
+        {
+          "pos": 5,
+          "url": "https://www.thequint.com/lifestyle/happy-rose-day-2022-best-images-wishes-quotes-wallpapers-sms-messages",
+          "read": true,
+          "weak": true,
+          "note": "7 Feb 2022. 5 short wishes plus an image/GIF section with no text; title stuffs 'Wallpapers, Gif, SMS, Status, DP, Instagram stories'."
+        },
+        {
+          "pos": 6,
+          "url": "https://www.1800flowers.com/blog/flower-facts/rose-quotes",
+          "read": true,
+          "weak": false,
+          "note": "Feb 2025, modified Jun 2026. 52 literary rose quotes grouped by theme with author and work, product cards between sections, 4 FAQ H2s. Strong on attribution, but not about Rose Day and gives no image guidance."
+        },
+        {
+          "pos": 7,
+          "url": "https://www.weddingwire.in/wedding-tips/rose-day--c10957",
+          "read": false,
+          "weak": false,
+          "note": "HTTP 403. Judged from search summary only: lists sorted by wife, husband and friends. Not counted as weak because it could not be checked."
+        },
+        {
+          "pos": 8,
+          "url": "https://aigift.alibaba.com/quotes/rose-day-quotes",
+          "read": false,
+          "weak": true,
+          "note": "AI-generated quote listing on a marketplace subdomain; judged from URL/title."
+        },
+        {
+          "pos": 9,
+          "url": "https://indiacsr.in/happy-rose-day-messages-quotes-wishes-valentines/",
+          "read": true,
+          "weak": true,
+          "note": "Titled 2025; 75+ messages and quotes, includes a line attributed to 'Unknown' and lightly varied versions of the same famous lines; no image guidance."
+        },
+        {
+          "pos": 10,
+          "url": "https://indiacsr.in/?p=142127",
+          "read": false,
+          "weak": true,
+          "note": "Second indiacsr URL, likely the same article via a post ID; not fetched separately."
+        }
+      ],
+      "weakCount": 8,
+      "topFiveRead": [
+        "#2 thequint 2021",
+        "#3 thequint 2023",
+        "#4 thequint 2020",
+        "#5 thequint 2022",
+        "#6 1800flowers (in place of #1 geeksforgeeks, which redirected to its homepage)"
+      ],
+      "perPage": [
+        {
+          "page": "thequint 2021 #2",
+          "mainPoints": "Rose Day is 7 Feb and starts Valentine's week; 4 generic wishes",
+          "howWritten": "3 short intro paragraphs, answer below an ad, blockquotes, third person, ~250 words",
+          "whyRanks": "High domain authority, exact-match title, long-lived URL",
+          "misses": "Stale year, no layout or legibility advice, no original images, quotes recycled into the 2020 page"
+        },
+        {
+          "page": "thequint 2023 #3",
+          "mainPoints": "Colour meanings, gallery, 10 quotes incl. famous attributed lines",
+          "howWritten": "Intro on colours, image block, bullet list; ~300 words",
+          "whyRanks": "Authority plus broad title (Shayari, Wishes, Quotes, Images, WhatsApp Status)",
+          "misses": "No sources for attributions, no guidance on putting text on images, 2023 date"
+        },
+        {
+          "page": "thequint 2020 #4",
+          "mainPoints": "Rose colour meanings, 4 wishes",
+          "howWritten": "Intro, wishes as plain quoted paragraphs; ~250 words",
+          "whyRanks": "Authority, age, exact 'Quotes with Images' title",
+          "misses": "Same wishes as 2021, unverified claims ('celebrated all around the world'), nothing for 2027"
+        },
+        {
+          "page": "thequint 2022 #5",
+          "mainPoints": "5 wishes, image/GIF gallery",
+          "howWritten": "One intro paragraph, bullets, images with no text; ~200 words",
+          "whyRanks": "Authority, keyword-stuffed title",
+          "misses": "Images carry no readable guidance; nothing about size, contrast or placement"
+        },
+        {
+          "page": "1800flowers #6",
+          "mainPoints": "52 rose quotes from literature grouped by theme, FAQs on symbolism",
+          "howWritten": "Themed H2s with bullet quotes and author/work, product cards, FAQ H2s; ~1,500 words",
+          "whyRanks": "Freshly modified (Jun 2026), proper attributions, FAQ structure",
+          "misses": "Not about Rose Day, no originals, no help turning a quote into a readable image"
+        }
+      ],
+      "gapsClosed": [
+        "Font size for a quote on a phone image, in canvas pixels (72 px on 1,080 px), derived from the W3C large-text definition — none of the pages read gives any size",
+        "Measured contrast ratios for rose colours (white/gold/maroon on red, pink, cream) — none mentions contrast",
+        "Characters per line from a peer-reviewed reading study (PNAS, 13-character floor) — none addresses line breaks",
+        "Placement on the photo and canvas sizes for post, portrait and status — galleries only show finished images",
+        "12 original quotes pre-broken into phone-length lines with character counts — the ranking lists recycle the same lines across years"
+      ]
+    },
+    "structuralLimitations": [
+      "SERP #1 geeksforgeeks.org/?p=1123788 redirected to the GeeksforGeeks homepage when fetched, so the article body could not be read; judged from title and WebSearch summary only (2024-dated, sections for girlfriend/boyfriend). The other four of the top five (#2–#5, all thequint.com, 2020–2023) were read in full; #6 1800flowers and #9 indiacsr were also read in full as extra context. #7 weddingwire.in returned HTTP 403.",
+      "Four of the top five are the same publisher (The Quint) with near-identical 2020–2023 lists, so the \"top 5 distinct pages\" analysis covers only three distinct publishers.",
+      "The contrast table uses flat sample hex colours chosen to represent rose red, deep red, blush pink, cream, maroon and gold; real petals vary pixel to pixel, so ratios on an actual photo will differ. The ratios were computed with the WCAG 2.2 relative-luminance formula on 2026-12-03.",
+      "The 360–412 CSS px phone-width range and the 24–28 characters-per-line fit at 72 px are our own estimates, labelled as such in the body; no source was cited for them.",
+      "Journal of Vision measures Michelson contrast (2.6%–100%), not WCAG contrast ratios; the post uses it only for the direction of the effect (lower contrast slows reading), not to convert one scale into the other.",
+      "Sibling overlap: rose-day-wishes-with-name-edit already cites WCAG 1.4.3 (4.5:1) for a name on a rose image, and rose-day-status-quotes cites WCAG visual-presentation. This post uses a different W3C page (1.4.6 Contrast Enhanced), adds computed ratios and the PNAS line-length study, and reuses no line, table design or source URL from them. Sibling rose-day-images covers photographing the rose and licences; this post does not.",
+      "w3.org is a cap-exempt standards domain in verify.config.json; both W3C URLs are new to this batch.",
+      "No native speaker or designer reviewed the layouts; the quotes are English only."
+    ],
+    "auditReport": {
+      "passed": [
+        "The post contains at least one claim none of the top 5 pages make",
+        "The angle statement is honestly answerable: \"wins by being the only post that ___\"",
+        "No section closely mirrors a competitor page's structure or framing",
+        "Direct answer in the first 150 words, before any context-setting",
+        "Every H2 section answerable standalone in 2–3 sentences",
+        "Paragraphs 2–3 sentences throughout",
+        "At least one specific number, date, price or named source per H2 section",
+        "One comparison table with real values, 3–5 rows",
+        "FAQ with 8–12 naturally phrased questions",
+        "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
+        "H2s map to the fan-out sub-queries identified in Phase 2",
+        "Target keyword in H1, metaTitle, slug, and first 100 words",
+        "metaTitle 50–60 characters, exact keyword in the first five words (hard cap 70)",
+        "metaTitle differs from the H1, uses one separator, and carries a differentiator no competitor could claim",
+        "No banned booster in metaTitle (Best, Top, Ultimate, Complete Guide, Everything You Need to Know)",
+        "No year-stamp on an evergreen title; no brand suffix; one keyword only",
+        "metaDescription 150–160 characters (hard cap 170)",
+        "metaDescription leads with the answer, carries the keyword near the start and at least one number, and has no CTA cliché",
+        "excerpt under 300 characters",
+        "Exactly one H1; no skipped heading levels",
+        "1,500–1,800 words in contentMarkdown excluding FAQs, no padding",
+        "Slug short, hyphenated, lowercase, no stop words",
+        "Slug is not already taken in Strapi",
+        "3–6 outbound links, all fetched and verified to contain the cited fact",
+        "Every outbound fact passes the \"would it stay without the link\" test",
+        "Zero competitor links",
+        "Wikipedia links: 0–2, entities only",
+        "2–4 internal links with descriptive anchor text, placed after value is established",
+        "Every internal link is a real URL from TEMPLATE_LINKS",
+        "At least 2 sources pass the **subject test** — about siblings / ritual / distance / the language / the platform behaviour, not merely about India or the internet",
+        "At least 1 of those is peer-reviewed or scholarly, and open-access",
+        "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
+        "At most 1 generic context statistic (PIB / TRAI / Census / MEA)",
+        "No source URL appears in more than 2 posts in this batch; no domain in more than 3. **One exception: the date/festival reference** (e.g. a panchang for the festival date and muhurat). Every post in a festival batch may verify the same date — that is a fact-check, not a citation, and it has no cap. It only earns a place in `citation` where the post actually states the time; a post that merely mentions the date keeps it out of `sources` and `citation` entirely.",
+        "Any paywalled citation records that only the abstract was read",
+        "No figure, chart, table or substantial passage reproduced from a source",
+        "Sources list with publication dates, omitted where the source publishes none",
+        "At least one section naming a downside, limit, or case where SubhSandesh loses",
+        "keyTakeaways present, 3–5 bullets, each standalone with a number where possible",
+        "structuredData contains no type the renderer already builds, except an @id-matched enrichment block on <canonicalURL>#post",
+        "The enrichment block carries citation mirroring batchMeta.sources one-to-one, plus about and mentions",
+        "Every sameAs in about/mentions verified against the Wikipedia API with its Wikidata QID paired",
+        "An ItemList is present if the body ranks or numbers things, mirroring the H3s in the same order",
+        "No AggregateRating, Review or HowTo anywhere in structuredData",
+        "article.faqs drives the FAQPage the renderer builds, and matches it exactly",
+        "categorySlug matches a real Strapi category slug",
+        "templateUrls all exist in TEMPLATE_LINKS",
+        "Batch JSON validates against references/article-json-schema.md"
+      ],
+      "failed": [
+        {
+          "item": "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
+          "why": "Three facts.md lines are cited (48.3% phone opens and 48.4% touch-device views in the first 150 words; 11.1 views per created page later), and all three are verbatim. The gate is recorded as failed on relevance, not count: none of them measures quote images, text size or contrast, because SubhSandesh stores pages and views, not images senders make. Closes only if the product logs a text-legibility signal (e.g. font size chosen in a template letter field) that can be counted."
+        },
+        {
+          "item": "At least one table column uses first-party data",
+          "why": "The table reports contrast ratios computed on 3 Dec 2026 with the W3C relative-luminance formula for sample rose colours. That is original measurement, but not SubhSandesh database data: the database has no record of the colours or images senders use. Closes only if a template stores a text/background colour choice that can be aggregated."
+        }
+      ],
+      "honestAssessment": "Of the top 10 for \"rose day quotes with images\" on 3 Dec 2026, 8 are weak (stale 2020–2025 lists, copied or misattributed lines, images with no guidance); none says how to make a quote readable on a phone. An answer engine asked \"what font size / colour for a quote on a rose photo\" has a reason to cite this post for its measured contrast ratios and the 72 px / 13–26 character rule backed by WCAG and a PNAS study, but for the bare \"quotes with images\" query The Quint and GeeksforGeeks have far more authority and actual downloadable images, which this post does not provide."
+    },
+    "generatedAt": "2026-12-03T18:27:44.162Z"
+  }
+}
