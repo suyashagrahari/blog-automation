@@ -13,7 +13,7 @@ later by the orchestrator. **Do not spawn agents.**
   quote/poetry/language rows, a public-domain primary text or dictionary you fetched — say which). Cite what it says.
 - **Owner requirement — Rose Day templates:** every post names and links the Rose Day templates in its row's
   `templateUrls` (see §2). This is checked by hand.
-- **Caps live in this batch:** none yet (fresh batch). Run `capcheck.mjs` before finishing; the orchestrator broadcasts
+- **Caps live in this batch (updated as posts land):** the nist.gov time URL is FULL (2 posts); timeanddate.com is FULL (3 posts) — do not cite it. Time-zone / clock-change tables are ALREADY in 3 posts (rose-day-2027-date, rose-day-ideas-for-long-distance-relationship, happy-rose-day-2027-plan): do not add another one. The Greenaway 1884 colour list is in 2 posts. Paper PMC12842814 (Agustín Llach 2025, L1 vs L2 love words) is FULL. Paper PMC13708193 (rose vase life) is FULL. Journal PLOS ONE is FULL (3 posts) — do not cite any PLOS ONE paper. rose-day-quotes-in-hindi already has the ishq/mohabbat/pyaar/sneh word guide — Hindi rows must not repeat it. Run `capcheck.mjs` before finishing; the orchestrator broadcasts
   domains/journals that fill up. Prefer sources Valentine batches 1–5 did not lean on (PLOS ONE, Sci Rep, Behav Sci,
   BMC Psychol, support.apple/google, faq.whatsapp, en.wikipedia were heavily used there).
   Europe PMC search is flaky (503): query its REST API directly with retries.
@@ -26,7 +26,7 @@ later by the orchestrator. **Do not spawn agents.**
   `node content/batches/2026-12-03-rose-b1/capcheck.mjs` before finishing.
 - **Search:** 1 WebSearch for your SERP. If it errors: `ctx_fetch_and_index("https://html.duckduckgo.com/html/?q=<q>")`
   or Bing (unreliable), else inherit `ranking_urls` from `content/keywords/2026-10-21-valentine-week/keyword-inventory.csv`
-  and say so. Avoid Firecrawl (credits low). For pages that 403, try `https://r.jina.ai/<url>`.
+  and say so. Avoid Firecrawl (credits low). r.jina.ai is permission-denied; for pages that 403, read the next-ranked page instead.
 - **Quote/poem/shayari posts:** quote ONLY public-domain text you fetched (gutenberg.org, archive.org, wikisource,
   rekhta only for verifying Ghalib/Mir text — not as a link target if it 403s), with author, work and year; a source link
   per quoted line may exceed the 3–6 band — record as structural. Original lines must be genuinely original.
@@ -84,7 +84,7 @@ your report.
   and on primary research. Do not force irrelevant facts into the first 150 words.
 
 ## 4. Phase 1 — SERP (budget in §A: 1 WebSearch)
-- Fetch the top 5 with **`ctx_fetch_and_index`** (WebFetch is blocked). 403/429 → try r.jina.ai, else judge from the
+- Fetch the top 5 with **`ctx_fetch_and_index`** (WebFetch is blocked). 403/429 → read the next-ranked page, or judge from the
   snippet and say so.
 - Record, per page: main points, how it is written (structure, answer position, formats, tone, length), **why it
   ranks** (format, freshness, authority, intent match, answer position), and **where it lags** (stale year, copied
