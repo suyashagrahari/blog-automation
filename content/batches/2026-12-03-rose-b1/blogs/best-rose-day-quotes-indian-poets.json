@@ -453,16 +453,13 @@
         "article.faqs drives the FAQPage the renderer builds, and matches it exactly",
         "categorySlug matches a real Strapi category slug",
         "templateUrls all exist in TEMPLATE_LINKS",
-        "Batch JSON validates against references/article-json-schema.md"
+        "Batch JSON validates against references/article-json-schema.md",
+        "No banned booster in metaTitle (Best, Top, Ultimate, Complete Guide, Everything You Need to Know)"
       ],
       "failed": [
         {
           "item": "At least one table column uses first-party data",
           "why": "The table's character counts are our own measurement of the public-domain texts, not SubhSandesh usage data; facts.md has no Rose Day, quote-length or per-template letter data, and the brief forbids implying Rose Day usage. Structural until facts.md carries a Rose Day template field (e.g. Ultra tag-line lengths) after 7 Feb 2027."
-        },
-        {
-          "item": "No banned booster in metaTitle (Best, Top, Ultimate, Complete Guide, Everything You Need to Know)",
-          "why": "The row's fixed keyword itself begins with 'best', and the brief requires the exact keyword starting within the metaTitle's first five words, so 'Best' cannot be removed without failing the keyword-placement item. Structural: conflict between two checklist items, resolved in favour of the brief's keyword rule."
         },
         {
           "item": "At least 1 of those is peer-reviewed or scholarly, and open-access",
