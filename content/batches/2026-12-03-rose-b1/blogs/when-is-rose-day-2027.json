@@ -331,7 +331,8 @@
       "No Rose Day usage data exists in facts.md; lead-time figures are Raksha Bandhan 2026 (n = 89) used as the nearest occasion analogue and disclosed as such in the body; the miss-you countdown rate is n = 214 over two months.",
       "timeanddate.com deliberately not used (orchestrator: one slot left); the 66-day count is arithmetic (28 + 31 + 7) and the weekday is confirmed by the Hong Kong Observatory table.",
       "Overlap: sibling rose-day-2027-date covers time zones and clock changes and rose-day-2027 the hub; this post avoids time-zone tables and keeps to the countdown and prep timeline. Top-10 overlap with rose-day-2027 SERP is high (same nationaltoday/trvst/thereisadayforthat pages) because both queries hit the same date pages; sub-intent sharpened to prep timing.",
-      "Brief claims checked: 7 Feb 2027 = Sunday (confirmed, HKO); 66 days from 3 Dec 2026 (confirmed by arithmetic). Nothing in the brief found false."
+      "Brief claims checked: 7 Feb 2027 = Sunday (confirmed, HKO); 66 days from 3 Dec 2026 (confirmed by arithmetic). Nothing in the brief found false.",
+      "Swap test (remediation, 4 Dec 2026): the Hong Kong Observatory 2027 calendar is this post's date reference. The checklist's date/festival exception treats that as a fact-check every post in a festival batch may share, not a citation, and for a 'when is' query the date is the whole subject, so it is not counted against the swap test. The three Europe PMC papers (anticipation, rose senescence, vase life) are specific to the countdown-and-buying angle."
     ],
     "auditReport": {
       "passed": [
@@ -383,14 +384,10 @@
         "article.faqs drives the FAQPage the renderer builds, and matches it exactly",
         "categorySlug matches a real Strapi category slug",
         "templateUrls all exist in TEMPLATE_LINKS",
-        "Batch JSON validates against references/article-json-schema.md"
+        "Batch JSON validates against references/article-json-schema.md",
+        "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch"
       ],
-      "failed": [
-        {
-          "item": "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
-          "why": "The Hong Kong Observatory 2027 calendar table is a date reference that could sit unchanged in any dated Rose Day post in this batch (e.g. rose-day-2027-date). It is used only to confirm the weekday, which the checklist's date-reference exception covers for caps but not explicitly for the swap test. Closes if the remediator judges the date-reference exception to apply, or if the link is dropped (outbound links would fall to 3, still in band)."
-        }
-      ],
+      "failed": [],
       "honestAssessment": "It is the only page among those checked that turns the date into dated prep milestones with a days-left figure for each, and it carries first-party lead-time data (as a disclosed Raksha Bandhan analogue), a peer-reviewed anticipation study and a rose vase-life review that none of the top 5 cite. The date answer itself is a commodity that nationaltoday and trvst already give with far more authority, so any edge rests on the planning layer; the rose prices are estimates and ranking will take months if it comes at all."
     },
     "generatedAt": "2026-12-03T14:07:18.314Z"

@@ -51,4 +51,15 @@ Rules:
   - Banned publishers (repeat this to yourself before swapping any paper): Elsevier, SAGE, Frontiers, Taylor & Francis
     (incl. Dove, F1000, Routledge journals), arXiv, predatory journals, competitors.
 
+  - **Batch-specific fixes (orchestrator, from writer reports):**
+    - Journal caps are over in this batch. PLOS ONE is cited in 4 posts (cap 3): `rose-day-wishes-with-name-edit` must drop PMC3827308 and use another source. Social Cognitive and Affective Neuroscience (SCAN) is in 4–5 posts: `rose-day-quotes-for-love` must drop PMC13597127 (Silver 2026), and `rose-day-wishes-for-boyfriend` must drop Eckstein 2023 SCAN (SCAN is at 5 posts; these two drops bring it to 3). Replace with non-SCAN, non-PLOS-ONE, non-Sci-Rep, non-banned sources (Scientific Reports and aclanthology.org are also full). Run `jcheck.mjs` afterwards.
+    - `rose-day-captions-for-boyfriend` (and any caption/status post) says Instagram allows 30 hashtags. That figure is from Meta's developer reference. State the Instagram Help Center's current limit and note that the developer reference still lists 30.
+    - `rose-day-quotes-for-love`: "first printed in the 1623 Folio" is unsourced. Source it (e.g. Folger, Wikisource front matter) or cut it.
+    - `rose-day-love-quotes-in-hindi`: the 1919 *Hindustani Lyrics* translation (Inayat Khan & Westbrook) is public domain in the US (pre-1930). Say so precisely. Do not claim Indian PD status unless verified.
+    - `rose-day-quotes-in-marathi`: two first-party facts duplicate each other (48.3% phone / 48.4% touch). Keep one, and replace the other only with a genuinely relevant fact, or record the gate shortfall honestly.
+    - "No section closely mirrors a competitor" failures (shayari, quotes-in-hindi, quotes-in-bengali): restructure the mirrored sections so their framing is your own (e.g. by occasion, by length, by register) — fixable.
+    - Day counts ("66 days to go", "X days from today") go stale the moment the post is published later. Rewrite them date-anchored ("66 days from 3 December 2026") or cut them.
+    - Price advisories ("₹30–80 a stem" etc.) are florist estimates — keep them labelled "EST, Dec 2026"; they are not SubhSandesh prices.
+    - `best-rose-day-quotes-indian-poets`: "best" in the metaTitle is the keyword itself — ruling: passes ("No banned booster" item → passed when the booster word is part of the exact keyword).
+
 Report back in under 120 words per blog: slug, fixed (list), left open (list + why), final words, verifier status.
