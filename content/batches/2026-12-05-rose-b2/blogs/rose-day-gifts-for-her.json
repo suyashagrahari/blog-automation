@@ -432,18 +432,18 @@
       "failed": [
         {
           "item": "At least one table column uses first-party data",
-          "why": "Only the 'Both, digital' row of the 'What the data says' column carries SubhSandesh numbers (1,190 bouquets, 22.9%, 48.3% phone opens); facts.md has no Rose Day, gift-type or price data, so the other three rows rely on research. Would close if a per-template Rose Day usage probe is run after Rose Day 2027."
+          "why": "Structural under the batch ruling (a column only partly first-party = failed): only the 'Both, digital' row of 'What the data says' carries SubhSandesh numbers (1,190 bouquets, 22.9%, 48.3% phone opens); facts.md has no Rose Day, gift-type or price data, so the thing, experience and tickets rows rest on research. Phase 8 re-read facts.md: no line would honestly fill those rows. Closes if a per-template Rose Day usage probe is run after 7 Feb 2027 and a column is rebuilt on it."
         },
         {
           "item": "3–6 outbound links, all fetched and verified to contain the cited fact",
-          "why": "Four outbound links; the three europepmc full texts were fetched and verified, but doi.org/10.1093/jcr/ucw067 resolves to academic.oup.com, which returns a 403 bot challenge. The cited claim was verified against the paper's abstract in the Crossref API record instead, and the body says abstract only."
+          "why": "Four outbound links; the three Europe PMC full texts were fetched and verified. doi.org/10.1093/jcr/ucw067 resolves to academic.oup.com, which returns a 403 bot challenge; OpenAlex (checked 5 Dec 2026, Phase 8) lists the paper as closed access with no repository copy, so the claim rests on the Crossref abstract and the body and Sources list say 'abstract only'. Closes if the OUP page is opened in a browser or an author-deposited copy appears."
         },
         {
           "item": "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
-          "why": "Chan and Mogilner (2016) and Stenlund et al. (2024) are about gifts and spending in general, so they could sit in sibling gift rows such as rose-day-gifts-for-wife or rose-day-gifts-online. They are used here for this row's things-vs-experiences angle, and no Rose Day-specific study of experiential gifts exists (searched: 'experiential gifts material gifts relationship strength', 'experiential gift recipient closeness emotion', Europe PMC '\"experiential gift\"')."
+          "why": "Structural: Chan and Mogilner (2016) and Stenlund et al. (2024) are about gifts and spending in general, so they could sit unchanged in sibling gift rows such as rose-day-gifts-for-wife or rose-day-gifts-online. They carry this row's things-vs-experiences angle, and no Rose Day-specific study of experiential gifts exists (searched: 'experiential gifts material gifts relationship strength', 'experiential gift recipient closeness emotion', Europe PMC '\"experiential gift\"'). Phase 8 check, 5 Dec 2026: neither URL appears in another post in this batch. Re-check if a sibling cites either; closes only if a Rose Day or Valentine experiential-gift study is published."
         }
       ],
-      "honestAssessment": "It is the only page in the top 10 we checked on 5 December 2026 that sorts Rose Day gifts for her into things, experiences and both, backs the split with a peer-reviewed finding, and gives an estimated ₹ cost and lifespan per gift; incumbents are product lists, mostly dated 2022–2026. The ₹ figures are estimates, the key study was read as an abstract, and the domain has far less authority than The Knot or India TV, so any ranking gain will take months and is not assured."
+      "honestAssessment": "It is the only page in the top 10 we checked on 5 December 2026 that sorts Rose Day gifts for her into things, experiences and both, backs the split with a peer-reviewed finding, and gives an estimated ₹ cost and lifespan per gift; incumbents are product lists, mostly dated 2022–2026. Phase 8 changed no content: three items stay failed (no fully first-party table column, the key Chan and Mogilner study read as abstract only because it is closed access, and general gift papers that fail the swap test). The ₹ figures are estimates and the domain has far less authority than The Knot or India TV, so any ranking gain will take months and is not assured."
     },
     "generatedAt": "2026-12-05T13:10:43.451Z"
   }

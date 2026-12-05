@@ -6,7 +6,7 @@
     "slug": "rose-day-quotes-for-girlfriend-in-bengali",
     "excerpt": "Rose Day quotes for girlfriend in Bengali, grouped by what she loves: books, rain, music or food. 11 original lines plus 3 public-domain lines from Tagore and Jibanananda Das, each in Bengali script, Banglish and English, for Sunday 7 February 2027.",
     "metaTitle": "Rose Day Quotes for Girlfriend in Bengali, by What She Loves",
-    "metaDescription": "Rose Day quotes for girlfriend in Bengali: 11 original lines plus 3 public-domain ones by Tagore and Jibanananda, in script, Banglish and English, by her hobbies.",
+    "metaDescription": "Rose Day quotes for girlfriend in Bengali: 11 original lines plus 3 public-domain ones by Tagore and Jibanananda, in script, Banglish, English, by her hobbies.",
     "keywords": "rose day quotes for girlfriend in bengali, bengali rose day quotes, rose day message in bengali for girlfriend, tagore love quotes bengali, jibanananda das love lines, banglish rose day quotes",
     "canonicalURL": "https://subhsandesh.in/blog/rose-day-quotes-for-girlfriend-in-bengali",
     "ogType": "article",
@@ -440,23 +440,20 @@
         "article.faqs drives the FAQPage the renderer builds, and matches it exactly",
         "categorySlug matches a real Strapi category slug",
         "templateUrls all exist in TEMPLATE_LINKS",
-        "Batch JSON validates against references/article-json-schema.md"
+        "Batch JSON validates against references/article-json-schema.md",
+        "3–6 outbound links, all fetched and verified to contain the cited fact"
       ],
       "failed": [
         {
           "item": "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
-          "why": "Four facts.md lines appear (48.4% touch-device views and the Raksha Bandhan 2026 lead time inside the first 150 words; the miss-you voice-note and letter-length figures later), but only the touch-device figure bears directly on a Bengali quote. The lead-time figure is an analogue from another festival and the two miss-you figures come from a different template; facts.md holds no Rose Day, quote or Bengali-language data. Structural: closes when Rose Day template usage data exists."
+          "why": "Structural on relevance, not count: four facts.md lines appear and two (48.4% touch-device views; the Raksha Bandhan 2026 creation lead time) sit in the first 150 words, but only the touch-device figure bears on sending a Bengali quote. The lead time is an analogue from another festival and the two miss-you figures (voice note, letter length) come from a different template; facts.md holds no Rose Day, quote or Bengali-language data. Closes when a prod-DB probe of the Rose Day templates (pages, line language, lead time) runs after Rose Day on 7 February 2027."
         },
         {
           "item": "At least one table column uses first-party data",
-          "why": "The table's real values (word counts, last word, source) are measured from the poems themselves; no facts.md line concerns quotes or the Bengali language, so no column can carry first-party data honestly. Structural until per-language usage data exists for the Rose Day templates."
-        },
-        {
-          "item": "3–6 outbound links, all fetched and verified to contain the cited fact",
-          "why": "7 outbound links, all fetched and verified: 1 Europe PMC paper, 3 public-domain texts on Bengali Wikisource (one per quoted line, as BRIEF §A allows), and 2 Wikisource author pages establishing copyright status (Jibanananda public domain, Nazrul not). Dropping either author page would leave the copyright claim unsourced. Structural per BRIEF §A."
+          "why": "Structural: the table's values (word count, last word, source) are measured from the public-domain poems themselves; facts.md has no quote or Bengali-language data, so no column can carry a first-party number honestly, and a partly first-party column counts as failed. Closes when per-language usage data for the Rose Day templates exists (probe after 7 February 2027)."
         }
       ],
-      "honestAssessment": "Every page we could load in the top 10 for this query on 5 Dec 2026 prints zero Bengali, so this is the only result that actually answers it: Bengali script, Banglish and English lines grouped by her interests, three copyright-checked public-domain lines with edition links, an explicit Nazrul exclusion, and a cited poetry-chills study turned into a practical tip. It cannot overcome the domain authority of vedantu, infinitylearn and news sites, its first-party facts are only loosely tied to quotes, and no native speaker has reviewed the lines."
+      "honestAssessment": "Every page loadable in the top 10 on 5 Dec 2026 prints zero Bengali, so this remains the only result that answers the query as written: Bengali script, Banglish and English lines grouped by her interests, three copyright-checked public-domain lines (Tagore, Jibanananda) each linked to its Bengali Wikisource page, an explicit Nazrul exclusion, and a cited poetry-chills study turned into a practical tip. The fix pass found the outbound count had been miscounted as 7 (it is 6, so that item now passes) and trimmed the meta description into the 150–160 band. Two items stay open, both structural: facts.md has no Rose Day or Bengali-language data, so the first-party facts are only loosely tied to quotes and no table column carries one. No native speaker has reviewed the 11 original lines. It still cannot overcome the domain authority of vedantu, infinitylearn and the news sites; expect months, and a realistic win of AI-answer citation plus a lower page-one slot."
     },
     "generatedAt": "2026-12-05T12:51:37.579Z"
   }

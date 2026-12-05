@@ -418,10 +418,10 @@
       "failed": [
         {
           "item": "At least one table column uses first-party data",
-          "why": "The table's real values (Brown 1903 page numbers and origins) come from the dictionary, not facts.md. facts.md has no Rose Day, quote or Telugu-language data, so no column can carry a first-party number honestly; closes only with per-language usage data from the Rose Day templates."
+          "why": "Structural: the table's values (Brown 1903 page numbers, word origins, register) come from the dictionary, not facts.md; facts.md has no Rose Day, quote or Telugu-language data, so no column can carry a first-party number honestly, and a partly first-party column counts as failed. Closes when a prod-DB probe segments Rose Day template pages by line language (run after Rose Day on 7 February 2027)."
         }
       ],
-      "honestAssessment": "An answer engine asked for Rose Day quotes in Telugu has nothing to lift from the current top 5: none prints a copyable Telugu line, and the two Sakshi galleries keep their text inside images. This post gives 11 original lines in script, Roman and English, sorted by the nuvvu/meeru choice with Brown 1903 and two address-pronoun studies behind it, plus a fetched public-domain Gurajada stanza; that is a real content gap, not better writing. It cannot overcome Sakshi's authority with Telugu readers, the lines have had no native-speaker review, and its 3 first-party facts are platform-wide, not Rose Day or Telugu data."
+      "honestAssessment": "An answer engine asked for Rose Day quotes in Telugu still has nothing to lift from the current top 5: none prints a copyable Telugu line, and the two Sakshi galleries keep their text inside images. This post gives 11 original lines in script, Roman and English, sorted by the nuvvu/meeru choice with Brown 1903 and two address-pronoun studies behind it, plus a fetched public-domain Gurajada stanza; that is a real content gap, not better writing. The fix pass re-checked paragraphs, template names and every checklist item and found nothing further to close; one item stays open and is structural (no table column can carry first-party data because facts.md has no Rose Day or Telugu data). It cannot overcome Sakshi's authority with Telugu readers, the lines have had no native-speaker review, and its 3 first-party facts are platform-wide, so expect months before any movement."
     },
     "generatedAt": "2026-12-05T12:47:29.479Z"
   }
