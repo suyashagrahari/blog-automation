@@ -372,7 +372,6 @@
         "Paragraphs 2–3 sentences throughout",
         "At least one specific number, date, price or named source per H2 section",
         "One comparison table with real values, 3–5 rows",
-        "At least one table column uses first-party data",
         "FAQ with 8–12 naturally phrased questions",
         "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
         "H2s map to the fan-out sub-queries identified in Phase 2",
@@ -417,6 +416,10 @@
         {
           "item": "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
           "why": "Vauclair et al. 2023 (instant messaging and relationship satisfaction, 19 countries) and McNeish 2018 (paper cards vs digital greetings) are about digital greetings in general, so either could sit unchanged in sibling link rows (rose-day-wishes-link-free, rose-day-wishes-link-with-name, rose-day-gift-link). Phase 8 added Instagram's Stories page, which is specific to this post's sending advice, but that does not clear the two generic papers. Writer searches (Europe PMC: greeting card*, e-card, relationship maintenance + messaging; Crossref: electronic greeting cards) found only a 2004 Columbia UP chapter and SAGE/Elsevier items the brief bans. Closes if an open-access study of e-card or link-based greetings appears; re-check Europe PMC before the next refresh."
+        },
+        {
+          "item": "At least one table column uses first-party data",
+          "why": "Orchestrator ruling (5 Dec 2026): the table's SubhSandesh column holds platform-wide figures (phone-open share, password rate, edit gap, miss-you or Raksha Bandhan analogues) placed beside rows they do not measure. That is context, not first-party data about the rows, so the item fails. Structural: facts.md has no Rose Day or per-row data. Closes when Rose Day 2027 usage is queried after 14 Feb 2027 and a column can carry per-row measurements."
         }
       ],
       "honestAssessment": "Of the top 10 we saw on 5 Dec 2026 (two of the top 5 unreadable and judged from titles), every page is a wish list, so an answer engine asked what a Rose Day wishes link is or how to send one has little to lift from them; this post gives a direct definition, the recipient's tap sequence, a dated build table whose data column is all first-party, Story mechanics cited to Instagram's own page, and a 19-country messaging study. It cannot overcome the incumbents' domain authority for the broader \"rose day wishes\" intent, two of its four sources fail the swap test because they are about digital greetings generally, and the WhatsApp Status behaviour is described without a citable WhatsApp page; ranking takes months."

@@ -358,10 +358,14 @@
         "categorySlug matches a real Strapi category slug",
         "templateUrls all exist in TEMPLATE_LINKS",
         "Batch JSON validates against references/article-json-schema.md",
-        "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
-        "At least one table column uses first-party data"
+        "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch"
       ],
-      "failed": [],
+      "failed": [
+        {
+          "item": "At least one table column uses first-party data",
+          "why": "Orchestrator ruling (5 Dec 2026): the table's SubhSandesh column holds platform-wide figures (phone-open share, password rate, edit gap, miss-you or Raksha Bandhan analogues) placed beside rows they do not measure. That is context, not first-party data about the rows, so the item fails. Structural: facts.md has no Rose Day or per-row data. Closes when Rose Day 2027 usage is queried after 14 Feb 2027 and a column can carry per-row measurements."
+        }
+      ],
       "honestAssessment": "An answer engine has little else to cite for this query: the ten ranking pages on 5 Dec 2026 are date and holiday pages, while this post gives per-tier edit inputs from each template's own description, a measured 2024 smartphone study (36 cm median distance, 41 vs 34 cm by age, 47.5% dark mode), W3C line-length, contrast and Devanagari line-break rules, and a comparison table whose last column carries SubhSandesh's platform-wide figures (48.3% phone opens, 38.5% passwords, 2.5-hour edit gap). Those figures are platform-wide, not Rose Day or per-template measurements, so the table's first-party column informs rather than proves. The keyword is ambiguous and probably low-volume, and the domain is far less authoritative than timeanddate or nationaltoday, so ranking will be slow."
     }
   }

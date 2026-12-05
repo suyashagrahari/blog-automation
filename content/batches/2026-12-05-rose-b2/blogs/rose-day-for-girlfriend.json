@@ -405,7 +405,6 @@
         "Paragraphs 2–3 sentences throughout",
         "At least one specific number, date, price or named source per H2 section",
         "One comparison table with real values, 3–5 rows",
-        "At least one table column uses first-party data",
         "FAQ with 8–12 naturally phrased questions",
         "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
         "H2s map to the fan-out sub-queries identified in Phase 2",
@@ -453,6 +452,10 @@
         {
           "item": "Slug short, hyphenated, lowercase, no stop words",
           "why": "The slug rose-day-for-girlfriend contains the stop word 'for' because the exact query does. It is fixed by PLAN.json and the orchestrator ruling makes slug items structural; dropping 'for' would break the exact-match slug. Closes only if the orchestrator re-slugs the row before first publish (slugs are locked once live)."
+        },
+        {
+          "item": "At least one table column uses first-party data",
+          "why": "Orchestrator ruling (5 Dec 2026): the table's SubhSandesh column holds platform-wide figures (phone-open share, password rate, edit gap, miss-you or Raksha Bandhan analogues) placed beside rows they do not measure. That is context, not first-party data about the rows, so the item fails. Structural: facts.md has no Rose Day or per-row data. Closes when Rose Day 2027 usage is queried after 14 Feb 2027 and a column can carry per-row measurements."
         }
       ],
       "honestAssessment": "It is the only page we read that turns Rose Day for a girlfriend into an eight-day plan, one costed gesture and an original line for each day of Valentine Week from Sunday 7 February 2027, with a fully first-party table column and three read studies on small acts and shared time; of the top 10 checked on 5 Dec 2026, five carried stale years. One source (the Global Flourishing Study) is generic to love expression, prices are estimates and the slug carries a stop word, and established news and florist domains hold far more authority, so it should not be expected to outrank them soon."

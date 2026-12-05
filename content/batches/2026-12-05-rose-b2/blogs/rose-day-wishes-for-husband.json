@@ -430,10 +430,14 @@
         "categorySlug matches a real Strapi category slug",
         "templateUrls all exist in TEMPLATE_LINKS",
         "Batch JSON validates against references/article-json-schema.md",
-        "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
-        "At least one table column uses first-party data"
+        "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch"
       ],
-      "failed": [],
+      "failed": [
+        {
+          "item": "At least one table column uses first-party data",
+          "why": "Orchestrator ruling (5 Dec 2026): the table's SubhSandesh column holds platform-wide figures (phone-open share, password rate, edit gap, miss-you or Raksha Bandhan analogues) placed beside rows they do not measure. That is context, not first-party data about the rows, so the item fails. Structural: facts.md has no Rose Day or per-row data. Closes when Rose Day 2027 usage is queried after 14 Feb 2027 and a column can carry per-row measurements."
+        }
+      ],
       "honestAssessment": "An answer engine has a reason to cite this page for 'arranged marriage' and 'by years married' sub-queries: it is the only page in the top 10 we read on 5 Dec 2026 that splits husband wishes by marriage stage and by arranged versus love marriage, and backs that with full-text research (261 Lahore couples, 1,192 rural Maharashtra women, 14 long-married Turkish spouses) plus a stage table whose last column carries SubhSandesh figures. Those figures are platform-wide (phone opens, letter length, voice notes, Raksha Bandhan lead time), not Rose Day data. It shares 7 SERP URLs with sibling rose-day-messages-for-husband; wish lines and FAQs were re-checked and reworded so none duplicates, though the date FAQ and template descriptions necessarily cover the same facts. It cannot overcome the domain authority of tring, weddingwire and vedantu, and the marriage research is from Pakistan, Turkey and one Indian state, so expect slow movement if any."
     },
     "generatedAt": "2026-12-05T14:58:19.092Z"

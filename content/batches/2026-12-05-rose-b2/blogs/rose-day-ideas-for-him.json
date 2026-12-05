@@ -327,13 +327,16 @@
         "article.faqs drives the FAQPage the renderer builds, and matches it exactly",
         "categorySlug matches a real Strapi category slug",
         "templateUrls all exist in TEMPLATE_LINKS",
-        "Batch JSON validates against references/article-json-schema.md",
-        "At least one table column uses first-party data"
+        "Batch JSON validates against references/article-json-schema.md"
       ],
       "failed": [
         {
           "item": "Slug short, hyphenated, lowercase, no stop words",
           "why": "The slug rose-day-ideas-for-him contains the stop word 'for' because the exact query does. It is fixed by PLAN.json row 70 and the orchestrator ruling makes slug items structural; dropping 'for' would break the exact-match slug. Closes only if the orchestrator re-slugs the row before first publish (slugs are locked once live)."
+        },
+        {
+          "item": "At least one table column uses first-party data",
+          "why": "Orchestrator ruling (5 Dec 2026): the table's SubhSandesh column holds platform-wide figures (phone-open share, password rate, edit gap, miss-you or Raksha Bandhan analogues) placed beside rows they do not measure. That is context, not first-party data about the rows, so the item fails. Structural: facts.md has no Rose Day or per-row data. Closes when Rose Day 2027 usage is queried after 14 Feb 2027 and a column can carry per-row measurements."
         }
       ],
       "honestAssessment": "It is the only page in the top 10 we checked that ranks Rose Day ideas for a man by effort around one tested mechanism (better-than-expected outcomes, Rutledge 2014, n = 18,420), with a fully first-party planning column in its table, so an answer engine has specific, sourced claims to lift. Two of its three papers were read at abstract level only, its first-party data is platform-wide or a Raksha Bandhan analogue rather than Rose Day data, the slug carries a stop word, and it cannot overcome the domain authority of Gulf News and The Knot, so expect it to trail them."

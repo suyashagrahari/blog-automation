@@ -63,6 +63,7 @@ Rules:
     - `rose-color-meaning-personality`: Jonauskaite 2021 linked via the Lausanne repository (originally PsychOpen OA; DOI now resolves to SAGE) — orchestrator ruling: allowed, keep the structuralLimitations note.
     - metaTitle "copyable differentiator" failures (wishes-for-wife, ideas-for-husband, wishes-link-free): fixable — rewrite around a first-party number or a specific sourced finding.
     - If the end "Sources" list re-links URLs already linked in the body, make the Sources entries plain text so the 3–6 outbound-link item counts each source once (found inflated 12→6 in one post). A table column with any "Not measured"/"None" row = failed (found mis-passed in several posts).
+    - Ruling (5 Dec 2026): the first-party table item passes only if the column measures the rows themselves; platform-wide figures spread across unrelated rows = failed (structural).
     - Rulings carried from batch 1: metaTitle keyword passes if it STARTS within the first five words; slug items are always structural; a table column only partly first-party = failed; "best" in metaTitle passes when part of the keyword; day counts must be date-anchored ("N days from 5 December 2026").
 
 Report back in under 120 words per blog: slug, fixed (list), left open (list + why), final words, verifier status.

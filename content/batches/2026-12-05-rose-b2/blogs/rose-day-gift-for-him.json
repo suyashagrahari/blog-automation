@@ -300,7 +300,6 @@
         "Paragraphs 2–3 sentences throughout",
         "At least one specific number, date, price or named source per H2 section",
         "One comparison table with real values, 3–5 rows",
-        "At least one table column uses first-party data",
         "FAQ with 8–12 naturally phrased questions",
         "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
         "H2s map to the fan-out sub-queries identified in Phase 2",
@@ -345,6 +344,10 @@
         {
           "item": "3–6 outbound links, all fetched and verified to contain the cited fact",
           "why": "Three outbound links, all read as abstracts only. Phase 8 re-try, 5 Dec 2026: the Wiley landing page and its OA PDF (onlinelibrary.wiley.com/doi/pdfdirect/10.1002/mar.21983, CC BY-NC-ND per OpenAlex) both return HTTP 403; the ASHS HortTechnology page returns a bot challenge although OpenAlex lists it as gold OA; the KCI page (Cho 2020) loads and its abstract was read. Claims were checked against the publisher-deposited abstracts (OpenAlex/Crossref) and the Sources list says 'abstract'. A fourth, open Europe PMC paper on gift price and appreciation was searched for (findpapers: 'gift price recipient appreciation', 'giver recipient asymmetry gift', 'expensive gift gratitude', 'gift giving romantic partner'): every hit was Frontiers, Dove, Elsevier (Heliyon) or Behavioral Sciences (journal FULL; Puente-Díaz PMC13603195 is already in gift-for-husband), so none was added. Closes when the Wiley and ASHS full texts are opened in a browser session and the cited findings confirmed."
+        },
+        {
+          "item": "At least one table column uses first-party data",
+          "why": "Orchestrator ruling (5 Dec 2026): the table's SubhSandesh column holds platform-wide figures (phone-open share, password rate, edit gap, miss-you or Raksha Bandhan analogues) placed beside rows they do not measure. That is context, not first-party data about the rows, so the item fails. Structural: facts.md has no Rose Day or per-row data. Closes when Rose Day 2027 usage is queried after 14 Feb 2027 and a column can carry per-row measurements."
         }
       ],
       "honestAssessment": "An answer engine has a reason to cite this page: it is the only result we saw for the query that sorts gifts for him by relationship stage with ₹ and $ spend bands and a fully first-party table column, and the only one citing gift-price research, including the inconvenient Korean result that price can matter. It cannot overcome the domain authority of theknot, fnp and the florists; all three papers were read as abstracts only because two publishers block automated fetches, and no open Europe PMC paper with cap room exists to add; the spend bands are estimates, not measurements."

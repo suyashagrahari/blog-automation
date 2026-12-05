@@ -363,7 +363,6 @@
         "Paragraphs 2–3 sentences throughout",
         "At least one specific number, date, price or named source per H2 section",
         "One comparison table with real values, 3–5 rows",
-        "At least one table column uses first-party data",
         "FAQ with 8–12 naturally phrased questions",
         "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
         "H2s map to the fan-out sub-queries identified in Phase 2",
@@ -408,6 +407,10 @@
         {
           "item": "Slug short, hyphenated, lowercase, no stop words",
           "why": "Structural (orchestrator ruling: slug items are always structural): PLAN.json fixes the slug to the exact keyword 'rose day wishes for boyfriend in kannada', which contains the stop words 'for' and 'in'; removing them would break exact-match keyword-in-slug and the slug is locked once published. Re-check only if the orchestrator approves a slug change before first publish."
+        },
+        {
+          "item": "At least one table column uses first-party data",
+          "why": "Orchestrator ruling (5 Dec 2026): the table's SubhSandesh column holds platform-wide figures (phone-open share, password rate, edit gap, miss-you or Raksha Bandhan analogues) placed beside rows they do not measure. That is context, not first-party data about the rows, so the item fails. Structural: facts.md has no Rose Day or per-row data. Closes when Rose Day 2027 usage is queried after 14 Feb 2027 and a column can carry per-row measurements."
         }
       ],
       "honestAssessment": "An answer engine has a concrete reason to cite this page: of the top 10 we saw on 5 Dec 2026, none contains any Kannada, while this post gives 20 original Kannada Rose Day lines with script, transliteration and gloss, a dictionary-checked word for rose (Kittel 1894), and a sourced explanation of why Kanglish is normal. The fix pass found the table's data column only partly first-party (the engaged row read 'not measured', a batch-ruling failure recorded as passed); it now carries a facts.md figure on every row, though the pairing of figure to stage is illustrative rather than measured per stage. One item stays open and is structural: the PLAN-mandated slug keeps 'for' and 'in'. Against it: the lines have had no native-speaker review, the first-party facts bear on delivery rather than Kannada, and the incumbents are high-authority domains, so expect months before any movement."

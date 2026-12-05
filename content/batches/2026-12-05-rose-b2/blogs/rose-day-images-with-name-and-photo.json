@@ -397,13 +397,16 @@
         "article.faqs drives the FAQPage the renderer builds, and matches it exactly",
         "categorySlug matches a real Strapi category slug",
         "templateUrls all exist in TEMPLATE_LINKS",
-        "Batch JSON validates against references/article-json-schema.md",
-        "At least one table column uses first-party data"
+        "Batch JSON validates against references/article-json-schema.md"
       ],
       "failed": [
         {
           "item": "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
           "why": "Both papers fail it: Marsh, Gil and Kanngiesser (2022, IKEA effect in children) could sit unchanged in a DIY Rose Day gift post, and Zhang and Epley (2012) already sits in sibling rose-day-ideas-for-boyfriend (checked 5 Dec 2026), so it is demonstrably swappable. The Unicode FAQ and W3C ilreq draft are specific to rendering Indian-script names on images and pass. Structural: no fetched open-access study measures how recipients value a self-made digital photo greeting versus a stock one; closes when such a study is found via findpapers.mjs (re-check before Rose Day 2027) and replaces Zhang and Epley."
+        },
+        {
+          "item": "At least one table column uses first-party data",
+          "why": "Orchestrator ruling (5 Dec 2026): the table's SubhSandesh column holds platform-wide figures (phone-open share, password rate, edit gap, miss-you or Raksha Bandhan analogues) placed beside rows they do not measure. That is context, not first-party data about the rows, so the item fails. Structural: facts.md has no Rose Day or per-row data. Closes when Rose Day 2027 usage is queried after 14 Feb 2027 and a column can carry per-row measurements."
         }
       ],
       "honestAssessment": "It is the only page for this query that gives the actual making steps with numbers, and the only one that explains, from the Unicode FAQ and W3C Indic layout draft, why Hindi and Tamil names break on images and how to avoid it; the top 10 on 5 Dec 2026 are stock-photo grids and dated wish lists. The export table now carries a SubhSandesh figure in every row, but they are platform-wide page figures, not image measurements, and the file sizes are estimates rather than tests. Both research sources fail the swap test (one is shared with a sibling post), and the post cannot overcome Canva's and CapCut's domain authority for an 'images' query, where many searchers want a picture rather than instructions."

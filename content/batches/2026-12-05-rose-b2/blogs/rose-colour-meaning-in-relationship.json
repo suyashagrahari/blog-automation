@@ -345,7 +345,6 @@
         "Paragraphs 2–3 sentences throughout",
         "At least one specific number, date, price or named source per H2 section",
         "One comparison table with real values, 3–5 rows",
-        "At least one table column uses first-party data",
         "FAQ with 8–12 naturally phrased questions",
         "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
         "H2s map to the fan-out sub-queries identified in Phase 2",
@@ -387,8 +386,13 @@
         "templateUrls all exist in TEMPLATE_LINKS",
         "Batch JSON validates against references/article-json-schema.md"
       ],
-      "failed": [],
-      "honestAssessment": "It is the only page in the top results organised by relationship stage, and the only one that gives a dated primary source for each meaning plus a study linking relationship stage to flower-buying (passion OR 3.122, satisfaction OR 0.344), where the five pages analysed rely on florist merchandisers with shop links. After the fix pass no checklist item is open, but the colour picks are a synthesis of two Victorian books rather than measured data, the table's first-party column is platform-wide rather than Rose Day data, and one of its two papers was read as an abstract only. It cannot overcome the domain authority of Reader's Digest, Taste of Home, AOL and 1-800-Flowers, so expect months, not weeks."
+      "failed": [
+        {
+          "item": "At least one table column uses first-party data",
+          "why": "Re-classified in Phase 8 (5 Dec 2026), previously recorded as passed: the table's \"SubhSandesh data point\" column is only partly first-party, because the Married row reads \"No married-couple segment measured\", and the other four cells are platform-wide figures (password share, phone opens, apology-dashboard count, miss-you password share) placed beside a stage rather than measured for it. Batch ruling: a column only partly first-party fails. Structural: facts.md has no relationship-stage or married-couple segment; closes if a probe can tag pages by relationship type (for example /birthday-gf or /darling senders who state they are married) or once Rose Day pages exist after 7 Feb 2027."
+        }
+      ],
+      "honestAssessment": "It is the only page in the top results organised by relationship stage, and the only one that gives a dated primary source for each meaning plus a study linking relationship stage to flower-buying (passion OR 3.122, satisfaction OR 0.344), where the five pages analysed rely on florist merchandisers with shop links. After the fix pass one item stays open: the table's SubhSandesh column is only partly first-party, and none of it is Rose Day or stage data. The colour picks are a synthesis of two Victorian books rather than measured data, and one of its two papers was read as an abstract only. It cannot overcome the domain authority of Reader's Digest, Taste of Home, AOL and 1-800-Flowers, so expect months, not weeks."
     },
     "generatedAt": "2026-12-05T13:56:25.961Z"
   }

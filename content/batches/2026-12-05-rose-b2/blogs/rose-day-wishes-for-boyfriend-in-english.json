@@ -380,7 +380,6 @@
         "Batch JSON validates against references/article-json-schema.md",
         "Target keyword in H1, metaTitle, slug, and first 100 words",
         "At least 1 of those is peer-reviewed or scholarly, and open-access",
-        "At least one table column uses first-party data",
         "3–6 outbound links, all fetched and verified to contain the cited fact",
         "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch"
       ],
@@ -388,6 +387,10 @@
         {
           "item": "Slug short, hyphenated, lowercase, no stop words",
           "why": "Structural (orchestrator ruling: slug items are always structural): PLAN.json fixes the slug to the exact keyword 'rose day wishes for boyfriend in english', which contains the stop words 'for' and 'in'; removing them would break exact-match keyword-in-slug and the slug is locked once published. Re-check only if the orchestrator approves a slug change before first publish."
+        },
+        {
+          "item": "At least one table column uses first-party data",
+          "why": "Orchestrator ruling (5 Dec 2026): the table's SubhSandesh column holds platform-wide figures (phone-open share, password rate, edit gap, miss-you or Raksha Bandhan analogues) placed beside rows they do not measure. That is context, not first-party data about the rows, so the item fails. Structural: facts.md has no Rose Day or per-row data. Closes when Rose Day 2027 usage is queried after 14 Feb 2027 and a column can carry per-row measurements."
         }
       ],
       "honestAssessment": "An answer engine has a reason to cite this page because it is the only one we saw for this query that groups boyfriend wishes by what he values, sizes them for phone, larger screen, letter and voice with a SubhSandesh measurement on every table row, and says plainly, with sources, that the five love languages are weakly supported. The fix pass found the table's data column was only partly first-party (the card row read 'not measured', which the batch ruling counts as a failure, though it had been recorded as passed); that row now carries the 48.4% touch-device figure, and a card-length contradiction between the body and the FAQ was corrected. One item stays open and is structural: the PLAN-mandated slug keeps 'for' and 'in'. Against it: the incumbents are high-authority news and education domains, the only peer-reviewed paper is a small 40-couple trial, and the research critique rests on two Conversation commentaries, so expect months before any ranking movement."

@@ -339,7 +339,6 @@
         "Paragraphs 2–3 sentences throughout",
         "At least one specific number, date, price or named source per H2 section",
         "One comparison table with real values, 3–5 rows",
-        "At least one table column uses first-party data",
         "FAQ with 8–12 naturally phrased questions",
         "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
         "H2s map to the fan-out sub-queries identified in Phase 2",
@@ -384,6 +383,10 @@
         {
           "item": "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
           "why": "Phase 8: the timeanddate calendar link (it used country=14, Poland, not India) was removed from the body, sources and citation; Sunday 7 February 2027 is now stated as arithmetic, as the brief allows. Still failed, one source: Kim et al. 2026 (Plants, PMC13708193, cut-rose vase life with water vs sugar) is about roses in general and could sit unchanged in any rose-gift post in this batch, the same judgement applied to the vase-life paper in rose-day-gift-for-husband. It stays because the sugar-shortens-vase-life finding is the post's one practical care fact; no vase-life study tied to gifting a wife exists. The two self-expansion papers (Aron and Tomlinson 2026; Balzarini 2025) are specific to novelty in long relationships. Closes if the vase-life section is cut or rebuilt on a marriage-specific source; re-check if a sibling links PMC13708193."
+        },
+        {
+          "item": "At least one table column uses first-party data",
+          "why": "Orchestrator ruling (5 Dec 2026): the table's SubhSandesh column holds platform-wide figures (phone-open share, password rate, edit gap, miss-you or Raksha Bandhan analogues) placed beside rows they do not measure. That is context, not first-party data about the rows, so the item fails. Structural: facts.md has no Rose Day or per-row data. Closes when Rose Day 2027 usage is queried after 14 Feb 2027 and a column can carry per-row measurements."
         }
       ],
       "honestAssessment": "It is the only page in the top 10 we checked on 5 Dec 2026 that splits Rose Day gifts for a wife by marriage stage, with ₹ cost, effort and lifespan per idea, the correct 2027 date, a fully first-party table column, and peer-reviewed evidence (self-expansion, measured vase life) for why novelty beats a bigger bouquet; the ranking pages are US product lists and one 2026-dated Amazon roundup. One item stays failed (the general vase-life paper fails the swap test). It cannot overcome The Knot's and NDTV's domain authority, and its first-party numbers are platform-wide rather than Rose Day data, so expect months, not weeks."

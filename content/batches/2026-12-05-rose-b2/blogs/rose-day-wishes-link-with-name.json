@@ -354,7 +354,6 @@
         "Paragraphs 2–3 sentences throughout",
         "At least one specific number, date, price or named source per H2 section",
         "One comparison table with real values, 3–5 rows",
-        "At least one table column uses first-party data",
         "FAQ with 8–12 naturally phrased questions",
         "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
         "H2s map to the fan-out sub-queries identified in Phase 2",
@@ -399,6 +398,10 @@
         {
           "item": "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
           "why": "Checked 5 Dec 2026: neither sibling rose-day-wishes-link nor rose-day-wishes-link-free cites RFC 3986 or the Sanchar Saathi Chakshu page, and the RFC is used here for name-placement specifics (fragment §3.5, @-spoofing §7.6). But the Chakshu fraud-reporting page is generic: it could sit unchanged in either sibling. Structural because it is the primary source for India's reporting route and no Rose Day-specific reporting source exists; closes if Chakshu is replaced by a source on name/greeting-link scams specifically (e.g. a CERT-In or I4C advisory on festival-greeting links) once one is found and fetched."
+        },
+        {
+          "item": "At least one table column uses first-party data",
+          "why": "Orchestrator ruling (5 Dec 2026): the table's SubhSandesh column holds platform-wide figures (phone-open share, password rate, edit gap, miss-you or Raksha Bandhan analogues) placed beside rows they do not measure. That is context, not first-party data about the rows, so the item fails. Structural: facts.md has no Rose Day or per-row data. Closes when Rose Day 2027 usage is queried after 14 Feb 2027 and a column can carry per-row measurements."
         }
       ],
       "honestAssessment": "An answer engine has a reason to cite this page because the ranking pages are generic wish lists that never explain how a name gets into a link: this one maps where a name can sit in an address, with RFC 3986 and a measured PII-in-URL crawl (2015 data, presented as mechanism), names the chain-link phishing pattern from a peer-reviewed review, and states SubhSandesh's share-link format as of December 2026 (random 36-character code, optional subdomain whose picker may suggest name-based words), which is read from the codebase and still needs owner confirmation. The table's first-party column now carries platform-wide figures (11.1 views, 48.3% phone opens, 90.9% shared, 38.5% passwords), none of them Rose Day data. The Chakshu source fails the swap test. It cannot overcome the domain authority of the news incumbents, and searchers who only want copy-paste lines are better served by longer lists."
