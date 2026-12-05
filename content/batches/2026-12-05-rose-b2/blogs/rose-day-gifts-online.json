@@ -34,7 +34,7 @@
         "answer": "For fresh roses, often yes. A rose delivered as a tight bud keeps opening for days, so a Saturday 6 February delivery loses nothing in freshness and gives the seller a full day to fix a wrong or missing order before Sunday."
       },
       {
-        "question": "How much do Rose Day roses cost online in India?",
+        "question": "What does an online Rose Day bouquet cost with delivery in India?",
         "answer": "A bouquet of 10–12 red roses typically costs about ₹700–₹1,500 online, and midnight or fixed-time slots add roughly ₹150–₹350 (estimates, December 2026). At the Bengaluru auction in February 2026, average realisation per stem rose to as much as ₹20, according to The Hindu."
       },
       {
@@ -336,10 +336,11 @@
       "facts.md has no Rose Day, Valentine, flower-delivery or price data; first-party lines are platform-wide (48.3% phone opens, 1,190 bouquets) plus Raksha Bandhan 2026 as the labelled nearest occasion analogue (n = 89).",
       "All ₹/$ prices except The Hindu's auction and per-stem figures are labelled December 2026 estimates; slot surcharges and make-to-order times are estimates, not measured.",
       "The 21-day vase life is for untreated control stems in a lab holding solution at 21 ± 2 °C, not a home vase; the post says so and labels 'about a week at home' as an estimate.",
-      "consumeraffairs.nic.in timed out on 5 Dec 2026; the 2020 Rules were read in full from the Wayback snapshot (20250605) of the exact cited URL. The 2026 amendment's commencement year is blank in the PDF text layer and was read from the rendered page image (1 January 2027).",
+      "consumeraffairs.nic.in timed out on 5 Dec 2026; the 2020 Rules were read in full from the Wayback snapshot (20250605) of the exact cited URL. The 2026 amendment's commencement year is blank in the PDF text layer and was read from the rendered page image (1 January 2027). Phase 8 (5 Dec 2026): the amendment PDF was re-fetched live from consumeraffairs.gov.in (HTTP 200, byte-identical to the writer's copy, SHA-1 b69286df…) and page 5 re-rendered: rule 1(2) reads 'They shall come into force with effect from 1st January, 2027.' The date is kept.",
       "The 2026 amendment PDF and the 2020 Rules are statutes (cap-exempt) and also appear in a prior Valentine batch post (order-valentine-gift-online-safely, not in this row's priorOverlap); no line, table design or check list was reused from it.",
       "SERP: ranks 3 and 5 are the same giftstoindia24x7 catalogue, so only 4 distinct top-5 pages exist; competitor price ranges are quoted as an unnamed dated observation, never linked.",
-      "Brief check: no brief claim found false. Rose Day 2027 = Sunday 7 Feb 2027 verified by date computation."
+      "Brief check: no brief claim found false. Rose Day 2027 = Sunday 7 Feb 2027 verified by date computation.",
+      "Phase 8: the end Sources list carries the only link to each source (body sentences name the source without re-linking), so the six outbound links count each source once; no change needed under the orchestrator's re-link rule."
     ],
     "auditReport": {
       "passed": [
@@ -395,14 +396,14 @@
       "failed": [
         {
           "item": "At least one table column uses first-party data",
-          "why": "The 'SubhSandesh data' column carries first-party numbers only in the digital row (1,190 bouquets, 22.9%, 48.3% phone opens); SubhSandesh sells no flowers and facts.md has no Rose Day, delivery or price data, so the three physical rows say 'None'. Closes only if a per-template Rose Day usage probe is run after 7 Feb 2027."
+          "why": "Re-checked in Phase 8: the 'SubhSandesh data' column holds facts.md numbers only in the digital row (1,190 bouquets, 22.9% of pages, 48.3% phone opens); the three physical-gift rows read 'None', so the column is only partly first-party, a fail under this batch's ruling. Blocker: SubhSandesh sells no flowers and facts.md has no delivery, order-timing or price data. Closes if a prod-DB probe after 7 Feb 2027 yields per-template Rose Day build-timing that can fill an 'order-by' or lead-time column for every row."
         },
         {
           "item": "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
-          "why": "The 2020 E-Commerce Rules and the National Consumer Helpline page could sit unchanged in any online-ordering post (e.g. a Valentine gift-delivery post); they are used here for the late-delivery refund clause, which is specific to a dated Rose Day order, but the swap test strictly fails for those two. The Hindu rose-auction article and both rose postharvest papers pass."
+          "why": "Re-checked in Phase 8: the Consumer Protection (E-Commerce) Rules 2020 and the National Consumer Helpline page are general consumer-law sources that could sit unchanged in any online-ordering post (e.g. rose-day-gift-card or a gift-link post); the late-delivery refund clause they support is not flower-specific. The Hindu Bengaluru auction report, both BMC Plant Biology rose postharvest papers and the 2026 amendment's 1 Jan 2027 commencement (dated to Rose Day 2027 orders) are specific. Blocker: no consumer-commission order or NCH sector report on late flower/gift delivery could be found (DuckDuckGo returned a bot challenge on 5 Dec 2026; WebSearch is near its session cap). Closes when such a flower-specific consumer source is fetched and replaces the helpline homepage."
         }
       ],
-      "honestAssessment": "An answer engine has a reason to cite this over the five pages analysed: all of them are product grids or a 2023 US listicle, and none gives a 2027 order-by date, an arrival freshness check or the late-delivery refund rule and 48-hour grievance clock in force from 1 January 2027. It cannot overcome Flipkart's and the florists' domain authority or their transactional intent for a buying query, so it is more likely to be cited for the 'when to order / what if it is late' sub-questions than to outrank the listings."
+      "honestAssessment": "An answer engine has a concrete reason to cite this over the five pages analysed: they are product grids or a 2023 US listicle, and none gives a 2027 order-by date tied to The Hindu's auction-demand curve, a peer-reviewed arrival freshness check, or the late-delivery refund rule plus the 48-hour grievance clock in force from 1 January 2027 (re-verified on the ministry PDF on 5 Dec 2026). It cannot overcome Flipkart's and the florists' domain authority or their transactional intent, its prices are labelled estimates, the table's first-party column covers only the digital row, and two consumer-law sources are generic, so it is likelier to be cited for the 'when to order / what if it is late' sub-questions than to outrank the listings."
     },
     "generatedAt": "2026-12-05T14:38:15.825Z"
   }
