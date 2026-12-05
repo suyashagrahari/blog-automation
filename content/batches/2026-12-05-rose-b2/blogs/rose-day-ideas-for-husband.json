@@ -5,7 +5,7 @@
     "title": "Rose Day Ideas for Husband: 8 Quick Ones for a Full House, Plus One Late Evening",
     "slug": "rose-day-ideas-for-husband",
     "excerpt": "Rose Day ideas for a husband in a busy home: 8 ideas that take 15 minutes or less and need no privacy, a 45-minute plan for after the kids sleep, and what research on parents says.",
-    "metaTitle": "Rose Day Ideas for Husband: 15-Minute Picks for a Busy Home",
+    "metaTitle": "Rose Day Ideas for Husband After Kids: What 218 Couples Show",
     "metaDescription": "Rose day ideas for husband in a busy home: 8 picks under 15 minutes that need no privacy, plus a 45-minute plan for after the kids sleep on 7 February 2027.",
     "keywords": "rose day ideas for husband, rose day ideas for husband at home, rose day surprise for husband, rose day 2027 husband, rose day ideas for husband with kids",
     "canonicalURL": "https://subhsandesh.in/blog/rose-day-ideas-for-husband",
@@ -382,7 +382,8 @@
       "Research is Western: Doss 2009 is a mostly white, well-educated US sample; Leanderz 2026 is Swedish; Weston 2024 is UK workers and is about sleep, not couples. No open-access study on couple time in Indian joint families was found (Europe PMC searches tried: 'joint family' marital/couple, 'in-laws' marital, 'time use' India, 'couple time', 'date night'; the one Indian time-use paper found, Alcaraz 2020, is about adolescents and siblings and was not used).",
       "The 2026 Leanderz paper was read in full text via the Europe PMC REST API; Doss 2009 was read in full on PMC; Weston 2024 was read in full text (abstract, methods and results) via Europe PMC.",
       "SERP overlap with siblings: the top 10 shares theknot.com/content/rose-gifts and underluckystars.com with rose-day-gift-for-husband (2 shared URLs, under the 4-URL threshold). Sibling rose-day-messages-for-husband already has an 'after the children sleep' message slot; this post's evening plan is a 45-minute activity block with no message list, and reuses none of its lines.",
-      "Rank 1 (oneindia.com) returned HTTP 403, so rank 6 (marriage.com) was fetched in its place; its article body did not render server-side (only navigation and related links), so it is judged from title and snippet."
+      "Rank 1 (oneindia.com) returned HTTP 403, so rank 6 (marriage.com) was fetched in its place; its article body did not render server-side (only navigation and related links), so it is judged from title and snippet.",
+      "Phase 8 (5 Dec 2026): metaTitle rewritten around the post's specific sourced finding (Doss et al., 218 married couples over 8 years: relationship quality dropped after the first child), per the orchestrator ruling for copyable-differentiator failures; 60 characters, keyword starts at word 1, one separator. End Sources list made plain text so each source is linked once."
     ],
     "auditReport": {
       "passed": [
@@ -407,7 +408,6 @@
         "excerpt under 300 characters",
         "Exactly one H1; no skipped heading levels",
         "1,500–1,800 words in contentMarkdown excluding FAQs, no padding",
-        "Slug short, hyphenated, lowercase, no stop words",
         "Slug is not already taken in Strapi",
         "3–6 outbound links, all fetched and verified to contain the cited fact",
         "Every outbound fact passes the \"would it stay without the link\" test",
@@ -434,15 +434,16 @@
         "templateUrls all exist in TEMPLATE_LINKS",
         "Batch JSON validates against references/article-json-schema.md",
         "At least one table column uses first-party data",
-        "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch"
+        "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
+        "metaTitle differs from the H1, uses one separator, and carries a differentiator no competitor could claim"
       ],
       "failed": [
         {
-          "item": "metaTitle differs from the H1, uses one separator, and carries a differentiator no competitor could claim",
-          "why": "metaTitle differs from the H1 and uses one separator (a colon), but '15-Minute Picks for a Busy Home' is a framing a competitor could also claim; no first-party number fits inside 60 characters alongside the 26-character keyword. Closes if a Rose Day 2027 usage figure exists after 7 Feb 2027 that can go in the title."
+          "item": "Slug short, hyphenated, lowercase, no stop words",
+          "why": "The slug rose-day-ideas-for-husband contains the stop word 'for' because the exact query does. It is fixed by PLAN.json and the orchestrator ruling makes slug items structural; dropping 'for' would break the exact-match slug. Closes only if the orchestrator re-slugs the row before first publish (slugs are locked once live)."
         }
       ],
-      "honestAssessment": "It is the only page in the top 10 seen on 5 Dec 2026 that plans Rose Day around the actual constraints of a married household (kids awake, elders present, night shifts), with time, privacy and cost per idea and research on how parenthood squeezes couple time; the top results are 2025-dated generic partner lists, a US Husband's Day shop page and a rose-gift catalogue. It cannot overcome the domain authority of oneindia, gulfnews and theknot, and its research is Western rather than Indian, so expect months, not weeks."
+      "honestAssessment": "It is the only page we read that builds Rose Day ideas for a husband around a busy home (children, in-laws, shift work), with eight ideas under 15 minutes, one late-evening plan, a fully first-party table column and three read studies on couple time after a first child and weekend-shift sleep. Its first-party figures are platform-wide rather than Rose Day data, prices are estimates, the slug carries a stop word, and news and gifting incumbents hold far more authority, so it is unlikely to outrank them soon."
     },
     "generatedAt": "2026-12-05T13:37:52.829Z"
   }

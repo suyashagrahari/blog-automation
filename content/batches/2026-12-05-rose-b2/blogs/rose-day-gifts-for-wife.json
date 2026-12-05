@@ -325,7 +325,8 @@
       "rose-day-gifts-for-her shares 3 top-10 URLs with this SERP (theknot rose-gifts, birdsandblooms, 1800flowers), under the 4-URL threshold; a flower-market idea that echoed its list was swapped for a new-cuisine lunch.",
       "All ₹ prices are labelled estimates (EST, Dec 2026); no price source was fetched.",
       "First-party facts are platform-wide (measured 2026-09-24); no Rose Day data exists. The 2.5-hour build gap is sampled on /apology-dashboard and the lead-time line is Raksha Bandhan 2026 (n = 89) used as the nearest analogue, labelled in the body.",
-      "Siblings rose-day-ideas-for-wife and rose-day-gifts-online were not on disk when this was written, so overlap with them could not be checked; rose-day-wishes-for-wife and rose-day-gifts-for-her were checked."
+      "Siblings rose-day-ideas-for-wife and rose-day-gifts-online were not on disk when this was written, so overlap with them could not be checked; rose-day-wishes-for-wife and rose-day-gifts-for-her were checked.",
+      "Phase 8 (5 Dec 2026): removed the timeanddate.com link (country=14 is Poland); the 7 Feb 2027 = Sunday line rests on calendar arithmetic and is kept out of sources and citation. The new-parents ideas were reworded (hot breakfast while you hold the baby; a bag of small things she has run out of) so they no longer repeat the night-feed and three-hour-block advice in sibling rose-day-wishes-for-wife."
     ],
     "auditReport": {
       "passed": [
@@ -382,10 +383,10 @@
       "failed": [
         {
           "item": "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
-          "why": "The timeanddate 2027 calendar could sit unchanged in any Rose Day post in this batch. It is the date fact-check the checklist exempts from caps and backs only the 'Sunday 7 February 2027' line; the three papers each pass. Structural: any dated festival post needs a date reference; closes only if the date line is cut."
+          "why": "Phase 8: the timeanddate calendar link (it used country=14, Poland, not India) was removed from the body, sources and citation; Sunday 7 February 2027 is now stated as arithmetic, as the brief allows. Still failed, one source: Kim et al. 2026 (Plants, PMC13708193, cut-rose vase life with water vs sugar) is about roses in general and could sit unchanged in any rose-gift post in this batch, the same judgement applied to the vase-life paper in rose-day-gift-for-husband. It stays because the sugar-shortens-vase-life finding is the post's one practical care fact; no vase-life study tied to gifting a wife exists. The two self-expansion papers (Aron and Tomlinson 2026; Balzarini 2025) are specific to novelty in long relationships. Closes if the vase-life section is cut or rebuilt on a marriage-specific source; re-check if a sibling links PMC13708193."
         }
       ],
-      "honestAssessment": "It is the only page in the top 10 we checked on 5 Dec 2026 that splits Rose Day gifts for a wife by marriage stage, with ₹ cost, effort and lifespan per idea, the correct 2027 date, and peer-reviewed evidence (self-expansion, measured vase life) for why novelty beats a bigger bouquet; the ranking pages are US product lists and one 2026-dated Amazon roundup. It cannot overcome The Knot's and NDTV's domain authority, and its first-party numbers are platform-wide rather than Rose Day data, so expect months, not weeks."
+      "honestAssessment": "It is the only page in the top 10 we checked on 5 Dec 2026 that splits Rose Day gifts for a wife by marriage stage, with ₹ cost, effort and lifespan per idea, the correct 2027 date, a fully first-party table column, and peer-reviewed evidence (self-expansion, measured vase life) for why novelty beats a bigger bouquet; the ranking pages are US product lists and one 2026-dated Amazon roundup. One item stays failed (the general vase-life paper fails the swap test). It cannot overcome The Knot's and NDTV's domain authority, and its first-party numbers are platform-wide rather than Rose Day data, so expect months, not weeks."
     },
     "generatedAt": "2026-12-05T13:11:56.479Z"
   }

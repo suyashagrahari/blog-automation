@@ -391,7 +391,8 @@
       "facts.md has no Rose Day, Valentine, gift or price data; first-party lines are platform-wide (phone-open share, bouquet count, password share, edit gap on the apology dashboard) plus Raksha Bandhan 2026 as the labelled nearest occasion analogue (n = 89).",
       "All ₹/$/£ prices are labelled December 2026 estimates; no citable Indian retail rose price source was found.",
       "Kumar and Epley studied strangers and friends in the US, not couples; Meier et al. measured affection after one lab conversation in 49 US married couples; the post says so. The Kumar and Epley link is the accepted manuscript on PsyArXiv because the published APA version is paywalled; the full manuscript was read.",
-      "Date (Sunday 7 Feb 2027) computed and cross-checked with the weekday calendar; not cited as a source because the post does not state a time."
+      "Date (Sunday 7 Feb 2027) computed and cross-checked with the weekday calendar; not cited as a source because the post does not state a time.",
+      "Phase 8 (5 Dec 2026): end Sources list made plain text (orchestrator ruling) so each source is linked once; paragraph rule re-checked by hand, all prose paragraphs 2–3 sentences."
     ],
     "auditReport": {
       "passed": [
@@ -418,7 +419,6 @@
         "excerpt under 300 characters",
         "Exactly one H1; no skipped heading levels",
         "1,500–1,800 words in contentMarkdown excluding FAQs, no padding",
-        "Slug short, hyphenated, lowercase, no stop words",
         "Slug is not already taken in Strapi",
         "3–6 outbound links, all fetched and verified to contain the cited fact",
         "Every outbound fact passes the \"would it stay without the link\" test",
@@ -448,10 +448,14 @@
       "failed": [
         {
           "item": "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
-          "why": "The Global Flourishing Study figure (India mean 8.20/10 on how often people show love or care) is about love expression in general, so it could sit unchanged in a wife, husband or family post. Kept because it is the only India-specific measure of how often people show love; Kumar and Epley and Meier et al. are tied to this row's small-and-often angle. Would close by replacing it with a couples-specific frequency study (searched Europe PMC: 'small gestures romantic partner', 'everyday affection couples', 'relationship maintenance daily frequency', 'acts of kindness romantic partner'; nothing open-access and outside banned publishers fitted)."
+          "why": "The Global Flourishing Study figure (India mean 8.20/10, n = 12,765, on how often people show love or care) is about love expression in general, so it could sit unchanged in a wife, husband or family post. Kept because it is the only India-specific measure of how often people show love; Kumar & Epley and the 49-couple Affective Science study are tied to this row's small-and-often angle. Not swapped in Phase 8 (5 Dec 2026): Scientific Reports, PLOS ONE and Behav Sci are FULL in this batch and no couples-specific India paper on frequency of affection was found. Closes when an open-access, non-banned couples study on gesture frequency with cap room is found and read."
+        },
+        {
+          "item": "Slug short, hyphenated, lowercase, no stop words",
+          "why": "The slug rose-day-for-girlfriend contains the stop word 'for' because the exact query does. It is fixed by PLAN.json and the orchestrator ruling makes slug items structural; dropping 'for' would break the exact-match slug. Closes only if the orchestrator re-slugs the row before first publish (slugs are locked once live)."
         }
       ],
-      "honestAssessment": "Of the top 10 we checked on 5 December 2026, none we could open gave the 2027 date, cited research or planned beyond the day itself; this page gives the Sunday 7 February 2027 date in sentence one, a costed gesture and original line for all 8 days, and Kumar and Epley's 3.76 vs 7.00 finding on small acts, plus SubhSandesh's own phone-open and lead-time figures. The head term is competitive, the key study used strangers rather than couples, prices are estimates and the domain has far less authority than the news and wishes incumbents, so any gain will take months and is not assured."
+      "honestAssessment": "It is the only page we read that turns Rose Day for a girlfriend into an eight-day plan, one costed gesture and an original line for each day of Valentine Week from Sunday 7 February 2027, with a fully first-party table column and three read studies on small acts and shared time; of the top 10 checked on 5 Dec 2026, five carried stale years. One source (the Global Flourishing Study) is generic to love expression, prices are estimates and the slug carries a stop word, and established news and florist domains hold far more authority, so it should not be expected to outrank them soon."
     }
   }
 }
