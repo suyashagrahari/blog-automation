@@ -51,6 +51,17 @@ Rules:
   - Banned publishers (repeat this to yourself before swapping any paper): Elsevier, SAGE, Frontiers, Taylor & Francis
     (incl. Dove, F1000, Routledge journals), arXiv, predatory journals, competitors.
 
-  - **Batch-specific fixes (orchestrator, from writer reports):** (filled in after drafting)
+  - **Batch-specific fixes (orchestrator, from writer reports):**
+    - FULL in this batch — do not add any of these when swapping sources: journals PLOS ONE, Scientific Reports, Behavioral Sciences, JPSP, Plants (Basel), PNAS, J Consumer Research; domains doi.org, en.wikipedia.org, osf.io, onlinelibrary.wiley.com, journals.ashs.org (treat as full); URLs/papers Greenaway Gutenberg #31591, Shoberl 1836, Ingram 1869, Burke 1886 (archive.org), the DPDP Act PDF on meity.gov.in, Lee 2025 Plants PMC12567232, Kumar & Epley 2023, Lai & Huang 2013, Purcell (Br J Psychol). jcheck lookups are flaky ("lookup failed") — check journal names by hand.
+    - `rose-day-wishes-for-girlfriend-in-bengali`: Uddin 2020 (ccsenet.org, CCSE) — CCSE is a questioned publisher; treat as predatory-risk and replace with a non-banned source on Bengali pronouns of address (or rest on the archive.org grammar already cited and state the gap). The en.wikipedia link must be entity-only (Wikipedia is now FULL — prefer removing it).
+    - `rose-day-gift-for-him`: all three papers are abstract-only and two links 403. Re-check "peer-reviewed open-access source" honestly; add one OA Europe PMC paper on gift price/appreciation if one with cap room exists.
+    - `rose-day-gifts-for-wife`: the timeanddate URL uses country=14 (Poland). Use India (country=35) or remove the link (date is arithmetic).
+    - `rose-day-wishes-link`: only 3 sources; the WhatsApp Status / Instagram Story 24-hour claims need a cited help page (faq.whatsapp.com / about.instagram.com) or must be softened.
+    - `rose-day-gifts-online`: the 2026 e-commerce amendment (G.S.R. 789(E)) commencement "1 Jan 2027" was read from a page image — re-verify at consumeraffairs.gov.in; if unverifiable, soften to "notified in 2026".
+    - `rose-day-wishes-online`: WhatsApp broadcast figures come from a 12 Oct 2026 read (help pages are JS-rendered). Keep, mark "checked 12 Oct 2026" in the body if not already, and leave the fetch item failed with that why.
+    - `rose-day-wishes-for-wife`, `rose-day-gifts-for-wife`, `rose-day-ideas-for-wife`: check the new-mother / new-parents sections don't duplicate each other's lines or advice; reword your own post only.
+    - `rose-color-meaning-personality`: Jonauskaite 2021 linked via the Lausanne repository (originally PsychOpen OA; DOI now resolves to SAGE) — orchestrator ruling: allowed, keep the structuralLimitations note.
+    - metaTitle "copyable differentiator" failures (wishes-for-wife, ideas-for-husband, wishes-link-free): fixable — rewrite around a first-party number or a specific sourced finding.
+    - Rulings carried from batch 1: metaTitle keyword passes if it STARTS within the first five words; slug items are always structural; a table column only partly first-party = failed; "best" in metaTitle passes when part of the keyword; day counts must be date-anchored ("N days from 5 December 2026").
 
 Report back in under 120 words per blog: slug, fixed (list), left open (list + why), final words, verifier status.
