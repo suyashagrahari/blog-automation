@@ -14,7 +14,10 @@ Read before Phase 1. Overrides the skill and your task prompt where they conflic
 - **Owner requirement — Chocolate Day templates:** every post names and links ALL THREE Chocolate Day templates (§2).
   Checked by hand.
 - **Caps live in this batch (updated as posts land; caps are per batch — Rose/Valentine usage does not count):**
-  none full yet. Run `capcheck.mjs` before finishing; the orchestrator appends to this line as domains/journals fill.
+  FULL (as of rows 1–6) — do not cite: en.wikipedia World_Chocolate_Day page (2 posts; en.wikipedia.org has ONE
+  slot left in the whole batch — avoid), paper PMC12063059, paper PMC9894851 (Schaefer 2023 Sci Rep). Journal
+  Scientific Reports is at or near 3 posts — treat as FULL. PLOS ONE and J Exp Psychol Gen have 1 post each — prefer
+  others. Run `capcheck.mjs` before finishing; the orchestrator appends to this line as domains/journals fill.
   Prefer sources the Rose and Valentine batches leaned on least (PLOS ONE, Sci Rep, Behav Sci, JPSP, J Exp Psychol Gen,
   theconversation, osf.io, en.wikipedia were heavily used there). Europe PMC search is flaky (503): query its REST API
   directly with retries.
@@ -31,6 +34,19 @@ Read before Phase 1. Overrides the skill and your task prompt where they conflic
   `ctx_fetch_and_index("https://html.duckduckgo.com/html/?q=<q>&kl=in-en")`, else inherit `ranking_urls` from
   `content/keywords/2026-10-21-valentine-week/keyword-inventory.csv` and say so. Avoid Firecrawl (credits low).
   r.jina.ai is permission-denied; for pages that 403, read the next-ranked page instead.
+  **WebSearch returns US results** (row 2 found 5 of its top 10 were about US National Chocolate Day, 28 Oct). If your
+  result set is off-intent, also run the DuckDuckGo fallback with `kl=in-en` and analyse the India SERP; say which.
+- **Live notes from finished rows:** Jefferson's 1785 letter says "the superiority of the article", not "of chocolate"
+  (chocolate-day-quotes has the viral-quote attribution check — do not repeat it; link nothing of it).
+  FULL: Gutenberg ebook #5434 (Brillat-Savarin, Physiology of Taste) is in 2 posts — row 39 must use a different
+  edition/URL (another translation on archive.org or Gutenberg). The Premium template's own copy is written for a
+  girlfriend ("her photo") — for boyfriend/husband rows, tell readers to preview it before sending.
+  DuckDuckGo html may return a bot challenge — then analyse the WebSearch set (skip off-intent World/National Chocolate
+  Day pages and read the next-ranked on-intent page) and say so. geeksforgeeks Chocolate Day URLs redirect to its home.
+  Cocoa butter melts over a RANGE (~30–34.5 °C by crystal form), not a flat 34 °C — say the range with its source.
+  The US also has a second National Chocolate Day on 28 December (row 1 found) — verify before stating.
+  The "1550 origin" story for Chocolate Day is unsourced folklore — do not state it as fact.
+  The "All you need is love…" line credited to Charles Schulz could not be sourced by two writers — do not attribute it.
 - **Lessons from Rose b1/b2 (binding):** link templates by their FULL names from the first draft. Instagram hashtags:
   the Instagram Help Center and Meta's developer reference disagree (5 vs 30) — if you mention a limit, re-check, say
   both, link what you read. Price figures = labelled estimates "(EST, Dec 2026)". Day counts must be date-anchored
