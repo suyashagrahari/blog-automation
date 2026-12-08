@@ -317,9 +317,10 @@
       "facts.md has no Chocolate Day or shayari data; first-party facts are platform-wide (phone share, password share), the miss-you letter median (another template, n = 214) and Raksha Bandhan 2026 lead time labelled as the nearest occasion analogue (n = 89).",
       "Ghalib dates (1797–1869) were cross-checked on the Wikipedia API, not linked; Rekhta used only to verify the Devanagari spelling and the 126-word count, not linked.",
       "Platts entries for shiʻr, maqṭaʻ and shīrīn are cited in text (page numbers in research) but not separately linked, to keep outbound links at 5.",
-      "Sibling SERP overlap (chocolate-day-quotes-hindi, -wishes-hindi, -wishes-wife-hindi) not checkable: those files were not on disk when this was written.",
+      "Sibling overlap (remediation, 8 Dec 2026, all siblings now on disk): no couplet or Devanagari line is shared with chocolate-day-quotes-hindi, -wishes-hindi or -wishes-wife-hindi; this post was written first, so its downside and template H2s were kept and the later siblings' mirroring headings were renamed. SERP overlap with those three was not re-measured.",
       "Brief said the rekhta site may be used only to verify Ghalib text; followed.",
-      "Outside priorOverlap: rose-day-shayari (Rose b1) also quotes Platts on radif. This post quotes it only as a definition and builds on a different example (Ghalib ghazal 26, Pritchett) and on Platts qitʿa, which Rose b1 does not use; no line or table design is shared."
+      "Outside priorOverlap: rose-day-shayari (Rose b1) also quotes Platts on radif. This post quotes it only as a definition and builds on a different example (Ghalib ghazal 26, Pritchett) and on Platts qitʿa, which Rose b1 does not use; no line or table design is shared.",
+      "Remediation pass could not re-fetch Urdu Wikisource, Rekhta or Pritchett (WebFetch blocked in this session). The Ghalib ghazal 26 text (matla and verse 4) and Pritchett's notes rest on the writer's fetch recorded in research/chocolate-day-shayari.md; a re-check against the linked pages is still owed before publish."
     ],
     "auditReport": {
       "passed": [
@@ -379,7 +380,7 @@
           "why": "Only one cell (the 88-word median letter, miss-you template, n = 214) is first-party; the other rows measure this page's own verse and Ghalib's ghazal. facts.md has no Chocolate Day, shayari or per-template text data, and a platform-wide column beside these rows would not measure them (BRIEF lesson). Structural until facts.md carries Chocolate Day template data, e.g. reason/letter lengths on /happy-chocolate-day after 9 Feb 2027."
         }
       ],
-      "honestAssessment": "It is the only page in the top 10 we read that explains what makes a sher (radif, qafia, matla, qita, sourced to Platts 1884) and shows it with a verified public-domain Ghalib couplet on sweetness plus Pritchett's rhyme note, and every original line carries Devanagari, Roman and a meaning. Against helloswanky's volume and news-domain authority it is a low-authority newcomer, its lines are unreviewed by a native speaker, and its table has only one first-party cell, so expect months, not weeks."
+      "honestAssessment": "It is the only page in the top 10 we read that explains what makes a sher (radif, qafia, matla, qita, sourced to Platts 1884) and shows it with a public-domain Ghalib couplet on sweetness plus Pritchett's rhyme note, and every original line carries Devanagari, Roman and a meaning. That is a reason to cite it on 'what is a sher' and sourced-Ghalib queries, not for volume: against helloswanky's many lines and news-domain authority it is a low-authority newcomer, its 10 lines are unreviewed by a native speaker and unscanned for metre, and its table has only one first-party cell, so expect months, not weeks."
     },
     "generatedAt": "2026-12-08T07:45:19.774Z"
   }
