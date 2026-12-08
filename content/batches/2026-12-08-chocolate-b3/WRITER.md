@@ -7,6 +7,6 @@ Repo root: /Users/admin/Desktop/Suyash/gifts/blog-automation. Your task prompt g
 3. Write only `content/batches/2026-12-08-chocolate-b3/blogs/<slug>.json` and `research/<slug>.md`. Write the JSON as soon as you have a full draft and refine in place. If a partial file for your slug already exists, build on it.
 4. Run `node content/batches/2026-12-08-chocolate-b3/capcheck.mjs` and `node scripts/verify-batch.mjs content/batches/2026-12-08-chocolate-b3` from the repo root and fix your own slug's problems (ignore sibling slugs / missing files / batch.json mismatch).
 
-Fetching: WebFetch and inline HTTP in Bash are blocked — use the context-mode ctx_fetch_and_index / ctx_execute tools, or a node script file that writes to a scratch file. There is no `timeout` command on macOS. Firecrawl is not available.
-Scratch files go in /private/tmp/claude-501/s/523861232613/scratchpad and must be named `<your-slug>-<purpose>.*`. Do not spawn agents. Do not use browser tools. Do not edit batch.json, PLAN.json, BRIEF.md, WRITER.md or other slugs' files. No git commands.
+Fetching: WebFetch and inline HTTP in Bash are blocked — use the context-mode ctx_fetch_and_index / ctx_execute tools, or a node script file that writes to a scratch file. There is no `timeout` command on macOS. Firecrawl may be available; prefer free tools.
+Scratch files go in /private/tmp/claude-501/s/789536523043/scratchpad and must be named `<your-slug>-<purpose>.*`. Do not spawn agents. Do not use browser tools. Do not edit batch.json, PLAN.json, BRIEF.md, WRITER.md or other slugs' files. No git commands.
 Report per BRIEF §8 (under 150 words).
