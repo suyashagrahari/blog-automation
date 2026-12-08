@@ -14,7 +14,7 @@ Read before Phase 1. Overrides the skill and your task prompt where they conflic
 - **Owner requirement — Chocolate Day templates:** every post names and links ALL THREE Chocolate Day templates (§2).
   Checked by hand.
 - **Caps live in this batch (caps are per batch — b1/Rose/Valentine usage does not count toward the cap; the orchestrator
-  appends FULL entries here as posts land):** FULL: journal Foods (MDPI) 3 posts — do not cite Foods. FULL: en.wikipedia.org (3 posts) — no more Wikipedia links. FULL: fssai.gov.in and journal Behavioral Sciences (MDPI) (3 posts each). FULL: PLOS ONE, BMC Public Health (3 posts each). FULL also: aclanthology.org (3 posts). Run `capcheck.mjs` and `jcheck.mjs` before finishing.
+  appends FULL entries here as posts land):** FULL: journal Foods (MDPI) 3 posts — do not cite Foods. FULL: en.wikipedia.org (3 posts) — no more Wikipedia links. FULL: fssai.gov.in and journal Behavioral Sciences (MDPI) (3 posts each). FULL: PLOS ONE, BMC Public Health, Sci Rep (3 posts each). FULL also: aclanthology.org (3 posts). Run `capcheck.mjs` and `jcheck.mjs` before finishing.
 - **Cross-batch reuse rule (binding — remediators WILL cut violations):** a source that a Chocolate b1, Rose or
   Valentine post already uses to make the SAME point may not be used again for that point. Before citing, grep
   `content/batches/*/blogs/` for its PMCID/DOI/URL; if a prior post uses it, either make a genuinely different point
