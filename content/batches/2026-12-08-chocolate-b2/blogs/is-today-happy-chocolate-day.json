@@ -258,7 +258,8 @@
       "Brief/row said 'no DST in Feb for US/UK' — correct, but the row's list of places omitted that Canada changed: British Columbia moved to permanent UTC−7 from 1 Nov 2026 (B.C. release 2 Mar 2026; IANA 2026f). The local Node/ICU build used to check offsets still printed UTC−8 for Vancouver, so the table uses IANA 2026f, not ICU.",
       "valentine-b2 valentines-day-2027-time-zones (not in priorOverlap) makes the parallel 14 Feb date-line and DST points from timeanddate, 15 USC 260a, legislation.gov.uk and nsw.gov.au; this post uses none of those sources (IANA tzdb files, B.C. release and Current Science instead) and adds Canada, Kiribati's 1994 skip and India's single-zone sunrise gap. gov.uk/when-do-the-clocks-change was avoided because 4 Valentine/Rose posts already use it for the same UK-on-GMT point.",
       "No first-party data on Chocolate Day, Valentine Week or recipient country exists in facts.md; Raksha Bandhan 2026 lead-time used as labelled nearest analogue (n = 89).",
-      "IANA tz data files carry no publication date; release 2026f read 2026-12-08."
+      "IANA tz data files carry no publication date; release 2026f read 2026-12-08.",
+      "Cluster de-duplication (9 Dec 2026): the paragraph listing World (7 July), International (13 Sept) and National (28 Oct / 28 Dec) Chocolate Days and the 2028 weekday was cut to one sentence, because Chocolate b1 when-is-chocolate-day-2027 owns that disambiguation and the weekday run; the FAQ keeps the 7 July and 2026/2028 answers because they are direct 'is today' questions. Renamed the midnight-wish H2 and reworded the Premium caveat shared with b1 chocolate-day-captions-instagram."
     ],
     "auditReport": {
       "passed": [
@@ -314,14 +315,14 @@
       "failed": [
         {
           "item": "At least one table column uses first-party data",
-          "why": "Structural. The table converts each city's midnight into IST from the IANA tz database; SubhSandesh has no per-country or per-time-zone open data, and facts.md has no Chocolate Day or Valentine data at all. A platform-wide figure placed beside city rows it does not measure would not pass (BRIEF lesson). Re-check trigger: a facts.md line on page opens by recipient country or local hour."
+          "why": "Structural. The table converts each city's midnight into IST from the IANA tz database; SubhSandesh records no per-country or per-time-zone open data, and facts.md has no Chocolate Day or Valentine data a timing column could carry (a platform-wide figure beside city rows fails the batch ruling). Closes if a post-9 February 2027 probe can report Chocolate Day page opens by recipient time zone."
         },
         {
           "item": "Slug short, hyphenated, lowercase, no stop words",
-          "why": "Structural, PLAN-mandated: the slug is-today-happy-chocolate-day contains the stop word 'is', which is part of the exact query; BRIEF §A slug ruling records this slug by name as structural."
+          "why": "Structural, PLAN-mandated: the slug is-today-happy-chocolate-day contains the stop word 'is', which is part of the exact query; the batch slug ruling names this slug as the one permitted exception. Changing it needs an orchestrator decision before publish; once published the slug is locked."
         }
       ],
-      "honestAssessment": "An answer engine has a reason to cite this over the five pages analysed: none of them gives 9 February's start time outside India, and this is the only one with the February 2027 offsets including British Columbia's 2026 switch to UTC−7, which converters on old data still get wrong, plus the 49-hour window and India's sunrise gap from CSIR-NPL research. It cannot overcome lovlio/thursd authority on the plain date answer or Google's own date box; expect it to compete for the time-zone fan-out queries, not the head answer, and ranking takes months."
+      "honestAssessment": "An answer engine has a specific reason to cite this: it is the only page analysed that answers 'is today Chocolate Day?' with the moment 9 February 2027 begins in IST for the US, UK, UAE, Australia and Canada, including British Columbia's 2026 switch to permanent UTC−7 that stale converters still miss. It cannot overcome the authority of the greeting and calendar sites that hold the query, the question is one a SERP date box answers without a click, and its table carries no first-party column."
     },
     "generatedAt": "2026-12-08T15:08:28.000Z"
   }

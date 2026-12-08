@@ -74,3 +74,4 @@ Rules:
     - Journal caps (jcheck, 9 Dec): PLOS ONE is OVER (4 posts) — `chocolate-day-ideas` must replace its PLOS ONE paper (Aknin 2012) with a cap-safe source. FULL (3): PNAS, BMC Psychol, Sci Rep, Nutrients. fssai.gov.in FULL; one slot left: consumeraffairs.nic.in, nhs.uk, fdc.nal.usda.gov, timeanddate.com, en.wikipedia.org.
     - Ramadan 2027 start: rows 55 and 57 must both say "around 8–9 February 2027 (tentative, moon-dependent)".
     - Lesson (b2 G2): many posts copied template-spec tier descriptions, facts.md fact lines and the Raksha Bandhan disclosure word for word. Paraphrase them per post (stay inside template-spec features) so no two posts in Chocolate b1–b3 share an 8-word run.
+    - Journal caps update (G1): J Pers Soc Psychol is now FULL (3 posts). PLOS ONE back to 3 (FULL).

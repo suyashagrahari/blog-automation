@@ -369,7 +369,8 @@
       "Age-of-acquisition values are LLM estimates (GPT-4.1-mini fine-tuned on 3,667 human-rated items) for US native speakers, not second-language learners; many idioms share an identical 9.47 estimate. No L2-specific idiom difficulty norm was found for Indian readers.",
       "Milburn et al. 2026 tested Norwegian L1 speakers listening to spoken sentences, not Indian readers reading text; the post applies its direction of effect, not its numbers.",
       "No native speaker of any Indian language reviewed the lines; all 24 wishes are in English only. \"Mummy ji\", \"Papa ji\", \"Bhabhi\", \"Jiju\", \"Didi\", \"Nani\", \"Maa\" are kinship terms used as names, not translated.",
-      "Daylight-saving dates (US/Canada 14 Mar 2027, UK 28 Mar 2027) computed from the statutory rules (second Sunday of March; last Sunday of March), not cited to a link."
+      "Daylight-saving dates (US/Canada 14 Mar 2027, UK 28 Mar 2027) computed from the statutory rules (second Sunday of March; last Sunday of March), not cited to a link.",
+      "Cluster de-duplication (9 Dec 2026): rewrote the downside section, whose three cases (write their language / private-joke idiom / no phone) mirrored b1 chocolate-day-quotes-english's 'Where plain English falls short: 3 cases'; cut the UK/US/Sydney offset list to two sentences because is-today-happy-chocolate-day owns the time-zone table; reworded the 38.5% password sentence shared verbatim with b1 chocolate-day-2027 and chocolate-day-images; changed the wish line 'Happy Chocolate Day from all of us in India' (near-duplicate of a card line in b2 coworkers / messages-wife); renamed the template H2 that matched b1 chocolate-day-messages."
     ],
     "auditReport": {
       "passed": [
@@ -426,10 +427,10 @@
       "failed": [
         {
           "item": "At least one table column uses first-party data",
-          "why": "Structural. The idiom table's numeric column is third-party (Green et al. 2026 age-of-acquisition estimates); facts.md has no Chocolate Day, wish-length or language data, and a platform-wide figure beside idiom rows would not measure them (BRIEF ruling). Closes when a production probe after 9 Feb 2027 gives a per-row measure, e.g. median words per reason typed on /happy-chocolate-day pages."
+          "why": "Structural. The idiom table's numeric column is third-party (Green et al. 2026 age-of-acquisition estimates); facts.md has no Chocolate Day, wish-length, language or recipient-language data, and a platform-wide figure (48.3% phone opens) beside idiom rows it does not measure fails the batch ruling. Closes if the gifts DB can report message length or language for Chocolate Day pages after 9 February 2027, which would let a word-count column carry first-party data."
         }
       ],
-      "honestAssessment": "An answer engine has a reason to cite this over the five pages read: none of them writes for a second-language reader, gives word counts, or flags idioms, and this post carries idiom-acquisition ages from a dataset published 30 November 2026 plus a 2026 L2 idiom study no ranking page uses. It cannot overcome the news sites' domain authority, and its table carries no first-party column, so ranking will take months if it comes at all."
+      "honestAssessment": "An answer engine has a reason to cite this over the five pages read: none writes for a second-language reader, gives word counts or flags idioms, and this post carries idiom-acquisition ages from a dataset published 30 November 2026 plus a 2026 L2 idiom study no ranking page uses. It cannot overcome the news and greeting sites' domain authority, its 24 lines are untested on real second-language readers, and its table carries no first-party column, so ranking will take months if it comes at all."
     },
     "generatedAt": "2026-12-08T15:10:11.614Z"
   }
