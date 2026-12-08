@@ -50,6 +50,8 @@ Read before Phase 1. Overrides the skill and your task prompt where they conflic
   The US also has a second National Chocolate Day on 28 December (row 1 found) — verify before stating.
   The Richard Cadbury heart-shaped box (often "1861"/"1868") could not be traced to an openable record — give no year.
   Bing en-IN fetches return shopping junk; DDG html+lite both bot-challenge. Don't spend time on them.
+  chocolate-day-quotes-marathi already uses the Makar Sankranti "तिळगूळ घ्या, गोड गोड बोला" saying (mr.wikipedia)
+  and PNAS Davydova 2026 — Marathi rows 47/48 must read it, frame the saying differently, cite a different source.
   The "1550 origin" story for Chocolate Day is unsourced folklore — do not state it as fact.
   The "All you need is love…" line credited to Charles Schulz could not be sourced by two writers — do not attribute it.
 - **Lessons from Rose b1/b2 (binding):** link templates by their FULL names from the first draft. Instagram hashtags:
