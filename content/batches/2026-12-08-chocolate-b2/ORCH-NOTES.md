@@ -4,3 +4,4 @@
 - Row 63: CCS Conduct Rule 13 gift limits raised by DoPT OM 6 Aug 2019 to ₹5,000/₹2,000; an OLDER Diwali post still states ₹1,500/₹500 — owner should update it. dopt.gov.in Conduct Rules PDF linked in the corpus now 404s.
 - Row 52: jsom.org.pk peer-review status unconfirmed.
 - Row 62/64/52: native-speaker review owed (Urdu, Odia, Punjabi).
+- Source-fix queue (needs a general-purpose agent with fetch): b2 chocolate-day-captions-boyfriend (no OA peer-reviewed source after pelnus removal), b2 chocolate-day-ideas (abstract-only replacement for PLOS ONE paper).
