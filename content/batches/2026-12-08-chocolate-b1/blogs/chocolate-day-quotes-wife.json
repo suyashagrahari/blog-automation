@@ -356,7 +356,8 @@
       "Browning's 'Rabbi Ben Ezra' is not a love poem; the body says so. The same poem appears in 2026-12-02-valentine-b3 valentines-day-quotes-for-husband (a different batch; caps are per batch) — framed here as a bar-length line for a long marriage, not a husband's thank-you.",
       "Russell's Figure Piping (1903) describes royal-icing piping on chocolate grounds, not piping melted chocolate; it is cited only for the cornet-as-pen analogy and white-on-chocolate contrast. The four steps are practical instructions, not sourced lab values.",
       "facts.md has no Chocolate Day data; platform-wide lines are used only where they bear on revising short lines, phone reading and privacy, and the Raksha Bandhan 2026 lead-time line is labelled in body prose as a different festival with n = 89, used as the nearest occasion analogue.",
-      "Brief claims re-verified: Tuesday 9 Feb 2027, Sunday 7 Feb 2027 and the Propose/Teddy Day neighbours match the calendar. No brief claim found false for this row."
+      "Brief claims re-verified: Tuesday 9 Feb 2027, Sunday 7 Feb 2027 and the Propose/Teddy Day neighbours match the calendar. No brief claim found false for this row.",
+      "Phase 8 de-duplication against chocolate-day-wishes-wife: renamed the template and downside H2s (the template H2 was shared word-for-word with quotes-husband and quotes-boyfriend) and cut the Raksha Bandhan lead-time paragraph, which wishes-wife makes the same way; the \"when to give it\" section now covers only piping and hand-over timing. factsUsed drops the Raksha line (3 facts remain)."
     ],
     "auditReport": {
       "passed": [
@@ -413,10 +414,10 @@
       "failed": [
         {
           "item": "At least one table column uses first-party data",
-          "why": "Structural (BRIEF A ruling): facts.md has no Chocolate Day, Valentine-week or per-surface data, so no column can carry a measured SubhSandesh value for these four writing surfaces, and a platform-wide figure beside rows it does not measure would not pass. The table carries character budgets, tools and examples instead, with the budgets labelled as our guidance. Closes when Chocolate Day 2027 usage is queried after 9 Feb 2027 and a per-template figure exists (e.g. median reason length on /happy-chocolate-day)."
+          "why": "Structural (BRIEF §A ruling): facts.md has no Chocolate Day, Valentine-week or per-surface data, so no column can carry a measured SubhSandesh value for these four writing surfaces, and a platform-wide figure beside rows it does not measure would not pass. The table carries character budgets (labelled our guidance), tools and examples instead. Closes when Chocolate Day 2027 usage is queried after 9 Feb 2027 and a per-template figure exists (e.g. median reason length in characters on /happy-chocolate-day), which needs prod-DB read access the batch does not have."
         }
       ],
-      "honestAssessment": "Of the 10 results we saw on 8 Dec 2026, none sizes wife quotes to a writing surface, counts characters, explains how to write on chocolate or cites research, and this post does all four with the correct 2027 date and only original or public-domain lines. It cannot overcome tring's exact-match page and the authority of adobe and the news sites, the first-party table column fails structurally, and the per-surface character budgets are guidance rather than measurements."
+      "honestAssessment": "Of the 10 results we saw on 8 Dec 2026, none sizes wife quotes to a writing surface, counts characters, explains how to write on chocolate or cites research, and this post does all four with the correct 2027 date and only original or public-domain lines. It is a narrow sub-intent that a reader wanting a long copy-paste list will skip, it cannot overcome tring's exact-match page or the authority of adobe and the news sites, the character budgets are our guidance rather than measurements, and the first-party table column fails structurally."
     },
     "generatedAt": "2026-12-08T11:08:19.222Z"
   }

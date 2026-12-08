@@ -364,7 +364,8 @@
       "Rejected for caps/bans: Wilson et al. 2005 'The pleasures of uncertainty' (JPSP, the closest finding on surprise prolonging mood) because JPSP reached 3 posts once chocolate-day-wishes-love's doi.org JPSP citation is counted; Puente-Díaz & Cavazos-Arroyo 2026 (Behav Sci, PMC13603195, the closest paper on surprise in gift-giving) because Behav Sci is FULL in this batch; PMC10990800 (Psych J, Pakistani couples' gratitude) because a priorOverlap husband post already frames it; Algoe/SAGE and Frontiers gratitude papers (publisher ban); Cognition and Emotion 'Surprise me!' 2020 (Taylor & Francis).",
       "Cocoa-butter melting point deliberately not stated (melting/storage is covered in 4+ batch posts); the car-heat sentence uses a different source (Pediatrics 2005).",
       "Prices are labelled estimates (EST, Dec 2026) for India, not quotes from any seller; office parcel rules vary by employer and were not surveyed.",
-      "Brief claims checked: Chocolate Day 2027 = Tuesday 9 Feb 2027 and Rose Day Sunday 7 Feb / Valentine's Day Sunday 14 Feb verified by calendar computation; no brief claim found false."
+      "Brief claims checked: Chocolate Day 2027 = Tuesday 9 Feb 2027 and Rose Day Sunday 7 Feb / Valentine's Day Sunday 14 Feb verified by calendar computation; no brief claim found false.",
+      "Phase 8 de-duplication against chocolate-day-quotes-husband (8 of 10 top-10 URLs shared): this post keeps the placement / working-Tuesday sub-intent, the Raksha Bandhan lead-time point and the nut/diabetes downside; quotes-husband was rewritten around lines said aloud, so the two no longer share an H2, a timing section or a downside section. Template descriptions overlap by design (template-spec wording)."
     ],
     "auditReport": {
       "passed": [
@@ -421,10 +422,10 @@
       "failed": [
         {
           "item": "At least one table column uses first-party data",
-          "why": "Structural (BRIEF A ruling): facts.md has no Chocolate Day, Valentine-week or per-placement data, so no column can carry a measured SubhSandesh value for the five hiding spots, and platform-wide figures beside rows they do not measure would not pass. The table carries real timing, setup and cost values instead. Closes when Chocolate Day 2027 usage is queried after 9 Feb 2027 and a per-row figure exists (e.g. share hour of Chocolate Day pages)."
+          "why": "Structural (BRIEF §A ruling): facts.md has no Chocolate Day, Valentine-week or per-placement data, so no column can carry a measured SubhSandesh value for the five hiding spots, and a platform-wide figure beside rows it does not measure would not pass. The table carries timing, setup and estimated cost (EST, Dec 2026) instead. Closes when Chocolate Day 2027 usage is queried after 9 Feb 2027 and a per-row figure exists (e.g. share-hour distribution of /happy-chocolate-day pages, to test the 1 pm row), which needs prod-DB read access the batch does not have."
         }
       ],
-      "honestAssessment": "Of the top 10 seen on 8 Dec 2026, none gives the 2027 weekday or says where a husband should find the wish; this page is the only one organised by placement on a working Tuesday, with setup timing, a car-heat warning from a cited study, the hot-chocolate kindness experiment, and SubhSandesh's own phone-open and password figures. It still faces news and gifting domains with far more authority and an exact-match tring page, so any ranking gain will take months; the first-party table column stays failed until Chocolate Day data exists."
+      "honestAssessment": "Of the top 10 seen on 8 Dec 2026, none gives the 2027 weekday or says where a husband should find the wish; this page is the only one organised by placement on a working Tuesday, with setup timing, a cited car-heat warning and SubhSandesh's own phone-open and password figures. Its research is indirect (the hot-chocolate experiment involved strangers and the reward study used juice), it shares 8 of its top-10 URLs with chocolate-day-quotes-husband so the two may still cannibalise each other, it faces news and gifting domains with far more authority plus an exact-match tring page, and the first-party table column stays failed until Chocolate Day data exists."
     },
     "generatedAt": "2026-12-08T12:16:32.686Z"
   }

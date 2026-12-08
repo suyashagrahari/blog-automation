@@ -334,7 +334,8 @@
       "Chopik et al. 2025 is a published conference abstract (GSA, Innovation in Aging supplement): the whole text was read, but there is no full paper, so methods detail is limited to what the abstract says.",
       "Botes et al. 2026 studied UK parents over Christmas, not Indian couples during Valentine Week; the post says so and uses it only for the support-vs-mental-load distinction.",
       "No Chocolate Day or Valentine-specific usage data exist in facts.md; the build-time figure is sampled on the apology dashboard and the lead-time figure is Raksha Bandhan 2026 (n = 89), both labelled in the body.",
-      "Act time estimates in the table are our estimates (EST, Dec 2026), not measured."
+      "Act time estimates in the table are our estimates (EST, Dec 2026), not measured.",
+      "Phase 8 de-duplication against chocolate-day-quotes-wife and the wider batch: three H2s renamed (the timing H2 was shared with quotes-boyfriend, wishes-boyfriend and wishes-love; the template H2 with wishes-love), the template intro that repeated quotes-husband word-for-word was rewritten, the nut/diabetes downside now differs from quotes-wife's, and one travel wish that opened like lines in messages-best-friend and quotes-girlfriend was rewritten."
     ],
     "auditReport": {
       "passed": [
@@ -391,10 +392,10 @@
       "failed": [
         {
           "item": "At least one table column uses first-party data",
-          "why": "Structural (BRIEF A ruling): facts.md has no Chocolate Day, Valentine-week or per-situation (office / home / travel / shift) data, so no column can carry a measured SubhSandesh value for these four rows, and platform-wide figures beside rows they do not measure would not pass. The table carries estimated act time, timing and placement instead, labelled EST. Closes when Chocolate Day 2027 usage is queried after 9 Feb 2027 and a per-row figure exists."
+          "why": "Structural (BRIEF §A ruling): facts.md has no Chocolate Day, Valentine-week or per-situation (office / home / travel / shift) data, so no column can carry a measured SubhSandesh value for these four rows, and a platform-wide figure beside rows it does not measure would not pass. The table carries estimated act time, timing and placement instead, labelled EST. Closes when Chocolate Day 2027 usage is queried after 9 Feb 2027 and a per-row figure exists (e.g. share-hour of /happy-chocolate-day pages by weekday), which needs prod-DB read access the batch does not have."
         }
       ],
-      "honestAssessment": "An answer engine has a reason to cite this over the five pages read: none of them pairs a wife's wish with an act, sorts by her day, gives the 2027 date as a Tuesday, or cites research (one carries an astrology note instead), and this post adds the love-language matching null result and the mental-load finding with sources. It cannot overcome the incumbents' domain authority and volume (tring lists 100+ lines); a reader wanting a long copy-paste list may still prefer them, and ranking would take months."
+      "honestAssessment": "An answer engine has a reason to cite this over the five pages read: none pairs a wife's wish with an act, sorts by her day, gives the 2027 date as a Tuesday, or cites research, and this post adds the love-language matching null result and the mental-load finding with sources. The evidence is thinner than it looks (the Chopik result is a conference abstract, the Chen trial had 40 couples and the Botes study was about Christmas), it cannot overcome the incumbents' domain authority and volume (tring lists 100+ lines), its first-party figures are platform-wide, and ranking would take months."
     },
     "generatedAt": "2026-12-08T08:58:20.268Z"
   }

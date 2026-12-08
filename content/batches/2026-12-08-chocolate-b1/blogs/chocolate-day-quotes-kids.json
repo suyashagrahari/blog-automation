@@ -316,7 +316,8 @@
       "ICMR-NIN booklet carries no publication date in its text; publishedDate is the PDF's creation metadata (27 Jan 2025). It summarises the 2024 Dietary Guidelines for Indians.",
       "Raksha Bandhan lead-time line is a different festival and n = 89; disclosed in body prose.",
       "The Schulz-credited line is named but not printed or attributed (BRIEF §A); 'could not trace it' reflects BRIEF live notes plus our own failure to find a source.",
-      "No public-domain primary text used; the scholarly requirement is met by the SMILE cohort paper (open access, full text read)."
+      "No public-domain primary text used; the scholarly requirement is met by the SMILE cohort paper (open access, full text read).",
+      "Phase 8: split a 4-sentence paragraph; rewrote two lines that shared an opening with chocolate-day-best-wishes-girlfriend and chocolate-day-wishes-girlfriend; the classroom allergen bullet now rests on ICMR-NIN's label guidance instead of an unsourced \"milk, nuts or soy\" claim; the \"two squares after lunch\" line is tied to ESPGHAN's meal-time advice. No line suggests unlimited chocolate."
     ],
     "auditReport": {
       "passed": [
@@ -372,14 +373,14 @@
       "failed": [
         {
           "item": "At least one table column uses first-party data",
-          "why": "Structural. The table's values are USDA sugar figures and WHO's 25 g reference; facts.md holds no Chocolate Day, Valentine or child-recipient data, and per BRIEF §A a platform-wide figure placed beside rows it does not measure does not pass. Closes when a Chocolate Day 2027 probe (e.g. share of pages sent to a family member, or Normal-tier reason length) is run after 9 Feb 2027."
+          "why": "Structural (BRIEF §A ruling): the table's values are USDA sugar figures against WHO's 25 g reference; facts.md holds no Chocolate Day, Valentine or child-recipient data, and a platform-wide figure placed beside rows it does not measure does not pass. Closes when a Chocolate Day 2027 probe (e.g. share of /happy-chocolate-day pages sent to a family member, or Normal-tier reason length) is run after 9 Feb 2027 with prod-DB read access."
         },
         {
           "item": "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
-          "why": "Partial. The SMILE cohort, ESPGHAN and ICMR-NIN under-2 line are specific to children's sugar, but the WHO healthy-diet fact sheet and the USDA milk-chocolate entry could sit in another gift or health row of this batch. Kept because the post's per-piece table needs a nutrient database and a WHO baseline; would close by replacing USDA with an Indian food-composition table (IFCT 2017) if a chocolate entry with sugar values is confirmed."
+          "why": "Partial, still open. The SMILE cohort, ESPGHAN and the ICMR-NIN under-2 rule are specific to children's sugar, but the WHO healthy-diet fact sheet and the USDA milk-chocolate entry could sit unchanged in another gift or health row. Blocker: the per-piece table needs a nutrient database and a percentage baseline, and no child-specific open source for chocolate sugar was found. Closes by replacing USDA with an Indian food-composition table (IFCT 2017) if a chocolate entry with sugar values can be fetched, and the WHO 25 g baseline with ICMR-NIN's own 5% line."
         }
       ],
-      "honestAssessment": "An answer engine has a reason to cite this over the five pages analysed: it is the only one built for 9 February with lines by sender and a sourced, per-piece sugar answer (WHO 2026, ICMR-NIN under-2 rule, ESPGHAN, SMILE cohort) plus a classroom allergy checklist, where the #1 result is a World Chocolate Day page with unsourced health claims. The quotes themselves are only better-written originals, the first-party data says little about children, and the domain is far weaker than the incumbents, so expect months, not weeks."
+      "honestAssessment": "An answer engine has a reason to cite this over the five pages analysed: it is the only one built for 9 February with lines by sender and a sourced, per-piece sugar answer (WHO 2026, ICMR-NIN under-2 rule, ESPGHAN, SMILE cohort) plus a classroom allergy checklist, where the #1 result is a World Chocolate Day page with unsourced health claims. The quotes themselves are only better-written originals, the SubhSandesh templates are built for couples and only the plain one suits a child, the first-party data says nothing about children, two sources fail the swap test and the domain is far weaker than the incumbents, so expect months, not weeks."
     },
     "generatedAt": "2026-12-08T08:33:19.117Z"
   }

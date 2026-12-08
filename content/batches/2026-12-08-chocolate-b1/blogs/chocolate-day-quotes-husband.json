@@ -360,7 +360,8 @@
       "Bradstreet's poem is quoted from Helen Campbell's biography (Gutenberg #6854), which gives no composition or first-printing year for it; the post therefore states no year. The same poem appears in other site posts (valentines-poems-for-husband, valentines-day-quotes-for-husband); this post quotes only the two 'repay' lines, used once before outside this batch.",
       "facts.md has no Chocolate Day or Valentine data; the Raksha Bandhan 2026 lead-time line is labelled in the body as the nearest occasion analogue (n = 89). Table lengths are an editorial recommendation and are labelled as such.",
       "Wikipedia API returned HTTP 429 (sibling load); every sameAs title↔QID pair was verified via the Wikidata wbgetentities API (enwiki sitelinks) instead, which returns the same pairing.",
-      "Chocolate Day 2027 = Tuesday 9 February 2027 recomputed (1 Jan 2027 is a Friday; 63 days from 8 Dec 2026). The brief's calendar matched; no brief claim found false."
+      "Chocolate Day 2027 = Tuesday 9 February 2027 recomputed (1 Jan 2027 is a Friday; 63 days from 8 Dec 2026). The brief's calendar matched; no brief claim found false.",
+      "Phase 8 de-duplication against chocolate-day-wishes-husband (8 of 10 top-10 URLs shared): this post was moved to the \"said aloud\" sub-intent. Its lunch-text timing section, Raksha Bandhan lead-time point and nut/diabetes downside were cut (they stay in wishes-husband), the table's timing column became \"how to say it\", and the 2.5-hour edit-gap fact replaced the Raksha line. The two posts may still be read by Google as one intent."
     ],
     "auditReport": {
       "passed": [
@@ -417,10 +418,10 @@
       "failed": [
         {
           "item": "At least one table column uses first-party data",
-          "why": "Structural (BRIEF A ruling): facts.md has no Chocolate Day, Valentine-week or per-marriage-stage data, so no column can carry a measured SubhSandesh value for these five rows, and platform-wide figures beside rows they do not measure would not pass. The table carries real thank-for / length / timing values instead. Closes when Chocolate Day 2027 usage is queried after 9 Feb 2027 and a per-row figure exists (e.g. reason count or letter length per template)."
+          "why": "Structural (BRIEF §A ruling): facts.md has no Chocolate Day, Valentine-week or per-marriage-stage data, so no column can carry a measured SubhSandesh value for these five rows, and a platform-wide figure beside rows it does not measure would not pass. The table carries thank-for, length and how-to-say-it values instead. Closes when Chocolate Day 2027 usage is queried after 9 Feb 2027 and a per-row figure exists (e.g. median reason length on /happy-chocolate-day split by sender), which needs prod-DB read access the batch does not have."
         }
       ],
-      "honestAssessment": "Of the 10 pages we saw on 8 Dec 2026, none sorts husband quotes by stage of marriage, writes them as specific thank-yous, cites couples research on expressed gratitude or credits a quote to a named author, and this post does all four with the correct 2027 date. It cannot overcome the domain authority of tring and the news sites, the first-party table column fails structurally, and one of its three papers was read only as an abstract."
+      "honestAssessment": "Of the 10 pages we saw on 8 Dec 2026, none sorts husband quotes by stage of marriage, writes them as specific thank-yous meant to be said aloud, cites couples research on expressed gratitude or credits a quote to a named author; this post does all four with the correct 2027 date, which is a real but narrow edge. It shares 8 of its top-10 URLs with chocolate-day-wishes-husband and may still cannibalise it, it cannot overcome tring's exact-match page or the news sites' authority, its first-party figures are platform-wide rather than Chocolate Day data, the first-party table column fails structurally, and Visserman 2018 was read only as an abstract."
     },
     "generatedAt": "2026-12-08T08:33:38.717Z"
   }
