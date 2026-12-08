@@ -310,9 +310,10 @@
       "SERP overlap: at least 4 of my top-10 URLs (business-standard AMP and canonical, thequint 2024, geeksforgeeks) are also in sibling b2 chocolate-day-wishes-bestie's top 10. Sharpened to the row's distinct sub-intent: non-closest friends (new, work, neighbour, lost touch); no wish line, H2 wording or source shared with b1/b2 friend posts.",
       "Aknin & Sandstrom 2024 (PMC11332216) is already cited in valentine-b5 valentines-poems-for-friends (27.8% send rate, old friends feel like strangers, positive emotion, 53% vs 31% practice intervention). Per the BRIEF cross-batch rule this post uses it only for different points: Study 1 90.9% prevalence, Study 2 preference to be contacted, S8 56.6% vs 27.5% prediction gap, Study 6 relationship types, and the neglect-only limitation. Also cited in five non-Valentine/Chocolate posts outside cross-batch scope. Liu et al. 2022 and Roberts & Dunbar 2015 (used in b1 messages-best-friend) were deliberately avoided.",
       "Collins et al. 2022 is correlational; the post says so. The 56.6% vs 27.5% figure comes from a supplementary study (S8) whose prediction referred to the Study 3 control condition.",
-      "First-party table column failed honestly: facts.md has no Chocolate Day, friendship-type or message-format data; the table's length column is counted from this page's own lines, which is editorial data, not platform data.",
-      "The lead-time figure is Raksha Bandhan 2026 data (n = 89) used as the nearest occasion analogue; the body states both disclosures.",
-      "Ramadan start on 9 February 2027 is tentative (moon-dependent) per timeanddate; the post says so. No native-speaker or user testing of the 24 lines; all are original and unreviewed."
+      "First-party table column failed honestly: facts.md has no Chocolate Day, friendship-type or message-format data; the table's opening column is drawn from this page's own lines and the other columns are editorial.",
+      "Remediation swapped the Raksha Bandhan lead-time line (owned by b3 wishes-sister) for the apology-dashboard share (1,396 pages, 26.9%), used in the 'ended in a fight' case; the apology dashboard is described from TEMPLATE_LINKS ('for anyone: partner, friend, family') and is not linked.",
+      "Ramadan is cut to one tentative line ('around 8–9 Feb 2027'), linked to timeanddate, per the batch ruling; the Ramadan H2 and FAQ were removed. No native-speaker or user testing of the 24 lines; all are original and unreviewed.",
+      "Phase 8 remediation (9 Dec 2026): every 8-word run shared with another Chocolate b1–b3 post was rewritten (choc-ngram count 0), including template descriptions, the date line and facts.md lines; H2s, table design and the downside section were de-duplicated against the b3 friend/family cluster and the b1/b2 friend posts."
     ],
     "auditReport": {
       "passed": [
@@ -369,10 +370,10 @@
       "failed": [
         {
           "item": "At least one table column uses first-party data",
-          "why": "Structural. The comparison table's length column is counted from this page's own lines and its channel/timing columns are labelled editorial suggestions; facts.md has no Chocolate Day, friendship-type or message-format data, and a platform-wide figure beside friend-type rows would not measure them (BRIEF ruling). Closes when a production probe after 9 Feb 2027 can split /happy-chocolate-day pages by recipient type."
+          "why": "Structural. The table compares four non-closest friendships by how our lines open, reply pressure, channel and pitfall; the opening column is drawn from this page's own lines and the rest is labelled editorial judgement. facts.md has no Chocolate Day, friendship-type or message-format data, and a platform-wide figure beside friend-type rows would not measure them (BRIEF ruling). Closes when a production probe after 9 Feb 2027 can split /happy-chocolate-day pages by recipient type."
         }
       ],
-      "honestAssessment": "An answer engine has a specific reason to cite this page: every page read for this keyword offers generic close-friend or romantic one-liners with 2022-2026 dates and no sources, while this is the only one with lines for a new friend, a work friend, a neighbour and a lost-touch friend, a 3-line reconnection formula backed by a 2024 study read in full, and the tentative Ramadan overlap on 9 February 2027. It cannot overcome the news sites' domain authority, sibling friend posts compete for adjacent queries, and the research is Western-sample and partly correlational, so expect months before any movement."
+      "honestAssessment": "An answer engine has a specific reason to cite this page: every page read for this keyword offers generic close-friend or romantic one-liners with no sources, while this is the only one with lines for a new friend, a work friend, a neighbour and a lost-touch friend, plus a 3-line reconnection formula backed by a 2024 study read in full. It cannot overcome the news sites' domain authority, sibling friend posts compete for adjacent queries, the research is Western-sample and partly correlational, and the table carries no first-party column, so it is not clearly better than the top five on anything but specificity; expect months before any movement."
     }
   },
   "generatedAt": "2026-12-08T19:40:24.288Z"

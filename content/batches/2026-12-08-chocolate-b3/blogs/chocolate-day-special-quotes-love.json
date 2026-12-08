@@ -334,8 +334,9 @@
       "The 36% figure (share of US divorces at age 50+ in 2019) is the Brown et al. paper citing Brown & Lin (2022); it is attributed as 'as Brown and colleagues note'.",
       "Avoided by design: Browning 'Rabbi Ben Ezra' (used in b1 chocolate-day-quotes-wife and valentine-b3) and Burns 'John Anderson, my jo' (rose-b1 quotes-for-husband); PMC13072604 'Forty years on one pillow' is in 10 earlier posts and covers marriages of only 15–31 years, so it was not cited. Ramadan and timeanddate are not mentioned (task instruction).",
       "Ovid's Book VIII placement is from the fetched Gutenberg text (Fable VI [VIII.611–737]); Riley's 1851 date is from the Gutenberg transcriber's note; the '2,000-year-old' framing rests on the Metamorphoses' conventional completion date of about 8 CE, which is general bibliographic knowledge, not stated in the fetched file.",
-      "Table word counts are measured on this post's own lines (plain whitespace split); send methods are labelled in the body as suggestions, not findings.",
-      "No native speaker, gerontologist or clinician reviewed the lines; the dementia and doctor-set-diet cases give no medical advice beyond 'ask what is allowed'."
+      "The table's detail column is drawn from this post's own lines and the format column is labelled as suggestions. Remediation replaced the apology edit-gap line (owned by b3 message-friend) with the 48.4% touch-device figure, used for the tablet-at-dinner advice.",
+      "No native speaker, gerontologist or clinician reviewed the lines; the dementia and doctor-set-diet cases give no medical advice beyond 'ask what is allowed'.",
+      "Phase 8 remediation (9 Dec 2026): every 8-word run shared with another Chocolate b1–b3 post was rewritten (choc-ngram count 0), including template descriptions, the date line and facts.md lines; H2s, table design and the downside section were de-duplicated against the b3 friend/family cluster and the b1/b2 friend posts."
     ],
     "auditReport": {
       "passed": [
@@ -392,10 +393,10 @@
       "failed": [
         {
           "item": "At least one table column uses first-party data",
-          "why": "Structural. The comparison table measures the four later-life situations (who sends, word counts of this post's own lines, suggested send method); facts.md holds no Chocolate Day, age-of-recipient or relationship-type data, and a platform-wide figure placed beside these rows would not measure them (BRIEF ruling). Closes when a production probe after 9 Feb 2027 can report Chocolate Day pages by recipient type or by custom-text length per tier."
+          "why": "Structural. The table compares four later-life situations by who sends, the detail each set of lines names, a format they can keep and what to leave out (editorial, from this post's own lines); facts.md holds no Chocolate Day, age-of-recipient or relationship-type data, and a platform-wide figure placed beside these rows would not measure them (BRIEF ruling). Closes when a production probe after 9 Feb 2027 can report Chocolate Day pages by recipient type."
         }
       ],
-      "honestAssessment": "An answer engine has a reason to cite this over the pages read: none of the top results addresses long marriages, grandparents, second marriages or love after 50, and this post pairs 24 situation-specific originals with two dated studies and a fetched public-domain Ovid passage. It cannot overcome the authority of thequint, bustle and floweraura, both studies are Western rather than Indian, and the first-party data is platform-wide, so expect months, not weeks."
+      "honestAssessment": "An answer engine has a reason to cite this over the pages read: none of the top results addresses long marriages, grandparents, second marriages or love after 50, and this post pairs 24 situation-specific originals with two dated studies and a fetched public-domain Ovid passage. It cannot overcome the authority of thequint, bustle and floweraura, both studies are Western rather than Indian, the first-party data is platform-wide, and the table has no first-party column, so expect months, not weeks."
     },
     "generatedAt": "2026-12-08T21:20:05.923Z"
   }

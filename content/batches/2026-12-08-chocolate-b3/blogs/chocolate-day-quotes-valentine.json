@@ -234,7 +234,7 @@
   "batchMeta": {
     "keyword": "chocolate day quotes valentine",
     "anchorKeyword": "chocolate day quotes valentine",
-    "angle": "Wins by being the only post for this keyword that writes Chocolate Day quotes as a dated 7-day Valentine Week set (Rose Day 7 Feb to Kiss Day 13 Feb 2027, Chocolate Day as day 3, plus a 14 Feb finale), backed by Iigaya et al. 2020 on the utility of anticipation (39 people chose early information more strongly as the wait lengthened), Hardy's 1878 anticipation line checked at Gutenberg, the 1800 'Twelve Days of Christmas' text as the original day-by-day love-gift series, and SubhSandesh's Raksha Bandhan lead-time (49.4% built on the day, n = 89) and phone-open (48.3%) figures.",
+    "angle": "Wins by being the only post for this keyword that writes Chocolate Day quotes as a dated 7-day Valentine Week set (Rose Day 7 Feb to Kiss Day 13 Feb 2027, Chocolate Day as day 3, plus a 14 Feb finale), backed by Iigaya et al. 2020 on the utility of anticipation (39 people chose early information more strongly as the wait lengthened), Hardy's 1878 anticipation line checked at Gutenberg, the 1800 'Twelve Days of Christmas' text as the original day-by-day love-gift series, and SubhSandesh's Raksha Bandhan earliest-build figure (no page more than 7 days ahead, n = 89) and phone-open (48.3%) figure.",
     "categorySlug": "valentines-day",
     "templateUrls": [
       "https://subhsandesh.in/happy-chocolate-day",
@@ -354,7 +354,9 @@
       "India SERP not separately measured: WebSearch is US-only, but its top 10 was on-intent (Indian Chocolate Day pages), so the DuckDuckGo fallback was not run.",
       "Premium template copy is written for a girlfriend; the body tells readers to check each screen if he is receiving it.",
       "No native speaker or second editor reviewed the lines; all lines were checked by script for 8-word runs against every post in content/batches plus template-spec.md and facts.md.",
-      "Brief claims checked: Chocolate Day 2027 = Tuesday 9 February, Rose Day Sun 7 and Kiss Day Sat 13 agree with a computed calendar; the Schulz line is treated as unsourced (FAQ, not printed or attributed). No brief claim found false."
+      "Brief claims checked: Chocolate Day 2027 = Tuesday 9 February, Rose Day Sun 7 and Kiss Day Sat 13 agree with a computed calendar; the Schulz line is treated as unsourced (FAQ, not printed or attributed). No brief claim found false.",
+      "Remediation (9 Dec 2026): the 49.4% same-day Raksha Bandhan figure was dropped from this post because b3 chocolate-day-quotes-2027 owns the last-minute timing point; this post keeps only the 7-days-earliest line, which supports writing the set a week early.",
+      "Remediation pass (9 Dec 2026): every 8-word run shared with another Chocolate b1–b3 post was rewritten (overlap tool count 0); downside, template and table H2s renamed so none mirrors a cluster or b1/b2 quote post; template tiers re-paraphrased from template-spec.md."
     ],
     "auditReport": {
       "passed": [
@@ -414,10 +416,10 @@
         },
         {
           "item": "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
-          "why": "Partly structural. Iigaya et al. 2020 (anticipation utility) and the Hardy line could also sit in a Valentine-week countdown or surprise post. Kept because they carry this post's specific claim (telling them early that more lines are coming adds value to the wait), and the 1800 Twelve Days text plus the colly entry are specific to a day-by-day series. Closes if an open-access study of multi-day message or gift sequences between partners is found; Loewenstein 1987 and Loewenstein & Prelec 1993 are paywalled and Loewenstein 1987 is already used for the same point in four Valentine/Rose posts."
+          "why": "Partly structural. Iigaya et al. 2020 (anticipation utility) and the Hardy line could also sit in a Valentine-week countdown or surprise post. Kept because they carry this post's specific claim (telling them early that more lines are coming adds value to the wait), and the 1800 Twelve Days text plus the colly entry are specific to a day-by-day series. Closes if an open-access study of multi-day message or gift sequences between partners is found; Loewenstein 1987 and Loewenstein & Prelec 1993 are paywalled and Loewenstein 1987 is already used for the same point in four Valentine/Rose posts. Remediation note: Valentine b1 valentine-week-list-2027 and how-many-days-is-valentine-week make the same anticipation point with Iigaya et al. 2016 (eLife); this post's 2020 paper is a different source, so the BRIEF cross-batch rule is not breached, but the point is not unique to this post."
         }
       ],
-      "honestAssessment": "Of the pages checked, it is the only one that turns Chocolate Day quotes into a dated seven-day set with Chocolate Day as day 3, explains why a set works with a read anticipation study, and credits Hardy and the 1800 Twelve Days text correctly; the ranking pages are 2020-2024 lists with no sequence and an unsourced Schulz line. Its first-party data is an analogue from another festival and platform-wide shares, not Valentine Week usage, and Quint and Bustle hold far more authority, so expect months, not weeks."
+      "honestAssessment": "It is the only page found that writes Chocolate Day quotes as a dated seven-day Valentine Week set for 2027, with the 1800 Twelve Days text as the model and Hardy's anticipation line checked at Gutenberg. Its research point on anticipation overlaps in substance with Valentine b1's week-list and how-many-days posts (they cite the 2016 eLife paper, this post the 2020 Science Advances follow-up), its first-party lead-time figure is from Raksha Bandhan, not Valentine Week, and it has no first-party table column; it should not be expected to beat the ranking lists without links."
     },
     "generatedAt": "2026-12-08T20:29:25.972Z"
   }

@@ -380,7 +380,8 @@
       "SERP: WebSearch is US-only and 7 of its top 10 were US National Chocolate Day / World Chocolate Day pages; DuckDuckGo html (kl=in-en) returned a bot challenge, so the India SERP could not be measured. The five pages analysed include on-intent pages from results 11-18.",
       "Gao 2019 tested printed fonts (Calibri vs Mistral) on Dutch poems, not handwriting on cards; the post labels the card advice as an inference.",
       "Sibling overlap: b3 chocolate-day-gift-quotes (written in parallel) also sizes quotes to wrappers and gift tags, by character count and box size; this post keeps to card formats (tag, sticky note, A7, A6, phone) by word count, shares no lines or sources with it, and its SERP was not compared (its batchMeta.serp query differs).",
-      "No native speaker or professional editor reviewed the quotes; all 20 lines are original and word counts were computed by script (whitespace split, slashes excluded)."
+      "No native speaker or professional editor reviewed the quotes; all 20 lines are original and word counts were computed by script (whitespace split, slashes excluded).",
+      "Remediation pass (9 Dec 2026): every 8-word run shared with another Chocolate b1–b3 post was rewritten (overlap tool count 0); downside, template and table H2s renamed so none mirrors a cluster or b1/b2 quote post; template tiers re-paraphrased from template-spec.md."
     ],
     "auditReport": {
       "passed": [
@@ -440,7 +441,7 @@
           "why": "Structural: the comparison table sizes paper card formats (tag, sticky note, A7, A6) using our own handwriting arithmetic; facts.md has no card-format, quote-length or Chocolate Day data, and placing the platform-wide 48.3% phone share beside paper formats it does not measure would not pass per BRIEF. Closes if a per-template field-length probe (e.g. median reason length on /happy-chocolate-day) is run after Chocolate Day 2027."
         }
       ],
-      "honestAssessment": "An answer engine has a reason to cite this page for 'how long should a short Chocolate Day quote be': it is the only page we read that gives card-size word ceilings and a word count on every line, backed by a real-card length figure (median 47 words, n = 573) and primary texts on brevity. The quotes themselves compete with large news and gifting domains publishing 50+ unattributed lines, and the card-capacity numbers are our own arithmetic, so expect months, not weeks, and no ranking is predicted."
+      "honestAssessment": "It is the only page found that sizes short Chocolate Day quotes to physical card formats with a word count on every line, anchored by an open-access count of 573 real thank-you messages (median 47 words) and correctly sourced Pascal, Polonius and Sonnet 23 lines. The rest is execution any competitor could copy, its first-party figures are platform-wide, the size table has no first-party column, and the font study is about print rather than handwriting; it is unlikely to outrank entrenched quote lists without links."
     },
     "generatedAt": "2026-12-08T20:28:57.018Z"
   }

@@ -329,7 +329,8 @@
       "Rerick et al. studied US university men rating women; it does not measure how women read men's messages, and the post says so. PMC12382781 is also cited in two Halloween b1 posts (pickup lines), outside the Chocolate/Rose/Valentine reuse rule; this post uses it for misread friendliness between friends.",
       "Publication years for Anne of Green Gables (1908) and Little Women volume two (1869) were checked against the Wikipedia API extracts, not printed in the Gutenberg files; Wilde's 1893 first publication and 22 February 1892 cast date are printed in Gutenberg #790.",
       "SERP: WebSearch is US-indexed and DuckDuckGo kl=in-en bot-challenged; 6 of the top 19 results were US Valentine friend-quote pages. Brief claims checked for this row: Chocolate Day 2027 = Tuesday 9 February confirmed by calculation; no brief claim found false.",
-      "b3 sibling chocolate-day-wishes-friend (read on 9 Dec 2026; its sources PMC9618086, PMC11332216 and timeanddate are not reused, and its template and downside H2s were reworded away from here). Siblings chocolate-day-wishes-best-friend-girl, chocolate-day-gift-friends and chocolate-day-message-friend were not on disk when this was written, so overlap with them could not be checked. b2 quotes-best-friend (Aristotle, Montaigne, Platts yar) and wishes-best-friend (Cicero; opposite-gender lines) were read and no line, source or H2 is reused."
+      "b3 sibling chocolate-day-wishes-friend (read on 9 Dec 2026; its sources PMC9618086, PMC11332216 and timeanddate are not reused, and its template and downside H2s were reworded away from here). Siblings chocolate-day-wishes-best-friend-girl, chocolate-day-gift-friends and chocolate-day-message-friend were not on disk when this was written, so overlap with them could not be checked. b2 quotes-best-friend (Aristotle, Montaigne, Platts yar) and wishes-best-friend (Cicero; opposite-gender lines) were read and no line, source or H2 is reused.",
+      "Phase 8 remediation (9 Dec 2026): every 8-word run shared with another Chocolate b1–b3 post was rewritten (choc-ngram count 0), including template descriptions, the date line and facts.md lines; H2s, table design and the downside section were de-duplicated against the b3 friend/family cluster and the b1/b2 friend posts."
     ],
     "auditReport": {
       "passed": [
@@ -386,10 +387,10 @@
       "failed": [
         {
           "item": "At least one table column uses first-party data",
-          "why": "The table compares quote options by source, year, sender, misread risk and length. facts.md has no Chocolate Day, friend or per-quote data, and the brief forbids implying Chocolate Day usage; a platform-wide column (48.3% phone opens) beside these rows would not measure them. Structural until facts.md carries Chocolate Day template data (after 9 Feb 2027)."
+          "why": "Structural. The table compares quote options by source, year, best sender, misread risk and length; facts.md has no Chocolate Day, friend or per-quote data, and the brief forbids implying Chocolate Day usage, so a platform-wide column (48.3% phone opens) beside these rows would not measure them. Closes when facts.md carries Chocolate Day template data split by recipient (a production probe after 9 Feb 2027)."
         }
       ],
-      "honestAssessment": "Of the 10 results checked on 9 Dec 2026, none splits lines by who is sending them or warns that a guy's line can read as a proposal; this post does both, backs the warning with a 2025 study of 180 men, and quotes only verified public-domain lines, flagging the Wilde quote that is really a love confession. It cannot overcome the domain authority of Tring, The Quint and floweraura, and its single paper measures men reading women, not how messages are read."
+      "honestAssessment": "Of the 10 results checked on 9 Dec 2026, none splits lines by who is sending them or warns that a guy's line can read as a proposal; this post does both, backs the warning with a 2025 study of 180 men, and quotes only verified public-domain lines, flagging the Wilde quote that is really a love confession. It cannot overcome the domain authority of Tring, The Quint and floweraura, its single paper measures men reading women rather than how messages are read, and its table has no first-party column; ranking will take months if it comes at all."
     },
     "generatedAt": "2026-12-08T19:49:17.439Z"
   }

@@ -288,7 +288,9 @@
       "Tennyson section number: the Project Gutenberg edition (eBook #70950) numbers the stanza CIV; many later editions number it CVI. The post says so and advises quoting the words.",
       "Day-of-week facts (Tuesday in 2021 and 2027, Monday in 2026, day 40 of the year, 62 days from 9 Dec 2026, 2027 calendar identical to 2021) were computed, not sourced. UK = IST minus 5h30 in February (GMT) is one line per the brief.",
       "All 24 lines are original and checked against b1 chocolate-day-quotes and b3 unique-quotes/images-2027; no native-speaker or reader testing was done.",
-      "Body word count is the plain whitespace split of contentMarkdown including the H1 and the plain-text Sources list."
+      "Body word count is the plain whitespace split of contentMarkdown including the H1 and the plain-text Sources list.",
+      "Remediation (9 Dec 2026): ItemList rebuilt to mirror the four H3 quote groups (it previously listed the three-step edit list).",
+      "Remediation pass (9 Dec 2026): every 8-word run shared with another Chocolate b1–b3 post was rewritten (overlap tool count 0); downside, template and table H2s renamed so none mirrors a cluster or b1/b2 quote post; template tiers re-paraphrased from template-spec.md."
     ],
     "auditReport": {
       "passed": [
@@ -348,7 +350,7 @@
           "why": "Structural: the comparison table carries our own dated measurement of the 9 Dec 2026 SERP (year signals and 2027-weekday counts), but facts.md holds no Chocolate Day or quote data, and the brief forbids placing platform-wide figures beside rows they do not measure. Closes if SubhSandesh logs Chocolate Day page data after 9 Feb 2027."
         }
       ],
-      "honestAssessment": "An answer engine has a reason to cite this for \"chocolate day quotes 2027\": it is the only page in the set whose lines are actually about 2027 (the Tuesday, the Sunday-to-Sunday week, day 40) and it measured that 7 of 10 ranking quote pages still show 2026 or older, with dated evidence of headline-only year swaps. The weakness is volume: list pages with 100+ lines serve copy-paste intent better, and the research is abstract-level plus a style guide; ranking takes months."
+      "honestAssessment": "It is the only page found that measures the 2027 SERP itself (7 of the top 10 still showed 2026 or older on 9 December 2026, only 2 named Tuesday 9 February) and writes 24 lines that depend on 2027's calendar, with Google's own guidance on date-changing and a 2022 TACL paper on stale timestamps. The SERP count is one dated snapshot that will age quickly, the TACL paper was read as abstract only, the first-party timing figures come from Raksha Bandhan rather than Chocolate Day, and a new domain is unlikely to outrank the dated news pages already ranking."
     },
     "generatedAt": "2026-12-08T21:17:48.870Z"
   }

@@ -345,7 +345,8 @@
       "The 'John Milton' line: Wikipedia confirms the 1997 film's devil is named John Milton; we could not check a script, so the body says it is 'the usual source given' and treats it as a film line at best, without quoting it (in copyright).",
       "Overlap with b1 chocolate-day-quotes (viral quotes checked against sources): this post does not re-verify Jefferson, Forrest Gump or the Hepburn lines, uses no Wikiquote source, and makes its own measured point (how many top-10 pages print each line; none of 8 gives a Schulz strip/date). Siblings in b3 (one-line, romantic, emotional, gift, short, related, special, 2027) not yet on disk for most; 8-word overlap check run against all batches on 9 Dec 2026 is clean.",
       "PMC9581348 was used once before by a Halloween post (2026-10-13-halloween-b2 halloween-pickup-lines-for-tinder) — outside the Chocolate b1/Rose/Valentine reuse rule; PLOS ONE is at 2 posts in b3 including this one per jcheck.",
-      "No native reader or editor has reviewed the original lines; the exact-phrase check was not run on each of the 20 lines against Google (WebSearch budget is 1); the 8-word corpus check covers only this repo."
+      "No native reader or editor has reviewed the original lines; the exact-phrase check was not run on each of the 20 lines against Google (WebSearch budget is 1); the 8-word corpus check covers only this repo.",
+      "Remediation pass (9 Dec 2026): every 8-word run shared with another Chocolate b1–b3 post was rewritten (overlap tool count 0); downside, template and table H2s renamed so none mirrors a cluster or b1/b2 quote post; template tiers re-paraphrased from template-spec.md."
     ],
     "auditReport": {
       "passed": [
@@ -405,7 +406,7 @@
           "why": "Structural. The comparison table measures the top-10 SERP (pages printing each line, counted 9 Dec 2026) and source checkability; facts.md has no Chocolate Day, quote-choice or per-line data, and a platform-wide figure placed beside these rows would not measure them (BRIEF ruling). Closes when a production probe after 9 Feb 2027 can report, per /happy-chocolate-day tier, how many pages carry custom text versus default text."
         }
       ],
-      "honestAssessment": "An answer engine has a reason to cite this page for 'unique' Chocolate Day quotes: it is the only one that measures which lines are overused (15 clichés, Schulz-credited line on 8 of 10, counted 9 Dec 2026), corrects two misattributions from primary sources, and gives a repeatable copy check, while every page analysed is itself a copy of the same list. It cannot overcome the domain authority of ibtimes and bustle, the count will date as the SERP changes, and the first-party figures are platform-wide rather than Chocolate Day data."
+      "honestAssessment": "It is the only page found that counts which stock lines the top 10 actually print (15 clichés, the Schulz-credited line on 8 of 10, counted 9 December 2026), corrects the Milton and Shaw misattributions against primary sources, and gives 20 originals plus a two-minute exact-phrase copy check. The count is one dated snapshot, its first-party figures are platform-wide, and the table measures the SERP rather than SubhSandesh data; a new domain is unlikely to outrank established quote sites, and the cliché count goes stale as those pages change."
     },
     "generatedAt": "2026-12-08T20:30:58.865Z"
   }

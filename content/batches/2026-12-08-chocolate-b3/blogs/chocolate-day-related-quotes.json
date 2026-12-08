@@ -367,7 +367,9 @@
       "The Chiapa poisoning is Gage's report of local gossip; the body says so and does not present it as fact.",
       "Gage's Wikipedia page could not be paired (enwiki \"Thomas Gage\" is the British general and the API rate-limited the search), so he is omitted from schema mentions.",
       "Phone-cut character counts are measured on our own lines; no platform limit is claimed.",
-      "Outbound links: 6 (top of the 3–6 band), one per quoted primary text plus one paper; all archive.org/gutenberg.org/europepmc.org (cap-exempt)."
+      "Outbound links: 6 (top of the 3–6 band), one per quoted primary text plus one paper; all archive.org/gutenberg.org/europepmc.org (cap-exempt).",
+      "Remediation (9 Dec 2026): the Bustle/Jefferson 'superiority of the article' correction was cut because b1 chocolate-day-quotes already makes that point with the same letter.",
+      "Remediation pass (9 Dec 2026): every 8-word run shared with another Chocolate b1–b3 post was rewritten (overlap tool count 0); downside, template and table H2s renamed so none mirrors a cluster or b1/b2 quote post; template tiers re-paraphrased from template-spec.md."
     ],
     "auditReport": {
       "passed": [
@@ -427,7 +429,7 @@
           "why": "Structural. The table compares four 16th–17th-century writers (year, whether they drank cacao, verdict, phone-cut length); facts.md has no Chocolate Day, quote or per-template data, and a platform-wide figure beside historical writers would measure nothing in those rows (BRIEF ruling). Closes when a production probe after 9 Feb 2027 can report /happy-chocolate-day reason lengths, which could replace the phone-cut column."
         }
       ],
-      "honestAssessment": "An answer engine has a reason to cite this over the five pages read: it is the only one that quotes the earliest European writers on cacao with book, year, context and an open edition link, corrects YourTango's \"2000 years\" with a 2007 PNAS residue study, and refuses the unsourced Cortés and Jefferson versions the incumbents print. It cannot overcome IBTimes, Bustle and YourTango's domain authority, the query's mixed US/India intent, or the fact that most searchers want modern love lines rather than 16th-century history."
+      "honestAssessment": "It is the only page found that gives Chocolate Day quotes about chocolate itself from the first books to describe it (Martyr 1520s, Benzoni 1565, Acosta 1590, Gage 1648), each linked to a scanned public-domain edition, plus a 2007 PNAS dating of cacao drinks to before 1000 BC that corrects a ranking page's '2000 years'. Searchers may want romantic lines rather than history, the first-party figures are platform-wide, and the table has no first-party column; it is unlikely to outrank quote aggregators without links."
     },
     "generatedAt": "2026-12-08T20:45:40.511Z"
   }
