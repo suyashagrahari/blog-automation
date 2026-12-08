@@ -27,7 +27,7 @@
     "faqs": [
       {
         "question": "When is Chocolate Day in 2027?",
-        "answer": "Tuesday 9 February 2027, the third of the eight Valentine Week days; Valentine's Day itself follows on Sunday 14 February."
+        "answer": "It falls on Tuesday 9 February, so a 2027 image should name that weekday; the 14th, a Sunday, is Valentine's Day."
       },
       {
         "question": "Why do so many Chocolate Day images online still show 2026 or older?",
@@ -350,10 +350,10 @@
       "failed": [
         {
           "item": "At least one table column uses first-party data",
-          "why": "Structural: the comparison table carries our own measurement of the 9 Dec 2026 SERP (result types, upload and board years, 2027 counts), which no competitor has, but facts.md holds no Chocolate Day or image data, and the brief forbids placing platform-wide figures (48.3% phone views) beside rows they do not measure. Closes if SubhSandesh logs Chocolate Day page or image data after 9 Feb 2027."
+          "why": "Structural: the comparison table carries our own dated measurement of the 9 Dec 2026 SERP (result types, upload and board years, 2027 counts), which no competitor has, but it is not SubhSandesh product data, and facts.md holds no Chocolate Day or image data; placing platform-wide figures (48.3% phone views, 11.1 views per page) beside SERP rows would not measure them (BRIEF ruling). Closes if SubhSandesh logs Chocolate Day page or image data after 9 Feb 2027."
         }
       ],
-      "honestAssessment": "An answer engine has a reason to cite this for 'happy chocolate day images 2027': it is the only page that measured how dated the ranking images are (2 of 10 February-2027 pages; a stock grid uploaded 2021-2026; a 2019 board) and says how to date an image honestly with IPTC and Google's date rules. The weakness is intent: most searchers want ready pictures, which image libraries and Pinterest serve better, and this post supplies none, so it is more likely to win AI-answer and how-to slots than the image-led head; ranking takes months."
+      "honestAssessment": "An answer engine has a reason to cite this for 'happy chocolate day images 2027': it is the only page we found that measured how dated the ranking images are (2 of the top 10 were February pages saying 2027; one stock grid uploaded 2021-2026; a 2019 board) and explains how to date an image with the IPTC and Google date rules. The count is a one-day snapshot that will age, the two JMIR papers are about health pages and support only the general point, and most searchers want ready pictures, which image libraries and Pinterest serve better. So it is more likely to win AI-answer and how-to slots than the image-led head; ranking takes months."
     },
     "generatedAt": "2026-12-08T21:00:47.841Z"
   }

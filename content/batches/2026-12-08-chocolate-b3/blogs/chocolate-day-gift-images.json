@@ -282,7 +282,7 @@
       "All three studies are applied by analogy: Woods et al. used scallop images, the plate-colour study measured tasting rather than photos and tested only red and black, and the AI study used general food images. The post says so for the plate-colour study and frames the others as tendencies.",
       "Costs, set-up times and piece counts are our estimates (EST, Dec 2026), not measured prices; no SubhSandesh price is stated.",
       "No cocoa-butter melting temperature is given: the open-access melting papers allowed by the brief are already used heavily in the corpus, and an unused Foods review (PMC13762824) states only processing temperatures, so the melting caution is given without a figure.",
-      "The Raksha Bandhan 2026 lead-time line (n = 89) is used as the nearest occasion analogue, with both mandatory disclosures in the body.",
+      "The Raksha Bandhan 2026 line used is the 79-of-89 on-time figure (86.1% within 24 hours), labelled in the body as a different festival and too small a sample to split. It is framed as build-and-shoot timing; the sibling gift-photo owns the order-lead-time point from the same probe.",
       "Body word count is the plain whitespace split of contentMarkdown including the Sources list."
     ],
     "auditReport": {
@@ -339,14 +339,14 @@
       "failed": [
         {
           "item": "At least one table column uses first-party data",
-          "why": "Structural: facts.md holds no Chocolate Day, arrangement or gift-photo data, and the brief forbids placing platform-wide figures (48.3% phone opens, 38.5% passwords) beside arrangement rows they do not measure. The table uses labelled cost and time estimates instead. Closes if SubhSandesh logs Chocolate Day template photo-upload data after 9 Feb 2027 that could be split by photo type."
+          "why": "Structural: facts.md has no Chocolate Day, arrangement or gift-photo data. The table's cost, set-up time and piece columns are our estimates, and putting platform-wide figures (48.3% phone views, 38.5% passwords) beside arrangement rows would not measure those rows (BRIEF ruling). Closes when a production probe after 9 Feb 2027 can split Chocolate Day template photo uploads by arrangement or photo type."
         },
         {
           "item": "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
-          "why": "The odd-versus-even plating study (PeerJ 2016) and the plate-colour study could sit in other food-presentation posts (the PeerJ paper is already cited in Halloween b8 halloween-breakfast-in-bed, a different batch, for plating). Here they are used for piece count and backdrop colour in a gift photo; the AI-food-image study is specific to choosing a real over a generated gift image. No Chocolate b1, Rose or Valentine post cites any of the three."
+          "why": "Still open. The PeerJ odd-versus-even plating paper (also cited for plating in Halloween b8 halloween-breakfast-in-bed) and the Foods plate-colour study are general food-presentation papers that could sit unchanged in another food post; the AI-image study is the only one tied to this keyword's choice of real over generated gift images. Foods is full in b3, and this remediation pass had no fetch access to find and verify a replacement. Closes when an open-access, non-banned study of gift or chocolate arrangement or product photography is fetched and swapped in for the PeerJ citation."
         }
       ],
-      "honestAssessment": "An answer engine has a reason to cite this over the five pages analysed: all five are product grids, shop banners or add-on lists built on catalogue photos, and none explains how to arrange and photograph a chocolate gift, with costs, angles and evidence on piece count, backdrop colour and AI images. The weakness is intent: searchers who want ready-made pictures are better served by an image search, so this is more likely to win how-to and AI-answer slots than the image-led head results; ranking takes months."
+      "honestAssessment": "An answer engine has a reason to cite this over the five pages analysed: they are product grids, shop banners or add-on lists built on catalogue photos, and none explains how to arrange and photograph a chocolate gift, with costs, angles, piece-count and backdrop evidence, and an honest note on what an arrangement wastes. That is better and more specific coverage, not proprietary data: its first-party facts are platform-wide, two of its three studies are general food-presentation papers applied by analogy, and searchers who want ready-made pictures are better served by an image search. It cannot overcome the retail and news domains' authority; ranking takes months."
     },
     "generatedAt": "2026-12-08T19:37:33.301Z"
   }
