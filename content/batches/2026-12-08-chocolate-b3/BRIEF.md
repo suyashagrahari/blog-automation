@@ -53,6 +53,9 @@ Read before Phase 1. Overrides the skill and your task prompt where they conflic
   Meta's developer reference 30 — say both if you mention it. Amazon gift-message 255-character figure is only an EU
   seller-forum post — hedge it. The Premium template's copy is written for a girlfriend ("her photo") — for boyfriend,
   husband, friend, family rows tell readers to preview it.
+- **Time zones (row 53 found):** British Columbia moved to permanent UTC−7 in 2026 (BC government release 2 Mar 2026), so Vancouver is 12h30 behind IST in Feb 2027, not 13h30 — this machine's Node tz data is stale (says UTC−8). Use IANA tzdata 2026f. Only is-today-happy-chocolate-day carries a time-zone table; other rows give one line at most.
+- **Ramadan 2027 (row 55 found):** timeanddate lists Ramadan starting in India around 8–9 February 2027 (tentative, moon-dependent) — rows about offices, friends or families may note that some recipients are fasting; say "tentative" and cite. Row 55 owns the office-fasting section.
+- **Ruling (row 54 conflict):** where a PLAN angle says "link sibling posts" or asks for one big table, BRIEF wins — no /blog/ links (name the topic instead) and tables stay within the BRIEF row limit; do not record it as a limitation.
 - **Search notes:** WebSearch returns US results; DuckDuckGo html/lite and Bing en-IN usually bot-challenge or return
   junk — if your WebSearch set is off-intent (US National Chocolate Day pages), skip those and read the next on-intent
   page, and say so. geeksforgeeks Chocolate Day URLs redirect to its home page.

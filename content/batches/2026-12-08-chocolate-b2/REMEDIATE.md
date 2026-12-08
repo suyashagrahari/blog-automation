@@ -68,3 +68,4 @@ Rules:
     - Price-adjacent ₹ flags are fine when they are chocolate estimates labelled "(EST, Dec 2026)".
     - Non-romantic rows (work, school, kids, friends, family) must say plainly the templates are built for couples.
     - Ruling: the first-party table item passes only if the column measures the rows themselves (see above).
+    - Slugs renamed by the orchestrator (8 Dec, before publish): rows 60/61 now end `-long-distance-relationship`, row 68 is `chocolate-day-wishes-hindi-english`. Their "keyword in slug" items now PASS — move them to passed.
