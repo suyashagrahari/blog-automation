@@ -267,7 +267,8 @@
       "Research: the Sleep 2026 study measured students and friends, not couples; the Sleep Advances 2024 review is a narrative review. No couple-specific time-of-day messaging study in an allowed open-access venue was found; SAGE (J Soc Pers Relat), Frontiers and PLOS ONE (batch-full) candidates were excluded.",
       "Ramadan 2027 start date is tentative (timeanddate, moon-dependent); the post says so.",
       "Raksha Bandhan lead-time lines were not used (WRITER bars archived-vintage lines); 4 current platform-wide facts are cited. No Chocolate Day usage data exists.",
-      "Brief check: BRIEF says Ramadan begins \"around 8–9 February 2027\"; timeanddate India lists Tue 9 Feb 2027 (tentative). Used the source."
+      "Brief check: BRIEF says Ramadan begins \"around 8–9 February 2027\"; timeanddate India lists Tue 9 Feb 2027 (tentative). Used the source.",
+      "Remediation (9 Dec 2026 remediation): the fasting-partner H2 and its 3 wishes were cut to one line (\"around 8–9 Feb 2027 (tentative)\") per orchestrator ruling, so the post now carries 26 wishes; the comparison table was redesigned and two H2s renamed because b1 chocolate-day-wishes-girlfriend used a length/channel/timing slot table and a near-identical \"wrong call\" H2."
     ],
     "auditReport": {
       "passed": [
@@ -323,14 +324,14 @@
       "failed": [
         {
           "item": "At least one table column uses first-party data",
-          "why": "Structural. The comparison table sets out moment, job, length, reply and channel; the lengths are our own editorial suggestions. facts.md has no per-moment, per-occasion or Chocolate Day data, and the BRIEF rules that a platform-wide column (e.g. 48.3% phone opens) placed beside rows it does not measure does not pass. Closes when send-time or Chocolate Day template data can be queried from the gifts DB (blocked for writers)."
+          "why": "Structural. The comparison table (moment, what to name, what to leave out, word guide, what silence means) is editorial; facts.md has no per-moment, send-time or Chocolate Day data, and the batch ruling says a platform-wide column (48.3% phone opens) beside rows it does not measure does not pass. Closes when send-time or Chocolate Day template data can be queried from the gifts DB after 9 Feb 2027 (owner-run probe; blocked for writers)."
         },
         {
           "item": "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
-          "why": "Partly structural. The two Sleep papers are tied to this post's night-message point, but the timeanddate Ramadan 2027 page is a date reference that also sits in b3 chocolate-day-wishes-friend (and b2 ideas-work/ideas-school) for a different audience; here it serves the fasting-partner timing point. No couple-specific study of time-of-day romantic messaging in an allowed open-access venue was found (Europe PMC queries: \"romantic partners\" texting daily/diary; couples \"time of day\" affection; experience sampling affection; capitalization positive events; goodnight messages; bedtime pillow talk; diurnal affect romantic; savoring reminiscing; work spillover evening)."
+          "why": "Partly structural. The two Sleep papers carry this post's goodnight point and could not sit in a sibling unchanged. The timeanddate Ramadan 2027 page is a date reference also used by b3 wishes-friend (URL now at its cap of 2) and could serve any post that mentions the fasting overlap; after remediation (9 Dec 2026 remediation) it backs a single line, as the orchestrator ruled. Dropping it would leave 2 outbound links, below the 3-6 band, and the brief records nine Europe PMC queries that found no allowed open-access study of romantic messaging by time of day. Closes if such a study (non-SAGE, non-Frontiers, journal not full) is found to replace it."
         }
       ],
-      "honestAssessment": "Of the 10 pages observed on 9 Dec 2026, none sorts romantic wishes by moment, offers an after-the-date message, flags the tentative Ramadan start on 9 Feb 2027, or cites research, and all carry stale or no years; this post is the only one that does, which gives an answer engine distinct, citable claims. It cannot overcome the incumbents' domain authority, and its first-party data is platform-wide rather than Chocolate Day-specific."
+      "honestAssessment": "Of the 10 pages observed on 9 Dec 2026, none sorts romantic wishes by moment of the day, offers an after-the-date line built on a real detail, or cites research on late-night texting; this post does all three, which gives an answer engine distinct claims to cite for the \"good morning / goodnight Chocolate Day wish\" sub-questions. The research is thin (a student sleep study and a narrative review, neither about couples' messaging), the table and first-party numbers are platform-wide or editorial rather than Chocolate Day data, and the news and greeting domains that hold this query have far more authority; it is unlikely to outrank them on the head term."
     },
     "generatedAt": "2026-12-08T21:06:23.452Z"
   }

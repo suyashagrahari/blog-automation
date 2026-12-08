@@ -364,10 +364,10 @@
         },
         {
           "item": "3–6 outbound links, all fetched and verified to contain the cited fact",
-          "why": "Partly structural. Four of five links were fetched and read in full. faq.whatsapp.com/764072925284841 is JavaScript-rendered: a plain fetch returns only the app shell and Firecrawl refuses the domain, so the Chat Lock wording was verified from the search-index excerpt of that exact URL on 9 Dec 2026. Closes when the page is read in a rendering browser (browser tools are banned for writers)."
+          "why": "Partly structural. Four of five links were fetched and read in full. faq.whatsapp.com/764072925284841 is JavaScript-rendered: a plain fetch returns only the app shell and Firecrawl refuses the domain, so the Chat Lock wording was verified from the search-index excerpt of that exact URL on 9 Dec 2026; remediators cannot fetch, so 9 Dec 2026 remediation could not re-check it. Kept because the PLAN angle requires the WhatsApp privacy setting. Closes when the page is read in a rendering browser (an orchestrator or owner task; browser tools are barred for writers and remediators)."
         }
       ],
-      "honestAssessment": "Of the 10 pages observed on 9 Dec 2026, none explains the word 'lover', offers discreet lines for a relationship families don't know about, or covers Android/WhatsApp preview settings, link cards or sound; none cites a source and all carry stale or no years. An answer engine has a concrete reason to cite this for the 'secret lover' and lock-screen sub-questions, but the domain's authority is far below thequint and news sites, the WhatsApp claim rests on a search excerpt, and ranking cannot be predicted."
+      "honestAssessment": "Of the 10 pages observed on 9 Dec 2026, none explains the word \"lover\", offers discreet lines for a relationship families don't know about, or covers Android and WhatsApp preview settings, link cards and sound; none cites a source. That gives an answer engine a concrete reason to cite this for the \"secret lover\" and lock-screen sub-questions, but the WhatsApp claim still rests on a search excerpt, the first-party numbers are platform-wide, and the domain's authority is far below thequint and the news sites that hold the head term, so it is unlikely to outrank them there."
     },
     "generatedAt": "2026-12-08T21:20:41.479Z"
   }
