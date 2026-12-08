@@ -16,7 +16,7 @@ Read before Phase 1. Overrides the skill and your task prompt where they conflic
 - **Caps live in this batch (updated as posts land; caps are per batch — Rose/Valentine usage does not count):**
   FULL (as of rows 1–6) — do not cite: en.wikipedia World_Chocolate_Day page (2 posts; en.wikipedia.org has ONE
   slot left in the whole batch — avoid), paper PMC12063059, paper PMC9894851 (Schaefer 2023 Sci Rep). Journal
-  Scientific Reports is at or near 3 posts — treat as FULL. PLOS ONE and J Exp Psychol Gen have 1 post each — prefer
+  Scientific Reports is at or near 3 posts — treat as FULL. PLOS ONE is FULL (3 posts) — do not cite it. J Exp Psychol Gen 1 post — prefer
   others. Run `capcheck.mjs` before finishing; the orchestrator appends to this line as domains/journals fill.
   Prefer sources the Rose and Valentine batches leaned on least (PLOS ONE, Sci Rep, Behav Sci, JPSP, J Exp Psychol Gen,
   theconversation, osf.io, en.wikipedia were heavily used there). Europe PMC search is flaky (503): query its REST API

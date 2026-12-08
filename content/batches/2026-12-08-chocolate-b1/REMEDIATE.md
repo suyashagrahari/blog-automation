@@ -57,3 +57,7 @@ Rules:
     (incl. Dove, F1000, Routledge journals), arXiv, predatory journals, competitors.
 
   - **Batch-specific fixes (orchestrator, from writer reports):**
+    - `when-is-chocolate-day-2027`: the claim that Chocolate Day and Shrove Tuesday next coincide "in 2100" must be recomputed (Easter dates table: Shrove Tuesday = Easter − 47 days; find the next year after 2027 where it is 9 Feb). If not verified exactly, cut the year.
+    - `chocolate-day-messages`: 255-character gift-message default comes from an Amazon EU seller-forum staff post, not Amazon.in — keep it hedged as such; used 2 WebSearches (budget note only).
+    - Any post stating cocoa butter melts at "34 °C" flat: use the sourced range/figure instead.
+    - `happy-chocolate-day-2027` vs `chocolate-day-2027` and `when-is-chocolate-day-2027`: the latter two carry short "working Tuesday" plan sections that overlap row 7's angle. In those two posts, cut the plan to 1–2 sentences and point to the hour-by-hour plan idea in general terms (no /blog/ link); keep the full plan only in happy-chocolate-day-2027.
