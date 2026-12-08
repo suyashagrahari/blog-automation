@@ -5,3 +5,4 @@
 - Row 52: jsom.org.pk peer-review status unconfirmed.
 - Row 62/64/52: native-speaker review owed (Urdu, Odia, Punjabi).
 - Source-fix queue (needs a general-purpose agent with fetch): b2 chocolate-day-captions-boyfriend (no OA peer-reviewed source after pelnus removal), b2 chocolate-day-ideas (abstract-only replacement for PLOS ONE paper).
+- Source-fix queue: b2 chocolate-day-best-wishes-wife — fetch ERIC ED368195 and ED335937 records for publication month (sources-dates item).
