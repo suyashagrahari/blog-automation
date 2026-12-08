@@ -1,0 +1,325 @@
+{
+  "kind": "blog-automation/batch-blog",
+  "version": 1,
+  "article": {
+    "title": "Chocolate Day Wishes Images People Can Actually Read on a Phone",
+    "slug": "chocolate-day-wishes-images",
+    "excerpt": "Chocolate day wishes images that survive a phone screen: letter sizes from a 2025 dim-light reading study, contrast ratios we calculated for white text on chocolate photos, Devanagari spacing, safe margins and alt text.",
+    "metaTitle": "Chocolate Day Wishes Images: Letter Size and Contrast Rules",
+    "metaDescription": "Chocolate day wishes images that read on a phone: capitals 45–85 px tall on a 1,080 px image, 4.5:1 contrast at the brightest spot and under 12 words.",
+    "keywords": "chocolate day wishes images, chocolate day wish image text size, readable text on photo, contrast ratio wish image, hindi text on image, alt text wish image",
+    "canonicalURL": "https://subhsandesh.in/blog/chocolate-day-wishes-images",
+    "ogType": "article",
+    "tags": [
+      "chocolate day",
+      "valentine week",
+      "accessibility",
+      "typography",
+      "wishes"
+    ],
+    "keyTakeaways": [
+      "Keep a Chocolate Day wish image under 12 words, with capitals at least 45 px tall on a 1,080 px canvas, or about 85 px for older readers (our estimates).",
+      "In a 2025 study of 157 adults, the smallest print read at full speed grew about 1.7 times in dim light, and close to double for ages 60 to 80.",
+      "A 2026 PLOS ONE study of 22 readers found a bold font slightly worse than its regular version, so heavier is not clearer.",
+      "By the WCAG formula, white text on a cream highlight scores 1.23:1; a 60% black band lifts it to 6.64:1, past the 4.5:1 floor.",
+      "48.3% of shared SubhSandesh page views happen on a phone, so test the image on a phone, and repeat the wish as typed text."
+    ],
+    "faqs": [
+      {
+        "question": "What size should the text be on a Chocolate Day wish image?",
+        "answer": "On a 1,080-pixel-wide image, make capital letters at least 45 pixels tall for a young reader in daylight, and about 85 pixels for parents, grandparents or a night-time read. These are our working estimates, scaled from a 2025 study in which adults aged 60 to 80 needed letters close to twice as large in dim light."
+      },
+      {
+        "question": "Why can't my parents read the wish image I sent them?",
+        "answer": "Usually the letters are too small for dim light. A 2025 study of 157 adults found the smallest print people could read at full speed grew about 1.7 times in dim light, and close to double for those aged 60 to 80, so a wish opened in a dark room before sunrise needs much bigger letters."
+      },
+      {
+        "question": "Is bold text easier to read on a phone?",
+        "answer": "Not automatically. In a 2026 PLOS ONE study of 22 young adults, the bold version of a new accessibility font did slightly worse than its regular version and was the least liked. A plain regular or medium weight with strong contrast is the safer choice."
+      },
+      {
+        "question": "How do I check the contrast of text on a photo?",
+        "answer": "Pick the brightest patch the words cross, read its colour with any colour-picker tool, and compare it with your text colour in a WCAG contrast checker. Aim for 4.5:1 or more, and never below 3:1 even for big lettering."
+      },
+      {
+        "question": "Will white text work on a white chocolate photo?",
+        "answer": "Not on its own. By our calculation using the WCAG formula, white text on a cream highlight (#F2E6D0) measures only 1.23:1. Put a black band of at least 60% opacity behind it, or switch to dark brown text."
+      },
+      {
+        "question": "How do I stop Hindi matras overlapping on a wish image?",
+        "answer": "Give Devanagari lines more spacing than English, about 1.5 times the font size by our working figure. Its vowel signs can sit above or below a letter, so tight lines let a sign under one line touch a sign over the next."
+      },
+      {
+        "question": "How many words should a Chocolate Day wish image have?",
+        "answer": "Keep the words on the image under 12, split into two short lines of four to six words. Put any longer message in the chat or caption, where the reader can enlarge it."
+      },
+      {
+        "question": "Should I write the wish in the message as well as on the image?",
+        "answer": "Yes. WCAG 2.2 asks for a text alternative to images and prefers real text over text inside pictures, and a typed copy reaches screen readers, translation tools and anyone who has enlarged their phone's font."
+      },
+      {
+        "question": "What should the alt text for a wish image say?",
+        "answer": "Describe the picture in a few words and then quote the wish exactly, for example: photo of a dark chocolate bar on a red cloth, with white text reading the wish. Keep it under about 25 words."
+      },
+      {
+        "question": "When is Chocolate Day in 2027?",
+        "answer": "The date is Tuesday 9 February 2027: the third Valentine Week day, one day after Propose Day and two after Rose Day. As it is a working day, many wishes are read before office hours or late in the evening."
+      }
+    ],
+    "coverImageQuery": "phone chocolate wish text overlay",
+    "coverImagePrompt": "A photorealistic close-up of a hand holding a smartphone above a wooden table with a half-unwrapped dark chocolate bar and gold-foil truffles. The phone screen shows a chocolate photo with a short line of clear white text on a soft dark band. Warm evening light, shallow depth of field, clean negative space at the top for a title overlay, 16:9. No text except a small subtle \"subhsandesh.in\" watermark bottom-right.",
+    "contentMarkdown": "# Chocolate Day Wishes Images People Can Actually Read on a Phone\n\nChocolate day wishes images are only as good as their smallest word on a phone screen on Tuesday 9 February 2027, and most fail on three counts: letters too small, too little contrast behind them and too many words. Keep the wish under 12 words, make capital letters at least 45 pixels high on an image 1,080 pixels wide (about 85 for parents or a late-night read), and reach a contrast ratio of 4.5:1 at the brightest spot behind the text.\n\nDesign for the phone first. Across SubhSandesh, 27,725 of 57,456 recorded page views, or 48.3%, were on phones, while touch devices (phone or tablet) took 48.4%, both measured on 24 September 2026, so a wish image checked only on a laptop was checked on the wrong screen.\n\n## Why do most Chocolate Day wish images fail on a phone?\n\nWe read the five top-ranked pages on 9 December 2026: all five offered lists of wishes or ready-made pictures, and none mentioned letter size, contrast or alt text. Two were dated 2026, two 2024 and one 2023.\n\nA downloaded image also fixes every design choice. If its curly gold lettering blurs in a dim room you cannot change it, so this guide assumes you type your own words over a photo you took.\n\n## How big should the letters be? A 2025 study of reading in dim light\n\nA 2025 study in *Investigative Ophthalmology & Visual Science* tested [157 adults aged 18 to 84 reading on an iPad in dim and in bright light](https://europepmc.org/article/PMC/PMC11932422), at 2 and 220 candelas per square metre. In dim light, the smallest print people could read at full speed, called the critical print size, rose from 0.15 to 0.38 logMAR on average, which means letters about 1.7 times larger.\n\nAge widened that gap. For adults aged 60 to 80 the dim-light penalty was 0.28 logMAR, close to double the letter size, against 0.16 logMAR for those under 20.\n\nWishes are often opened in bed before work or late at night, close to the study's dim condition. Our working sizes below are estimates scaled with its ratios, not sizes it tested:\n\n- A partner in their 20s who will see it in daylight: capital letters at least 45 px tall on a 1,080 px wide image.\n- Parents, grandparents or anyone reading at night: at least 85 px, close to the twofold factor for the oldest group.\n- The small sign-off, such as \"from Kabir\": never below 45 px, even when the main line is larger.\n\n## Does bold text help? What a 2026 PLOS ONE font study found\n\nHeavier letters are not automatically clearer. In a 2026 *PLOS ONE* study led by Gordon Legge, [22 young adults read sentences in five fonts](https://europepmc.org/article/PMC/PMC13012447) with normal vision and through blur that simulated moderate low vision (20/90), and the bold version of the new ACT Easy font did slightly worse than its regular version and was the least liked.\n\nUnder simulated low vision, ACT Easy Regular and Courier gave the best reading acuity, 0.48 logMAR each. The study tested Latin fonts only, so it says nothing direct about Devanagari, but it is a reason to pick a plain regular or medium weight over an ultra-heavy or cursive display face.\n\n## How much contrast does a wish need, and where do you measure it?\n\nWCAG 2.2, the W3C accessibility standard, defines [contrast ratio as (L1 + 0.05) / (L2 + 0.05)](https://www.w3.org/TR/WCAG22/#dfn-contrast-ratio), where L1 and L2 are the relative luminance of the lighter and the darker colour. Its Level AA bar is a ratio of 4.5:1 or higher for ordinary text, relaxed to 3:1 for large lettering, on a scale that runs from 1:1 to 21:1.\n\nA photo is never one colour, which is where most wish images go wrong. Measure against the brightest patch the words cross, such as foil shine or a truffle's cream centre, because a line that reads over dark chocolate can vanish over the highlight beside it.\n\n## White text over a dark band: the contrast ratios we calculated\n\nThe table applies the WCAG formula to white text over a black band at five opacities, laid on three light colours common in chocolate photos. The colours are sample values we picked (cream #F2E6D0, gold foil #D4AF37, pink wrapper #F4A6B8), so check your own photo as well.\n\n| Black band behind white text | Over cream highlight | Over gold foil | Over pink wrapper | 4.5:1 on all three? |\n|---|---|---|---|---|\n| No band | 1.23:1 | 2.10:1 | 1.91:1 | No |\n| 30% opacity | 2.56:1 | 4.14:1 | 3.79:1 | No |\n| 45% opacity | 3.98:1 | 6.09:1 | 5.68:1 | No |\n| 60% opacity | 6.64:1 | 9.24:1 | 8.76:1 | Yes |\n| 80% opacity | 13.55:1 | 15.63:1 | 15.27:1 | Yes |\n\nPlain white text on a cream highlight measures 1.23:1, barely above invisible. A 60% band is the lightest setting here that clears 4.5:1 over all three colours, while over milk chocolate (#7B4A2D) white text already reaches 7.34:1 with no band at all.\n\n## Hindi and Hinglish wishes: give Devanagari room above and below\n\nDevanagari needs more vertical room than English. *The Unicode Standard* notes in its [chapter on the scripts of India](https://www.unicode.org/versions/latest/core-spec/chapter-12/) that Devanagari vowel signs can sit above or below a consonant, as well as beside it, so a sign hanging under one line can hit a sign rising over the next.\n\nSet Hindi lines with line spacing of about 1.5 times the font size, which is our working figure rather than a Unicode rule. Keep to the larger 85 px size for older readers, because a matra lost in blur changes the word, and use one font family that covers both scripts so Hindi and English lines share a stroke weight.\n\nTwo short Hindi lines follow, each checked word by word against Wiktionary. No native speaker has reviewed them, so ask someone fluent before you post either one.\n\n- आख़िरी टुकड़ा तुम्हारा। (ākhirī ṭukṛā tumhārā): \"The last piece is yours.\"\n- मीठा दिन, तुम्हारे साथ। (mīṭhā din, tumhāre sāth): \"A sweet day, with you.\"\n\n## 8 short Chocolate Day wishes, already cut into lines\n\nEach wish is under 12 words, with a slash where the line should break. Two lines of four to six words fit a 1,080 px canvas at the larger size.\n\n- The bigger half is yours. / It always was.\n- It's 9 February. / Still picking you.\n- I kept the last piece. / Happy Chocolate Day.\n- Sweet on you / since the very first bite.\n- No wrapper needed, / just you.\n- Going soft / every time you laugh.\n- For the sweetest person / in this whole house. (family)\n- Dessert is on me / tonight, friend. (friend)\n\nShort lines also help anyone reading English as a second language. If your message runs longer, put its first line on the image and the rest in the chat.\n\n## Where should the words sit on a status or story?\n\nA 1,080 x 1,920 status has names, buttons and a reply bar along its top and bottom edges, placed differently by each app. Our working margin, an estimate as of December 2026 rather than a published figure, keeps the wish at least 300 px from the top and 320 px from the bottom.\n\nTest before everyone sees it. Share the status with one trusted contact using WhatsApp's status privacy setting, and ask for a screenshot to check that no word sits under the name line or reply bar.\n\n## Alt text and the caption: put the words in plain text too\n\nWCAG 2.2 asks for a text alternative to non-text content (Success Criterion 1.1.1), and its Images of Text criterion (1.4.5) prefers real text over words baked into pixels. So send the same words in the message or caption, where a screen reader, a translation tool or an enlarged phone font can reach them.\n\nWhere an app offers an alt-text box, describe the picture and then quote the wish, for example \"Photo of a half-unwrapped dark chocolate bar on a red cloth, with white text: The bigger half is yours. It always was.\" Keep it under about 25 words.\n\n## When one image is not enough: three Chocolate Day pages\n\nA still image holds one short wish. SubhSandesh, which publishes this guide, makes three Chocolate Day pages that carry more words, photos and sound:\n\n- The [Chocolate Day page](https://subhsandesh.in/happy-chocolate-day) lets them open a chocolate box piece by piece, each one revealing a reason, until the final piece becomes your letter.\n- [Chocolate Day ✦ Premium — The Sweetheart Chocolate Factory](https://subhsandesh.in/happy-chocolate-day-premium) begins with a golden ticket they scratch and a box they stock with six of your reasons; her picture sits inside a huge chocolate bar, your photos get dipped like strawberries, there is a catch game and a voice note, and on your song's chorus a chocolate fountain starts to pour.\n- [Chocolate Day ✦ Ultra — The Box of Us](https://subhsandesh.in/happy-chocolate-day-ultra) sets a ribbon-tied box under a glass dome: every bite into a piece uncovers a memory or a picture, cocoa gets dusted over both your names, and the gold heart, once held, melts into your closing line.\n\nAll three are made with couples in mind, and Premium's wording refers to \"her photo\", so open a preview first if it is going to a husband or boyfriend. Writing also takes longer than planned: on the apology dashboard (n = 1,396), half of the pages had their last edit more than 2.5 hours after the first save.\n\n## Where a wish image falls short on 9 February 2027\n\nAn image cannot be resized by the person reading it. Pinch-zoom only enlarges the pixels, so for a grandparent who uses large phone text, a typed message stays easier to read.\n\nForwards can cost quality too, because chat apps may compress an image again when it is passed on. Still, for a quick status seen by 200 contacts, one well-set image beats a link to a page, and there SubhSandesh is the wrong tool.\n\n## Sources\n\n- Peñaloza B., Goddin T.-L., Friedman D. S., Owsley C. and Kwon M., \"Age-Related Changes in Mesopic Reading Vision Across Adulthood\", Investigative Ophthalmology & Visual Science, 20 March 2025.\n- Legge G. E., Xiong Y.-Z., Gao Q., Gage R., Knickel T. and Bigelow C., \"Assessment of newly designed fonts for visual accessibility\", PLOS ONE, 24 March 2026.\n- W3C, WCAG 2.2, Recommendation of 12 December 2024.\n- The Unicode Consortium, \"Chapter 12: South and Central Asia-I\", The Unicode Standard, Version 18.0.0.",
+    "readingTime": 8,
+    "structuredData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "@id": "https://subhsandesh.in/blog/chocolate-day-wishes-images#post",
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Legibility",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Legibility",
+              "https://www.wikidata.org/wiki/Q1820694"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Web Content Accessibility Guidelines",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Web_Content_Accessibility_Guidelines",
+              "https://www.wikidata.org/wiki/Q5364439"
+            ]
+          }
+        ],
+        "mentions": [
+          {
+            "@type": "Thing",
+            "name": "Devanagari",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Devanagari",
+              "https://www.wikidata.org/wiki/Q38592"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Chocolate",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Chocolate",
+              "https://www.wikidata.org/wiki/Q195"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Valentine's Day",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Valentine%27s_Day",
+              "https://www.wikidata.org/wiki/Q37587"
+            ]
+          }
+        ],
+        "citation": [
+          {
+            "@type": "ScholarlyArticle",
+            "name": "Age-Related Changes in Mesopic Reading Vision Across Adulthood",
+            "url": "https://europepmc.org/article/PMC/PMC11932422",
+            "datePublished": "2025-03-20",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Association for Research in Vision and Ophthalmology"
+            }
+          },
+          {
+            "@type": "ScholarlyArticle",
+            "name": "Assessment of newly designed fonts for visual accessibility",
+            "url": "https://europepmc.org/article/PMC/PMC13012447",
+            "datePublished": "2026-03-24",
+            "publisher": {
+              "@type": "Organization",
+              "name": "PLOS"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Web Content Accessibility Guidelines (WCAG) 2.2",
+            "url": "https://www.w3.org/TR/WCAG22/#dfn-contrast-ratio",
+            "datePublished": "2024-12-12",
+            "publisher": {
+              "@type": "Organization",
+              "name": "World Wide Web Consortium (W3C)"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "The Unicode Standard, Version 18.0.0, Chapter 12: South and Central Asia-I",
+            "url": "https://www.unicode.org/versions/latest/core-spec/chapter-12/",
+            "publisher": {
+              "@type": "Organization",
+              "name": "The Unicode Consortium"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "batchMeta": {
+    "keyword": "chocolate day wishes images",
+    "anchorKeyword": "chocolate day wishes images",
+    "angle": "Wins by being the only post for this keyword that treats a wish image as text someone must read on a phone: letter sizes scaled from a 2025 dim-light reading study (older readers need about twice the size), a 2026 font study showing bold is not clearer, a contrast table computed with the WCAG 2.2 formula for white text over chocolate-photo highlights, Devanagari line spacing from the Unicode Standard, safe margins and alt text, grounded in SubhSandesh's 48.3% phone-view and 48.4% touch-device figures.",
+    "categorySlug": "valentines-day",
+    "templateUrls": [
+      "https://subhsandesh.in/happy-chocolate-day",
+      "https://subhsandesh.in/happy-chocolate-day-premium",
+      "https://subhsandesh.in/happy-chocolate-day-ultra"
+    ],
+    "factsUsed": [
+      "48.3% of shared pages are opened on a phone (27,725 of 57,456 views) — measured 2026-09-24",
+      "48.4% of views are on a touch device (phone or tablet) — measured 2026-09-24",
+      "Median gap between a page's first save and its last edit: 2.5 hours — sampled on apology dashboard (/apology-dashboard), n=1,396 — measured 2026-09-24"
+    ],
+    "sources": [
+      {
+        "url": "https://europepmc.org/article/PMC/PMC11932422",
+        "stat": "Peer-reviewed, open access (Investigative Ophthalmology & Visual Science 66(3):40, ARVO, CC BY-NC-ND 4.0; Peñaloza, Goddin, Friedman, Owsley, Kwon). MNREAD iPad app, 157 normally sighted adults aged 18-84 in seven age groups, mesopic (2 cd/m2) and photopic (220 cd/m2). Mean critical print size 0.38 logMAR mesopic vs 0.15 photopic (difference 0.23 logMAR, about 1.7x letter size). Mesopic-photopic CPS difference 0.28 logMAR for ages 60-80 vs 0.16 for under 20. From age 20 to 80, mesopic CPS rose 0.3 logMAR (three chart lines) vs 0.16 photopic. Full text read via Europe PMC REST full-text XML.",
+        "publishedDate": "2025-03-20"
+      },
+      {
+        "url": "https://europepmc.org/article/PMC/PMC13012447",
+        "stat": "Peer-reviewed, open access (PLOS ONE 21(3):e0345068, CC BY 4.0; Legge, Xiong, Gao, Gage, Knickel, Bigelow). Experiment 1: 22 normally sighted young adults, computerised MNREAD, five fonts (ACT Easy Regular, ACT Easy Bold, Courier, Frutiger, Gotham), normal viewing and blur simulating 20/90 low vision. ACT Easy Bold had a slight disadvantage against ACT Easy Regular on objective reading measures and was least favoured; under simulated low vision ACT Easy Regular matched Courier at the best reading acuity (0.48 logMAR). Latin fonts only. Full text read via Europe PMC REST full-text XML.",
+        "publishedDate": "2026-03-24"
+      },
+      {
+        "url": "https://www.w3.org/TR/WCAG22/#dfn-contrast-ratio",
+        "stat": "W3C Recommendation, 12 December 2024. Glossary: contrast ratio = (L1 + 0.05) / (L2 + 0.05), L1 the relative luminance of the lighter colour; ratios range 1:1 to 21:1; relative luminance formula for sRGB (0.2126 R + 0.7152 G + 0.0722 B, threshold 0.04045). SC 1.4.3: at least 4.5:1, large-scale text 3:1. SC 1.1.1 text alternatives; SC 1.4.5 Images of Text prefers text over images of text. Read in full; the post's table values were computed from this formula.",
+        "publishedDate": "2024-12-12"
+      },
+      {
+        "url": "https://www.unicode.org/versions/latest/core-spec/chapter-12/",
+        "stat": "The Unicode Standard, Version 18.0.0, Chapter 12 (South and Central Asia-I), section 12.1.1 Principles of the Devanagari Script: Devanagari has nonspacing dependent vowel signs that may appear above or below a consonant letter, and spacing ones to the right or left. Reference standard, cap-exempt. Read on unicode.org."
+      }
+    ],
+    "serp": {
+      "query": "chocolate day wishes images 9 February India",
+      "searchedAt": "2026-12-09",
+      "engine": "WebSearch (US-only tool, 1 call). \"9 February India\" was added to the keyword to avoid US National Chocolate Day pages; the returned set was India-intent, so no DuckDuckGo fallback was run.",
+      "observation": "Of the top 10 returned on 9 Dec 2026: ranks 1, 2, 6 and 7 are The Quint (2024, 2024 and two 2021-era URLs), ranks 4 and 8 Asianet Newsable galleries (2026 and 2022), rank 3 Sunday Guardian (9 Feb 2026), rank 5 Prabhat Khabar (Hindi, 2023), rank 9 an India TV gallery (9 Feb 2026, not fetched; HTTP 403 to a sibling fetcher) and rank 10 GeeksforGeeks (2024; its Chocolate Day URLs redirect to the home page per the brief). Every page carries a 2026 or older year. None of the five read mentions letter size, contrast, fonts, safe margins or alt text. Weak (pre-2026 year) count in the top 10: 7; the other 3 still say 2026.",
+      "top": [
+        {
+          "rank": 1,
+          "url": "https://www.thequint.com/lifestyle/happy-chocolate-day-2024-50-wishes-quotes-messages-images-and-greetings",
+          "read": "Read in full (~9 KB). Published 8 Feb 2024: date line (9 February, third day of Valentine Week), a paragraph on gifting, then 50+ one-line wishes in bullet lists, ending in \"Happy Chocolate Day 2024\". Ranks on domain authority, exact-match title and long list. Misses: 2024-dated, images are lazy-loaded placeholders, no guidance on making a readable image, no Hindi, no sources."
+        },
+        {
+          "rank": 2,
+          "url": "https://www.thequint.com/lifestyle/happy-chocolate-day-2024-quotes-wishes-greetings-whatsapp-status-and-images",
+          "read": "Read in full (~6 KB). Published 9 Feb 2024: short intro, then H2 groups (wishes, greetings, quotes, status) of generic one-liners. Ranks on the same domain and freshness at the time. Misses: stale year, copied-style lines, no images guidance, no text size or contrast, nothing for older readers."
+        },
+        {
+          "rank": 3,
+          "url": "https://sundayguardianlive.com/trending/chocolate-day-2026-wishes-quotes-whatsapp-messages-for-couples-crushes-married-partners-valentines-week-special-169291/",
+          "read": "Read in full (~81 KB incl. navigation). Updated 9 Feb 2026: one hero image, then H2 groups by audience (couples, crushes, married partners, short and snappy texts). Ranks on freshness and audience segmentation. Misses: 2026 date, one stock image only, no image-making guidance, no Hindi, no sources."
+        },
+        {
+          "rank": 4,
+          "url": "https://newsable.asianetnews.com/gallery/lifestyle/75-happy-chocolate-day-wishes-messages-quotes-valentine-week-xcyqxtx",
+          "read": "Read in full (~12 KB). Gallery published 9 Feb 2026: images credited \"social media\" with 75+ wishes in captions. Ranks on gallery format and news-domain authority. Misses: images of unclear licence, 2026 date, no readability or accessibility guidance."
+        },
+        {
+          "rank": 5,
+          "url": "https://www.prabhatkhabar.com/life-and-style/happy-chocolate-day-2023-wishes-images-shayari-quotes-whatsapp-status-photos-video-msg-images-shyari-for-girlfriend-boy-friend-in-hindi-happy-valentines-day-bml",
+          "read": "Read in full (~35 KB incl. navigation). Hindi page updated 9 Feb 2023: shayari and wishes in Devanagari mixing brand names, with stock images. Ranks on Hindi-language intent. Misses: 2023-dated, nothing on setting Devanagari on an image, no font or spacing advice, no sources."
+        }
+      ],
+      "tableStakes": [
+        "Chocolate Day = 9 February, third day of Valentine Week",
+        "a long list of short one-line wishes",
+        "pictures to share on WhatsApp or Facebook",
+        "wishes grouped by audience (partner, friends)"
+      ],
+      "gaps": [
+        "letter size for a phone, and for older readers in dim light",
+        "contrast ratio and where to measure it on a photo",
+        "font weight: bold versus regular",
+        "Devanagari spacing on an image",
+        "safe margins on a status",
+        "alt text and repeating the wish as text",
+        "2027 date"
+      ]
+    },
+    "structuralLimitations": [
+      "SERP: the 1 WebSearch used \"chocolate day wishes images 9 February India\" rather than the bare keyword, to avoid US National Chocolate Day results; the set was India-intent. Pages read: ranks 1-5. Ranks 6-10 were judged from their dated titles and URLs, not read.",
+      "The keyword is partly image-intent: many searchers want ready pictures, which an image search serves better. This post serves the PLAN sub-intent of making a wish image readable and supplies no images. b1 chocolate-day-quotes-images already covers WCAG 1.4.3 thresholds, a per-chocolate text-colour table, safe zones and alt text for quotes; this post avoids its sources (Understanding SC 1.4.3, W3C images tutorial, Meta safe-zone help) and its table design, using a band-opacity table, a dim-light age study and a font-weight study instead.",
+      "Letter sizes (45 px and 85 px) and the 300/320 px status margins are our working estimates. The 85 px figure scales the 45 px floor by the IOVS study's roughly twofold dim-light factor for ages 60-80; the study measured critical print size on an iPad, not wish images.",
+      "Contrast values were computed with the WCAG 2.2 formula on sample colours we chose (cream #F2E6D0, gold #D4AF37, pink #F4A6B8, milk chocolate #7B4A2D), with the band blended in 8-bit sRGB values as image editors do; real photos vary.",
+      "The PLOS ONE font study tested Latin fonts with 22 young adults; nothing in it covers Devanagari, which the post says.",
+      "Hindi lines were checked word by word on en.wiktionary.org (आख़िरी, टुकड़ा, मीठा, दिन, साथ); no native speaker reviewed them.",
+      "Wiktionary was used for checking only and is not linked. The Unicode chapter is a reference standard (cap-exempt).",
+      "Body word count is the plain whitespace split of contentMarkdown including the H1 and the Sources list."
+    ],
+    "auditReport": {
+      "passed": [
+        "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
+        "The post contains at least one claim none of the top 5 pages make",
+        "The angle statement is honestly answerable: \"wins by being the only post that ___\"",
+        "No section closely mirrors a competitor page's structure or framing",
+        "Direct answer in the first 150 words, before any context-setting",
+        "Every H2 section answerable standalone in 2–3 sentences",
+        "Paragraphs 2–3 sentences throughout",
+        "At least one specific number, date, price or named source per H2 section",
+        "One comparison table with real values, 3–5 rows",
+        "FAQ with 8–12 naturally phrased questions",
+        "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
+        "H2s map to the fan-out sub-queries identified in Phase 2",
+        "Target keyword in H1, metaTitle, slug, and first 100 words",
+        "metaTitle 50–60 characters, exact keyword in the first five words (hard cap 70)",
+        "metaTitle differs from the H1, uses one separator, and carries a differentiator no competitor could claim",
+        "No banned booster in metaTitle (Best, Top, Ultimate, Complete Guide, Everything You Need to Know)",
+        "No year-stamp on an evergreen title; no brand suffix; one keyword only",
+        "metaDescription 150–160 characters (hard cap 170)",
+        "metaDescription leads with the answer, carries the keyword near the start and at least one number, and has no CTA cliché",
+        "excerpt under 300 characters",
+        "Exactly one H1; no skipped heading levels",
+        "1,500–1,800 words in contentMarkdown excluding FAQs, no padding",
+        "Slug short, hyphenated, lowercase, no stop words",
+        "Slug is not already taken in Strapi",
+        "3–6 outbound links, all fetched and verified to contain the cited fact",
+        "Every outbound fact passes the \"would it stay without the link\" test",
+        "Zero competitor links",
+        "Wikipedia links: 0–2, entities only",
+        "2–4 internal links with descriptive anchor text, placed after value is established",
+        "Every internal link is a real URL from TEMPLATE_LINKS",
+        "At least 2 sources pass the **subject test** — about siblings / ritual / distance / the language / the platform behaviour, not merely about India or the internet",
+        "At least 1 of those is peer-reviewed or scholarly, and open-access",
+        "At most 1 generic context statistic (PIB / TRAI / Census / MEA)",
+        "No source URL appears in more than 2 posts in this batch; no domain in more than 3. **One exception: the date/festival reference** (e.g. a panchang for the festival date and muhurat). Every post in a festival batch may verify the same date — that is a fact-check, not a citation, and it has no cap. It only earns a place in `citation` where the post actually states the time; a post that merely mentions the date keeps it out of `sources` and `citation` entirely.",
+        "Any paywalled citation records that only the abstract was read",
+        "No figure, chart, table or substantial passage reproduced from a source",
+        "Sources list with publication dates, omitted where the source publishes none",
+        "At least one section naming a downside, limit, or case where SubhSandesh loses",
+        "keyTakeaways present, 3–5 bullets, each standalone with a number where possible",
+        "structuredData contains no type the renderer already builds, except an @id-matched enrichment block on <canonicalURL>#post",
+        "The enrichment block carries citation mirroring batchMeta.sources one-to-one, plus about and mentions",
+        "Every sameAs in about/mentions verified against the Wikipedia API with its Wikidata QID paired",
+        "An ItemList is present if the body ranks or numbers things, mirroring the H3s in the same order",
+        "No AggregateRating, Review or HowTo anywhere in structuredData",
+        "article.faqs drives the FAQPage the renderer builds, and matches it exactly",
+        "categorySlug matches a real Strapi category slug",
+        "templateUrls all exist in TEMPLATE_LINKS",
+        "Batch JSON validates against references/article-json-schema.md"
+      ],
+      "failed": [
+        {
+          "item": "At least one table column uses first-party data",
+          "why": "Structural: facts.md holds no Chocolate Day, image or text-legibility data, and the brief forbids placing platform-wide figures (48.3% phone views) beside contrast rows they do not measure. The table instead carries contrast ratios we computed with the WCAG 2.2 formula. Closes if SubhSandesh logs device or text-size data for Chocolate Day pages after 9 Feb 2027."
+        },
+        {
+          "item": "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
+          "why": "WCAG 2.2 and Unicode chapter 12 are reference standards that could sit in other image or Hindi-script posts (both are cap-exempt; the Malayalam sibling cites a versioned URL of the same Unicode chapter for chillu letters, a different point). The two papers are used here for a point no sibling makes: letter size for older readers in dim light, and bold versus regular weight."
+        }
+      ],
+      "honestAssessment": "An answer engine has a reason to cite this over the five pages analysed: all five are 2023-2026 lists of generic one-line wishes with stock or placeholder images, and none says how big the words should be, how much contrast they need or how to set Hindi on an image; this post gives sized, computed and sourced answers. The weakness is intent and overlap: many searchers want ready pictures, and b1 chocolate-day-quotes-images covers neighbouring ground, so this is more likely to win how-to and AI-answer slots than image-led head results; ranking takes months."
+    },
+    "generatedAt": "2026-12-08T20:01:23.175Z"
+  }
+}
