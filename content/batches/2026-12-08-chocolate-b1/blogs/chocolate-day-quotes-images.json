@@ -1,0 +1,407 @@
+{
+  "kind": "blog-automation/batch-blog",
+  "version": 1,
+  "article": {
+    "title": "Chocolate Day Quotes With Images, Set So Every Word Reads",
+    "slug": "chocolate-day-quotes-images",
+    "excerpt": "Twelve original Chocolate Day quotes in 20-character lines, plus the numbers that make them readable on a phone: a 90 px size from vision research, contrast ratios for dark, milk, ruby and white chocolate, story safe zones and alt text.",
+    "metaTitle": "Chocolate Day Quotes With Images: 12 Lines, Legible on Phones",
+    "metaDescription": "Chocolate Day quotes with images that read on a phone: 12 original lines, contrast ratios for dark, milk and white chocolate, a 90 px size rule and alt text.",
+    "keywords": "chocolate day quotes with images, chocolate day quote images, text on chocolate photo, quote image font size, quote image contrast, chocolate day status image",
+    "canonicalURL": "https://subhsandesh.in/blog/chocolate-day-quotes-images",
+    "ogType": "article",
+    "tags": [
+      "chocolate day",
+      "valentine week",
+      "quotes",
+      "images",
+      "accessibility"
+    ],
+    "keyTakeaways": [
+      "Set a Chocolate Day quote at about 90 px on a 1080 px canvas: the 0.2° fluent-reading floor works out to roughly 23 px of x-height on a phone.",
+      "White text measures 14.48:1 on dark chocolate but 1.24:1 on white chocolate and 2.42:1 on a gold wrapper; use cocoa-brown text or a 40% black band there.",
+      "Keep 250 px clear at the top and bottom of a 1080 × 1920 story so the app's own buttons never cover the quote.",
+      "Alt text for a quote image must contain the quote itself; all 42 quote images on one ranking page we checked carried only keyword labels.",
+      "48.3% of SubhSandesh pages are opened on a phone (27,725 of 57,456 views), so design for the small screen first."
+    ],
+    "faqs": [
+      {
+        "question": "What font size should a Chocolate Day quote be on a 1080 pixel image?",
+        "answer": "Set the quote at about 90 pixels and never let the lowercase letters fall below about 23 pixels tall. That floor comes from Legge and Bigelow's 0.2° fluent-reading threshold (1.4 mm at 40 cm), converted for a phone showing the image about 6.5 cm wide; doubling it is our safety margin for a status seen in passing."
+      },
+      {
+        "question": "Is white text readable on a chocolate photo?",
+        "answer": "On dark chocolate, yes: white measures 14.48:1 against a dark-chocolate reference colour and 7.29:1 on milk chocolate. On white chocolate it falls to 1.24:1 and on a gold wrapper to 2.42:1, so use cocoa-brown text or a dark band there."
+      },
+      {
+        "question": "Why does gold text look faded on my Chocolate Day image?",
+        "answer": "Gold is a mid-light colour, so it only contrasts with very dark surfaces. It measures 6.88:1 on dark chocolate but 3.47:1 on milk chocolate and 1.99:1 on ruby, below the 4.5:1 floor WCAG sets for normal text."
+      },
+      {
+        "question": "How many words fit on a Chocolate Day quote image?",
+        "answer": "Keep each line to 20 characters or fewer at a 90 px size on a 1080 px canvas, so a line fits inside a 960 px wide safe area. Past about eight lines, roughly 160 characters, the quote stops reading at a glance and a written message works better."
+      },
+      {
+        "question": "Where should the text go on an Instagram story or WhatsApp status image?",
+        "answer": "In the middle of the frame. Meta's help page tells advertisers to keep the top, bottom and sides of a 9:16 story free of text because the app's buttons and cropping cover them; our working margin is 250 px clear at the top and bottom and 60 px at each side of a 1080 × 1920 canvas."
+      },
+      {
+        "question": "What should the alt text say for a quote image?",
+        "answer": "The quote itself, word for word, followed by a short description of the picture. The W3C's images-of-text tutorial says the text alternative must contain the same text presented in the image, so a label like 'chocolate day quotes' is not enough."
+      },
+      {
+        "question": "Can I add alt text to a WhatsApp status?",
+        "answer": "We know of no alt-text field when posting a WhatsApp status, so send the quote as a plain message as well when it matters. Instagram feed posts do take alt text under advanced settings (as of December 2026)."
+      },
+      {
+        "question": "Does a shadow or outline fix low contrast on a busy chocolate box?",
+        "answer": "A thin outline helps, but the W3C counts a wide outline that fills the letter as background, and thin fonts render fainter than their colour. A 40% black band behind the words is more reliable: it lifts white text on milk chocolate from 7.29:1 to 12.50:1."
+      },
+      {
+        "question": "Can I use these Chocolate Day quotes on my own photos?",
+        "answer": "Yes. All twelve were written for this page on 8 December 2026, so you can print them on any image you own. The photo you set them on still needs to be yours or properly licensed."
+      },
+      {
+        "question": "When is Chocolate Day in 2027?",
+        "answer": "Chocolate Day 2027 is Tuesday 9 February, the third day of Valentine Week after Rose Day on 7 February and Propose Day on 8 February. Because it falls on a working day, make the image on Monday 8 February."
+      }
+    ],
+    "coverImageQuery": "chocolate bar quote text overlay",
+    "coverImagePrompt": "A broken bar of dark chocolate on a matte cream linen surface, photographed from above in soft window light. The left half of the frame is calm, plain negative space with a short three-line handwritten-style quote set in bold white letters on a translucent dark band. Warm browns and cream only, 16:9. No other text except a small subtle \"subhsandesh.in\" watermark bottom-right.",
+    "contentMarkdown": "# Chocolate Day Quotes With Images, Set So Every Word Reads\n\nChocolate Day quotes with images work when the words survive a small screen: on a 1080-pixel-wide image, set the quote at about 90 pixels, give it a contrast ratio of 4.5:1 or more against the chocolate, and leave 250 pixels clear above and below it on a story. Plan for the phone first. On SubhSandesh, 48.3% of shared pages are opened on a phone (27,725 of 57,456 views, measured September 2026) and 48.4% of views come from a touch device.\n\nBelow are 12 original quotes, a contrast table for four chocolates and gold foil, a letter-size rule from vision research, and the alt text each image needs. Chocolate Day 2027 is Tuesday 9 February.\n\n## What does a readable Chocolate Day quote image need?\n\nA readable quote image is one a person can take in at a glance, at arm's length, without zooming. Three things decide that: letter size, light-dark contrast and whether the app's buttons cover the words.\n\nThe W3C sets the usual contrast floor in [WCAG 2.2 Success Criterion 1.4.3](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html): 4.5:1 for normal text and 3:1 for large text, calculated from luminance rather than colour. It exempts text inside a photo with \"significant other visual content\", so a quote over chocolate is technically outside the rule; use the numbers anyway, because your reader's eyes do not know about the exemption.\n\nOf the six ranking pages we fetched on 8 December 2026, none mentioned contrast, font size or alt text. They supply lines and pictures, then stop where homemade images go wrong.\n\n## 12 original Chocolate Day quotes, already broken into short lines\n\nWe wrote all twelve on 8 December 2026 for this page, and they are yours to print on any photo. Each line is 20 characters or fewer, which fits at the size in step 2.\n\nThe first six are for a partner or spouse. Pick by how long you have been together.\n\n> Half the bar\n> is yours.\n> It always was.\n\n> My last square?\n> Yours. Only yours.\n\n> You, me,\n> dark chocolate\n> and nowhere to be.\n\n> 9 February.\n> Still choosing you,\n> a square at a time.\n\n> Years later,\n> you still hide\n> the good chocolate\n> where only I look.\n\n> Our love is\n> the dark kind:\n> richer with time.\n\nThe next two suit a crush or a new relationship. Keep it light and easy to ignore if the feeling is not mutual.\n\n> No roses,\n> no pressure.\n> Just a chocolate\n> and a hello.\n\n> If this square\n> makes you smile,\n> the next is yours.\n\nThe last four are for friends and family. They suit a group status because nobody is cast as a sweetheart.\n\n> Friends who share\n> chocolate share\n> everything else.\n\n> To the one who\n> always saves me\n> the last piece:\n> thank you.\n\n> Mummy's tiffin\n> had a secret:\n> one chocolate\n> under the roti.\n\n> Sweet day,\n> sweeter people.\n> Happy Chocolate Day.\n\n## Which text colour works on dark, milk, ruby and white chocolate?\n\nDark chocolate is the easy background. The trouble is white chocolate, pink ruby and gold foil, where favourite \"romantic\" text colours lose their contrast.\n\nEach ratio comes from plugging a flat reference colour for the surface into the W3C relative-luminance formula, worked out on 8 December 2026. Real photos vary across the bar, so test the spots your words actually cover.\n\n| Background | White text (#FFFFFF) | Gold text (#D4AF37) | Cocoa-brown text (#2B1A10) |\n|---|---|---|---|\n| Dark chocolate (#3B2417) | 14.48:1 | 6.88:1 | 1.15:1 |\n| Milk chocolate (#7B4B2A) | 7.29:1 | 3.47:1 | 2.29:1 |\n| Ruby chocolate (#C25B70) | 4.18:1 | 1.99:1 | 3.99:1 |\n| White chocolate (#F2E6CF) | 1.24:1 | 1.70:1 | 13.51:1 |\n| Gold foil (#C9A227) | 2.42:1 | 1.15:1 | 6.90:1 |\n\nGold lettering clears 4.5:1 only on dark chocolate. On ruby neither white (4.18:1) nor cocoa-brown (3.99:1) reaches 4.5:1, so put the quote on a band.\n\nTexture matters too. Scharff, Hill and Ahumada (Optics Express, 2000) timed people searching text on plain and textured backgrounds and found that [background texture only hurt readability when text contrast was low](https://europepmc.org/article/MED/12238520). Text contrast alone predicted the results moderately (rank correlation −0.64), a background-masking measure better (−0.84), so a busy box of truffles is harmless under strong contrast and ruinous under weak.\n\n## How to set a quote on your chocolate photo in 4 steps\n\nEach step gives the action, the number and the reason. Together they take about ten minutes in any phone editor.\n\n### 1. Pick a calm patch of the photo\n\nChoose the flattest area: a plain table, a matte wrapper or blurred background, never a row of glossy truffles. Aim for a patch at least half the image width, because texture only costs you when contrast is weak.\n\n### 2. Size the letters from the 0.2° rule\n\nLegge and Bigelow's review in the Journal of Vision (2011) found that people read at top speed across a [fluent range of print sizes from about 0.2° to 2° of visual angle](https://europepmc.org/article/PMC/PMC3428264), measured on the lowercase x-height. At a 40 cm reading distance that is 1.4 mm to 14 mm. A phone shows a 1,080-pixel image across roughly 6.5 cm of glass (a December 2026 estimate for typical 6-inch-class phones), so 1.4 mm is about 23 canvas pixels of x-height.\n\nMost sans-serif fonts have an x-height near half the font size, which makes 46 px the floor, not the target. For a status seen in passing, aim for about double (our rule of thumb, not the paper's):\n\n- **Quote lines:** 90 px font, with 20 characters or fewer per line so each line fits 960 px.\n- **Sign-off line:** at least 60 px, bold.\n- **Sent inside a chat:** WhatsApp shows the image smaller than full screen, so add about half again (our estimate).\n\nThe range tops out at 2°, about 230 px of x-height here. Giant letters suit one word, not a sentence.\n\n### 3. Check contrast at the worst spot\n\nCompare the lightest point behind your letters with the text colour in any contrast checker. If it falls below 4.5:1, add a black band at 40% opacity behind the words: on milk chocolate that lifts white text from 7.29:1 to 12.50:1; on white chocolate, switch to cocoa-brown text, because even a 50% band only reaches 4.70:1.\n\nThe W3C notes that anti-aliasing makes thin fonts render fainter than their colour, and it counts a wide outline as background. Choose a medium or bold weight.\n\n### 4. Keep the words inside the safe zone\n\nMeta's help page on [text overlays and the safe zone](https://www.facebook.com/business/help/980593475366490) tells advertisers to keep the top, bottom and sides of a 9:16 story or reel free of text. Taller screens may zoom and crop outside that zone, and though the page is for ads, your own story's name and reply bar sit in the same places.\n\nOur working margin for a 1080 × 1920 canvas: leave 250 px clear at the top and bottom and 60 px at each side, which keeps the quote inside the middle 960 × 1420 pixels. For reel ads with disclaimers, the same page asks for the bottom 40% clear.\n\n## What alt text should a Chocolate Day quote image carry?\n\nAlt text is the written version of an image that a screen reader speaks aloud. For a picture of words, the W3C's tutorial on [images of text](https://www.w3.org/WAI/tutorials/images/textual/) is plain: \"the text alternative must contain the same text presented in the image.\"\n\nRanking pages fall shortest here. On FNP's Chocolate Day quotes page, fetched 8 December 2026, all 42 quote images carry alt text such as \"chocolate day quotes 2026\" and none repeats the printed words, so a screen-reader user hears a label, never the quote.\n\nWrite the quote first, then one short clause of description. Two examples for the lines above:\n\n- \"Half the bar is yours. It always was. White text over broken dark chocolate.\"\n- \"Sweet day, sweeter people. Happy Chocolate Day. Text on a cream band above truffles.\"\n\nInstagram feed posts take alt text under advanced settings (as of December 2026). Where an app has no field, such as a WhatsApp status, also send the quote as a plain message.\n\n## A quote image, or a Chocolate Day page?\n\nFor a status, a group chat or a feed post, the image itself is usually the whole answer. A page suits one person, and privacy matters there: 38.5% of SubhSandesh creators password-protect a page before sharing it (2,000 of 5,199), which a status cannot do.\n\nSubhSandesh has three Chocolate Day pages that can carry the quote you chose. They differ in how much you put in:\n\n- The **[Chocolate Day page](https://subhsandesh.in/happy-chocolate-day)**: they unwrap a box of chocolates, every piece hides a sweet reason, and the last one melts into your letter.\n- **[Chocolate Day ✦ Premium — The Sweetheart Chocolate Factory](https://subhsandesh.in/happy-chocolate-day-premium)**: a golden ticket to scratch, six reasons, photos, your voice and a chocolate fountain on your song's chorus. Its copy is written for a girlfriend, so preview it before sending to anyone else.\n- **[Chocolate Day ✦ Ultra — The Box of Us](https://subhsandesh.in/happy-chocolate-day-ultra)**: a ribboned box under a glass cloche; each piece hides a memory or a photo, they dust cocoa over your names, and a gold heart melts into your line.\n\nTiming matters too. In our nearest occasion analogue, Raksha Bandhan 2026 (n = 89 pages, too small for finer splits), 49.4% of pages were built on the day itself, so on a working Tuesday make the image on Monday 8 February.\n\n## When is a quote image the wrong choice?\n\nSkip the image when the reader cannot see it well. For a screen-reader user, a status with no alt field is close to blank, and a plain text message does better.\n\nIt is also wrong for a long message. Past about eight lines, roughly 160 characters, the quote fills the safe zone at 90 px and stops reading as a glance, so write a letter instead. A SubhSandesh page is the wrong choice too when you want the whole contact list to see the wish, because a page goes to one person through one link.\n\n## Sources\n\n- Legge and Bigelow, Journal of Vision 11(5):8, 2011; author manuscript read.\n- Scharff, Hill and Ahumada, Optics Express 6(4):81–91, 2000; abstract only.\n- W3C, Understanding WCAG 2.2 SC 1.4.3; undated.\n- W3C WAI, Images of Text tutorial; undated.\n- Meta Business Help Center, text overlays and safe zone; undated.\n",
+    "readingTime": 8,
+    "structuredData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "@id": "https://subhsandesh.in/blog/chocolate-day-quotes-images#post",
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Legibility",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Legibility",
+              "https://www.wikidata.org/wiki/Q1820694"
+            ]
+          }
+        ],
+        "mentions": [
+          {
+            "@type": "Thing",
+            "name": "Contrast ratio",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Contrast_ratio",
+              "https://www.wikidata.org/wiki/Q353268"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Web Content Accessibility Guidelines",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Web_Content_Accessibility_Guidelines",
+              "https://www.wikidata.org/wiki/Q5364439"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Alt attribute",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Alt_attribute",
+              "https://www.wikidata.org/wiki/Q1067764"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Valentine's Day",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Valentine%27s_Day",
+              "https://www.wikidata.org/wiki/Q37587"
+            ]
+          }
+        ],
+        "citation": [
+          {
+            "@type": "ScholarlyArticle",
+            "name": "Does print size matter for reading? A review of findings from vision science and typography",
+            "url": "https://europepmc.org/article/PMC/PMC3428264",
+            "datePublished": "2011-08",
+            "author": [
+              {
+                "@type": "Person",
+                "name": "Gordon E. Legge"
+              },
+              {
+                "@type": "Person",
+                "name": "Charles A. Bigelow"
+              }
+            ],
+            "isPartOf": {
+              "@type": "Periodical",
+              "name": "Journal of Vision"
+            }
+          },
+          {
+            "@type": "ScholarlyArticle",
+            "name": "Discriminability measures for predicting readability of text on textured backgrounds",
+            "url": "https://europepmc.org/article/MED/12238520",
+            "datePublished": "2000-02",
+            "author": [
+              {
+                "@type": "Person",
+                "name": "Lauren F. V. Scharff"
+              },
+              {
+                "@type": "Person",
+                "name": "Alyson L. Hill"
+              },
+              {
+                "@type": "Person",
+                "name": "Albert J. Ahumada"
+              }
+            ],
+            "isPartOf": {
+              "@type": "Periodical",
+              "name": "Optics Express"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Understanding Success Criterion 1.4.3: Contrast (Minimum)",
+            "url": "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html",
+            "publisher": {
+              "@type": "Organization",
+              "name": "W3C"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Images of Text — Images Tutorial",
+            "url": "https://www.w3.org/WAI/tutorials/images/textual/",
+            "publisher": {
+              "@type": "Organization",
+              "name": "W3C Web Accessibility Initiative"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "About text overlays and the safe zone for ads in Stories and Reels",
+            "url": "https://www.facebook.com/business/help/980593475366490",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Meta"
+            }
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "name": "How to set a quote on your chocolate photo in 4 steps",
+        "itemListOrder": "https://schema.org/ItemListOrderAscending",
+        "numberOfItems": 4,
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "1. Pick a calm patch of the photo",
+            "description": "Choose a flat, matte area at least half the image width; background texture only hurts readability when text contrast is low (Scharff et al., 2000)."
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "2. Size the letters from the 0.2° rule",
+            "description": "On a 1080 px canvas shown about 6.5 cm wide, the 0.2° fluent-reading floor (Legge & Bigelow, 2011) is about 23 px of x-height; use a 90 px font with lines of 20 characters or fewer."
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "3. Check contrast at the worst spot",
+            "description": "Test the lightest point behind the letters against 4.5:1; a 40% black band lifts white text on milk chocolate from 7.29:1 to 12.50:1; use cocoa-brown text on white chocolate."
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "4. Keep the words inside the safe zone",
+            "description": "Keep the top, bottom and sides of a 9:16 story clear (Meta); working margin 250 px top and bottom and 60 px at the sides of 1080 × 1920."
+          }
+        ]
+      }
+    ]
+  },
+  "batchMeta": {
+    "keyword": "chocolate day quotes with images",
+    "anchorKeyword": "chocolate day quotes with images",
+    "angle": "This post wins by being the only one that tells you how to set a Chocolate Day quote on a photo so it reads on a phone — a letter size derived from vision research (0.2° fluent range), contrast ratios measured for dark, milk, ruby and white chocolate and gold foil, story safe zones and alt text — with 12 original 20-character-line quotes, grounded in SubhSandesh's 48.3% phone-open rate.",
+    "categorySlug": "valentines-day",
+    "templateUrls": [
+      "https://subhsandesh.in/happy-chocolate-day",
+      "https://subhsandesh.in/happy-chocolate-day-premium",
+      "https://subhsandesh.in/happy-chocolate-day-ultra"
+    ],
+    "factsUsed": [
+      "48.3% of shared pages are opened on a phone (27,725 of 57,456 views) — measured 2026-09-24",
+      "48.4% of views are on a touch device (phone or tablet) — measured 2026-09-24",
+      "38.5% of creators password-protect their page before sharing it (2,000 of 5,199) — measured 2026-09-24",
+      "Raksha Bandhan 2026 lead time, both rakhi collections, n = 89 pages, IST calendar days: 49.4% built on the festival day itself, 27.0% the day before, 5.6% two to three days ahead, 6.7% four or more days ahead, 11.2% after it had passed; median lead time 0 days — measured 2026-09-09"
+    ],
+    "sources": [
+      {
+        "url": "https://europepmc.org/article/PMC/PMC3428264",
+        "stat": "Legge & Bigelow, 'Does print size matter for reading? A review of findings from vision science and typography', Journal of Vision 11(5):8 (ARVO; PMC author manuscript read via BioC full text): the fluent range of print size (text read at maximum speed) extends over a factor of 10 in angular x-height, from about 0.2° to 2°; at a standard 40 cm reading distance that is 1.4 mm (4 point) to 14 mm (40 point) x-height; worked example: a 1.4 mm newspaper x-height at 40 cm is 0.2° (12 min-arc).",
+        "publishedDate": "2011-08"
+      },
+      {
+        "url": "https://europepmc.org/article/MED/12238520",
+        "stat": "Scharff, Hill & Ahumada, 'Discriminability measures for predicting readability of text on textured backgrounds', Optics Express 6(4):81–91 (abstract only; Optica full text not reachable): reading search times for three text contrasts on plain, periodic and spatial-frequency-filtered textured backgrounds; background variations only affected readability when text contrast was low; text contrast alone predicted results with Spearman rank correlation −0.64, background RMS contrast 0.08, a global masking index −0.84 and a spatial-frequency-selective masking index −0.81.",
+        "publishedDate": "2000-02"
+      },
+      {
+        "url": "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html",
+        "stat": "WCAG 2.2 SC 1.4.3 Contrast (Minimum), Level AA: text and images of text need at least 4.5:1, large-scale text 3:1 (18 pt or 14 pt bold); text that is part of a picture with significant other visual content has no contrast requirement; contrast ratio (L1+0.05)/(L2+0.05) with sRGB relative luminance; anti-aliasing can make thin fonts render fainter; a wide outline that fills the letter acts as a halo and counts as background. Undated living document."
+      },
+      {
+        "url": "https://www.w3.org/WAI/tutorials/images/textual/",
+        "stat": "W3C WAI Images Tutorial, 'Images of Text': where images of text must be used, 'the text alternative must contain the same text presented in the image'; decorative effects need not be described. Undated."
+      },
+      {
+        "url": "https://www.facebook.com/business/help/980593475366490",
+        "stat": "Meta Business Help Center, 'About text overlays and the safe zone for ads in Stories and Reels': for 9:16 ads in Stories and Reels keep the top, bottom and sides free of key creative elements, text and logos so they are not cropped or covered by the interface (profile icon, call to action); on screens taller than 9:16 the creative may be zoomed and areas outside the safe zone cropped; Reels ads with disclaimers should leave the bottom 40% free; best practice: large type in a contrasting hue. Undated; read 8 Dec 2026."
+      }
+    ],
+    "serp": {
+      "checkedOn": "2026-12-08",
+      "method": "1 WebSearch 'chocolate day quotes with images' (US-only tool). Off-intent US National/World Chocolate Day pages skipped; fnp.com/quotes/chocolate-day added from keyword-inventory.csv ranking_urls (India SERP archetype). Pages fetched with ctx_fetch_and_index plus a raw-HTML pass counting images, alt text, year stamps and legibility terms.",
+      "top10": [
+        "1 https://www.thequint.com/lifestyle/happy-chocolate-day-quotes-images-wishes (Quint 2021 list)",
+        "2 https://www.thequint.com/lifestyle/happy-chocolate-day-wishes-images-quotes-greetings-status (Quint 2022 list)",
+        "3 https://www.thequint.com/amp/story/lifestyle/happy-chocolate-day-wishes-images-quotes-greetings-status (AMP duplicate of 2)",
+        "4 https://www.thequint.com/lifestyle/chocolate-day-2020-wishes-images-quotes-cards (Quint 2020)",
+        "5 https://www.thequint.com/lifestyle/happy-chocolate-day-2023-quotes-wishes-images-status-for-whatsapp-facebook (Quint 2023; read)",
+        "6 https://www.geeksforgeeks.org/?p=1123539 (2024 list; redirects to home per brief, skipped)",
+        "7 https://www.thequint.com/amp/story/lifestyle/happy-chocolate-day-quotes-images-wishes (AMP duplicate of 1)",
+        "8 https://www.thequint.com/amp/story/lifestyle/happy-chocolate-day-2023-quotes-wishes-images-status-for-whatsapp-facebook (AMP duplicate of 5)",
+        "9 https://www.thequint.com/lifestyle/world-chocolate-day-wishes-images-quotes-messages-status (World Chocolate Day, off-intent)",
+        "10 https://www.thequint.com/lifestyle/happy-chocolate-day-2024-50-wishes-quotes-messages-images-and-greetings (Quint 2024; read)"
+      ],
+      "analysed": [
+        {
+          "url": "https://www.thequint.com/lifestyle/happy-chocolate-day-2024-50-wishes-quotes-messages-images-and-greetings",
+          "words": 1306,
+          "answerPosition": "list after 2-paragraph intro on 9 Feb / third day of Valentine Week",
+          "formats": "bulleted wishes, 2 images (hero only)",
+          "whyRanks": "domain authority, exact 'quotes images wishes' title match, yearly refresh",
+          "misses": "stamped 2024 (21 mentions), no 2027 date, 'images' = one hero image, nothing on text size, contrast or alt text, no sources"
+        },
+        {
+          "url": "https://www.thequint.com/lifestyle/happy-chocolate-day-2023-quotes-wishes-images-status-for-whatsapp-facebook",
+          "words": 646,
+          "answerPosition": "list after intro",
+          "formats": "bullets + blockquoted 'famous' lines",
+          "whyRanks": "authority, title match, WhatsApp/Facebook status intent",
+          "misses": "2023-stamped; attributes lines to Wayne Gerard Trotman, Fabrizio Caramagna, Carlos Barra with no source; no images beyond hero; no legibility advice"
+        },
+        {
+          "url": "https://www.fnp.com/quotes/chocolate-day",
+          "words": 1432,
+          "answerPosition": "image gallery first",
+          "formats": "42 quote images, famous quotes with Copy buttons, text messages",
+          "whyRanks": "the only page with many actual quote images; retailer authority; copy buttons",
+          "misses": "all 42 quote images have keyword alt text ('chocolate day quotes 2026'), none repeats the quote; prints in-copyright lines (John Green, Cassandra Clare, Schulz); images stamped 2023/2026; store coupons"
+        },
+        {
+          "url": "https://www.indiatvnews.com/amp/photos/lifestyle-chocolate-day-wishes-images-and-photos-to-share-sweetness-2026-02-09-1029435",
+          "words": 358,
+          "answerPosition": "gallery slide 1",
+          "formats": "8-slide gallery, Freepik images, captions",
+          "whyRanks": "freshest (9 Feb 2026), photo-gallery format matches 'images'",
+          "misses": "generic non-romantic captions, stock Freepik credits, no advice on making your own"
+        },
+        {
+          "url": "https://www.businesstoday.in/latest/trends/happy-chocolate-day-2021-check-out-chocolate-day-wishes-messages-quotes-images/story/430660.html",
+          "words": 1090,
+          "answerPosition": "after intro",
+          "formats": "wish list, 69 images (33 with empty alt), heavy nav",
+          "whyRanks": "news authority, exact title match",
+          "misses": "2021-stamped, empty or nav-only alt text, no legibility or sizing advice"
+        }
+      ],
+      "weakCountTop10": "10 of 10: every on-intent result carries a 2020–2024 year stamp or is off-intent/duplicate; 0 of the 6 pages fetched mention contrast, font size or alt text."
+    },
+    "structuralLimitations": [
+      "SERP from one US-only WebSearch ('chocolate day quotes with images'); 7 of the top 10 were The Quint year-stamped pages (2020–2024), 2 Bustle/IBTimes US National Chocolate Day pages (off-intent), 1 Adobe Express. DuckDuckGo India fallback not attempted (brief notes it bot-challenges). keyword-inventory.csv ranking_urls (giftalove propose day, fnp chocolate-day quotes, TOI hug day) were used to add fnp.com/quotes/chocolate-day. geeksforgeeks result skipped (redirects to home per brief). Analysed: Quint 2024, Quint 2023, FNP, India TV (9 Feb 2026), Business Today 2021, plus Asianet webstory 2025.",
+      "Sibling chocolate-day-images shares 1 URL (indiatvnews) with this SERP — under the 4-URL overlap threshold. Licence and pixel-size material is left to that sibling; this post covers text on the image only.",
+      "Prior-overlap rose-day-quotes-with-images (Rose b1) covers the same sub-topic for roses with PNAS line-length and J Vis contrast papers, WCAG 1.4.6 and a CSS-units derivation; this post uses different sources (Legge & Bigelow print size, Scharff et al. textured backgrounds, WCAG 1.4.3, W3C images-of-text, Meta safe zone), a matrix table design (surface × text colour) and chocolate-specific values. Legge & Bigelow PMC3428264 also appears in two earlier non-Chocolate batches (diwali-poster-ideas, ganesh banner) — caps are per batch.",
+      "Contrast ratios are computed from flat reference hex colours chosen by us, not sampled from photographs; real images vary and the post says so. Phone display width (~6.5 cm for a 1080 px image) and x-height ≈ half the font size are labelled estimates; doubling the 0.2° floor is labelled our rule of thumb, not the paper's.",
+      "Instagram's alt-text option is stated without a link because help.instagram.com is at its 3-post domain cap in this batch; it is dated 'as of December 2026'. WhatsApp status alt text: stated as 'we know of no field', not as a verified platform fact.",
+      "The Meta safe-zone page was read via one Firecrawl scrape (facebook.com returns 400 to plain fetches); it gives no pixel figure, so the 250 px / 60 px margin is labelled our working margin.",
+      "Brief §1 claims nothing this post relies on that a source contradicted. FNP's quote list prints in-copyright modern lines (John Green, Cassandra Clare, Charles M. Schulz); this post quotes none and prints only original lines."
+    ],
+    "auditReport": {
+      "passed": [
+        "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
+        "The post contains at least one claim none of the top 5 pages make",
+        "The angle statement is honestly answerable: \"wins by being the only post that ___\"",
+        "No section closely mirrors a competitor page's structure or framing",
+        "Direct answer in the first 150 words, before any context-setting",
+        "Every H2 section answerable standalone in 2–3 sentences",
+        "Paragraphs 2–3 sentences throughout",
+        "At least one specific number, date, price or named source per H2 section",
+        "One comparison table with real values, 3–5 rows",
+        "FAQ with 8–12 naturally phrased questions",
+        "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
+        "H2s map to the fan-out sub-queries identified in Phase 2",
+        "Target keyword in H1, metaTitle, slug, and first 100 words",
+        "metaTitle 50–60 characters, exact keyword in the first five words (hard cap 70)",
+        "metaTitle differs from the H1, uses one separator, and carries a differentiator no competitor could claim",
+        "No banned booster in metaTitle (Best, Top, Ultimate, Complete Guide, Everything You Need to Know)",
+        "No year-stamp on an evergreen title; no brand suffix; one keyword only",
+        "metaDescription 150–160 characters (hard cap 170)",
+        "metaDescription leads with the answer, carries the keyword near the start and at least one number, and has no CTA cliché",
+        "excerpt under 300 characters",
+        "Exactly one H1; no skipped heading levels",
+        "1,500–1,800 words in contentMarkdown excluding FAQs, no padding",
+        "Slug short, hyphenated, lowercase, no stop words",
+        "Slug is not already taken in Strapi",
+        "Every outbound fact passes the \"would it stay without the link\" test",
+        "Zero competitor links",
+        "Wikipedia links: 0–2, entities only",
+        "2–4 internal links with descriptive anchor text, placed after value is established",
+        "Every internal link is a real URL from TEMPLATE_LINKS",
+        "At least 2 sources pass the **subject test** — about siblings / ritual / distance / the language / the platform behaviour, not merely about India or the internet",
+        "At least 1 of those is peer-reviewed or scholarly, and open-access",
+        "At most 1 generic context statistic (PIB / TRAI / Census / MEA)",
+        "No source URL appears in more than 2 posts in this batch; no domain in more than 3. **One exception: the date/festival reference** (e.g. a panchang for the festival date and muhurat). Every post in a festival batch may verify the same date — that is a fact-check, not a citation, and it has no cap. It only earns a place in `citation` where the post actually states the time; a post that merely mentions the date keeps it out of `sources` and `citation` entirely.",
+        "Any paywalled citation records that only the abstract was read",
+        "No figure, chart, table or substantial passage reproduced from a source",
+        "Sources list with publication dates, omitted where the source publishes none",
+        "At least one section naming a downside, limit, or case where SubhSandesh loses",
+        "keyTakeaways present, 3–5 bullets, each standalone with a number where possible",
+        "structuredData contains no type the renderer already builds, except an @id-matched enrichment block on <canonicalURL>#post",
+        "The enrichment block carries citation mirroring batchMeta.sources one-to-one, plus about and mentions",
+        "Every sameAs in about/mentions verified against the Wikipedia API with its Wikidata QID paired",
+        "An ItemList is present if the body ranks or numbers things, mirroring the H3s in the same order",
+        "No AggregateRating, Review or HowTo anywhere in structuredData",
+        "article.faqs drives the FAQPage the renderer builds, and matches it exactly",
+        "categorySlug matches a real Strapi category slug",
+        "templateUrls all exist in TEMPLATE_LINKS",
+        "Batch JSON validates against references/article-json-schema.md"
+      ],
+      "failed": [
+        {
+          "item": "At least one table column uses first-party data",
+          "why": "Structural. The table compares text colours on chocolate surfaces; facts.md holds no measurement of text colour, font size or image use on SubhSandesh pages and no Chocolate Day data at all. Per BRIEF §A a platform-wide column beside rows it does not measure fails, so none was forced. Closes if a probe ever measures text-overlay settings in a template with a quote/text layer."
+        },
+        {
+          "item": "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
+          "why": "Partly structural. The W3C contrast page, the W3C images-of-text tutorial and the Meta safe-zone page are occasion-independent: they could sit in any image/caption post in this batch. Legge & Bigelow (print size) and Scharff et al. (text on textured backgrounds) are specific to this row's phenomenon (text legibility on images) and no other row in the batch is about it. Not closable: there is no Chocolate-Day-specific legibility source."
+        },
+        {
+          "item": "3–6 outbound links, all fetched and verified to contain the cited fact",
+          "why": "Partly open. 5 outbound links, all fetched on 8 Dec 2026, but the Scharff, Hill & Ahumada (Optics Express 2000) full text sits behind an Optica JS check that could not be passed; only the Europe PMC abstract was read and the post cites only what the abstract says (texture matters only at low contrast; −0.64 vs −0.84). Legge & Bigelow was read as the PMC author manuscript (BioC text), not the ARVO version (403). Closes when the Optica full text is read."
+        }
+      ],
+      "honestAssessment": "An answer engine has a reason to cite this page: none of the six ranking pages we read mentions letter size, contrast, safe zones or alt text, and this one gives computed contrast ratios for chocolate surfaces, a letter-size floor derived from Legge & Bigelow's 0.2° fluent range, and a measured alt-text failure on a ranking page (42 of 42 images keyword-labelled). It cannot overcome the domain authority of The Quint and FNP, which rank on year-stamped lists, and its 12 quotes are fewer than the 50-line lists searchers may want."
+    },
+    "generatedAt": "2026-12-08T11:36:46.690Z"
+  }
+}

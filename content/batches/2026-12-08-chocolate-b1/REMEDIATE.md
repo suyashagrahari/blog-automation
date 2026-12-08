@@ -62,3 +62,6 @@ Rules:
     - Any post stating cocoa butter melts at "34 °C" flat: use the sourced range/figure instead.
     - `happy-chocolate-day-2027` vs `chocolate-day-2027` and `when-is-chocolate-day-2027`: the latter two carry short "working Tuesday" plan sections that overlap row 7's angle. In those two posts, cut the plan to 1–2 sentences and point to the hour-by-hour plan idea in general terms (no /blog/ link); keep the full plan only in happy-chocolate-day-2027.
     - `chocolate-day-gift-wife`: slug renamed by the orchestrator from `chocolate-day-gift-for-wife` (8 Dec) — the "slug stop words" failure is now closed; move that item to passed. who.int is FULL (3 posts).
+    - `chocolate-day-wishes-hindi` and `chocolate-day-wishes-wife-hindi` both have a मनाना section: keep it in wishes-wife-hindi only (married make-up context); in wishes-hindi cut it to one line or replace it with its own मुँह मीठा angle.
+    - `chocolate-day-best-quotes`: "Best" in metaTitle is the keyword itself — ruling: passes. 
+    - Any "₹… from 2019"-style joke lines or chocolate price estimates flagged price-adjacent by the verifier are not SubhSandesh prices — fine if labelled EST.
