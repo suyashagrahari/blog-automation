@@ -18,7 +18,7 @@ Read before Phase 1. Overrides the skill and your task prompt where they conflic
   slot left in the whole batch — avoid), papers PMC12063059, PMC9894851 (Schaefer 2023 Sci Rep), PMC8441319
   (chocolate bloom, Food Sci Nutr 2021), PMC13173523, PMC12221085 (the chocolate melting/storage papers). Melting /
   storage / bloom is already covered in 4+ posts: gift rows may mention it in ONE sentence only, with a different
-  source or none. ONE slot left: journal.sjdm.org, ecfr.gov, onlinelibrary.wiley.com, cambridge.org. FULL: who.int (3 posts). Journal
+  source or none. ONE slot left: journal.sjdm.org, ecfr.gov, onlinelibrary.wiley.com, cambridge.org. FULL: who.int (3 posts); journal Molecules (MDPI) 3 posts. J Exp Psychol Gen now 2 posts (one slot). Journal
   Scientific Reports is at or near 3 posts — treat as FULL. PLOS ONE is FULL (3 posts) — do not cite it. J Exp Psychol Gen 1 post — prefer
   others. Run `capcheck.mjs` before finishing; the orchestrator appends to this line as domains/journals fill.
   Prefer sources the Rose and Valentine batches leaned on least (PLOS ONE, Sci Rep, Behav Sci, JPSP, J Exp Psychol Gen,
