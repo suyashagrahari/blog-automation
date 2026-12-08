@@ -367,7 +367,8 @@
       "No Chocolate Day or wife-specific first-party data exists; the memory figure comes from /missyou-gf (n = 214, two months since 2026-07-28, pages not views, memory field sender-typed), disclosed in the body.",
       "No native or married reviewer has read the 12 wishes; Indian place names and foods (Dadar, Hyderabad, kheer, tadka, sangeet) are illustrative.",
       "SERP overlap: shares 7 of 10 top-10 URLs with sibling chocolate-day-messages-wife and 6 with chocolate-day-captions-wife (Google treats wife wishes/messages/captions as one intent). Sharpened to this row's distinct sub-intent: a scored rubric with fill-ins, no situation-sorted thank-yous (messages-wife) and no photo captions (captions-wife); no line, H2 or source repeats either sibling.",
-      "Phase 8 (9 Dec 2026): 'Best' in the metaTitle now passes under the batch ruling ('best' is part of the keyword). Cut the 2.5-hour first-save-to-last-edit redraft point (made the same way in a dozen Chocolate posts) and replaced it with the 11.1-views-per-page fact, used for a different point (a page gets reopened, so a concrete detail is reread). Rewrote tier descriptions, phone line, date FAQ, the 'copied from other websites' FAQ and two H2s that echoed sibling posts ('Putting the ... on a Chocolate Day page', 'wrong call: 4 cases')."
+      "Phase 8 (9 Dec 2026): 'Best' in the metaTitle now passes under the batch ruling ('best' is part of the keyword). Cut the 2.5-hour first-save-to-last-edit redraft point (made the same way in a dozen Chocolate posts) and replaced it with the 11.1-views-per-page fact, used for a different point (a page gets reopened, so a concrete detail is reread). Rewrote tier descriptions, phone line, date FAQ, the 'copied from other websites' FAQ and two H2s that echoed sibling posts ('Putting the ... on a Chocolate Day page', 'wrong call: 4 cases').",
+      "9 Dec 2026 date check: the ERIC API records (api.ies.ed.gov/eric, fields publicationdate/publicationdateyear) give ED368195 publicationdate \"1994-00-00\" and ED335937 \"1990-00-00\", and the eric.ed.gov/?id=ED335937 record page shows \"Publication Date: 1990\"; no month or day is published for either report, so the year is the date the source publishes and publishedDate stays \"1994\" / \"1990\"."
     ],
     "auditReport": {
       "passed": [
@@ -418,16 +419,13 @@
         "categorySlug matches a real Strapi category slug",
         "templateUrls all exist in TEMPLATE_LINKS",
         "Batch JSON validates against references/article-json-schema.md",
-        "No banned booster in metaTitle (Best, Top, Ultimate, Complete Guide, Everything You Need to Know)"
+        "No banned booster in metaTitle (Best, Top, Ultimate, Complete Guide, Everything You Need to Know)",
+        "Sources list with publication dates, omitted where the source publishes none"
       ],
       "failed": [
         {
           "item": "At least one table column uses first-party data",
           "why": "Structural. The table scores five kinds of wish on the post's own rubric; facts.md holds no Chocolate Day, wish-length or per-wish-type data, and a platform-wide figure beside these rows would not measure them (BRIEF ruling). Closes when a production probe after 9 Feb 2027 yields a per-row measure, e.g. the share of /happy-chocolate-day reasons that contain a date, place or number."
-        },
-        {
-          "item": "Sources list with publication dates, omitted where the source publishes none",
-          "why": "Partly met, left open. batchMeta.sources, the citation block and the body Sources list carry the full day for Gray and DeSteno (15 July 2026) but only a year for the two ERIC reports (Bolton 1994, Billmyer 1990), because the fetched PDFs print no day or month. Whether eric.ed.gov's record pages give a fuller date could not be checked in this pass (fetch tools blocked for remediators). Closes when someone fetches eric.ed.gov/?id=ED368195 and ?id=ED335937: add the month if the records give one, or move this item to passed if they too give only the year (then the year is the date the source publishes)."
         }
       ],
       "honestAssessment": "It is the only page read that shows why one wish for a wife beats another, with a stated 6-point rubric, a score and fill-in for every line, and compliment-corpus counts from ERIC reports, against ranking pages that print 2024–2026 lists with no reasoning. Its weaknesses stay: the rubric is the post's own and untested, the table has no first-party column, two sources carry a year only, the first-party figures are platform-wide or from the Miss You template, and 'best' in the title invites comparison with high-authority list pages it will not outrank on authority."
