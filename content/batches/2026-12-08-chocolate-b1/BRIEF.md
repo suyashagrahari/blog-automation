@@ -45,6 +45,8 @@ Read before Phase 1. Overrides the skill and your task prompt where they conflic
   Day pages and read the next-ranked on-intent page) and say so. geeksforgeeks Chocolate Day URLs redirect to its home.
   Cocoa butter melts over a RANGE (~30–34.5 °C by crystal form), not a flat 34 °C — say the range with its source.
   The US also has a second National Chocolate Day on 28 December (row 1 found) — verify before stating.
+  The Richard Cadbury heart-shaped box (often "1861"/"1868") could not be traced to an openable record — give no year.
+  Bing en-IN fetches return shopping junk; DDG html+lite both bot-challenge. Don't spend time on them.
   The "1550 origin" story for Chocolate Day is unsourced folklore — do not state it as fact.
   The "All you need is love…" line credited to Charles Schulz could not be sourced by two writers — do not attribute it.
 - **Lessons from Rose b1/b2 (binding):** link templates by their FULL names from the first draft. Instagram hashtags:
