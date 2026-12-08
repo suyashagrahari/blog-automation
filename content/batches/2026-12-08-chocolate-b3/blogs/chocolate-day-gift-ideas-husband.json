@@ -18,7 +18,7 @@
       "hobbies"
     ],
     "keyTakeaways": [
-      "Chocolate Day 2027 is Tuesday 9 February, a working day, so choose a gift he can eat on his commute, at his desk or after dinner.",
+      "Tuesday 9 February 2027 is a workday for most husbands, so pick a gift he can eat on his commute, at his desk or after dinner.",
       "Seven routine-matched picks run from about ₹150 (one dark bar for a diabetic husband) to ₹1,200–₹2,200 (a couverture tempering kit for a cook), estimated December 2026.",
       "On US flights, TSA lets solid chocolate into carry-ons but bars liquid or gel food over 3.4 oz (100 ml), so chocolate spread goes in checked bags.",
       "In a 2024 study of 28 working adults, support from a spouse helped make leisure possible, so two booked hours for his hobby can be the real gift."
@@ -277,8 +277,9 @@
       "TSA rule is for US flights; no Indian BCAS source was fetched, so the body tells readers to check the airline's rule elsewhere.",
       "No first-party Chocolate Day data exists; the Raksha Bandhan 2026 lead-time line is disclosed as a different-festival analogue with n = 89. The first-party table item fails structurally.",
       "Prices are labelled estimates (EST, Dec 2026), not quotes. The Coe & Coe book is named as an example, not linked.",
-      "Wikidata pairs reused from earlier corpus posts; the Wikipedia API was rate-limited (HTTP 429) this session.",
-      "SERP overlap with b1 chocolate-day-gift-husband / b2 chocolate-day-gift-men not measured URL-by-URL (their batchMeta.serp uses different queries); ideas, sources and table design are all different."
+      "Wikidata pairs (Gift Q184303, Leisure Q180910, Chocolate Q195, Valentine's Day Q37587) re-verified in Phase 8 on 9 Dec 2026 against the Wikipedia API (prop=pageprops, wikibase_item), after the drafting session was rate-limited.",
+      "SERP overlap with b1 chocolate-day-gift-husband / b2 chocolate-day-gift-men not measured URL-by-URL (their batchMeta.serp uses different queries); ideas, sources and table design are all different.",
+      "Phase 8 de-duplication (9 Dec 2026): H2s renamed away from b2 chocolate-day-gift-men ('When these picks… are wrong for him') and from the cluster's shared '62 days away' and \"SubhSandesh's 3 Chocolate Day pages\" headings; the booked-hobby-time idea overlaps b2 gift-men pick 5 ('an evening he would book himself') and is kept here because this row's angle owns it, reframed around covering the chores and childcare that Sezer & Aki's interviewees named as barriers."
     ],
     "auditReport": {
       "passed": [
@@ -329,19 +330,16 @@
         "categorySlug matches a real Strapi category slug",
         "templateUrls all exist in TEMPLATE_LINKS",
         "Batch JSON validates against references/article-json-schema.md",
-        "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch"
+        "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
+        "Every sameAs in about/mentions verified against the Wikipedia API with its Wikidata QID paired"
       ],
       "failed": [
         {
           "item": "At least one table column uses first-party data",
-          "why": "Structural: facts.md holds no Chocolate Day, gift-type or routine data, and the brief rules that platform-wide figures placed beside rows they do not measure do not pass. The table carries handling risk and cost instead. Closes if SubhSandesh records Chocolate Day template data after 9 Feb 2027."
-        },
-        {
-          "item": "Every sameAs in about/mentions verified against the Wikipedia API with its Wikidata QID paired",
-          "why": "The Wikipedia API returned HTTP 429 (rate-limited) on 9 Dec 2026 and a scripted retry was permission-denied. The four pairs (Gift Q184303, Leisure Q180910, Chocolate Q195, Valentine's Day Q37587) are copied from pairs already used in earlier corpus posts (Gift in 125 posts), not re-verified this session. Closes with one API call when the rate limit clears."
+          "why": "Structural: facts.md holds no Chocolate Day, gift-type or routine data, and the batch ruling says platform-wide figures (48.3% phone opens, 38.5% passwords) placed beside routine rows they do not measure do not pass. The table carries handling risk and estimated cost instead. Closes only if the prod DB is re-queried for Chocolate Day template pages after 9 Feb 2027 and those pages record a recipient type or routine that a column could measure."
         }
       ],
-      "honestAssessment": "It is the only page among the five read that gives a correct 2027 date, matches gifts to a husband's weekday routine, and adds checkable handling facts (TSA carry-on rule, WHO sugar limit) plus a sourced case for hobby time, alongside SubhSandesh's phone-open and edit-time figures. The research does not test hobby gifts directly and the domain is far weaker than chococraft's cluster, so expect months, not weeks."
+      "honestAssessment": "Among the five pages read, it is the only one that gives the correct 2027 weekday, matches gifts to a husband's routine (commute, desk, travel, gym, kitchen, reading, diabetes) and adds checkable handling rules (TSA carry-on limit, WHO free-sugar ceiling) plus a sourced case for hobby time. That is still mostly better-organised advice: its two studies are non-Indian and do not test hobby gifts directly, prices are estimates, and it will not out-rank the established gift sites on authority; without a first-party Chocolate Day figure it has no number a competitor cannot also print."
     },
     "generatedAt": "2026-12-08T20:12:04.689Z"
   }
