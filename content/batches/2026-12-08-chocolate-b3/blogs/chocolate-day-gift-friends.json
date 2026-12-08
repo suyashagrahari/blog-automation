@@ -19,9 +19,9 @@
     ],
     "keyTakeaways": [
       "A name draw keeps a friend group's Chocolate Day to one gift each: ₹250 a head (EST, Dec 2026) whether you are 3, 5 or 10, against ₹1,350 each when ten friends all buy for each other.",
-      "Slips in a bowl give about a 63% chance that someone draws their own name with 5 or 10 people; a shuffled circle where each gives to the next name rules it out.",
+      "Slips in a bowl give about a 63% chance that someone draws their own name with 5 or 10 people, since clean draws settle near 1/e (36.8%); a shuffled circle where each gives to the next name rules it out.",
       "Since 1 October 2025 UPI no longer processes person-to-person collect requests, so the organiser shares a UPI ID or QR and collects every share before ordering.",
-      "Set the budget by anonymous poll or DM: in a 2026 experiment, willingness to pay fell about 48.5% when friends could see the payment."
+      "Set the budget by anonymous poll or by DM and announce only a ₹100-wide band the lowest answer can afford; a ₹200–₹300 cap (EST, Dec 2026) rarely embarrasses a college or early-career group."
     ],
     "faqs": [
       {
@@ -129,16 +129,6 @@
         "citation": [
           {
             "@type": "ScholarlyArticle",
-            "name": "Paying in public: Peer effects, impression management, and willingness to pay on digital payment platforms",
-            "url": "https://europepmc.org/article/PMC/PMC13322516",
-            "datePublished": "2026-07-01",
-            "publisher": {
-              "@type": "Organization",
-              "name": "PLOS ONE (Public Library of Science)"
-            }
-          },
-          {
-            "@type": "ScholarlyArticle",
             "name": "Loss avoidance during social interactions",
             "url": "https://europepmc.org/article/PMC/PMC12289979",
             "datePublished": "2025-07-24",
@@ -154,6 +144,15 @@
             "publisher": {
               "@type": "Organization",
               "name": "OEIS Foundation"
+            }
+          },
+          {
+            "@type": "WebPage",
+            "name": "Derangement",
+            "url": "https://mathworld.wolfram.com/Derangement.html",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Wolfram Research (MathWorld)"
             }
           }
         ]
@@ -178,11 +177,6 @@
     ],
     "sources": [
       {
-        "url": "https://europepmc.org/article/PMC/PMC13322516",
-        "stat": "Kiernan and Guzman (Amherst College), \"Paying in public: Peer effects, impression management, and willingness to pay on digital payment platforms\", PLOS ONE 21(7): e0340550 (CC BY; Europe PMC full text read 9 Dec 2026). Purchasing experiment with 261 US undergraduates randomly assigned to debit card, credit card or a Venmo visibility setting; relative to Venmo-Private, WTP for the average item was $0.44 lower (p = 0.091) to $0.55 lower (p = 0.064) when the transaction was visible only to friends, a 48.5% decrease against the Venmo-Friends mean of $0.91; 33–53 participants per group; authors attribute it to impression management when peers are frugal.",
-        "publishedDate": "2026-07-01"
-      },
-      {
         "url": "https://europepmc.org/article/PMC/PMC12289979",
         "stat": "Kuper-Smith and Korn (Heidelberg / UKE Hamburg), \"Loss avoidance during social interactions\", Communications Psychology 3:114 (Nature Portfolio, CC BY; full text read). Seven experiments (4 preregistered; N offline = 197, N online = 1,653) with Prisoner's Dilemma, Stag Hunt and Chicken games: participants tried to avoid losses altogether (loss avoidance) but showed no consistent loss aversion; if defection avoided losses, people defected more even when it imposed a loss on the other person. The introduction names splitting a restaurant bill as an everyday example of such decisions.",
         "publishedDate": "2025-07-24"
@@ -190,6 +184,11 @@
       {
         "url": "https://oeis.org/A000166",
         "stat": "OEIS A000166, subfactorial or rencontres numbers (derangements: permutations of n elements with no fixed points): 1, 0, 1, 2, 9, 44, 265, 1854, 14833, 133496, 1334961 for n = 0–10. Used to compute that 44 of 5! = 120 draws and 1,334,961 of 10! = 3,628,800 draws leave nobody with their own name (36.7% and 36.8%), so about 63% of random slip draws give at least one self-draw.",
+        "publishedDate": ""
+      },
+      {
+        "url": "https://mathworld.wolfram.com/Derangement.html",
+        "stat": "Weisstein, \"Derangement\", MathWorld (Wolfram Research), fetched 9 Dec 2026: the probability that a random permutation is a derangement tends to 1/e (equation 4, citing Wells 1986, p. 27), and \"the probability is very close to 1/e already even for as few as four points\". Used to explain why the self-draw risk stays near 63% from 5 to 10 friends.",
         "publishedDate": ""
       }
     ],
@@ -236,9 +235,10 @@
       "SERP: 1 WebSearch (US-only tool, query \"chocolate day gift for friends India\") returned on-intent Indian results, mostly gift shops; DuckDuckGo fallback bot-challenged. Read in full: giftstoindia24x7 article (rank 1) and category (rank 2), CherishX Mumbai category (rank 7), IGP blog (rank 10), Swiggy Instamart blog (rank 16); ranks 3–6 were giftstoindia duplicates, an issuu PDF and a Flipkart search page, judged from titles. No sibling batchMeta.serp shares 4+ URLs (siblings are wishes/quotes rows).",
       "No first-party Chocolate Day or friend-group data exists in facts.md. The Raksha Bandhan 2026 lead-time lines (n = 89) are disclosed in body prose as a different-festival analogue; phone-open and password shares are platform-wide.",
       "The NPCI collect-request rule (circular NPCI/UPI/OC/220/2025-26, effective 1 Oct 2025) is cited in plain text without a link: the NPCI PDF URL now 404s and npci.org.in returns 403 to our fetchers; the circular text was read through a search-engine excerpt of the scanned PDF (mirror at avantiscdnprodstorage) and the NPCI circulars index title only. Re-link when the NPCI URL is reachable.",
-      "Research: no open-access paper on group gift contributions or gift-cost splitting was found. Europe PMC searches tried: \"splitting the bill\", \"diner's dilemma\", \"bill splitting\", \"group gift\", \"gift exchange\" AND reciprocity AND friends, \"peer-to-peer payment\", Venmo, \"secret santa\", \"pain of paying\" AND split, \"joint consumption\", \"equal split\" AND friends; Crossref via findpapers for group gift / secret santa / equal division. JMR (SAGE) and Heliyon (Elsevier) hits skipped as banned. Both papers used are US/German lab or student samples, not Indian friend groups, and the post says so.",
+      "Research: no open-access paper on group gift contributions or gift-cost splitting was found. Europe PMC searches tried: \"splitting the bill\", \"diner's dilemma\", \"bill splitting\", \"group gift\", \"gift exchange\" AND reciprocity AND friends, \"peer-to-peer payment\", Venmo, \"secret santa\", \"pain of paying\" AND split, \"joint consumption\", \"equal split\" AND friends; Crossref via findpapers for group gift / secret santa / equal division. JMR (SAGE) and Heliyon (Elsevier) hits skipped as banned. The one paper kept (Kuper-Smith & Korn) is a German lab sample of economic games, not Indian friend groups, and the post says so.",
       "Prices are labelled estimates (EST, Dec 2026), not measured listings; the $/£ conversions are rough. The 63% self-draw figure is our calculation from OEIS A000166, assuming a uniformly random draw.",
-      "b1 chocolate-day-gift-best-friend has one pooled-gift item (dessert café / workshop, ₹300–₹750 each); this post's pooled ideas avoid both, and its group-budget table is built on gift counts per format rather than b2 coworkers' team-size table."
+      "b1 chocolate-day-gift-best-friend has one pooled-gift item (dessert café / workshop, ₹300–₹750 each); this post's pooled ideas avoid both, and its group-budget table is built on gift counts per format rather than b2 coworkers' team-size table.",
+      "Phase 8 (9 Dec 2026): Kiernan & Guzman 2026 (PLOS ONE, PMC13322516) removed because jcheck showed PLOS ONE in 4 b3 posts and this post was the fourth to add it (git: committed 02:12 on 9 Dec, after wishes-images, quotes-short and unique-quotes). The budget-privately section now gives the advice without a study; MathWorld's Derangement entry (fetched) replaces it as the third outbound link and supports the 1/e point. No allowed open-access paper on public-versus-private budget setting was found (findpapers: peer spending / public visibility / gift exchange reciprocity)."
     ],
     "auditReport": {
       "passed": [
@@ -294,14 +294,14 @@
       "failed": [
         {
           "item": "At least one table column uses first-party data",
-          "why": "Structural: facts.md holds no Chocolate Day, friend-group or gift-budget data, and the brief rules that platform-wide figures beside rows they do not measure do not pass. The table carries computed gift counts and labelled price estimates. Closes if SubhSandesh records Chocolate Day or group-gift data after 9 Feb 2027."
+          "why": "Structural: facts.md holds no Chocolate Day, friend-group or gift-budget data, and the batch ruling says platform-wide figures (48.3% phone views, 38.5% passwords) placed beside group-size rows they do not measure do not pass. The table carries computed gift counts and labelled price estimates instead. Closes only if SubhSandesh records group or multi-sender pages, or the prod DB is re-queried for Chocolate Day 2027 pages after 9 Feb 2027."
         },
         {
           "item": "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
-          "why": "OEIS A000166 is used for a draw-specific calculation and the Venmo paper for a peer-visible payment point, but Kuper-Smith & Korn 2025 (loss avoidance in social dilemmas) is general enough to support a cost-splitting line in another group-gift post (e.g. a coworker pool). Closes if a source on group gift contributions specifically is found; none in Europe PMC open access (searches listed in structuralLimitations)."
+          "why": "Partly structural. OEIS A000166 and MathWorld's Derangement entry serve only the draw arithmetic, but Kuper-Smith & Korn 2025 (loss avoidance in economic games) is general enough to support a cost-splitting line in any group-money post. No open-access paper on gift-cost splitting or group gift contributions was found in 11 Europe PMC queries and findpapers runs (see structuralLimitations); closes if such a paper is published or an Indian payment-behaviour study on group splits becomes available."
         }
       ],
-      "honestAssessment": "Among the five pages read, none addresses friend groups at all (all five frame Chocolate Day as couples' gifting and list products), so this is the only one giving per-person costs by group size, exchange rules with the self-draw arithmetic, a collect-first UPI method that reflects the October 2025 end of P2P collect requests, and a sourced reason to set budgets privately. It cannot overcome the gift sites' domain authority and transactional intent, its prices are estimates, its two papers are lab or student samples outside India, and the NPCI rule is cited without a live link."
+      "honestAssessment": "Of the five pages read, none deals with friend groups (all frame Chocolate Day as couples' gifting and list products), so this post is the only one giving per-person costs by group size, the self-draw arithmetic with a circle-draw fix, and a collect-first UPI method that reflects the October 2025 end of P2P collect requests. It still will not out-rank the gift sites on authority or transactional intent; its prices are estimates, its one paper is a German lab sample of economic games, the private-budget advice now rests on reasoning rather than a study, and the NPCI rule is cited without a live link."
     },
     "generatedAt": "2026-12-08T20:38:56.706Z"
   }
