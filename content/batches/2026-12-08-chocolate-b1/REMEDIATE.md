@@ -65,3 +65,6 @@ Rules:
     - `chocolate-day-wishes-hindi` and `chocolate-day-wishes-wife-hindi` both have a मनाना section: keep it in wishes-wife-hindi only (married make-up context); in wishes-hindi cut it to one line or replace it with its own मुँह मीठा angle.
     - `chocolate-day-best-quotes`: "Best" in metaTitle is the keyword itself — ruling: passes. 
     - Any "₹… from 2019"-style joke lines or chocolate price estimates flagged price-adjacent by the verifier are not SubhSandesh prices — fine if labelled EST.
+    - Domains at cap 3 (8 Dec): who.int, ecfr.gov, fssai.gov.in — do not add a 4th post citing them.
+    - Group work: you are given a CLUSTER of similar posts. Besides each post's own failures, compare them with each other: no shared wish/quote line, near-identical H2, repeated table design or same paper used the same way across the cluster. Fix duplication in the later/weaker post only.
+    - The first-party table item: pass only if the column measures the rows themselves (ruling above). A post that marked it passed with platform-wide figures beside unrelated rows → move to failed (structural). Do not invent data.
