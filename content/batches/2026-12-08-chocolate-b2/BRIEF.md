@@ -14,7 +14,7 @@ Read before Phase 1. Overrides the skill and your task prompt where they conflic
 - **Owner requirement — Chocolate Day templates:** every post names and links ALL THREE Chocolate Day templates (§2).
   Checked by hand.
 - **Caps live in this batch (caps are per batch — b1/Rose/Valentine usage does not count toward the cap; the orchestrator
-  appends FULL entries here as posts land):** ONE slot left: fssai.gov.in, timeanddate.com (2 posts each). Ramadan is already covered in 2 posts — do not add a third. Run `capcheck.mjs` before finishing.
+  appends FULL entries here as posts land):** FULL: fssai.gov.in (3 posts) and the FSSAI Labelling & Display compendium URL (2 posts) — rows needing labelling rules (e.g. 73) must cite the regulation from another host (egazette.gov.in gazette text, or indiacode) or state it without a link. ONE slot left: timeanddate.com, journal J Pers Soc Psychol (2 posts), nhs.uk (2 posts). FULL: journals PNAS and PLOS ONE (3 posts each). FULL: en.wikipedia.org (3 posts by the verifier count) — no more Wikipedia links in b2. Ramadan is already covered in 2 posts — do not add a third. Run `capcheck.mjs` before finishing.
 - **Cross-batch reuse rule (binding — remediators WILL cut violations):** a source that a Chocolate b1, Rose or
   Valentine post already uses to make the SAME point may not be used again for that point. Before citing, grep
   `content/batches/*/blogs/` for its PMCID/DOI/URL; if a prior post uses it, either make a genuinely different point

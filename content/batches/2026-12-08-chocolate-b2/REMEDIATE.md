@@ -69,3 +69,5 @@ Rules:
     - Non-romantic rows (work, school, kids, friends, family) must say plainly the templates are built for couples.
     - Ruling: the first-party table item passes only if the column measures the rows themselves (see above).
     - Slugs renamed by the orchestrator (8 Dec, before publish): rows 60/61 now end `-long-distance-relationship`, row 68 is `chocolate-day-wishes-hindi-english`. Their "keyword in slug" items now PASS — move them to passed.
+    - `chocolate-day-shayari-rekhta` quotes Ghalib (franpritchett.com); b1 `chocolate-day-shayari` also uses Ghalib — check they do not quote the same sher or make the same point; if they do, swap to another PD poet (Mir, Sauda, Dard).
+    - `chocolate-day-captions-boyfriend`: the "Acta Psychologia" soft-launch paper hosted on pelnus.ac.id (methods in future tense) is likely a predatory/low-quality venue — banned class. Remove it unless you can confirm real peer review; replace with a cap-safe source or reframe.
