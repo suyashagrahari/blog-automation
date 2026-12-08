@@ -14,8 +14,11 @@ Read before Phase 1. Overrides the skill and your task prompt where they conflic
 - **Owner requirement — Chocolate Day templates:** every post names and links ALL THREE Chocolate Day templates (§2).
   Checked by hand.
 - **Caps live in this batch (updated as posts land; caps are per batch — Rose/Valentine usage does not count):**
-  FULL (as of rows 1–6) — do not cite: en.wikipedia World_Chocolate_Day page (2 posts; en.wikipedia.org has ONE
-  slot left in the whole batch — avoid), paper PMC12063059, paper PMC9894851 (Schaefer 2023 Sci Rep). Journal
+  FULL (as of rows 1–18) — do not cite: en.wikipedia World_Chocolate_Day page (2 posts; en.wikipedia.org has ONE
+  slot left in the whole batch — avoid), papers PMC12063059, PMC9894851 (Schaefer 2023 Sci Rep), PMC8441319
+  (chocolate bloom, Food Sci Nutr 2021), PMC13173523, PMC12221085 (the chocolate melting/storage papers). Melting /
+  storage / bloom is already covered in 4+ posts: gift rows may mention it in ONE sentence only, with a different
+  source or none. ONE slot left: journal.sjdm.org, ecfr.gov, onlinelibrary.wiley.com. Journal
   Scientific Reports is at or near 3 posts — treat as FULL. PLOS ONE is FULL (3 posts) — do not cite it. J Exp Psychol Gen 1 post — prefer
   others. Run `capcheck.mjs` before finishing; the orchestrator appends to this line as domains/journals fill.
   Prefer sources the Rose and Valentine batches leaned on least (PLOS ONE, Sci Rep, Behav Sci, JPSP, J Exp Psychol Gen,
