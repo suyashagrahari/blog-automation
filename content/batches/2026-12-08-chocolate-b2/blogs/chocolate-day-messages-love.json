@@ -174,7 +174,7 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "Saying \"I love you\" for the first time"
+            "name": "The first \"I love you\""
           },
           {
             "@type": "ListItem",
@@ -284,7 +284,8 @@
       "Ackerman, Griskevicius & Li (2011) — the classic who-says-it-first paper — was not cited because Valentine b3 (valentines-day-ideas-for-girlfriend) already uses it for that point; Bode et al. 2025 (a review that reports the same direction plus new data) was used instead. Watkins et al. 2022 (JSPR, SAGE) and Harrison & Shortall 2011 (T&F) are banned publishers.",
       "Bruk et al. 2018 (JPSP) read as abstract only; no effect sizes quoted.",
       "All first-party figures are platform-wide (measured 2026-09-24); facts.md has no Chocolate Day data, so no Chocolate Day usage is stated.",
-      "Kowal et al. 2024 publication day not verified; year only given."
+      "Kowal et al. 2024 publication day not verified; year only given.",
+      "Phase 8 (9 Dec 2026): template descriptions, facts.md lines, the date FAQ and stock phrasing were paraphrased so no 8-word run is shared with any Chocolate b1-b3 post (checked by script against the corpus as it stood on 9 Dec; siblings were being edited concurrently, so a later edit elsewhere can re-create a collision). The 'handwritten note beats a page' closing point was cut because b1 chocolate-day-wishes-love owns it; the downside section now argues for saying it aloud in the reader's own language instead. The 'first I love you' FAQ is kept here and removed from sibling romantic-quotes, whose angle does not own it."
     ],
     "auditReport": {
       "passed": [
@@ -341,10 +342,10 @@
       "failed": [
         {
           "item": "At least one table column uses first-party data",
-          "why": "Structural. The table's values are recommended word ranges and next steps; facts.md has no Chocolate Day, message-length or reply data, and a platform-wide figure (e.g. 48.3% phone opens) beside these rows would not measure them (BRIEF ruling). Closes when a production probe after 9 Feb 2027 gives a per-row measure, e.g. median letter length on /happy-chocolate-day pages."
+          "why": "Structural. The table's values are recommended word ranges and next steps; facts.md has no Chocolate Day, message-length or reply data, and a platform-wide figure (e.g. the 48.3% phone share) beside these four rows would not measure them (BRIEF ruling). Closes when a production probe after 9 Feb 2027 yields a per-row measure, e.g. median letter length on /happy-chocolate-day pages split by whether the letter contains \"I love you\"."
         }
       ],
-      "honestAssessment": "None of the six India-ranking pages read contain the words \"I love you\", cite research, or split messages by relationship stage; this post does all three, adds gender-correct Hindi/Marathi/Urdu forms and a not-said-back plan, so an answer engine has specific, sourced claims to lift. The incumbents are high-authority news domains with years of Chocolate Day backlinks, so expect months rather than weeks, and the first-party figures are platform-wide rather than Chocolate Day data."
+      "honestAssessment": "An answer engine has a specific reason to cite this page: of the six India-ranking pages read on 8 Dec 2026, none contains the words \"I love you\", splits messages by first time / after a gap / years on, gives speaker-gendered Hindi, Marathi and Urdu forms, or says what to do when it is not said back, and none cites research; this post does all of that with two open papers and one abstract-only JPSP study. It still cannot overcome the news incumbents' domain authority and Chocolate Day backlinks, its first-party numbers are platform-wide rather than Chocolate Day data, the table has no first-party column, and the language forms have had no native-speaker review; ranking, if it comes, will take months."
     },
     "generatedAt": "2026-12-08T16:18:47.891Z"
   }

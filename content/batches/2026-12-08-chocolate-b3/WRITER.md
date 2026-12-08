@@ -11,4 +11,5 @@ Fetching: WebFetch and inline HTTP in Bash are blocked — use the context-mode 
 Scratch files go in /private/tmp/claude-501/s/789536523043/scratchpad and must be named `<your-slug>-<purpose>.*`. Do not spawn agents. Do not use browser tools. Do not edit batch.json, PLAN.json, BRIEF.md, WRITER.md or other slugs' files. No git commands.
 Use only CURRENT facts.md lines, never the archived vintage below the manual marker. Row 141 must not reuse Kittel ಸಿಹಿ (used by b2 quotes-kannada).
 Write the three template descriptions, the facts.md lines and any disclosure line in your own words — never copy template-spec.md or facts.md sentences verbatim (no 8-word run shared with another post).
+Before finishing, run `node /private/tmp/claude-501/s/789536523043/scratchpad/choc-ngram.mjs <your-slug>` and rewrite every listed 8-word run in your own words (target 0, except proper names or quoted public-domain lines).
 Report per BRIEF §8 (under 150 words).

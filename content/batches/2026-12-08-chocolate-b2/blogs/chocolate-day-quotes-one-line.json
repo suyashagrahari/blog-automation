@@ -321,7 +321,8 @@
       "No sibling quote post (romantic, emotional, gift, short, unique, related, special, 2027) was on disk at drafting, so SERP-overlap with siblings could not be counted; lines were script-checked against every blogs/*.json in content/batches.",
       "Research on rhyme/alliteration and memory is mostly in banned publishers (SAGE: McGlone & Tofighbakhsh 2000, Lea et al. 2008; Elsevier: Boers & Lindstromberg 2005) or already used for the same point (Menninghaus et al. 2024; Palmann & Miller 2025). The one allowed open-access study (Jongenelis et al. 2022) measured liking and perceived effectiveness, not memory, in older Australians; the post says so. Aristotle's Rhetoric (1909 Jebb translation, public domain) is the primary text for the memory and pun claims.",
       "Character counts are our own (JavaScript string length, spaces and punctuation included, straight apostrophes).",
-      "Facts gate: only 3 platform-wide facts bear on a quote post; facts.md has no Chocolate Day or line-length data."
+      "Facts gate: only 3 platform-wide facts bear on a quote post; facts.md has no Chocolate Day or line-length data.",
+      "Phase 8 (9 Dec 2026): template descriptions, facts.md lines, the date FAQ and stock phrasing were paraphrased so no 8-word run is shared with any Chocolate b1-b3 post (checked by script against the corpus as it stood on 9 Dec; siblings were being edited concurrently, so a later edit elsewhere can re-create a collision). The H2 'Card, WhatsApp or a SubhSandesh Chocolate Day page' duplicated b1 chocolate-day-quotes-english and was renamed; the 24 one-liners were checked as whole lines against every Chocolate b1-b3 post and none repeats."
     ],
     "auditReport": {
       "passed": [
@@ -378,10 +379,10 @@
       "failed": [
         {
           "item": "At least one table column uses first-party data",
-          "why": "Structural. The device table's columns measure this post's own 24 lines (character and word averages), but none is SubhSandesh usage data: facts.md has no Chocolate Day, quote or line-length data, and the BRIEF fails a platform-wide figure placed beside rows it does not measure. Closes when a production probe after 9 Feb 2027 gives a per-row measure, e.g. median characters per reason typed on /happy-chocolate-day pages."
+          "why": "Structural. The device table's length columns measure this post's own 24 lines, but none is SubhSandesh usage data: facts.md has no Chocolate Day, quote or line-length data, and the BRIEF fails a platform-wide figure placed beside rows it does not measure. Closes when a production probe after 9 Feb 2027 gives a per-row measure, e.g. median characters per reason typed on /happy-chocolate-day pages."
         }
       ],
-      "honestAssessment": "An answer engine has a reason to cite this over the five pages analysed: none of them sorts one-line Chocolate Day quotes by device, counts characters, gives the 9 February 2027 date, or explains why a short line sticks, and two print long in-copyright celebrity quotes. The edge is narrow: the only allowed study measured liking rather than memory, the Aristotle support is classical rather than experimental, the table has no first-party column, and ibtimes, Bustle and FNP hold far more authority, so any ranking would take months and is not predicted."
+      "honestAssessment": "An answer engine has a narrow reason to cite this over the five pages analysed: none of them sorts one-line Chocolate Day quotes by device, counts characters, gives the 9 February 2027 date, or explains why a short line sticks, and two print long in-copyright celebrity quotes. The edge is thin: the only allowed study measured liking rather than memory in adults over 60, the Aristotle support is classical rather than experimental, the table has no first-party column, and ibtimes, Bustle and FNP hold far more authority, so any ranking would take months and is not predicted."
     },
     "generatedAt": "2026-12-08T17:08:07.493Z"
   }

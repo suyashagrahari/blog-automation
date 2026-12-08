@@ -4,7 +4,7 @@
   "article": {
     "title": "Chocolate Day Romantic Quotes, Sorted from Subtle to Bold",
     "slug": "chocolate-day-romantic-quotes",
-    "excerpt": "32 original Chocolate Day romantic quotes for 9 February 2027, sorted into four levels from a playful hint to a forever promise, with a stage guide, five read-aloud tips, a 2026 speed-dating study and two public-domain lines from Shakespeare and Austen.",
+    "excerpt": "32 original Chocolate Day romantic quotes for 9 February 2027, sorted into four settings from a playful hint to a forever promise, with a what-you've-said-aloud guide, five read-aloud tips, a 2026 speed-dating study and two public-domain lines from Shakespeare and Austen.",
     "metaTitle": "Chocolate Day Romantic Quotes: 32 Lines, Subtle to Bold",
     "metaDescription": "Chocolate Day romantic quotes for 9 Feb 2027: 32 original lines in 4 levels, from a playful hint to a forever promise, with read-aloud tips and a stage guide.",
     "keywords": "chocolate day romantic quotes, romantic chocolate day quotes, chocolate day quotes for love, chocolate day i love you quotes, chocolate day 2027 quotes",
@@ -234,7 +234,8 @@
       "The intensity-to-stage mapping in the table is editorial judgement, stated as such in the body; the Matz et al. study covers US undergraduates on four-minute speed dates in 2007, not Indian couples, and the body says so.",
       "Much Ado's 1600 quarto date could not be confirmed from a fetched source, so the post says 'written around 1598–99' (confirmed via the Wikipedia API extract, not linked; Wikipedia is at cap in b2).",
       "Prior posts reviewed for overlap: rose-day-love-quotes-in-hindi and chocolate-day-wishes-love also use an intensity ladder; this post uses different level names, a 4-level directness dial for established couples (not one-sided crushes), different lines and different sources. The Twelfth Night 'concealment' line and Browning/Persuasion/Darcy lines were avoided because Rose b1 and Valentine b1 already use them.",
-      "No native-speaker review needed (English row)."
+      "No native-speaker review needed (English row).",
+      "Phase 8 (9 Dec 2026): template descriptions, facts.md lines, the date FAQ and stock phrasing were paraphrased so no 8-word run is shared with any Chocolate b1-b3 post (checked by script against the corpus as it stood on 9 Dec; siblings were being edited concurrently, so a later edit elsewhere can re-create a collision). Distinctness from b3 chocolate-day-quotes-him (also a 4-level scale): the table was redesigned around 'boldest thing already said aloud' and 'where to say it' instead of relationship status and 'says love?', and the scale, public-domain and downside H2s were renamed so none mirrors quotes-him. Three lines that shared a 7-8 word run with b1 wishes-boyfriend / online-wishes were rewritten. The 'first I love you' FAQ and downside case were replaced (sibling messages-love owns that point)."
     ],
     "auditReport": {
       "passed": [
@@ -291,10 +292,10 @@
       "failed": [
         {
           "item": "At least one table column uses first-party data",
-          "why": "Structural. The level table's values (line word ranges, whether the line says love) are measured on this post's own 32 lines, but facts.md has no Chocolate Day, quote or intensity data, and the BRIEF fails a platform-wide figure placed beside rows it does not measure. The /love-gf creation and view counts sit in prose, not in the table, because they measure a page type, not a quote level. Closes when a production probe after 9 Feb 2027 gives a per-template measure for /happy-chocolate-day, -premium and -ultra (e.g. median letter length per template)."
+          "why": "Structural. The setting table's word ranges are measured on this post's own 32 lines, but facts.md has no Chocolate Day, quote or intensity data, and the BRIEF fails a platform-wide figure placed beside rows it does not measure; the /love-gf creation and view counts stay in prose because they measure a page type, not a directness setting. Closes when a production probe after 9 Feb 2027 gives a per-template measure for /happy-chocolate-day, -premium and -ultra (e.g. median letter length per template)."
         }
       ],
-      "honestAssessment": "It is the only page among the ten checked that sorts romantic Chocolate Day quotes by directness and relationship stage, uses only original or sourced public-domain lines, and grounds the 'hint early, declare later' advice in a 2026 speed-dating study plus SubhSandesh's own /love-gf figures. It cannot overcome the domain authority of the Indian news and gifting incumbents, and the first-party data is platform-wide rather than Chocolate Day-specific."
+      "honestAssessment": "It is the only page among the ten checked on 8 Dec 2026 that sorts romantic Chocolate Day quotes by how direct they are and keys the next step to what the sender has already said aloud, uses only original or sourced public-domain lines, and grounds 'hint early, declare later' in a 2026 speed-dating study plus SubhSandesh's /love-gf figures. It cannot overcome the domain authority of the Indian news and gifting incumbents, the study is of US undergraduates in 2007, the first-party data is platform-wide rather than Chocolate Day-specific, and the table has no first-party column; any gain would take months."
     },
     "generatedAt": "2026-12-08T18:35:17.577Z"
   }

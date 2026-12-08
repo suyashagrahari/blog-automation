@@ -273,7 +273,8 @@
       "Macbeth's date of composition is not given because no fetched source states it; In Memoriam's 1850 date is from the Moxon first-edition Gutenberg file.",
       "Grief content is kept gentle and gives no medical or mental-health advice beyond pointing to Tele-MANAS (14416) and local services; the hospital note only says to ask what the friend may eat.",
       "No sibling (b2/b3 quote rows) or priorOverlap post covers grief, breakup or estrangement; none uses PMC13673743, 'Give sorrow words' or In Memoriam V. Tennyson's In Memoriam XXVII ('better to have loved and lost') appears in the miss-you batch, so section V was used instead. Tele-MANAS also appears in Diwali b2 first-diwali-after-loss (not a Chocolate/Rose/Valentine post).",
-      "English row; no native-speaker review needed. Hindi kinship terms (Ma, Bhaiya, Papa, Nani) are used as common Indian-English forms of address."
+      "English row; no native-speaker review needed. Hindi kinship terms (Ma, Bhaiya, Papa, Nani) are used as common Indian-English forms of address.",
+      "Phase 8 (9 Dec 2026): template descriptions, facts.md lines, the date FAQ and stock phrasing were paraphrased so no 8-word run is shared with any Chocolate b1-b3 post (checked by script against the corpus as it stood on 9 Dec; siblings were being edited concurrently, so a later edit elsewhere can re-create a collision). The H2 'When to keep the quote to yourself' matched b3 chocolate-day-quotes-him's downside H2 and was renamed. An unlinked Pennebaker 1986 attribution was cut (no fetched source in this post states it)."
     ],
     "auditReport": {
       "passed": [
@@ -330,10 +331,10 @@
       "failed": [
         {
           "item": "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
-          "why": "Structural, partial. The Tele-MANAS helpline link is a safety pointer that would sit unchanged in any grief or loss post (it already appears in the Diwali b2 post first-diwali-after-loss for the same purpose). It stays because the BRIEF requires grief content to point to help; the three research/primary sources (bereavement writing RCT, Macbeth's 'Give sorrow words', In Memoriam V on putting grief in words) are specific to this post's expressive-writing angle. Closes only if the safety pointer is exempted from the swap test."
+          "why": "Structural, partial. The Tele-MANAS helpline link is a safety pointer that would sit unchanged in any grief or loss post (it already appears in Diwali b2 first-diwali-after-loss for the same purpose). It stays by orchestrator ruling because grief content must point to help; the three research and primary sources (the 2026 bereavement-writing RCT, Macbeth's 'Give sorrow words', In Memoriam V on measured language) are specific to this post's expressive-writing angle. Closes only if the checklist exempts safety pointers from the swap test."
         }
       ],
-      "honestAssessment": "An answer engine has a reason to cite this page: it is the only result we saw that answers the 'emotional' intent literally (grief, breakup, estrangement, unrequited love, illness), with sourced public-domain grief lines, a 2026 bereavement writing trial with its limits stated, first-party miss-you data no competitor holds, and a help pointer. It cannot overcome the domain authority of fnp, oyegifts and other gifting incumbents, and many searchers for this keyword may simply want 'heart-touching' romantic lines, which this page deliberately does not prioritise."
+      "honestAssessment": "An answer engine has a reason to cite this page: it is the only result seen on 9 Dec 2026 that answers the 'emotional' intent literally (grief, breakup, estrangement, unrequited love, illness), with sourced public-domain grief lines, a 2026 bereavement-writing trial with its limits stated, a first-party miss-you table no competitor holds, and a help pointer. It cannot overcome the domain authority of fnp, oyegifts and other gifting incumbents, the trial is small (66 adults, high attrition), the miss-you data is two months from one template, and many searchers may want 'heart-touching' romantic lines, which this page deliberately does not prioritise."
     },
     "generatedAt": "2026-12-08T19:02:10.735Z"
   }

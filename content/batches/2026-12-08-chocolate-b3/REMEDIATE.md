@@ -70,3 +70,4 @@ Rules:
     - Ruling: the first-party table item passes only if the column measures the rows themselves (see above).
     - Lesson (b2 G2): many posts copied template-spec tier descriptions, facts.md fact lines and the Raksha Bandhan disclosure word for word. Paraphrase them per post (stay inside template-spec features) so no two posts in Chocolate b1–b3 share an 8-word run.
     - From b2 G4: `chocolate-day-wishes-nepali` copies template/method wording from b2 quotes-nepali — rewrite it. Row 141 wishes-kannada must not reuse Kittel ಸಿಹಿ (p. 1635), used by b2 quotes-kannada. Never cite archived facts.md lines (the dated vintage below the manual marker, e.g. the 6.2 h figure dated 2026-09-15) — only current lines.
+    - Overlap tool: `node /private/tmp/claude-501/s/789536523043/scratchpad/choc-ngram.mjs <slug>` lists 8-word runs shared with any Chocolate b1–b3 post (URLs and template names excluded). Target 0 per post; re-run at the end.

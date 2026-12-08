@@ -344,7 +344,8 @@
       "Kasprzak et al. 2025 read as abstract only (Europe PMC full-text request timed out).",
       "Sibling b2 posts chocolate-day-messages-husband (has 'After a fight' and 'Away for work') and chocolate-day-messages-girlfriend (has 'She is upset with you') overlap in situation type because the PLAN angle mandates these situations; H3 wording, lines, table design and sources differ, and the apology-dashboard share used by the husband post's fight section is not used here.",
       "Premium template copy is written for a girlfriend ('her photo'); the post tells readers to preview it before sending to a boyfriend.",
-      "Brief claims checked: Chocolate Day 2027 = Tuesday 9 February 2027 and the Valentine week dates in BRIEF §1 agree with the calendar computed on 8 Dec 2026; no brief claim found false."
+      "Brief claims checked: Chocolate Day 2027 = Tuesday 9 February 2027 and the Valentine week dates in BRIEF §1 agree with the calendar computed on 8 Dec 2026; no brief claim found false.",
+      "Phase 8 (9 Dec 2026): template descriptions, facts.md lines, the date FAQ and stock phrasing were paraphrased so no 8-word run is shared with any Chocolate b1-b3 post (checked by script against the corpus as it stood on 9 Dec; siblings were being edited concurrently, so a later edit elsewhere can re-create a collision). Cluster de-duplication: the apology-dashboard 2.5 h edit-gap line was cut (sibling messages-girlfriend owns it; the fact was removed from factsUsed), leaving three first-party facts (phone share, password share, Raksha Bandhan lead time). The Raksha Bandhan line stays here and was cut from best-wishes-boyfriend because this post uses it for a specific case (weekly signal at a posting)."
     ],
     "auditReport": {
       "passed": [
@@ -400,14 +401,14 @@
       "failed": [
         {
           "item": "At least one table column uses first-party data",
-          "why": "Structural. The comparison table's values are third-party (Clocks & Sleep 2020, Ann Occup Environ Med 2023, Family Process 2025) plus judgement. facts.md has no Chocolate Day, recipient-type or schedule data, and a platform-wide figure placed beside situation rows would not measure them (BRIEF ruling). Closes when a production probe after 9 Feb 2027 can split /happy-chocolate-day pages by recipient (boyfriend) or by send hour."
+          "why": "Structural. The comparison table's research column is third-party (Clocks & Sleep 2020, Ann Occup Environ Med 2023, Family Process 2025) plus judgement; facts.md has no Chocolate Day, recipient-type or schedule data, and a platform-wide figure beside situation rows would not measure them (BRIEF ruling). Closes when a production probe after 9 Feb 2027 can split /happy-chocolate-day pages by recipient (boyfriend) or by send hour."
         },
         {
           "item": "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
-          "why": "Partly structural. The FIFO-partner loneliness paper (PMC7445831) and the Korean schedule paper (PMC10751215) are about demanding schedules, the row's phenomenon, but either could also sit in a husband or long-distance post. Kept because they carry this post's specific claims (12.1% to 44.2% loneliness; OR 3.71). Closes if a study of dating (unmarried, non-cohabiting) couples with shift or military schedules is found open access."
+          "why": "Structural, partial. The FIFO-partner loneliness paper (PMC7445831) and the Korean schedule-unpredictability paper (PMC10751215) are about demanding schedules, this row's phenomenon, but either could also sit in a husband or long-distance post in this batch. They stay because they carry this post's specific claims (12.1% to 44.2% extreme loneliness; OR 3.71). Closes if an open-access, allowed-publisher study of unmarried, non-cohabiting couples with shift or military schedules is found."
         }
       ],
-      "honestAssessment": "It is the only page among those checked that sorts boyfriend messages by his schedule (shifts, postings, trips) and gives send-timing backed by two schedule studies, plus a dated 2027 calendar; the five pages read are undated-or-stale generic lists, one with '– Anonymous' attributions. The lines themselves are only as good as any copywriter's, and the site's domain authority is far below the Indian news incumbents, so it may take months to surface, if at all."
+      "honestAssessment": "It is the only page among those checked on 8 Dec 2026 that sorts boyfriend messages by his schedule (work trip, shifts, posting, new, after a fight, 'doesn't do Valentine's') and backs send-timing with two schedule studies and a fight study; the five pages read are undated or stale generic lists, one with '– Anonymous' attributions. The lines are only as good as any copywriter's, two of the three studies could sit in a husband post, the table has no first-party column, and the site's authority is far below the Indian news incumbents, so it may take months to surface, if at all."
     },
     "generatedAt": "2026-12-08T16:35:17.952Z"
   }
