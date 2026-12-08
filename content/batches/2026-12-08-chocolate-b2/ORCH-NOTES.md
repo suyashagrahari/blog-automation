@@ -6,3 +6,4 @@
 - Row 62/64/52: native-speaker review owed (Urdu, Odia, Punjabi).
 - Source-fix queue (needs a general-purpose agent with fetch): b2 chocolate-day-captions-boyfriend (no OA peer-reviewed source after pelnus removal), b2 chocolate-day-ideas (abstract-only replacement for PLOS ONE paper).
 - Source-fix queue: b2 chocolate-day-best-wishes-wife — fetch ERIC ED368195 and ED335937 records for publication month (sources-dates item).
+- Owner item (other batch): Halloween b7 halloween-card-for-girlfriend says '573 compliment letters'; the paper considered 877, of which 573 had a personal message.
