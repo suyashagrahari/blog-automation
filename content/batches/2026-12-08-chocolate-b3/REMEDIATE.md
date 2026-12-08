@@ -68,3 +68,4 @@ Rules:
     - Price-adjacent ₹ flags are fine when they are chocolate estimates labelled "(EST, Dec 2026)".
     - Non-romantic rows (work, school, kids, friends, family) must say plainly the templates are built for couples.
     - Ruling: the first-party table item passes only if the column measures the rows themselves (see above).
+    - Lesson (b2 G2): many posts copied template-spec tier descriptions, facts.md fact lines and the Raksha Bandhan disclosure word for word. Paraphrase them per post (stay inside template-spec features) so no two posts in Chocolate b1–b3 share an 8-word run.

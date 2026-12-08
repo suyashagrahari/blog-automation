@@ -9,4 +9,5 @@ Repo root: /Users/admin/Desktop/Suyash/gifts/blog-automation. Your task prompt g
 
 Fetching: WebFetch and inline HTTP in Bash are blocked — use the context-mode ctx_fetch_and_index / ctx_execute tools, or a node script file that writes to a scratch file. There is no `timeout` command on macOS. Firecrawl may be available; prefer free tools.
 Scratch files go in /private/tmp/claude-501/s/789536523043/scratchpad and must be named `<your-slug>-<purpose>.*`. Do not spawn agents. Do not use browser tools. Do not edit batch.json, PLAN.json, BRIEF.md, WRITER.md or other slugs' files. No git commands.
+Write the three template descriptions, the facts.md lines and any disclosure line in your own words — never copy template-spec.md or facts.md sentences verbatim (no 8-word run shared with another post).
 Report per BRIEF §8 (under 150 words).
