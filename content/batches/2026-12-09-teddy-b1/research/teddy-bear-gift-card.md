@@ -33,3 +33,6 @@ Rejected: Schroll et al. 2018 JCR (paywalled; not needed); Kruger effort heurist
 
 ## Overlap check
 rose-day-gift-card (voucher rules, florist-tag word counts) and chocolate-day-gift-card (RBI voucher rules, digital vs physical gift cards) — this post avoids vouchers entirely and uses different sources. teddy-ngram: 0 shared 8-word runs after rewrite.
+
+## Fix pass (9 Dec 2026) — banned-publisher paper
+Garner 2005 JCP (10.1207/s15327663jcp1503_8, Lawrence Erlbaum → Taylor & Francis, BRIEF-banned) removed. Replacement: Warnock, Kaur, Buckman, Hoenemeyer & Demark-Wahnefried 2021, J Cancer Survivorship 16(5):998–1003 (Springer, CC BY 4.0), full text read via Europe PMC PMC9489558: business letter 60/360 (16.7%) vs greeting-card invitation 36/348 (10.3%) positive interest, OR 1.73 (1.11–2.70), identical inside text. Not used elsewhere in the repo. Searches that found nothing usable: Europe PMC OA 'handwritten' + note/letter + perception; 'Post-it' / handwritten + response rate (only an F1000 trial, banned); Crossref CC 'handwritten note … field experiment', 'handwritten typed message warmth'. ISO 216 Wikipedia was considered for a third link and rejected: printable-valentines-day-card (Valentine b5) already uses it.

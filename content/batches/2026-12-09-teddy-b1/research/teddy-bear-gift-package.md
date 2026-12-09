@@ -28,3 +28,6 @@ Removed: Wikipedia "Product bundling" link (en.wikipedia.org at batch cap 3).
 
 ## Overlap
 Prior: chocolate-day-gift (cocoa %, compound chocolate) — no overlap. teddy-ngram 0 after rewrite.
+
+## Fix pass (9 Dec 2026) — banned-publisher paper
+Howard 1992 JCP (10.1016/S1057-7408(08)80036-8, Elsevier/Lawrence Erlbaum era, BRIEF-banned) removed with its claim. Rixom 2019 (10.1002/jcpy.1140, Wiley era) kept. No OA wrapping replacement: Europe PMC 'gift wrap*' and Crossref CC 'gift wrapping effect on evaluation' / 'gift packaging presentation' returned off-topic or banned (Frontiers) papers; MDPI Applied Sciences 2025 'Eco-Friendly Design for Sustainable Gift Packaging' read and rejected (eco-design survey, no wrapping-effect data). Third link added: India Post 24/48 Speed Post page (read 9 Dec 2026; last updated 30.11.2026) — next-day delivery network, Sunday delivery, OTP delivery, live tracking, full refund for delays; no route times. Not used in Valentine/Chocolate/Rose posts. DPIIT QCO pages tried for the ISI line; they render by JavaScript and returned no text.

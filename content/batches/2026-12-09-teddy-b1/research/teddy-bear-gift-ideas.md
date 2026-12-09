@@ -32,3 +32,6 @@ Rejected for cross-batch reuse on the same point: PMC13603195 (Behav Sci 2026, 1
 
 ## Overlap
 Prior: chocolate-day-gift-ideas, chocolate-gift-ideas, valentines-day-ideas etc. — no shared H2 design; teddy-ngram 0 after rewrite. Capcheck 9 Dec: cpsc.gov and bis.gov.in now at 3-post domain cap (with sibling teddy-day-2027 etc.).
+
+## Fix pass (9 Dec 2026) — banned-publisher paper
+Givi & Galak 2017 JCP (10.1016/j.jcps.2017.06.002, Elsevier-era, BRIEF-banned) removed; claim cut, section advice relabelled as editorial judgement. No allowed replacement: Europe PMC OA searches ('gift' + sentimental/giver/recipient) returned Behavioral Sciences 2026 PMC13603195 (journal FULL; used in Valentine/Chocolate), PLOS ONE (FULL), Frontiers (banned); Crossref CC search found only off-topic items and JCP 2024 'Better late than never' (10.1002/jcpy.1446), already used by valentine-week-gift-for-each-day (Valentine b3), so not reused. Post keeps 3 outbound links (BIS ×2, CPSC); the peer-reviewed open-access checklist item is now failed.
