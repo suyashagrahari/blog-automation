@@ -6,7 +6,7 @@
     "slug": "chocolate-day-wishes-malayalam",
     "excerpt": "Fourteen Chocolate Day wishes in Malayalam for Tuesday 9 February 2027, one set each for a girlfriend, boyfriend, spouse, friend, Amma, Achan, a crush and someone working abroad, in script, the Manglish spelling people type and English, with evidence on typing them correctly.",
     "metaTitle": "Chocolate Day Wishes in Malayalam: 14 Lines, Manglish Too",
-    "metaDescription": "Chocolate Day wishes in Malayalam for 9 Feb 2027: 14 original lines in script and Manglish by recipient, and why transliteration gets 39.4% of single words wrong.",
+    "metaDescription": "Chocolate Day wishes in Malayalam for 9 Feb 2027: 14 original lines in script and Manglish by recipient, and why transliteration misses 39.4% of single words.",
     "keywords": "chocolate day wishes in malayalam, chocolate day wishes malayalam, happy chocolate day malayalam, chocolate day manglish wishes, chocolate day message malayalam",
     "canonicalURL": "https://subhsandesh.in/blog/chocolate-day-wishes-malayalam",
     "ogType": "article",
@@ -353,11 +353,13 @@
       ]
     },
     "structuralLimitations": [
+      "No native speaker has reviewed these lines. Every non-English line on this page is the writer's own composition or translation, checked word by word in the dictionaries named in the sources, not by a speaker.",
       "Language row: scholarly sources are two ACL Anthology papers read in full (DravidianLangTech 2021 shared-task findings; Dakshina, LREC 2020, Google Research) plus the Unicode Standard 18.0 ch. 12 and Wiktionary (reference instruments, cap-exempt). Dakshina is also cited by Valentine b2 valentines-day-messages-in-marathi, but for a Marathi romanization-variant count (2.3 entries per word type); this post uses a different finding (Malayalam Latin-to-script WER 39.4% vs 21.4%, Table 4). PMC9041283 (Thara & Poornachandran 2022) and ACL 2020.sltu-1.25 were skipped because Valentine b1/b2 Malayalam posts already use them for the Manglish point.",
       "No native Malayalam speaker reviewed the 14 original lines; key words checked in Wiktionary: പഞ്ചാര, പഞ്ചസാര, ആശംസ, ചേച്ചി, ചേട്ടൻ, അച്ഛൻ, കുറുമ്പ്, കൊതി, മിഠായി, പ്രവാസി, ചിരി, അലിയുക, തേൻ, കൂട്ടുകാരൻ. English glosses are the post's own.",
       "SERP: WebSearch is US-indexed and DuckDuckGo kl=in-en bot-challenged; zee5 and zeenews returned 403. The result set shares 6+ top-10 URLs with sibling chocolate-day-quotes-malayalam's serp (same Asianet/Quint/geeksforgeeks pages); the post is sharpened to its distinct sub-intent (wishes by recipient, Manglish typing) and shares no lines, dictionary entries, poems or sources with the sibling.",
       "Gulf time line: Saudi Arabia, Qatar, Kuwait and Bahrain use UTC+3 (no DST), India UTC+5:30, so 2h30 behind — a fixed offset, not linked. No brief claim found false for this row; Chocolate Day 2027 = Tuesday 9 Feb confirmed by calendar arithmetic.",
-      "First-party table column: facts.md has no Malayalam, per-language or Chocolate Day data; the table's evidence column uses third-party figures. Structural."
+      "First-party table column: facts.md has no Malayalam, per-language or Chocolate Day data; the table's evidence column uses third-party figures. Structural.",
+      "Phase 8 cluster de-duplication (9 Dec 2026): rewritten so that no 8-word run is shared with any Chocolate b1-b3 post (choc-ngram.mjs = 0), with template descriptions, first-party fact sentences, the date line and the downside section reworded for this post only. Against sibling chocolate-day-quotes-malayalam: no shared line; the Amma line (formerly payasam, a trope also in quotes-tamil and wishes-kannada) and the Chechi line (formerly the stolen-chocolate trope) were replaced; this post keeps the Gulf time-zone, Unicode chillu and in-person handwriting points, which the quotes post no longer makes."
     ],
     "auditReport": {
       "passed": [
@@ -414,10 +416,10 @@
       "failed": [
         {
           "item": "At least one table column uses first-party data",
-          "why": "The table compares message forms (script, Manglish, mixed, converted) by typing method, failure mode and third-party evidence; facts.md carries no per-language or Chocolate Day data and the brief forbids implying Chocolate Day usage, so a platform-wide figure (48.4% touch-device views) beside these rows would not measure them. Structural until facts.md has per-language or Chocolate Day template data (after 9 Feb 2027)."
+          "why": "Structural: facts.md (vintage 2026-09-24) holds no Chocolate Day, per-language or per-occasion data, so no column can measure these rows; a platform-wide figure such as 48.4% touch-device views placed beside them would be spread across unrelated rows, which the batch ruling fails. The table compares four ways of writing Malayalam by keyboard, failure mode and published evidence (Unicode 18.0, DravidianLangTech 2021, Dakshina 2020). Closes when per-language or Chocolate Day template usage is queried from the gifts database after 9 February 2027 (or when a language field is added to pages)."
         }
       ],
-      "honestAssessment": "Of the 10 results checked on 9 Dec 2026, none printed a Malayalam word, so this is the only page in that set that answers the query in Malayalam, with each wish in script and the Manglish people actually type, plus measured advice no rival gives (39.4% vs 21.4% transliteration error, legacy chillu encoding). It cannot overcome Asianet's and The Quint's domain authority, and no native speaker has checked the lines."
+      "honestAssessment": "This is the only page in the checked top 10 that prints Malayalam wishes at all, and its measured Manglish evidence (the 20,010-comment DravidianLangTech corpus and Dakshina's 39.4% vs 21.4% transliteration error) is something no ranking page offers. It still sits on a low-authority domain against entrenched publishers, the wishes have had no native speaker's review, and the table carries no first-party column, so being first in Malayalam is its only edge and may not be enough."
     },
     "generatedAt": "2026-12-08T19:45:00.572Z"
   }

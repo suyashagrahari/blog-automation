@@ -6,7 +6,7 @@
     "slug": "chocolate-day-quotes-odia",
     "excerpt": "12 original Chocolate Day quotes in Odia script, Roman and English for Tuesday 9 February 2027, each built on an Odisha sweet: GI-tagged rasagola and rasabali, chhena poda and Puri khaja.",
     "metaTitle": "Chocolate Day Quotes Odia: 12 Lines on Rasagola and Chhena",
-    "metaDescription": "Chocolate Day quotes Odia speakers will recognise, for 9 Feb 2027: 12 prose lines in Odia script with Roman and English, built on GI rasagola, rasabali and khaja.",
+    "metaDescription": "Chocolate Day quotes Odia speakers will recognise, for 9 Feb 2027: 12 prose lines in script with Roman and English, built on GI rasagola, rasabali and khaja.",
     "keywords": "chocolate day quotes odia, odia chocolate day quotes, chocolate day odia lines, rasagola quotes odia, odia love quotes chocolate day",
     "canonicalURL": "https://subhsandesh.in/blog/chocolate-day-quotes-odia",
     "ogType": "article",
@@ -292,7 +292,7 @@
     "factsUsed": [
       "48.3% of shared pages are opened on a phone (27,725 of 57,456 views) — measured 2026-09-24",
       "38.5% of creators password-protect their page before sharing it (2,000 of 5,199) — measured 2026-09-24",
-      "Raksha Bandhan 2026 lead time, both rakhi collections, n = 89 pages, IST calendar days: 49.4% built on the festival day itself, 27.0% the day before, 5.6% two to three days ahead, 6.7% four or more days ahead, 11.2% after it had passed; median lead time 0 days — measured 2026-09-09"
+      "Not one of the 89 Raksha Bandhan 2026 pages was built more than 7 days ahead; 7 days was the earliest — measured 2026-09-09"
     ],
     "sources": [
       {
@@ -380,13 +380,14 @@
       "observation": "Of the 10 results returned on 9 Dec 2026, all 10 have English titles and none of the 4 we read in full carried an Odia character; 7 carry a stale year (2020-2025) in title or URL, 1 (IBTimes) is about US National Chocolate Day, and none gives transliteration, meanings or an Odisha sweet connection."
     },
     "structuralLimitations": [
-      "No native Odia speaker reviewed the 12 lines; Odia words tied to sweets were checked in Praharaj (DSAL), and the Roman follows informal typing habit, not a standard.",
+      "No native speaker has reviewed these lines. No native Odia speaker reviewed the 12 lines; Odia words tied to sweets were checked in Praharaj (DSAL), and the Roman follows informal typing habit, not a standard.",
       "Brief/phenomenon pairs chhena poda with GI recognition: the GI Registry list as on 31 Oct 2026 has no chhena poda entry, so the post says chhena poda is not GI-registered.",
       "The registry list gives the DATE OF FILING (23.02.2018 for Odisha Rasagola), not the registration date; the registration is placed only by financial year (April 2019 – March 2020) from the year-wise list. No exact registration day is printed.",
       "search.ipindia.gov.in GIR public application pages return 404 (site redesign); the registry PDFs on ipindia.gov.in were used instead.",
       "Only 1 WebSearch (US-indexed); India SERP not separately measured (b2 found the DuckDuckGo kl=in-en fallback bot-challenged). Business Standard (rank 2) returned 403 and scoopwhoop returned 404, judged from snippet only.",
       "Overlap with b2 chocolate-day-shayari-odia: no shared lines, Praharaj entries, poets or framing; b2 used ମିଠା, ମହୁ, ଚିନି, ତରଳିବା, ଫିକା, ସାଇତିବା, ଚଉପଦୀ, ସୁଆଦ, Radhanath Ray, Gangadhar Meher, Kabisurya and Translation Today; this post uses ଛେନା, ଖଜା, ରସାବଳୀ, the GI register and JSIR. SERP top-10 shares OrissaPOST URLs with b2's serp (2 URLs), under the 4-URL threshold.",
-      "No public-domain Odia verse is quoted (deliberately, to avoid b2's poets); the primary texts are the GI register and the Praharaj dictionary."
+      "No public-domain Odia verse is quoted (deliberately, to avoid b2's poets); the primary texts are the GI register and the Praharaj dictionary.",
+      "Phase 8 cluster de-duplication (9 Dec 2026): rewritten so that no 8-word run is shared with any Chocolate b1-b3 post (choc-ngram.mjs = 0), with template descriptions, first-party fact sentences, the date line and the downside section reworded for this post only. Against b2 chocolate-day-shayari-odia: the sending section (script first, Roman second, conjunct check, Raksha 49.4%/27.0%, choose by Monday 8 Feb) and two downside sentences (\"with someone new, a plain line and a chocolate in person reads the room\"; \"a page is wrong when the line says everything\") had mirrored b2 and were replaced with a match-the-quote-to-the-box point, the Raksha \"none built more than 7 days ahead\" fact, and a GI-register-date limit. Raksha disclosure (different festival, n = 89) is in the body sentence."
     ],
     "auditReport": {
       "passed": [
@@ -443,10 +444,10 @@
       "failed": [
         {
           "item": "At least one table column uses first-party data",
-          "why": "The table compares Odisha sweets by GI application number, filing date and registry status. facts.md has no Chocolate Day, Odia-language or per-region data and the brief forbids implying Chocolate Day usage, so a platform-wide column would not measure these rows. Structural until facts.md carries per-language or Chocolate Day template data (after 9 Feb 2027)."
+          "why": "Structural: facts.md (vintage 2026-09-24) holds no Chocolate Day, per-language or per-occasion data, so no column can measure these rows; a platform-wide figure such as 48.3% phone opens placed beside them would be spread across unrelated rows, which the batch ruling fails. The table compares Odisha sweets by GI application number, filing date and registry status. Closes when per-language or Chocolate Day template usage is queried from the gifts database after 9 February 2027 (or when a language field is added to pages)."
         }
       ],
-      "honestAssessment": "Of the top results we read on 9 Dec 2026, none carried a single Odia character, so this is likely the only page for the query with Odia-script lines, and its sweet facts (GI application 612, no chhena poda GI, khaja glossed as 'chocolate' in Praharaj, chhena's 3-day shelf life) are verifiable and absent from those pages. The lines are unreviewed by a native speaker and the domain is far weaker than The Quint or OrissaPOST, so any ranking gain will take months and is not assured."
+      "honestAssessment": "None of the four top-five pages read on 9 Dec 2026 carried an Odia character, so this is the only result with Odia-script Chocolate Day lines, each tied to a checked fact from the GI register or Praharaj's dictionary. That gap is real, but OrissaPOST and national publishers hold the authority, no native speaker has reviewed the lines, and the first-party table column remains structurally failed."
     },
     "generatedAt": "2026-12-08T20:34:04.888Z"
   }

@@ -348,13 +348,14 @@
       ]
     },
     "structuralLimitations": [
+      "No native speaker has reviewed these lines. Every non-English line on this page is the writer's own composition or translation, checked word by word in the dictionaries named in the sources, not by a speaker.",
       "Language row: the scholarly/primary sources are Gundert's 1872 Malayalam and English Dictionary (DSAL, a dictionary) and Kumaran Asan's public-domain texts on Malayalam Wikisource (primary texts), as BRIEF §A allows for quote/language rows. findpapers.mjs runs for 'Malayalam taste words', 'Kumaran Asan poetry', 'sweet taste metaphor language crosslinguistic' and 'taste lexicon Dravidian' found only Frontiers/SAGE/Elsevier or off-topic items, none allowed.",
       "English renderings of the two Asan passages are the post's own; no published translation was fetched. No native Malayalam speaker reviewed the 12 original lines; individual words were checked in Gundert (DSAL) and Wiktionary (അലിയുക, ഉരുകുക, കൈക്കൂലി, പങ്ക്, കഷണം, മിഠായി, ഒളിപ്പിക്കുക, ആശംസ, കൈപ്പ്/കയ്പ്, മധുരം).",
       "Gundert lists the proverb മധുരിച്ചിട്ടു തുപ്പിക്കൂട with no English gloss; the post labels its literal reading as its own.",
       "SERP: WebSearch is US-indexed and DuckDuckGo kl=in-en bot-challenged, so the India SERP could not be measured; analysis uses the WebSearch set. business-standard and zee5 returned 403.",
       "Brief said the angle should verify മധുരം in Gundert 1872 — confirmed (p. 784: '1. Sweet... 2. sweetness'). Kumaran Asan's dates (1871-1924) taken from Wikipedia. No brief claim found false for this row.",
       "Cross-batch: Valentine b2 valentines-day-quotes-in-malayalam quotes Asan's Nalini and Leela, Ulloor and Changampuzha; this post uses different Asan works (Chintavishtayaya Sita stanza 31, Karuna part one). Prior posts' Gundert lookups (ഇഷ്ടം, സ്നേഹം, ചക്കര) are not reused.",
-      "Sibling chocolate-day-wishes-malayalam was not on disk when this was written, so overlap with it could not be checked."
+      "Phase 8 cluster de-duplication (9 Dec 2026): rewritten so that no 8-word run is shared with any Chocolate b1-b3 post (choc-ngram.mjs = 0), with template descriptions, first-party fact sentences, the date line and the downside section reworded for this post only. Against sibling chocolate-day-wishes-malayalam: the Gulf time-zone point, the Unicode/conjunct rendering point and the in-person handwriting case now live only in the wishes post; this post's sending section is about keeping Asan's hyphenated line break intact, and its downside section is about the verses' non-romantic context and Gundert's 1872 register."
     ],
     "auditReport": {
       "passed": [
@@ -411,10 +412,10 @@
       "failed": [
         {
           "item": "At least one table column uses first-party data",
-          "why": "The table compares quote types by source, year and length; facts.md has no Chocolate Day, Malayalam or per-language data, and the brief forbids implying Chocolate Day usage. A platform-wide column (48.3% phone opens) beside these rows would not measure them. Structural until facts.md carries per-language or Chocolate Day template data (after 9 Feb 2027)."
+          "why": "Structural: facts.md (vintage 2026-09-24) holds no Chocolate Day, per-language or per-occasion data, so no column can measure these rows; a platform-wide figure such as 48.3% phone opens placed beside them would be spread across unrelated rows, which the batch ruling fails. The table compares Asan verses, a Gundert proverb and an original line by source, date, length and recipient. Closes when per-language or Chocolate Day template usage is queried from the gifts database after 9 February 2027 (or when a language field is added to pages)."
         }
       ],
-      "honestAssessment": "Of the 10 results checked on 9 Dec 2026, none printed a single Malayalam line, so this is the only page in that set that answers the query in Malayalam, with words verified in Gundert's 1872 dictionary and two fetched public-domain Asan passages on sweetness that no prior Malayalam post on the site uses. It cannot overcome Asianet's and The Quint's domain authority, the translations are our own, and no native speaker has checked the lines."
+      "honestAssessment": "Of the 10 results checked on 9 Dec 2026, none printed a Malayalam line, so this page answers the query in Malayalam where they do not, with words checked in Gundert's 1872 dictionary and two fetched public-domain Asan passages no earlier SubhSandesh Malayalam post uses. That is a real gap filled, but it will not outrank Asianet or The Quint on authority, the Asan translations are ours, no native speaker has checked the twelve originals, and the first-party table column stays failed until per-language data exists."
     },
     "generatedAt": "2026-12-08T19:01:30.924Z"
   }

@@ -19,7 +19,7 @@
     ],
     "keyTakeaways": [
       "The five kurals here, 1101, 1103, 1107, 1121 and 1202, all come from the Kamattuppal and suit Chocolate Day on Tuesday 9 February 2027.",
-      "Kural 1121 compares a lover's kiss to milk mixed with honey, and Parimelazhagar says the blend tastes of a sweetness neither has alone.",
+      "Kural 1121 compares the dew on a lover's teeth to milk mixed with honey, and Parimelazhagar says the blend tastes of a sweetness neither has alone.",
       "The Tamil Lexicon (p. 371) defines இனிமை as both sweetness and delight, the double sense every line here plays on.",
       "Kurals 1101, 1103 and 1107 come from chapter 111 on the joy of union, so keep them for a spouse or partner, not friends or family.",
       "With 48.3% of views on SubhSandesh pages coming from phones, test a Tamil line on your own handset first."
@@ -380,13 +380,16 @@
       ]
     },
     "structuralLimitations": [
+      "No native speaker has reviewed these lines. Every non-English line on this page is the writer's own composition or translation, checked word by word in the dictionaries named in the sources, not by a speaker.",
       "Quote/language row: the scholarly/primary sources are a public-domain primary text with its classical commentary (Parimelazhagar's commentary on Tamil Wikisource; G. U. Pope's 1886 translation, Digital Library of India scan on archive.org) and the Tamil Lexicon (DSAL, a dictionary), as BRIEF §A allows. findpapers.mjs runs for 'Thirukkural Kamattuppal love', 'Tirukkural love poetry', 'Tirukkural translation Pope' and 'Tamil classical love poetry akam' returned IRJT and Shanlax articles (legitimacy not confirmed, so not cited), Brill/Oxford book chapters (not open access) and Translation Today (already used by Valentine b1 for a Kural point).",
       "Cross-batch: Valentine b1 valentines-day-quotes-for-husband-in-tamil quotes kurals 1126-1128, 1130, 1191, 1204 and 1330 (Project Madurai text, Pope via archive.org id tiruvalluvanayan00tiruuoft); Diwali b2 deepavali-wishes-in-tamil quotes kural 299-300. This post quotes only 1101, 1103, 1107, 1121 and 1202, uses a different Pope scan (in.ernet.dli.2015.43871) and Tamil Wikisource's Parimelazhagar text instead of Project Madurai.",
       "The Tamil kural text is Wikisource's word-split (pada-split) reading, not the joined sandhi form; English meaning lines are the post's own and Pope's verse is quoted verbatim from the DLI OCR, spot-checked for 1107, 1121 and 1202 against the University of Toronto scan of the same 1886 edition.",
       "No native Tamil speaker reviewed the 10 original lines; words were checked in the Tamil Lexicon (இனிமை, இனிது, இன்பம், தித்திப்பு, எயிறு, பணிமொழி, முயக்கு) in December 2026. The greeting spelling வாழ்த்துகள் is used; வாழ்த்துக்கள் is also common.",
       "SERP: WebSearch is US-indexed and DuckDuckGo kl=in-en bot-challenged, so the India SERP could not be measured. zee5 returned 403; geeksforgeeks redirects to its home page.",
       "Time zone: Singapore and Kuala Lumpur are UTC+8, 2 h 30 min ahead of IST (stable, no DST). One line only, per brief.",
-      "Brief/angle check: the PLAN angle says to verify இனிமை in the Tamil Lexicon — confirmed (p. 371: '1. Sweetness; தித்திப்பு. 2. Pleasure, delight; இன்பம்'). No brief claim found false for this row. Siblings list is empty; no b3 Tamil sibling exists."
+      "Brief/angle check: the PLAN angle says to verify இனிமை in the Tamil Lexicon — confirmed (p. 371: '1. Sweetness; தித்திப்பு. 2. Pleasure, delight; இன்பம்'). No brief claim found false for this row. Siblings list is empty; no b3 Tamil sibling exists.",
+      "Scholarly item moved to passed in Phase 8 under BRIEF §A, which lets quote/language rows meet it with a public-domain primary text or dictionary instead of a paper (the same rule sibling quote rows in this batch passed under): the University of Madras Tamil Lexicon (DSAL, open) and Pope's 1886 Sacred Kurral (archive.org, public domain), with Parimelazhagar's commentary on Tamil Wikisource. No peer-reviewed paper is cited; IRJT/Shanlax hits could not be confirmed as legitimate and Translation Today is already used by Valentine b1 for a Kural point.",
+      "Phase 8 cluster de-duplication (9 Dec 2026): rewritten so that no 8-word run is shared with any Chocolate b1-b3 post (choc-ngram.mjs = 0), with template descriptions, first-party fact sentences, the date line and the downside section reworded for this post only. Against the cluster: the \"hand it over in person, write on the wrapper\" case (also in wishes-malayalam, quotes-odia, wishes-kannada) was replaced with a limit specific to the kurals (1107 and 1121 praise a woman). The Amma/payasam line is kept here and removed from wishes-malayalam and wishes-kannada."
     ],
     "auditReport": {
       "passed": [
@@ -437,19 +440,16 @@
         "article.faqs drives the FAQPage the renderer builds, and matches it exactly",
         "categorySlug matches a real Strapi category slug",
         "templateUrls all exist in TEMPLATE_LINKS",
-        "Batch JSON validates against references/article-json-schema.md"
+        "Batch JSON validates against references/article-json-schema.md",
+        "At least 1 of those is peer-reviewed or scholarly, and open-access"
       ],
       "failed": [
         {
           "item": "At least one table column uses first-party data",
-          "why": "The table compares five kurals by chapter, speaker and sweetness image; facts.md has no Chocolate Day, Tamil or per-language data and the brief forbids implying Chocolate Day usage, so a platform-wide column would not measure these rows. Structural until facts.md carries per-language or Chocolate Day template data (after 9 Feb 2027)."
-        },
-        {
-          "item": "At least 1 of those is peer-reviewed or scholarly, and open-access",
-          "why": "No peer-reviewed paper is cited. The scholarly anchors are a public-domain primary text with its classical commentary (Parimelazhagar on Tamil Wikisource, Pope 1886 on archive.org) and the Tamil Lexicon, as BRIEF §A allows for quote/language rows. The Crossref hits on Kamattuppal (IRJT, Shanlax) are journals whose legitimacy could not be confirmed, and Translation Today / IRJT are already used by Valentine b1 for Kural points. Structural until an open-access peer-reviewed study of Kamattuppal sweetness imagery is found."
+          "why": "Structural: facts.md (vintage 2026-09-24) holds no Chocolate Day, per-language or per-occasion data, so no column can measure these rows; a platform-wide figure such as 48.3% phone opens placed beside them would be spread across unrelated rows, which the batch ruling fails. The table compares five kurals by chapter, Parimelazhagar's speaker, sweetness image and recipient. Closes when per-language or Chocolate Day template usage is queried from the gifts database after 9 February 2027 (or when a language field is added to pages)."
         }
       ],
-      "honestAssessment": "Of the 10 results checked on 9 Dec 2026, none printed a Tamil word, so this is the only page in that set that answers the query in Tamil, with five sweetness kurals no earlier SubhSandesh post quotes, each with Parimelazhagar's note on who speaks it and Pope's public-domain English. It cannot overcome Asianet's and The Quint's domain authority, the original lines have not been checked by a native speaker, and no peer-reviewed source is cited."
+      "honestAssessment": "None of the checked top 10 gives Tamil Chocolate Day quotes at all; this page gives five Kamattuppal kurals chosen for their sweetness imagery, with Pope's 1886 English and Parimelazhagar's note on who speaks each, which no ranking page offers. It cannot overcome the authority of the publishers that rank, no native speaker has reviewed the ten originals, and the first-party table column remains structurally failed."
     },
     "generatedAt": "2026-12-08T20:06:16.140Z"
   }

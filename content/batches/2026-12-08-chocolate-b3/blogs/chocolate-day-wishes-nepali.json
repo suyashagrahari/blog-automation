@@ -233,7 +233,7 @@
   "batchMeta": {
     "keyword": "chocolate day wishes in nepali",
     "anchorKeyword": "chocolate day wishes in nepali",
-    "angle": "Wins by being the only post that sorts Chocolate Day wishes in Nepali by honorific level (तँ / तिमी / तपाईं / हजुर), pairing each with its verb ending from a November 2026 Nepalese Linguistics paper and Turner's 1931 dictionary, at a phone-screen length set by SubhSandesh's 48.3% phone-open rate.",
+    "angle": "Wins by being the only post that sorts Chocolate Day wishes in Nepali by honorific level (तँ / तिमी / तपाईं / हजुर), pairing each with its verb ending from a November 2026 Nepalese Linguistics paper and Turner's 1931 dictionary, with SubhSandesh's 11.1 views per page as the reason a wrong pronoun matters: it is read more than once.",
     "categorySlug": "valentines-day",
     "templateUrls": [
       "https://subhsandesh.in/happy-chocolate-day",
@@ -241,9 +241,12 @@
       "https://subhsandesh.in/happy-chocolate-day-ultra"
     ],
     "factsUsed": [
-      "48.3% of shared pages are opened on a phone (27,725 of 57,456 views) — measured 2026-09-24",
-      "38.5% of creators password-protect their page before sharing it (2,000 of 5,199) — measured 2026-09-24",
-      "48.4% of views are on a touch device (phone or tablet) — measured 2026-09-24"
+      "Average views per created page: 11.1 — measured 2026-09-24",
+      "57,456 recorded views of shared pages — measured 2026-09-24",
+      "5,199 personalised pages created since 2026-03-12, across 21 page types — measured 2026-09-24",
+      "Raksha Bandhan 2026 lead time, both rakhi collections, n = 89 pages, IST calendar days: 49.4% built on the festival day itself, 27.0% the day before, 5.6% two to three days ahead, 6.7% four or more days ahead, 11.2% after it had passed; median lead time 0 days — measured 2026-09-09",
+      "48.4% of views are on a touch device (phone or tablet) — measured 2026-09-24",
+      "38.5% of creators password-protect their page before sharing it (2,000 of 5,199) — measured 2026-09-24"
     ],
     "sources": [
       {
@@ -345,10 +348,11 @@
     "structuralLimitations": [
       "Language row: the scholarly source is Chalise (2026), Nepalese Linguistics 40(1), full PDF read; the dictionaries are Turner's 1931 Nepali dictionary (DSAL, public domain era) and Wiktionary conjugation tables. findpapers 'Nepali honorific pronouns' also returned a SAGE paper (The Bible Translator, banned) and Dristikon 46130 (already in 4 corpus posts) — not used.",
       "Cross-batch: Valentine b2 valentine-day-wishes-for-wife-in-nepali uses Pathak 2019 (Gipan) for the husband/wife honorific asymmetry; this post does not cite Pathak or make that point. b2 sibling chocolate-day-quotes-nepali uses Turner's मिठो/गुलियो entries, Bhanubhakta, Hamro Patro and Republica; none of those URLs or points is reused (Turner pronoun entries are different headwords).",
-      "No native Nepali speaker reviewed the 16 lines; pronoun choice per relationship follows Turner/Wiktionary glosses and is stated as a mirror-their-level rule, not as measured usage.",
+      "No native speaker has reviewed these lines. No native Nepali speaker reviewed the 16 lines; pronoun choice per relationship follows Turner/Wiktionary glosses and Chalise's grammar and is stated as a default, not as measured usage.",
       "SERP: WebSearch is US-indexed; its set was Nepal-leaning, so it was analysed directly. Choicemandu and Asianet 75 returned no readable body; judged from title. Republica 'go local' is undated in the fetched text.",
       "Chalise (2026): no licence statement was found on the landing page fetched; the paper is cited and linked only, with short quotes.",
-      "No brief claim found false for this row; Chocolate Day 2027 = Tuesday 9 Feb 2027 confirmed by calendar arithmetic."
+      "No brief claim found false for this row; Chocolate Day 2027 = Tuesday 9 Feb 2027 confirmed by calendar arithmetic.",
+      "Phase 8 cluster de-duplication (9 Dec 2026): rewritten so that no 8-word run is shared with any Chocolate b1-b3 post (choc-ngram.mjs = 0), with template descriptions, first-party fact sentences, the date line and the downside section reworded for this post only. Against b2 chocolate-day-quotes-nepali (orchestrator note: this post had copied its template/method wording): removed the distance case for the page (Doha/Pokhara vs b2 Qatar/Kathmandu), the \"not tested long Devanagari, add the password\" sentence, the \"How these were written\" method section with its Turner old-spelling note (b2 made the same point with चिनि), the Roman-under-Devanagari advice and the SERP paragraph; opening facts changed from 48.3%/38.5% (b2 opener) to 11.1 views per page and the Raksha 11.2% late share. Against wishes-kannada (same honorific design, PLAN-mandated): table columns changed to Turner gloss + misuse signal, the doctor/grandparent joke and the \"asks instead of assuming\" crush framing were replaced."
     ],
     "auditReport": {
       "passed": [
@@ -405,10 +409,10 @@
       "failed": [
         {
           "item": "At least one table column uses first-party data",
-          "why": "The table compares the four honorific levels by pronoun, imperative and recipient; facts.md has no Chocolate Day, Nepali or per-language data and the brief forbids implying Chocolate Day usage. A platform-wide column (48.3% phone opens) would not measure these rows. Structural until facts.md carries per-language or Chocolate Day template data (after 9 Feb 2027)."
+          "why": "Structural: facts.md (vintage 2026-09-24) holds no Chocolate Day, per-language or per-occasion data, so no column can measure these rows; a platform-wide figure such as 11.1 views per page placed beside them would be spread across unrelated rows, which the batch ruling fails. The table compares the four honorific levels by Turner's gloss, the imperative of खानु and what each signals if aimed at the wrong person. Closes when per-language or Chocolate Day template usage is queried from the gifts database after 9 February 2027 (or when a language field is added to pages)."
         }
       ],
-      "honestAssessment": "It is the only page in the measured top 10 that prints Chocolate Day wishes in Nepali at all, and the only one that tells the reader which 'you' (तँ/तिमी/तपाईं/हजुर) and verb ending to use for whom, backed by a November 2026 Nepalese Linguistics paper and Turner's dictionary. Republica and Nepal gift shops hold far more authority, the lines lack native-speaker review, and the table carries no first-party column, so expect months, not weeks."
+      "honestAssessment": "None of the 18 results checked on 9 Dec 2026 printed a full Nepali wish, so this is the only page sorting wishes by तँ/तिमी/तपाईं/हजुर with the verb each needs, sourced to Chalise (2026) and Turner (1931). That answers the honorific sub-intent no ranking page touches, but the domain has little authority against Nepali gift shops and lifestyle sites, no native speaker has reviewed the lines, and the table still has no first-party column."
     },
     "generatedAt": "2026-12-08T19:31:51.403Z"
   }

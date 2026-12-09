@@ -407,13 +407,15 @@
       ]
     },
     "structuralLimitations": [
+      "No native speaker has reviewed these lines. Every non-English line on this page is the writer's own composition or translation, checked word by word in the dictionaries named in the sources, not by a speaker.",
       "SERP: 1 WebSearch (US-only, standard mode) on 9 Dec 2026 returned only English/Hindi Chocolate Day pages; the DuckDuckGo html fallback (kl=in-en) worked and returned an India SERP of Gujarati-script pages, which is the set analysed. 0 of its top-10 URLs overlap the sibling chocolate-day-wishes-gujarati batchMeta.serp (which used the US WebSearch list).",
       "Language: BRIEF §6 says match the language of the top 3 results, and the India top 3 are Gujarati-language pages. The body is in English with every quote in Gujarati script + Roman + English, as the b3 sibling chocolate-day-wishes-gujarati did, because no native speaker reviews Gujarati prose and 1,500+ words of unreviewed Gujarati would risk errors; recorded as a deviation for the orchestrator to rule on.",
       "Task prompt angle confirmed: lines from Narsinh Mehta, Dayaram and Kalapi were fetched from proofread scans on gu.wikisource.org (not on the capExempt list by exact host; wikisource.org is). DSAL has no Gujarati dictionary (as the task prompt said), and no dictionary entry is used in this post, so none of the sibling's Bhagavadgomandal entries (મીઠું, વહાલ, મોં) or its papers are repeated.",
       "No peer-reviewed paper is cited: for this quote row the research is public-domain primary text (four poems) plus Gujarati literary scholarship on Wikisource (Navalram Trivedi's Kalapi biography, Shankarlal Shastri's essay, Dalpatram's history of Gujarati poets), as BRIEF §A allows. Publication years of the Trivedi, Shastri and Dalpatram books are not given on their Wikisource index pages, so publishedDate is omitted for them.",
       "Narsinh Mehta's dates are disputed (traditional birth year 1414; Munshi argued about 75 years later, per Shastri); the post says so rather than giving a single date. For પ્રેમરસ પાને the proofread scan and the unproofread \"other version\" on the same page differ in the last stanza; the scan reading is quoted and the variant labelled.",
       "English meanings of the poem lines are our own renderings, not published translations. Roman transliteration is informal WhatsApp style, not ISO 15919. No native speaker has reviewed the 11 original lines.",
-      "facts.md has no Chocolate Day, Gujarati or quote-related data; the three facts used are platform-wide (touch-device share, median edit gap on the apology page) and Raksha Bandhan 2026 lead time (n = 89), used as the nearest occasion analogue with the mandatory disclosure in body prose. Their relevance to a quote search is indirect."
+      "facts.md has no Chocolate Day, Gujarati or quote-related data; the three facts used are platform-wide (touch-device share, median edit gap on the apology page) and Raksha Bandhan 2026 lead time (n = 89), used as the nearest occasion analogue with the mandatory disclosure in body prose. Their relevance to a quote search is indirect.",
+      "Phase 8 cluster de-duplication (9 Dec 2026): rewritten so that no 8-word run is shared with any Chocolate b1-b3 post (choc-ngram.mjs = 0), with template descriptions, first-party fact sentences, the date line and the downside section reworded for this post only. Against sibling chocolate-day-wishes-gujarati: the script-then-Roman sending advice (and the matching FAQ) were replaced with poet-specific advice (credit the poet, keep મ્હારી and મીઠડો as printed); the downside H2 no longer shares the \"3 cases\" framing. The 2.5-hour figure was corrected from \"half of creators kept tweaking for 2.5 hours\" to the median first-save-to-last-edit span it actually measures."
     ],
     "auditReport": {
       "passed": [
@@ -469,14 +471,14 @@
       "failed": [
         {
           "item": "At least one table column uses first-party data",
-          "why": "The comparison table sets four public-domain poem lines beside their poet, source and meaning; facts.md has no Chocolate Day, Gujarati or per-language data, and the brief forbids implying Chocolate Day usage. A platform-wide column (48.4% touch-device views) beside poem rows would not measure them. Structural until facts.md carries per-language or Chocolate Day template data (after 9 Feb 2027)."
+          "why": "Structural: facts.md (vintage 2026-09-24) holds no Chocolate Day, per-language or per-occasion data, so no column can measure these rows; a platform-wide figure such as 48.4% touch-device views placed beside them would be spread across unrelated rows, which the batch ruling fails. The table compares four public-domain poem lines by poet, poem, meaning and recipient. Closes when per-language or Chocolate Day template usage is queried from the gifts database after 9 February 2027 (or when a language field is added to pages)."
         },
         {
           "item": "3–6 outbound links, all fetched and verified to contain the cited fact",
           "why": "Seven outbound links, all on gu.wikisource.org and all fetched via the MediaWiki API on 9 Dec 2026: four poem pages (one per quoted line) plus three scholarly pages for the dates (Trivedi on the 1903 Kekarav, Shastri on the disputed 1414 birth year, Dalpatram on Dayaram in Samvat 1901). BRIEF §A allows a source link per quoted line to exceed the band for quote rows; recorded as structural. Dropping Dalpatram would leave the Dayaram date unsourced."
         }
       ],
-      "honestAssessment": "Of the top 10 Gujarati results we checked on 9 Dec 2026 (DuckDuckGo India), none names a poet or gives a sourced line, Roman text or English meaning, so this is the only page in that set where an answer engine can find a correctly attributed Kalapi or Narsinh Mehta line with its edition, variant and disputed date, plus 11 original quotes by recipient. It will not beat Gujarati Jagran or Indian Express on authority or on the sheer number of lines, the body is English rather than Gujarati, and no native speaker has reviewed the originals."
+      "honestAssessment": "This is the only result for the query that builds Gujarati Chocolate Day quotes on named public-domain lines (Kalapi, Narsinh Mehta, Dayaram), each quoted from a Wikisource scan with its disputed dates and textual variants stated, which no ranking page attempts. It will still lose on authority to established Gujarati and Indian publishers, the English renderings are ours, no native speaker has checked the eleven originals, and the table and link-count items stay failed for structural reasons."
     },
     "generatedAt": "2026-12-08T21:14:28.279Z"
   }
