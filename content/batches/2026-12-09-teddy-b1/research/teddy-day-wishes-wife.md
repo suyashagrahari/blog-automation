@@ -23,5 +23,5 @@ Overlap: sibling teddy-day-wishes (five moments of 10 Feb) and Chocolate b1 choc
 ## Phase 3 — sources (fetched 9 Dec 2026)
 1. Lassen et al. 2026, J Marital Fam Ther 52(4):e70179, PMC13624518 — full text. 6 Danish couples; change agreements did not transfer directly into everyday life; made visible who prepares, initiates, repairs (gendered asymmetries possible). Wiley OA.
 2. Ishii, Honda & Shimoda 2025, Cureus 17(9):e92439, PMC12529999 — full text. 15 dual-earner couples in Japan; unnamed housework/childcare defined; emotionally and cognitively intensive. Springer Nature.
-3. Jungmann et al. 2026, PLOS ONE, PMC13537576 — full text partly read. German surveys N = 368 women, N = 1,891 mothers; top causes of mental load: constant thinking about tasks, tasks never finished.
+3. Reich-Stiebert, Froehlich & Voltmer 2023, Sex Roles, PMC10148620 — abstract only. Systematic review of 31 studies; women carry more mental labour (esp. childcare decisions) with stress and lower relationship satisfaction. (Replaced Jungmann et al. 2026 PLOS ONE after jcheck showed PLOS ONE at 4 batch posts.)
 Rejected: Psychology of Women Quarterly "invisible third shift" (SAGE, banned); Frontiers papers (banned); Health Psychology Open gratitude paper (SAGE); JTUR 2023 India time-use (TLS failure); MoSPI/PIB TUS 2024 (JS-rendered, no fetch); BMC PH India time use (older adults only).
