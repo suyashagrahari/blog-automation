@@ -14,7 +14,7 @@ Read before Phase 1. Overrides the skill and your task prompt where they conflic
 - **Owner requirement — Teddy Day templates:** every post names and links ALL THREE Teddy Day templates (§2). Checked by hand.
 - **Caps are per batch** (Chocolate/Rose/Valentine usage does not count toward caps) — but see the cross-batch rule:
   a source used in a Chocolate b1–b3 / Rose / Valentine post must not be used to make the SAME point again.
-  Live cap notes (orchestrator appends as domains/journals fill): none yet. Run `capcheck.mjs` and `jcheck.mjs`
+  Live cap notes (orchestrator appends as domains/journals fill): FULL — journal Scientific Reports (3 posts); the Meta IG User Media developer URL (2 posts); domains en.wikipedia.org and myscp.onlinelibrary.wiley.com (J Consumer Psychology) at 3; journals PLOS ONE, Behavioral Sciences FULL (3), Sci Rep OVER (4 — remediation will cut one); bis.gov.in FULL (3); ONE slot left: mdpi.com, bis.gov.in, cpsc.gov, developers.facebook.com, nps.gov. Milne Winnie-the-Pooh Gutenberg #67098 is in 2+ posts — check capcheck before using it. Run `capcheck.mjs` and `jcheck.mjs`
   before finishing — siblings write in parallel.
   Journals the Valentine-week batches leaned on hardest (prefer others): PLOS ONE, Scientific Reports, Foods,
   Behavioral Sciences, BMC Public Health, J Exp Psychol Gen, JPSP. Europe PMC search is flaky (503): retry.
@@ -26,7 +26,7 @@ Read before Phase 1. Overrides the skill and your task prompt where they conflic
 - **Paragraph rule is checked by hand:** every prose paragraph 2–3 sentences — no one-sentence lead-ins, no 4+
   sentence blocks. Copyable lines go in bullets or blockquotes.
 - **Search:** WebSearch is at its session cap. Use ONE `mcp__claude_ai_Firecrawl__firecrawl_search` call (location
-  "India", limit 10; add "2027" only if your keyword has it) for your SERP and record that. No other Firecrawl calls
+  "India", limit 10; add "2027" only if your keyword has it) for your SERP and record that. UPDATE 9 Dec: Firecrawl credits ran out (reset 13 Dec) — use the inventory fallback below and record it. No other Firecrawl calls
   unless a top-5 page will not fetch. If Firecrawl fails, inherit `ranking_urls` from
   `content/keywords/2026-10-21-valentine-week/keyword-inventory.csv` and say so. r.jina.ai is permission-denied;
   for pages that 403, read the next-ranked page. Skip off-intent results (US National Teddy Bear Day, toy shops'

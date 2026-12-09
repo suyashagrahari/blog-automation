@@ -71,3 +71,13 @@ Rules:
     - "Teddy colour meanings" must be labelled unsourced folklore wherever they appear.
     - Overlap tool: `node /private/tmp/claude-501/s/789536523043/scratchpad/teddy-ngram.mjs <slug>` lists 8-word runs
       shared with any Teddy or Chocolate post (URLs and template names excluded). Target 0 per post; re-run at the end.
+    - Live caps (9 Dec, after writers): FULL — journals PLOS ONE, Behavioral Sciences; domains en.wikipedia.org,
+      bis.gov.in, myscp.onlinelibrary.wiley.com. Scientific Reports is OVER (4 posts: teddy-bear-messages,
+      teddy-day-quotes-him, teddy-day-wishes-boyfriend, teddy-day-images) — the remediator for teddy-bear-messages
+      replaces its Sci Rep 2013 paper (n = 18) with a cap-safe source; the others keep theirs.
+    - teddy-bear-messages records the first-party table item as PASSED using "matching page-type count" per occasion —
+      apply the ruling: it passes only if that column genuinely measures the rows from facts.md; otherwise move it to
+      failed (structural).
+    - teddy-bear-gift-girlfriend vs teddy-day-gift-girlfriend both discuss choosing a bear by feel/size/ISI: keep the
+      detail in teddy-bear-gift-girlfriend (the buying guide) and cut it to one sentence in the gift plan.
+    - Firecrawl credits are exhausted until 13 Dec and WebSearch is capped — do not search; work from the research brief.
