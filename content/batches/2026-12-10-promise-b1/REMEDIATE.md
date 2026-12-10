@@ -70,3 +70,22 @@ Rules:
       (findpapers.mjs) for an open-access study on the row's phenomenon and found none allowed — record the queries tried.
     - Outbound links below 3: add a cap-safe, genuinely relevant source you fetched and verified.
     - Search: WebSearch only if essential (max 1 per blog). Prefer working from the research brief.
+
+## Batch-specific remediation items (orchestrator, after writers — 10 Dec)
+- Journal caps after writers: FULL (3) — JPSP, PLOS ONE, BMC Psychology, IJERPH, Scientific Reports; Behav Sci (Basel) OVER (4) —
+  promise-day-gift-ideas must replace its Behav Sci paper. Publisher Wiley in 5 posts (captions-husband, gift-ideas, gift-wife,
+  ideas-boyfriend, ideas-husband): captions-husband and ideas-husband should swap their abstract-only Wiley papers for an
+  open-access, allowed source if one exists on the row's phenomenon. onlinelibrary.wiley.com and doi.org domains are at cap 3.
+- Firecrawl is unavailable. Use ctx_fetch_and_index / ctx_execute fetch, europepmc, findpapers.mjs.
+- Known per-post items (also see ORCH-NOTES.md):
+  - promise-day-messages: confirm metaTitle/metaDescription/excerpt are finished (writer was killed mid-row).
+  - promise-day-wishes-hindi, promise-day-quotes-hindi-english: only 3 sources — add one genuinely relevant, cap-safe source.
+  - when-is-promise-day-2027: only 2 outbound links and fails the 2-sources subject test — add sources.
+  - promise-day-2027, promise-day-quotes-girlfriend, promise-day-wishes-love, promise-day-quotes-marathi, promise-day-greeting-card-online: swap-test failures — try a more specific source.
+  - promises-make-partner: "Rusbult's model dates to 1980" was written from memory — verify at a source or cut.
+  - promise-day-2027-date: verify the Vancouver/BC permanent UTC−7 claim at a primary source or cut it.
+  - promise-day-ideas-boyfriend: ItemList covers 4 budget bands, not the 20 ideas — fix the structuredData.
+  - promise-day-gift-husband: check Pollmann 2013 is not making the same point Teddy b2 removed it for.
+  - promise-day-gift-ideas-husband: Time Use Survey 2024 is also in valentine-b5/valentine-message-for-wife — confirm a different point.
+  - promise-day-quotes-best-friend / promise-day-what-promise: exact keyword is not in the H1 ("for" / colon inserted) — fix if grammatical.
+  - "first-party table column" failure is structural in nearly every post (no Promise Day data) — leave it, with a precise why.

@@ -17,7 +17,9 @@ Phase 8 (remediation) is run later by the orchestrator. **Do not spawn agents.**
   Teddy posts too.
 - **Caps are per batch** (other batches' usage does not count toward caps) — but the cross-batch rule applies:
   a source used in a Teddy b1/b2 / Chocolate b1–b3 / Rose / Valentine post must not be used to make the SAME point again.
-  Live cap notes (orchestrator appends as domains/journals fill): none yet. Run `capcheck.mjs` and `jcheck.mjs`
+  Live cap notes (orchestrator appends as domains/journals fill): FULL (3) — en.wikipedia.org (use wiktionary,
+  cap-exempt), pib.gov.in, journals PLOS ONE, Scientific Reports, IJERPH; Behavioral Sciences OVER (4) — do not add. Firecrawl credits ran out 10 Dec (reset ~11 Dec): SERP fallback is now
+  ONE WebSearch, then keyword-inventory.csv. Run `capcheck.mjs` and `jcheck.mjs`
   before finishing — siblings write in parallel.
   Journals the Valentine-week batches leaned on hardest (prefer others): PLOS ONE, Scientific Reports, PNAS, Foods,
   Behavioral Sciences, BMC Public Health, J Exp Psychol Gen, JPSP. Europe PMC search is flaky (503): retry.
@@ -183,7 +185,7 @@ and the source says Y, use Y and record "brief said X, source says Y" in `struct
 - Time-sensitive facts date-stamped ("as of December 2026").
 
 ## 7. Hygiene
-- **Scratch files: `<your-slug>-<purpose>.*` only**, in /private/tmp/claude-501/s/435158156838/scratchpad. Never
+- **Scratch files: `<your-slug>-<purpose>.*` only**, in /private/tmp/claude-501/s/999901860348/scratchpad. Never
   generic names; never save downloads in the repo.
 - Write `blogs/<slug>.json` as soon as you have a full draft and refine in place (an agent can be killed; work held
   only in memory is lost). If a partial file for your slug exists, build on it.
