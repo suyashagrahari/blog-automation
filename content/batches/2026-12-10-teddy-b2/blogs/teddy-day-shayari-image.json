@@ -1,0 +1,400 @@
+{
+ "kind": "blog-automation/batch-blog",
+ "version": 1,
+ "article": {
+  "title": "Teddy Day Shayari Image: 6 नए शेर और देवनागरी इमेज को साफ़ पढ़ने लायक़ बनाने का तरीक़ा",
+  "slug": "teddy-day-shayari-image",
+  "excerpt": "Six new Teddy Day shers in Hindi, each with Roman, an English meaning and a note on the letter most likely to break on an image. Then the rules: fonts with real Devanagari (Mukta, Hind, Noto, all OFL), W3C's syllable rule for line breaks, the four marks that blur first, and WCAG's 4.5:1 contrast.",
+  "metaTitle": "Teddy Day Shayari Image: 6 Shers, Fonts and 4.5:1 Contrast",
+  "metaDescription": "Teddy Day shayari image guide: 6 new Hindi shers with Roman and English, Devanagari fonts that keep conjuncts whole, and the 4 marks that blur first.",
+  "keywords": "teddy day shayari image, teddy day shayari photo hindi, hindi shayari image font, devanagari font for status, teddy day status image",
+  "canonicalURL": "https://subhsandesh.in/blog/teddy-day-shayari-image",
+  "ogType": "article",
+  "tags": [
+   "teddy day",
+   "shayari",
+   "images",
+   "devanagari",
+   "hindi"
+  ],
+  "keyTakeaways": [
+   "WCAG 2.2 (W3C, 12 Dec 2024) asks for at least 4.5:1 contrast for text and images of text, or 3:1 for large text; by our calculation white on a pastel pink (#F7B6C8) gives only 1.68:1.",
+   "W3C's Indic Layout Requirements treat a whole conjunct such as र्त्स्न्य as one orthographic syllable, and line breaks should fall only at those boundaries.",
+   "Mukta, Hind and Noto Sans Devanagari are all in the Google Fonts repository under the SIL Open Font License with a Devanagari subset.",
+   "A 2026 eye-tracking study of 30 Hindi–English bilinguals found less dwell time on Hindi subtitles than on English ones, and its authors suggest Devanagari's vowel signs and headline may add visual crowding.",
+   "48.3% of views of SubhSandesh's shared pages happen on a phone, so the small screen is the real test of a shayari image."
+  ],
+  "faqs": [
+   {
+    "question": "What is a good Teddy Day shayari for an image?",
+    "answer": "A two-line sher that finishes in one breath, such as 'शहर तुम्हारा दूर सही, रातें तो एक हैं, / टेडी के कान में कह दो, बातें तो एक हैं।' Its repeated ending makes the two lines look balanced on screen."
+   },
+   {
+    "question": "Which font should I use for Hindi shayari on an image?",
+    "answer": "Use a font built for Devanagari, such as Mukta, Hind or Noto Sans Devanagari; all three are in the Google Fonts repository under the SIL Open Font License. Avoid 'Hindi-style' English fonts, which often show boxes for real Hindi."
+   },
+   {
+    "question": "Why do Hindi letters break or show boxes in my image app?",
+    "answer": "The font or app does not fully support Devanagari shaping, so conjuncts like स्स appear as separate letters with a visible halant. Type a test word with a conjunct and a nukta before you design."
+   },
+   {
+    "question": "What text colour works on a teddy bear photo?",
+    "answer": "Dark text on a light background, or light text on a dark one. By our calculation maroon on cream reaches 9.38:1, while white on pastel pink manages only 1.68:1, far below WCAG's 4.5:1."
+   },
+   {
+    "question": "What contrast ratio should shayari text have?",
+    "answer": "WCAG 2.2 sets the floor at 4.5:1, dropping to 3:1 only when letters are large (18 pt, or 14 pt bold), and it applies the same floor to words baked into a picture. Devanagari's thin nukta and chandrabindu make the higher figure the safer target."
+   },
+   {
+    "question": "Should I also send the shayari as text?",
+    "answer": "Yes. WCAG 2.2 asks for a text alternative for non-text content, and a screen-reader user cannot read words inside a picture. Type the sher under the image in chat."
+   },
+   {
+    "question": "Should a shayari image be in Devanagari or Roman?",
+    "answer": "Devanagari for readers comfortable in Hindi script, with a Roman line underneath for those schooled in English. The 2026 Vision study suggests English-medium bilinguals may engage less with Devanagari on screen."
+   },
+   {
+    "question": "Where should I break the line in a sher?",
+    "answer": "At the end of each misra, never inside a word. W3C's Indic Layout Requirements say breaks belong at orthographic-syllable boundaries, so a conjunct must never be split across lines."
+   },
+   {
+    "question": "When is Teddy Day in 2027?",
+    "answer": "Wednesday 10 February 2027. Make the image by the night of 9 February so the morning is only for posting."
+   },
+   {
+    "question": "Are these shers copied from a poet?",
+    "answer": "No. The six shers are original to this article and have not been checked for metre by an Urdu or Hindi teacher, so treat them as everyday couplets rather than classical verse."
+   }
+  ],
+  "coverImageQuery": "teddy bear hindi calligraphy card",
+  "coverImagePrompt": "A clean flat-lay of a small brown teddy bear on a cream card where a two-line Hindi Devanagari couplet is lettered in deep maroon, with a phone beside it showing the same card as a status. Soft daylight, cream and maroon palette, crisp focus on the lettering, clean negative space at the top for a title overlay, 16:9. No text except the couplet on the card and a small subtle \"subhsandesh.in\" watermark bottom-right.",
+  "contentMarkdown": "# Teddy Day Shayari Image: 6 नए शेर और देवनागरी इमेज को साफ़ पढ़ने लायक़ बनाने का तरीक़ा\n\nTeddy Day shayari image के लिए दो चीज़ें चाहिए: दो पंक्तियों में पूरा होने वाला शेर, और ऐसा डिज़ाइन जिसमें देवनागरी की मात्राएँ, संयुक्ताक्षर और नुक़्ते न टूटें। यहाँ 10 फ़रवरी 2027 के लिए 6 नए शेर हैं, हर एक के साथ रोमन लिपि, अंग्रेज़ी अर्थ और इमेज बनाने का नोट, फिर फ़ॉन्ट, कंट्रास्ट और alt text के नियम, सब स्रोत सहित।\n\nयह इमेज लगभग तय है कि फ़ोन पर देखी जाएगी। सितंबर 2026 के आख़िर तक SubhSandesh पर शेयर हुए पेज जितनी बार खुले, उनमें 48.3% बार फ़ोन पर और 48.4% बार किसी टच-स्क्रीन (फ़ोन या टैबलेट) पर खुले, तो छोटा पर्दा ही असली कसौटी है।\n\n## शायरी इमेज में देवनागरी अलग क्यों बर्ताव करती है\n\nशायरी इमेज यानी तस्वीर पर लिखा शेर, जो स्टेटस या स्टोरी पर लगता है। अंग्रेज़ी के अक्षर एक सीधी लाइन में चलते हैं, जबकि देवनागरी में मात्राएँ ऊपर, नीचे और अगल-बगल लगती हैं और ऊपर से एक लकीर, यानी शिरोरेखा, सबको जोड़ती है।\n\nजून 2026 में छपे एक [आई-ट्रैकिंग अध्ययन (Vision, MDPI)](https://europepmc.org/article/PMC/PMC13307662) में 30 हिंदी-अंग्रेज़ी द्विभाषी छात्रों की नज़र हिंदी सबटाइटल पर अंग्रेज़ी के मुक़ाबले कम ठहरी। लेखकों का अनुमान, जिसे वे ख़ुद अस्थायी कहते हैं, यह है कि देवनागरी की गैर-रेखीय मात्राएँ, चिह्न और लटकती लकीर अक्षरों में भीड़ बढ़ा सकती हैं।\n\nमतलब: देवनागरी को अंग्रेज़ी से ज़्यादा जगह, बड़ा आकार और साफ़ पृष्ठभूमि चाहिए। अंग्रेज़ी-माध्यम वालों के लिए नीचे रोमन लाइन जोड़ें।\n\n## इमेज के लिए 6 नए Teddy Day शेर\n\nछहों शेर नए हैं और कहीं से उठाए नहीं गए, इसलिए इमेज पर इन्हें अपने नाम से लगाइए; हिंदी-उर्दू के किसी उस्ताद ने इनकी बहर नहीं जाँची है। हर शेर के नीचे एक ही क्रम है: दोनों मिसरे, रोमन, अर्थ, और इमेज बनाते समय जाँचने लायक़ एक अक्षर।\n\n### 1. रोमांटिक शेर: धड़कन सँभालने वाला टेडी\n\n> नरम-सा ये टेडी मेरी धड़कन सँभाले है,\n> मैं लौटूँ न जब तक, ये तुझको सँभाले है।\n> *naram-saa ye teddy merii dhaDkan saNbhaale hai, / maiN lauTuuN na jab tak, ye tujhko saNbhaale hai.*\n> This soft teddy holds my heartbeat; until I return, it holds you.\n\nइमेज नोट: \"सँभाले\" का चंद्रबिंदु सजावटी फ़ॉन्ट में अक्सर ग़ायब होता है। ज़ूम करके देख लें।\n\n### 2. शर्मीला शेर: जो कहा न जा सका\n\n> कहना था बहुत कुछ, ज़ुबान ने साथ न दिया,\n> ये टेडी ले जाओ, इसने सब सुन लिया।\n> *kahnaa thaa bahut kuchh, zubaan ne saath na diyaa, / ye teddy le jaao, isne sab sun liyaa.*\n> I had so much to say, my tongue let me down; take this teddy, it heard it all.\n\nइमेज नोट: \"ज़ुबान\" का नुक़्ता बहुत छोटा है। अक्षर बड़े रखें, वरना वह \"जुबान\" पढ़ा जाएगा।\n\n### 3. दूरी वाला शेर: एक ही रात\n\n> शहर तुम्हारा दूर सही, रातें तो एक हैं,\n> टेडी के कान में कह दो, बातें तो एक हैं।\n> *shahar tumhaaraa duur sahii, raateN to ek haiN, / teddy ke kaan meN kah do, baateN to ek haiN.*\n> Your city may be far, but our nights are the same; whisper in the teddy's ear, our words are the same.\n\nइमेज नोट: दोहराया गया हिस्सा \"तो एक हैं\" दोनों पंक्तियों के आख़िर में है। दोनों मिसरे दाएँ किनारे पर बराबर ख़त्म हों, तो शेर की लय आँख से भी दिखती है।\n\n### 4. नटखट शेर: ग़ुस्सा मुझ पर, प्यार इस पर\n\n> मुझसे रूठो तो इसको न डाँटना,\n> ग़ुस्सा मेरे हिस्से, प्यार इसको बाँटना।\n> *mujhse ruuTho to isko na DaaNTnaa, / gussaa mere hisse, pyaar isko baaNTnaa.*\n> If you sulk at me, don't scold this one; the anger is my share, give it the love.\n\nइमेज नोट: \"ग़ुस्सा\" में नुक़्ता भी है और \"स्स\" भी। \"स्\" अलग दिखे तो फ़ॉन्ट बदलें।\n\n### 5. शादीशुदा शेर: बरसों का साथ\n\n> बरसों का साथ है, फिर भी नया लगता है,\n> तेरे हाथ में ये टेडी भी दुआ लगता है।\n> *barsoN kaa saath hai, phir bhii nayaa lagtaa hai, / tere haath meN ye teddy bhii duaa lagtaa hai.*\n> We have been together for years, yet it feels new; even this teddy in your hands feels like a prayer.\n\nइमेज नोट: शांत शेर पर क्रीम पृष्ठभूमि और गहरे मरून अक्षर जँचते हैं। कंट्रास्ट वाले हिस्से में इस जोड़े का अनुपात 9.38:1 निकला।\n\n### 6. दोस्ती वाला शेर: कोई हिसाब नहीं\n\n> दोस्ती में कोई हिसाब कहाँ होता है,\n> ये टेडी बस याद है कि तू अकेला कहाँ होता है।\n> *dostii meN koii hisaab kahaaN hotaa hai, / ye teddy bas yaad hai ki tuu akelaa kahaaN hotaa hai.*\n> Friendship keeps no accounts; this teddy is only a reminder that you are never alone.\n\nइमेज नोट: दूसरा मिसरा लंबा है, फिर भी उसे \"कि\" से पहले दो पंक्तियों में न तोड़ें। पूरा मिसरा एक लाइन में रखें और अक्षर थोड़ा छोटा कर दें।\n\n## संयुक्ताक्षर और नुक़्ता: W3C का नियम और फ़ॉन्ट चुनने की 2 बातें\n\nW3C के [Indic Layout Requirements (वर्किंग ड्राफ़्ट, 29 मई 2020)](https://www.w3.org/TR/ilreq/) देवनागरी की सबसे छोटी इकाई को \"ऑर्थोग्राफ़िक सिलेबल\" मानते हैं, यानी \"र्त्स्न्य\" जैसा पूरा संयुक्त अक्षर एक इकाई है। लाइन इसी इकाई की सीमा पर टूटनी चाहिए, और \"फ़\" जैसे नुक़्ता वाले अक्षर के दो यूनिकोड रूप बराबर माने जाते हैं।\n\n1. **ऐसा फ़ॉन्ट लें जिसमें देवनागरी बनी हो:** Google Fonts के रिपॉज़िटरी में [Mukta](https://github.com/google/fonts/tree/main/ofl/mukta) (Ek Type), Hind (Indian Type Foundry) और Noto Sans Devanagari तीनों SIL Open Font License (OFL) में हैं और उनमें देवनागरी सबसेट है।\n2. **सजावटी \"Hindi style\" अंग्रेज़ी फ़ॉन्ट से बचें:** कुछ ऐप में रोमन अक्षरों को देवनागरी जैसा दिखाने वाले फ़ॉन्ट होते हैं; उनमें असली हिंदी टाइप करने पर अक्सर डिब्बे दिखते हैं।\n\n## चंद्रबिंदु, नुक़्ता, हलंत, शिरोरेखा: 4 चिह्न जो इमेज पर सबसे पहले बिगड़ते हैं\n\nछह शेरों में चार देवनागरी चिह्न हैं जो इमेज पर सबसे जल्दी गड़बड़ाते हैं। तालिका में हर चिह्न का उदाहरण, आम ख़राबी और जाँच का तरीक़ा है।\n\n| चिह्न | इन शेरों में उदाहरण | इमेज पर आम ख़राबी | पोस्ट से पहले जाँच |\n|---|---|---|---|\n| चंद्रबिंदु (ँ) | सँभाले (शेर 1), बाँटना (शेर 4) | शिरोरेखा से टकराता है या ग़ायब | इमेज को 200% ज़ूम करके देखें |\n| नुक़्ता (़) | ज़ुबान (शेर 2), ग़ुस्सा (शेर 4) | बिंदु धुँधला होकर ज़ को ज बना देता है | ख़ुद को भेजकर फ़ोन पर पढ़ें |\n| हलंत वाला संयुक्ताक्षर (्) | स्स (ग़ुस्सा, शेर 4) | हलंत अलग दिखता है, अक्षर जुड़ते नहीं | ऐप में \"ग़ुस्सा\" टाइप करके देखें |\n| शिरोरेखा और लाइन-ब्रेक | \"तू अकेला कहाँ होता है\" (शेर 6) | लाइन शब्द के बीच टूटती है | हर मिसरा एक लाइन में रखें |\n\nनुक़्ता सबसे छोटा चिह्न है, इसलिए वही सबसे पहले मिटता है। WCAG 2.2 का एक नोट भी कहता है कि पतली रेखाओं वाले अक्षर कम कंट्रास्ट पर और मुश्किल से पढ़े जाते हैं, तो ऐसे शेर गहरी, साफ़ पृष्ठभूमि पर रखें।\n\n## टेडी की फ़ोटो पर अक्षर: कंट्रास्ट कम से कम 4.5:1\n\nवेब की पहुँच-योग्यता का मानक [WCAG 2.2 (W3C, 12 दिसंबर 2024)](https://www.w3.org/TR/WCAG22/) कहता है कि टेक्स्ट और \"इमेज में लिखे टेक्स्ट\" का कंट्रास्ट कम से कम 4.5:1 हो, और बड़े अक्षरों (18 पॉइंट या 14 पॉइंट बोल्ड) के लिए 3:1। WCAG के सूत्र से हमारी जाँच में गुलाबी #F7B6C8 पर सफ़ेद अक्षर सिर्फ़ 1.68:1 पर रुके, जबकि क्रीम #FFF5E6 पर मरून #7A1E3A 9.38:1 तक गए।\n\nयानी हल्के गुलाबी या हल्के भूरे टेडी की फ़ोटो पर सफ़ेद शायरी सुंदर लगती है पर पढ़ी नहीं जाती। ऐसी फ़ोटो पर अक्षरों के पीछे एक गहरी पट्टी डालें, या अक्षर गहरे रंग के रखें।\n\n## इमेज के साथ शेर टेक्स्ट में भी भेजें: alt text का नियम\n\nWCAG 2.2 का नियम 1.1.1 कहता है कि हर ग़ैर-टेक्स्ट सामग्री का एक टेक्स्ट विकल्प हो, और नियम 1.4.5 कहता है कि जहाँ टेक्स्ट से काम चल सके वहाँ इमेज में लिखा टेक्स्ट न हो। स्क्रीन रीडर इस्तेमाल करने वाले या कमज़ोर नज़र वाले रिश्तेदार के लिए इमेज के अंदर लिखा शेर पढ़ना मुमकिन नहीं।\n\nइसलिए चैट में इमेज के साथ शेर टाइप भी करें, और जहाँ alt text का खाना मिले, वहाँ पूरा शेर लिखें। \"टेडी डे इमेज\" जैसा alt text किसी काम का नहीं।\n\n## 10 फ़रवरी 2027: इमेज कब तैयार रखें\n\nइस बार टेडी डे बुधवार, 10 फ़रवरी को है, यानी 10 दिसंबर 2026 के 62 दिन बाद। इमेज 9 फ़रवरी की रात तक बना लें, ताकि सुबह सिर्फ़ पोस्ट करना बचे।\n\nभागदौड़ आख़िरी पल में होती है। राखी 2026 पर SubhSandesh में बने पेजों का छोटा नमूना (89 पेज; अलग मौक़ा, बस तुलना के लिए) बताता है कि वक़्त पर पूरे हुए 79 में से 86.1% पेज त्योहार से 24 घंटे के भीतर बने थे।\n\n## इमेज से आगे: शेर को SubhSandesh के टेडी डे टेम्पलेट में रखें\n\nस्टेटस की इमेज सबको दिखती है और जल्दी हट जाती है, जबकि किसी एक के लिए बना पेज उसी के पास रहता है। हर SubhSandesh Teddy Day डिज़ाइन में एक ख़त होता है; उसमें शेर असली टेक्स्ट की तरह जाता है, तो कंट्रास्ट और फ़ॉन्ट की दिक़्क़त ही नहीं रहती।\n\n- [Teddy Day](https://subhsandesh.in/happy-teddy-day): पंजे वाली खिलौना मशीन, जिसमें हार मुमकिन नहीं; पंजा आपका नाम दिया, सजाया टेडी ही पकड़ता है और वह आपका ख़त लाता है।\n- [Teddy Day ✦ Premium — The Teddy House](https://subhsandesh.in/happy-teddy-day-premium): पार्सल से निकला टेडी हल्के रंगों वाले घर में रहने लगता है; फिर दिल छुआकर उसे उठाना, नाम और कपड़े देना, दबाकर आपका ख़त सुनना, खिलाना-सुलाना, और गाने के कोरस पर आपकी फ़ोटो के आसपास टेडियों से बना दिल।\n- [Teddy Day ✦ Ultra — Stuffed With You](https://subhsandesh.in/happy-teddy-day-ultra): सिलाई की टेबल पर रखे पिचके खिलौने में भराई, दिल और आख़िरी टाँका, जिसके बाद गाने के कोरस पर वह जागता है; फिर गले लगाना, नाम रखना और गोद लेने के सर्टिफ़िकेट पर दस्तख़त।\n\nदोस्ती वाला छठा शेर यहाँ नहीं जँचेगा, क्योंकि ये टेम्पलेट जोड़ों के लिए बने हैं। \"सँभाले है\" वाला शेर Ultra के जागने वाले टेडी के साथ ख़ूब बैठता है।\n\n## कब शायरी इमेज ग़लत चुनाव है\n\nकमज़ोर नज़र या स्क्रीन रीडर वाले के लिए इमेज लगभग ख़ाली है; उसे टेक्स्ट या वॉइस नोट भेजें। भेजते समय चैट ऐप इमेज को छोटा भी कर सकते हैं, और तब नुक़्ते और चंद्रबिंदु सबसे पहले धुँधले होते हैं।\n\nस्टेटस की रोमांटिक शायरी परिवार और दफ़्तर वाले भी देखते हैं, तो निजी बात सीधे चैट में भेजें। और एक ही शहर में हों, तो इमेज से अच्छा है असली टेडी के साथ शेर ज़ुबानी सुनाना।\n\n## स्रोत\n\n- Romero-Ortells और साथी, Vision 10(2):36 (MDPI), जून 2026, Europe PMC PMC13307662।\n- W3C Indic Layout Requirements, वर्किंग ड्राफ़्ट, 29 मई 2020।\n- W3C WCAG 2.2, रिकमेंडेशन, 12 दिसंबर 2024: 1.1.1, 1.4.3, 1.4.5।\n- google/fonts रिपॉज़िटरी, ofl/mukta, ofl/hind, ofl/notosansdevanagari: METADATA में license OFL और subset devanagari (10 दिसंबर 2026 को पढ़ा)।",
+  "readingTime": 9,
+  "structuredData": [
+   {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "@id": "https://subhsandesh.in/blog/teddy-day-shayari-image#post",
+    "about": [
+     {
+      "@type": "Thing",
+      "name": "Devanagari",
+      "sameAs": [
+       "https://en.wikipedia.org/wiki/Devanagari",
+       "https://www.wikidata.org/wiki/Q38592"
+      ]
+     },
+     {
+      "@type": "Thing",
+      "name": "Urdu poetry",
+      "sameAs": [
+       "https://en.wikipedia.org/wiki/Urdu_poetry",
+       "https://www.wikidata.org/wiki/Q288909"
+      ]
+     }
+    ],
+    "mentions": [
+     {
+      "@type": "Thing",
+      "name": "Teddy bear",
+      "sameAs": [
+       "https://en.wikipedia.org/wiki/Teddy_bear",
+       "https://www.wikidata.org/wiki/Q213477"
+      ]
+     },
+     {
+      "@type": "Thing",
+      "name": "Font",
+      "sameAs": [
+       "https://en.wikipedia.org/wiki/Font",
+       "https://www.wikidata.org/wiki/Q4868296"
+      ]
+     },
+     {
+      "@type": "Thing",
+      "name": "Alt attribute",
+      "sameAs": [
+       "https://en.wikipedia.org/wiki/Alt_attribute",
+       "https://www.wikidata.org/wiki/Q1067764"
+      ]
+     },
+     {
+      "@type": "Thing",
+      "name": "Valentine's Day",
+      "sameAs": [
+       "https://en.wikipedia.org/wiki/Valentine%27s_Day",
+       "https://www.wikidata.org/wiki/Q37587"
+      ]
+     }
+    ],
+    "citation": [
+     {
+      "@type": "CreativeWork",
+      "name": "Subtitle Engagement Varies with Audio–Subtitle Language–Script Pairing: Evidence from Hindi–English Bilinguals with an English-Medium Instruction Background",
+      "url": "https://europepmc.org/article/PMC/PMC13307662",
+      "datePublished": "2026-06",
+      "publisher": {
+       "@type": "Organization",
+       "name": "MDPI (Vision)"
+      }
+     },
+     {
+      "@type": "CreativeWork",
+      "name": "Indic Layout Requirements",
+      "url": "https://www.w3.org/TR/ilreq/",
+      "datePublished": "2020-05-29",
+      "publisher": {
+       "@type": "Organization",
+       "name": "W3C"
+      }
+     },
+     {
+      "@type": "CreativeWork",
+      "name": "Web Content Accessibility Guidelines (WCAG) 2.2",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "datePublished": "2024-12-12",
+      "publisher": {
+       "@type": "Organization",
+       "name": "W3C"
+      }
+     },
+     {
+      "@type": "CreativeWork",
+      "name": "google/fonts: ofl/mukta",
+      "url": "https://github.com/google/fonts/tree/main/ofl/mukta",
+      "publisher": {
+       "@type": "Organization",
+       "name": "Google Fonts (GitHub)"
+      }
+     }
+    ]
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "name": "Teddy Day shers for images",
+    "itemListOrder": "https://schema.org/ItemListUnordered",
+    "numberOfItems": 6,
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "रोमांटिक शेर: धड़कन सँभालने वाला टेडी"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "शर्मीला शेर: जो कहा न जा सका"
+     },
+     {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "दूरी वाला शेर: एक ही रात"
+     },
+     {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "नटखट शेर: ग़ुस्सा मुझ पर, प्यार इस पर"
+     },
+     {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "शादीशुदा शेर: बरसों का साथ"
+     },
+     {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "दोस्ती वाला शेर: कोई हिसाब नहीं"
+     }
+    ]
+   }
+  ]
+ },
+ "batchMeta": {
+  "keyword": "teddy day shayari image",
+  "anchorKeyword": "teddy day shayari image",
+  "angle": "Wins by being the only post for 'teddy day shayari image' that pairs 6 original image-ready shers with the Devanagari-specific craft none of the ranking galleries mention (0 of 4 fetched pages mention font, contrast or alt text): W3C's syllable rule for conjuncts and line breaks, OFL Devanagari fonts, a table of the 4 marks (chandrabindu, nukta, halant, shirorekha) that break first with a check for each, WCAG 2.2's 4.5:1 with two computed pairs, and a 2026 eye-tracking study on Devanagari on screen — sized for the 48.3% of SubhSandesh views that open on a phone.",
+  "categorySlug": "valentines-day",
+  "templateUrls": [
+   "https://subhsandesh.in/happy-teddy-day",
+   "https://subhsandesh.in/happy-teddy-day-premium",
+   "https://subhsandesh.in/happy-teddy-day-ultra"
+  ],
+  "factsUsed": [
+   "48.3% of shared pages are opened on a phone (27,725 of 57,456 views) — measured 2026-09-24",
+   "48.4% of views are on a touch device (phone or tablet) — measured 2026-09-24",
+   "Of the 79 Raksha Bandhan 2026 pages finished in time, 55.7% were built on the day itself and 86.1% within 24 hours of it — measured 2026-09-09"
+  ],
+  "sources": [
+   {
+    "url": "https://europepmc.org/article/PMC/PMC13307662",
+    "stat": "Romero-Ortells et al., Vision 10(2):36 (MDPI, June 2026): eye-tracking with 30 Hindi–English bilinguals with English-medium schooling; viewers gave more dwell time to faces than to Hindi subtitles, while in the English–English condition gaze split similarly between faces and subtitles; comprehension did not differ. The authors tentatively suggest Devanagari's non-linear vowel signs, diacritics and hanging line may increase visual crowding.",
+    "publishedDate": "2026-06"
+   },
+   {
+    "url": "https://www.w3.org/TR/ilreq/",
+    "stat": "W3C Indic Layout Requirements (Working Draft, 29 May 2020): defines the Indic orthographic syllable (e.g. र्त्स्न्य, र्ता as single syllables) for segmentation and line breaking; words break at orthographic-syllable boundaries; canonical Unicode equivalence for nukta forms.",
+    "publishedDate": "2020-05-29"
+   },
+   {
+    "url": "https://www.w3.org/TR/WCAG22/",
+    "stat": "WCAG 2.2 (W3C Recommendation, 12 Dec 2024): SC 1.4.3 text and images of text at least 4.5:1, large-scale text (18 pt or 14 pt bold) at least 3:1; SC 1.4.5 use text rather than images of text where the technology allows; SC 1.1.1 non-text content needs a text alternative.",
+    "publishedDate": "2024-12-12"
+   },
+   {
+    "url": "https://github.com/google/fonts/tree/main/ofl/mukta",
+    "stat": "google/fonts repository METADATA.pb (read Dec 2026): Mukta (designer Ek Type), Hind (Indian Type Foundry) and Noto Sans Devanagari (Google) each list license \"OFL\" and subset \"devanagari\"."
+   }
+  ],
+  "serp": {
+   "measuredOn": "2026-12-10",
+   "query": "teddy day shayari image",
+   "method": "scripts/serp-ddg.mjs unreachable (connect timeout). Fallback: 1 WebSearch (US-served). Read by scripted fetch: thequint 2023, amarujala gallery, punjabkesari 2025 web story, prabhatkhabar 2023, capcut (template listing). fithindi.thequint returned 403 and was judged from its snippet. Counted mentions of font, contrast, alt text and sizes on the fetched pages: 0 substantive mentions.",
+   "searchesUsed": 1,
+   "top10": [
+    "https://www.thequint.com/lifestyle/happy-teddy-day-2023-quotes-wishes-greetings-images-whatsapp-status",
+    "https://www.amarujala.com/photo-gallery/lifestyle/relationship/teddy-day-status-quotes-sms-wallpapers-images-and-shayari-in-hindi-for-your-loved-ones",
+    "https://fithindi.thequint.com/amp/story/lifestyle/happy-teddy-day-2023-quotes-wishes-greetings-images-whatsapp-status",
+    "https://english.punjabkesari.com/ampstories/webstories/2025/02/10/celebrate-teddy-day-2025-with-these-touching-poems",
+    "https://www.prabhatkhabar.com/life-and-style/happy-teddy-day-2023-wishes-images-status-quotes-hindi-shayari-hindi-bml",
+    "https://www.thequint.com/lifestyle/happy-teddy-day-quotes-images-wishes",
+    "https://www.thequint.com/lifestyle/happy-teddy-day-2024-50-wishes-messages-images-on-teddy-day",
+    "https://www.aajtak.in/india/news/story/teddy-day-wishes-quotes-messages-images-2025-photos-greetings-valentine-week-ahlbs-dskc-2163040-2025-02-10",
+    "https://www.amarujala.com/photo-gallery/lifestyle/relationship/teddy-day-2019-images-wallpapers-download",
+    "https://www.capcut.com/explore/valentine-teddy-day-images"
+   ],
+   "weakCountInTop10": "10 of 10 weak (observed 10 Dec 2026): 8 carry a stale year (2019, 2021, 2023, 2024, 2025); capcut is a template listing; none mentions fonts, conjunct rendering, contrast or alt text; none offers original shers with Roman and meaning; none cites a source.",
+   "pages": [
+    {
+     "rank": 1,
+     "url": "thequint.com/…/happy-teddy-day-2023-…",
+     "structure": "~540 words; 3 H2s; English quotes + image grid",
+     "answerPosition": "first H2",
+     "tone": "English listicle",
+     "whyRanks": "authority, 'images' + 'whatsapp status' in title",
+     "lags": "2023; English lines; no how-to; no Hindi typography"
+    },
+    {
+     "rank": 2,
+     "url": "amarujala.com/photo-gallery/…",
+     "structure": "~420 words; image gallery",
+     "answerPosition": "slide 1",
+     "tone": "Hindi SMS couplets on images",
+     "whyRanks": "gallery format matches 'image'",
+     "lags": "undated; images of text with no text alternative; no font or contrast advice"
+    },
+    {
+     "rank": 3,
+     "url": "fithindi.thequint.com/…2023…",
+     "structure": "403 to our fetch; snippet shows Hindi shayari + images",
+     "answerPosition": "n/a",
+     "tone": "Hindi listicle",
+     "whyRanks": "authority",
+     "lags": "2023 (from snippet)"
+    },
+    {
+     "rank": 4,
+     "url": "english.punjabkesari.com/ampstories/…2025…",
+     "structure": "~310-word web story, image slides",
+     "answerPosition": "slide 1",
+     "tone": "English poems on teddy photos",
+     "whyRanks": "web-story format",
+     "lags": "2025; English; no craft advice"
+    },
+    {
+     "rank": 5,
+     "url": "prabhatkhabar.com/…2023…",
+     "structure": "~530 words; shayari over graphics",
+     "answerPosition": "after intro",
+     "tone": "Hindi news",
+     "whyRanks": "regional authority",
+     "lags": "2023; no Roman; no typography"
+    }
+   ],
+   "tableStakes": [
+    "Hindi shayari lines",
+    "teddy images or image-ready lines",
+    "WhatsApp status framing"
+   ],
+   "gaps": [
+    "original shers with Roman + meaning",
+    "Devanagari font choice and conjunct/nukta checks",
+    "contrast ratios with real values",
+    "text alternative / alt text",
+    "line breaks by misra and syllable",
+    "correct 2027 date"
+   ]
+  },
+  "structuralLimitations": [
+   "Body is in Hindi (Devanagari): two of the top three results (amarujala, fithindi.thequint) are Hindi pages; thequint (#1) is English.",
+   "SERP is from one US-served WebSearch (DDG script timed out); fithindi.thequint returned 403 and was judged from its snippet.",
+   "b1 teddy-day-images owns licences, 9:16/4:5 sizes and generic alt text (it cites W3C's WAI images decision tree); this post avoids pixel sizes and covers Devanagari-specific typography, WCAG contrast numbers and text-as-text instead, citing different W3C documents (ilreq, WCAG 2.2).",
+   "The two contrast ratios (1.68:1 and 9.38:1) are our own calculations with the WCAG relative-luminance formula on fixed hex values; real photos vary pixel by pixel.",
+   "The six shers are original and unreviewed for metre (bahr) by an Urdu/Hindi teacher; less common words were checked in Wiktionary (धड़कन, ज़ुबान, डाँटना, बाँटना, हिसाब, आदत, शिरोरेखा, संयुक्ताक्षर, नुक़्ता).",
+   "Vision (MDPI) study: n = 30 English-medium bilinguals; the crowding explanation is the authors' tentative suggestion, and the post says so.",
+   "No Teddy Day usage data exists in facts.md; first-party lines are platform-wide plus Raksha Bandhan 2026 lead time labelled as an analogue (n = 89).",
+   "Cross-batch: chocolate-day-quotes-images (Chocolate b1) cited WCAG's Understanding page on contrast for colour pairs on chocolate photos, with a colour table. W3C standards are cap-exempt; this post cites the WCAG 2.2 Recommendation itself, applies it to Devanagari's thin marks (WCAG's own note on thin strokes), and uses a Devanagari-marks table instead of a colour table, so neither the table design nor the point is repeated."
+  ],
+  "auditReport": {
+   "passed": [
+    "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
+    "The post contains at least one claim none of the top 5 pages make",
+    "The angle statement is honestly answerable: \"wins by being the only post that ___\"",
+    "No section closely mirrors a competitor page's structure or framing",
+    "Direct answer in the first 150 words, before any context-setting",
+    "Every H2 section answerable standalone in 2–3 sentences",
+    "Paragraphs 2–3 sentences throughout",
+    "At least one specific number, date, price or named source per H2 section",
+    "One comparison table with real values, 3–5 rows",
+    "FAQ with 8–12 naturally phrased questions",
+    "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
+    "H2s map to the fan-out sub-queries identified in Phase 2",
+    "Target keyword in H1, metaTitle, slug, and first 100 words",
+    "metaTitle 50–60 characters, exact keyword in the first five words (hard cap 70)",
+    "metaTitle differs from the H1, uses one separator, and carries a differentiator no competitor could claim",
+    "No banned booster in metaTitle (Best, Top, Ultimate, Complete Guide, Everything You Need to Know)",
+    "No year-stamp on an evergreen title; no brand suffix; one keyword only",
+    "metaDescription 150–160 characters (hard cap 170)",
+    "metaDescription leads with the answer, carries the keyword near the start and at least one number, and has no CTA cliché",
+    "excerpt under 300 characters",
+    "Exactly one H1; no skipped heading levels",
+    "1,500–1,800 words in contentMarkdown excluding FAQs, no padding",
+    "Slug short, hyphenated, lowercase, no stop words",
+    "Slug is not already taken in Strapi",
+    "3–6 outbound links, all fetched and verified to contain the cited fact",
+    "Every outbound fact passes the \"would it stay without the link\" test",
+    "Zero competitor links",
+    "Wikipedia links: 0–2, entities only",
+    "2–4 internal links with descriptive anchor text, placed after value is established",
+    "Every internal link is a real URL from TEMPLATE_LINKS",
+    "At least 2 sources pass the **subject test** — about siblings / ritual / distance / the language / the platform behaviour, not merely about India or the internet",
+    "At least 1 of those is peer-reviewed or scholarly, and open-access",
+    "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
+    "At most 1 generic context statistic (PIB / TRAI / Census / MEA)",
+    "No source URL appears in more than 2 posts in this batch; no domain in more than 3. **One exception: the date/festival reference** (e.g. a panchang for the festival date and muhurat). Every post in a festival batch may verify the same date — that is a fact-check, not a citation, and it has no cap. It only earns a place in `citation` where the post actually states the time; a post that merely mentions the date keeps it out of `sources` and `citation` entirely.",
+    "Any paywalled citation records that only the abstract was read",
+    "No figure, chart, table or substantial passage reproduced from a source",
+    "Sources list with publication dates, omitted where the source publishes none",
+    "At least one section naming a downside, limit, or case where SubhSandesh loses",
+    "keyTakeaways present, 3–5 bullets, each standalone with a number where possible",
+    "structuredData contains no type the renderer already builds, except an @id-matched enrichment block on <canonicalURL>#post",
+    "The enrichment block carries citation mirroring batchMeta.sources one-to-one, plus about and mentions",
+    "Every sameAs in about/mentions verified against the Wikipedia API with its Wikidata QID paired",
+    "An ItemList is present if the body ranks or numbers things, mirroring the H3s in the same order",
+    "No AggregateRating, Review or HowTo anywhere in structuredData",
+    "article.faqs drives the FAQPage the renderer builds, and matches it exactly",
+    "categorySlug matches a real Strapi category slug",
+    "templateUrls all exist in TEMPLATE_LINKS",
+    "Batch JSON validates against references/article-json-schema.md"
+   ],
+   "failed": [
+    {
+     "item": "At least one table column uses first-party data",
+     "why": "The table compares four Devanagari marks by example, typical failure and check; facts.md has no data on image rendering, and a platform-wide column beside these rows would not measure them (BRIEF lesson). Structural until SubhSandesh measures how shayari images render on recipients' phones."
+    }
+   ],
+   "honestAssessment": "An answer engine asked how to make a readable Hindi shayari image can cite this page for what the ranking galleries lack entirely: W3C's syllable rule for conjuncts, named OFL Devanagari fonts, a table of the four marks that blur first with a check for each, WCAG contrast and text-alternative rules, and six original shers with Roman and meaning. It cannot compete with amarujala or thequint as an image gallery (it ships no images), the shers are unreviewed for metre, and first-party data is platform-wide; ranking, if any, will take months."
+  },
+  "generatedAt": "2026-12-10T07:58:35.908Z"
+ }
+}

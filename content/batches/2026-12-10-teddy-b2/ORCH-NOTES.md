@@ -1,0 +1,17 @@
+# Orchestrator notes for REPORT.md
+- SERP: serp-ddg.mjs stopped parsing / timed out once 10 writers ran it (DDG throttling). W3, W6, W7, W8 used 1 WebSearch per row (US index) — India top 10 not observed for those rows.
+- Native-speaker review owed: all Hindi rows (56, 62, 71, 72, 73, 97; doha metre counts in 73 unreviewed), plus Gujarati/Marathi/Bangla/Punjabi rows.
+- BIS: W7 found a 2024 amendment to the Toys QCO, S.O. 4277(E), that the brief omitted; "in force 1 Jan 2021" and the artisan exemption were not re-verified from primary text by row 84.
+- Row 61: research on adult men and soft toys is thin — said in body.
+- Row 90 has only 2 outbound links (below the 3–6 band) — remediation item.
+- Row 92: two popular "Pooh" quotes confirmed absent from both Milne books; Milne #67098 now in 2 b2 posts (cap reached).
+- Row 97: Diwali b2 already used dost/yaar/jigri via Platts — row pivoted to rafeeq/saathi.
+- check-qids flagged a "Procrastination" QID in another row — check in remediation.
+- Row 64: brief's "dsal Belsare" does not exist on DSAL; Gujarati verified via Wiktionary + a 1999 VUW thesis.
+- Row 79: Molesworth avoided (b1 source) — used Vaze 1911 (dsal). Top Marathi pages use तू 266× vs तुम्ही 39×.
+- Row 78 has only 2 outbound links — remediation item.
+- Rows 79, 96: no peer-reviewed source (dictionary-only) — structural for language rows.
+- Row 93: BIS re-checked — S.O. 853(E) 25 Feb 2020 (under 14) + S.O. 3146(E) moving start to 1 Jan 2021 confirmed; artisan exemption not re-verified. Row 59 is the only post so far with 0 audit failures (Raksha Bandhan analogue column). Sci Rep at cap 3.
+- "best" rows (57, 65, 76, 80): the keyword contains "best", which trips the metaTitle banned-booster rule — keyword-mandated, treat as structural (ruling needed: keyword word, not a booster). Rows 65 and 86 share 8/10 top-10 URLs (distinct sub-intents: mood vs treasure hunt). DSAL Bengali: search with precomposed ড়/য়.
+- Remediation R1: swap test stays failed in all 4 men's gift posts (no allowed topic-specific study for gift matching by dating stage / public-vs-private gifts — Frontiers banned). Cross-batch same-point sources removed (Pollmann & van Beest, Steffel & LeBoeuf, Sozou & Seymour). JCP (Huang & Yu 2000) now hosted by Wiley; earlier batches treated myscp.onlinelibrary.wiley.com as allowed — owner may rule. 38.5% password figure still in gift-men and gift-ideas-him as a privacy point.
+- Remediation R4/R5: no allowed OA study exists for Hindi/Marathi address register, Indian English greetings, or Punjabi endearments (queries recorded in each audit). quotes-friends and shayari-best-friend gained peer-reviewed OA sources.
