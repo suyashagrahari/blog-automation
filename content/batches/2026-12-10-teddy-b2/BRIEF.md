@@ -14,7 +14,7 @@ Read before Phase 1. Overrides the skill and your task prompt where they conflic
 - **Owner requirement — Teddy Day templates:** every post names and links ALL THREE Teddy Day templates (§2). Checked by hand.
 - **Caps are per batch** (Chocolate/Rose/Valentine usage does not count toward caps) — but see the cross-batch rule:
   a source used in a Teddy b1 / Chocolate b1–b3 / Rose / Valentine post must not be used to make the SAME point again.
-  Live cap notes (orchestrator appends as domains/journals fill): none yet for b2. Run `capcheck.mjs` and `jcheck.mjs`
+  Live cap notes (orchestrator appends as domains/journals fill): FULL (3) — en.wikipedia.org, doi.org (link via europepmc instead). ONE slot left — mdpi.com, cbsa-asfc.gc.ca. CBSA postal page URL at cap 2. Milne Gutenberg #67098 at cap 2. Run `capcheck.mjs` and `jcheck.mjs`
   before finishing — siblings write in parallel.
   Journals the Valentine-week batches leaned on hardest (prefer others): PLOS ONE, Scientific Reports, Foods,
   Behavioral Sciences, BMC Public Health, J Exp Psychol Gen, JPSP. Europe PMC search is flaky (503): retry.
