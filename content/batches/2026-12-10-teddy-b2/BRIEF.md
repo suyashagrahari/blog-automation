@@ -182,7 +182,7 @@ This includes every teddy-bear history date and the toy-safety rules.
 - Time-sensitive facts date-stamped ("as of December 2026").
 
 ## 7. Hygiene
-- **Scratch files: `<your-slug>-<purpose>.*` only**, in /private/tmp/claude-501/s/674835675129/scratchpad. Never
+- **Scratch files: `<your-slug>-<purpose>.*` only**, in /private/tmp/claude-501/s/435158156838/scratchpad. Never
   generic names; never save downloads in the repo.
 - Write `blogs/<slug>.json` as soon as you have a full draft and refine in place (an agent can be killed; work held
   only in memory is lost). If a partial file for your slug exists, build on it.

@@ -9,5 +9,5 @@ Repo root: /Users/admin/Desktop/Suyash/gifts/blog-automation. Your task prompt g
 5. Run `node content/batches/2026-12-10-teddy-b2/ngram.mjs <slug>` and rewrite every listed 8-word run in your own words (target 0, except proper names or quoted public-domain lines).
 
 Fetching: WebFetch and inline HTTP in Bash are blocked — use the context-mode ctx_fetch_and_index / ctx_execute tools, or a node script file that writes to a scratch file. There is no `timeout` command on macOS. SERP: `node scripts/serp-ddg.mjs "<keyword>" --region in-en --n 10` (see BRIEF §A Search). At most one WebSearch per row, only as fallback.
-Scratch files go in /private/tmp/claude-501/s/674835675129/scratchpad and must be named `<slug>-<purpose>.*`. Do not spawn agents. Do not use browser tools. Do not edit batch.json, PLAN.json, BRIEF.md, WRITER.md or other slugs' files. No git commands.
+Scratch files go in /private/tmp/claude-501/s/435158156838/scratchpad and must be named `<slug>-<purpose>.*`. Do not spawn agents. Do not use browser tools. Do not edit batch.json, PLAN.json, BRIEF.md, WRITER.md or other slugs' files. No git commands.
 Report per BRIEF §8 (under 150 words per row).

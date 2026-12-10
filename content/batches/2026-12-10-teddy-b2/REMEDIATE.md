@@ -33,13 +33,12 @@ Rules:
 - Per-quote source links in quote/poem posts may exceed the 3–6 band (structural, orchestrator ruling).
 - Keyword fields: `batchMeta.keyword` = the query the post truly targets (its H1/slug); the PLAN anchor goes in `batchMeta.anchorKeyword`. Do not change `article.slug`. The orchestrator syncs PLAN/batch.json afterwards.
 - **Re-check the paragraph item even if it is in `passed`:** remediators found 4–7-sentence and 1-sentence paragraphs mis-recorded as passed in 3 of the first 4 posts.
-- Overlap: never add content, lines or sources from Chocolate b1–b3, Valentine b1–5 or Rose b1/b2 posts (PLAN.json priorSlugs).
+- Overlap: never add content, lines or sources from Teddy b1, Chocolate b1–b3, Valentine b1–5 or Rose b1/b2 posts (PLAN row priorOverlap).
 - Specific notes:
   - Templates (owner requirement): every post must link ALL THREE Teddy Day tiers by full name in the body —
     Teddy Day (/happy-teddy-day), Teddy Day ✦ Premium — The Teddy House
     (/happy-teddy-day-premium) and Teddy Day ✦ Ultra — Stuffed With You (/happy-teddy-day-ultra) — and
-    `batchMeta.templateUrls` must equal the row's PLAN templateUrls (full https://subhsandesh.in URLs; the
-    long-distance row adds /missyou-gf). Descriptions only from template-spec.md. No price wording ("free") about SubhSandesh.
+    `batchMeta.templateUrls` must equal the row's PLAN templateUrls (full https://subhsandesh.in URLs; no b2 row adds a 4th). Descriptions only from template-spec.md. No price wording ("free") about SubhSandesh.
   - `batchMeta.categorySlug` must be `valentines-day`.
   - Teddy Day 2027 = Wednesday 10 February 2027. Never print another date for it.
   - Slug ruling (this batch): PLAN slugs drop stop words; "keyword in slug" passes when every content word of the
@@ -49,7 +48,7 @@ Rules:
   - Ruling: "keyword inside the first five words" of the metaTitle passes if the keyword STARTS within the first five words.
   - Slug items that genuinely fail are structural (PLAN-mandated slug).
   - Ruling: the first-party table item passes only if the column measures the rows themselves; platform-wide figures
-    spread across unrelated rows = failed (structural). Day counts must be date-anchored ("N days from 8 December 2026").
+    spread across unrelated rows = failed (structural). Day counts must be date-anchored ("N days from 10 December 2026").
     Price figures labelled "(EST, Dec 2026)". "best" in metaTitle passes when part of the keyword.
   - A table column only partly first-party = failed.
   - Devanagari/Bengali FAQ~heading verifier false-positives: record as a verifier limitation, never mangle headings.
@@ -69,15 +68,14 @@ Rules:
     - Template-spec tier descriptions, facts.md lines and the Raksha Bandhan disclosure must be paraphrased per post.
     - Teddy history (Roosevelt 1902, Berryman, Michtom, Steiff) belongs in depth only to teddy-day-meaning; others ≤1 sentence.
     - "Teddy colour meanings" must be labelled unsourced folklore wherever they appear.
-    - Overlap tool: `node /private/tmp/claude-501/s/789536523043/scratchpad/teddy-ngram.mjs <slug>` lists 8-word runs
+    - Overlap tool: `node content/batches/2026-12-10-teddy-b2/ngram.mjs <slug>` lists 8-word runs
       shared with any Teddy or Chocolate post (URLs and template names excluded). Target 0 per post; re-run at the end.
-    - Live caps (9 Dec, after writers): FULL — journals PLOS ONE, Behavioral Sciences; domains en.wikipedia.org,
-      bis.gov.in, myscp.onlinelibrary.wiley.com. Scientific Reports is OVER (4 posts: teddy-bear-messages,
-      teddy-day-quotes-him, teddy-day-wishes-boyfriend, teddy-day-images) — the remediator for teddy-bear-messages
-      replaces its Sci Rep 2013 paper (n = 18) with a cap-safe source; the others keep theirs.
-    - teddy-bear-messages records the first-party table item as PASSED using "matching page-type count" per occasion —
-      apply the ruling: it passes only if that column genuinely measures the rows from facts.md; otherwise move it to
-      failed (structural).
-    - teddy-bear-gift-girlfriend vs teddy-day-gift-girlfriend both discuss choosing a bear by feel/size/ISI: keep the
-      detail in teddy-bear-gift-girlfriend (the buying guide) and cut it to one sentence in the gift plan.
-    - Firecrawl credits are exhausted until 13 Dec and WebSearch is capped — do not search; work from the research brief.
+    - Live caps (10 Dec, after writers): FULL (3) — journals PLOS ONE, Scientific Reports, PNAS; domains en.wikipedia.org,
+      doi.org (resolve to publisher). ONE slot left — mdpi.com, cbsa-asfc.gc.ca. URLs at cap 2: CBSA postal page, Milne
+      Gutenberg #67098, Reber & Unkelbach 2010. Run capcheck/jcheck before adding any source.
+    - Language rows (hi/mr/gu/pa/bn) whose only scholarly support is a dictionary or public-domain grammar: the
+      "peer-reviewed or scholarly, open-access" item is structural ONLY if you searched (findpapers.mjs) for an
+      open-access study on the row's phenomenon and found none allowed — record the queries tried. If one exists, add it.
+    - "best" rows: "best" is part of the keyword, so the metaTitle booster item PASSES (ruling above) — move it to passed.
+    - Outbound links below 3: add a cap-safe, genuinely relevant source you fetched and verified.
+    - Search: WebSearch only if essential (max 1 per blog); serp-ddg.mjs is throttled. Prefer working from the research brief.
