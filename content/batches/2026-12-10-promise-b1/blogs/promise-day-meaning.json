@@ -287,14 +287,14 @@
       "failed": [
         {
           "item": "At least one table column uses first-party data",
-          "why": "Structural: the Propose Day vs Promise Day table compares customs, and SubhSandesh has no data on either day (Promise Day pages are new for 2027). A platform-wide column would not measure these rows."
+          "why": "Structural: the table compares the customs of Propose Day and Promise Day, and SubhSandesh has no data on either day (Promise Day pages are new for 2027); a platform-wide column would not measure these rows. Closes when Propose Day and Promise Day 2027 page data can be compared after February 2027."
         },
         {
           "item": "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
-          "why": "Three facts appear and two are in the first 150 words, but they are only loosely relevant to the meaning of Promise Day (letter length, password and publish rates); facts.md has no promise or Valentine data. Structural until Promise Day 2027 pages exist to measure."
+          "why": "Structural: three facts appear and two are in the first 150 words (88-word median miss-you letter, 38.5% password, 90.9% published), but they are only loosely relevant to what Promise Day means; facts.md has no promise or Valentine data. Closes when Promise Day 2027 pages exist to measure (e.g. median promise length, promises per page)."
         }
       ],
-      "honestAssessment": "The ranking pages are retailer and wishes pages that repeat generic 'promise to love forever' lines, and one competitor invents a Roman history; this is the only page that says the day has no documented origin, quotes what a promise is from Hume and Nietzsche's public-domain texts, adds a 2025 review on why a partner's reliance helps, and tabulates Propose Day against Promise Day. 'Promise day' is a head term held by FNP, Giftalove and Economic Times, so this post can realistically compete only on the meaning and difference long-tails."
+      "honestAssessment": "The ranking pages are retailer and wishes pages that repeat generic 'promise to love forever' lines, and one invents a Roman history; this is the cluster's only page that treats the meaning in depth: it says the day has no documented origin, quotes what a promise is from Hume and Nietzsche's public-domain texts, adds a 2025 Cognitive Science review on why a partner's reliance helps, and tabulates Propose Day against Promise Day. 'Promise day' is a head term held by FNP, Giftalove and Economic Times, and the first-party facts are only loosely relevant, so it can realistically compete on the meaning and difference long-tails, not the head term."
     },
     "generatedAt": "2026-12-10T14:39:22.783Z"
   }
