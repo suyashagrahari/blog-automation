@@ -381,7 +381,7 @@
       "The task forbids reusing b1's Punjabi sources; b1 teddy-day-shayari-punjabi and chocolate-day-quotes-punjabi both rest on Maya Singh (1895, DSAL). This post uses Wiktionary and the Ludhiana Mission dictionary (1854, Internet Archive) instead, and avoids b1's words ਜੱਫੀ, ਮਾਹੀ, ਲਾਡ, ਗਿੱਧਾ and chocolate-b2's ਵਰਗਾ point.",
       "Ludhiana 1854 OCR is poor for Gurmukhi; entries were located by Internet Archive full-text search on the English definitions and read in context from the djvu text. Scan numbers (not printed page numbers) are given. Links open the book with the search pre-filled.",
       "Unverified and therefore cut or labelled: ਪਰ as \"but\" (Wiktionary lists only \"wing; last year\"; replaced by ਲੇਕਿਨ), ਲੜਾਈ, ਗੋਦ, ਸਬੂਤ, ਟੱਪਣਾ. ਟੈਡੀ and ਰਿਮੋਟ are English loanwords. The modern \"mother/grandmother\" sense of ਬੇਬੇ is stated as common family usage, hedged, without a dictionary citation.",
-      "No open-access peer-reviewed study of Punjabi terms of endearment was found (findpapers.mjs: \"Punjabi address terms endearment kinship vocative\")."
+      "No open-access peer-reviewed study of Punjabi terms of endearment was found; remediation re-ran findpapers.mjs with six further queries (listed in the audit) and rejected two predatory Punjabi hits (Kurdish Studies 2024; OpenGate Scholarly Press 2026)."
     ],
     "auditReport": {
       "passed": [
@@ -437,14 +437,14 @@
       "failed": [
         {
           "item": "At least one table column uses first-party data",
-          "why": "The table compares Punjabi endearments across scripts; facts.md has no per-language data, so a first-party column would not measure the rows. Structural."
+          "why": "Structural. The endearment table's columns (Gurmukhi, Shahmukhi, Roman, plain meaning, use as an endearment) describe the words themselves. facts.md has no per-language or Punjabi data, only platform-wide figures, and those would not measure these five rows (BRIEF ruling). Closes only if the product records page language or wording; re-check facts.md after Teddy Day 2027."
         },
         {
           "item": "At least 1 of those is peer-reviewed or scholarly, and open-access",
-          "why": "Sources are Wiktionary, a public-domain 1854 dictionary and an ONS census bulletin; none is peer-reviewed. No open-access study of Punjabi endearments was located."
+          "why": "Structural. Sources are Wiktionary, the public-domain 1854 Ludhiana Mission Punjabi dictionary and an ONS census bulletin; none is peer-reviewed. findpapers.mjs (Crossref + Europe PMC open access) was run on 10 Dec 2026 with: 'Punjabi terms of endearment', 'Punjabi address terms kinship', 'Punjabi language affection', 'Punjabi diminutive', 'Punjabi boliyan folk songs love', 'Punjabi kinship terms of address affection' (writer earlier: 'Punjabi address terms endearment kinship vocative'). Only two Punjabi-specific hits, both rejected as predatory venues: 'Lexical Reduplication Mechanisms in Kinship Terms Across Selected Varieties of Punjabi' (Kurdish Studies 2024, Green Publication, hijacked title) and 'Parent's Love and Affection for Children as Expressed in Punjabi Poetry' (OpenGate Scholarly Press 2026, doi.indexing.agency). Everything else was off-topic or paywalled books (Routledge 'Critical Discourse in Punjabi', banned). Closes if an open-access peer-reviewed study of Punjabi endearments or vocatives appears (e.g. in a university linguistics journal or on Europe PMC); re-run findpapers before the Feb 2027 refresh."
         }
       ],
-      "honestAssessment": "On the US results read on 10 Dec 2026, not one page prints a Teddy Day quote in Punjabi, so ten short Gurmukhi lines with Roman, English, Shahmukhi endearments, vocative forms and an 1854 dictionary angle clearly beat the field on intent. It is English-bodied, has only ten lines, no native reviewer and a US-proxied SERP; ShareChat and Pinterest images may still own the India SERP."
+      "honestAssessment": "On the US results read on 10 Dec 2026, not one page prints a Teddy Day quote in Punjabi, so ten short Gurmukhi lines with Roman, English, Shahmukhi endearments, vocative forms and an 1854 dictionary angle clearly beat the field on intent. Its limits are unchanged by remediation: no peer-reviewed source exists to cite (a second findpapers sweep found only predatory venues), the table cannot carry first-party data, it is English-bodied with only ten lines and no native reviewer, and the SERP was US-proxied; ShareChat and Pinterest images may still own the India SERP."
     },
     "generatedAt": "2026-12-10T08:29:44.531Z"
   }

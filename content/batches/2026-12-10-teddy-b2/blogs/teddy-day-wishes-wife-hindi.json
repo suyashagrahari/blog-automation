@@ -311,14 +311,14 @@
       "failed": [
         {
           "item": "At least 1 of those is peer-reviewed or scholarly, and open-access",
-          "why": "Structural for this language row: the scholarly sources are a public-domain dictionary (Platts 1884) and grammar (Kellogg 1893), both open, which BRIEF §A accepts for language rows; no peer-reviewed open-access paper on Hindi spousal address was found. Closes if such a study is published or located."
+          "why": "Structural for this language row. findpapers.mjs (Crossref + Europe PMC open-access) was run on 10 Dec 2026 with 'Hindi pronoun address tum aap politeness', 'Hindi honorific pronouns spouse address terms', 'Hindi second person pronoun register sociolinguistics' and 'Hindi speakers politeness honorifics', plus Europe PMC query (Hindi AND (politeness OR honorific OR \"address terms\" OR pronoun)) AND OPEN_ACCESS:Y (147 hits). The only on-topic studies are paywalled ('Hindi Address Forms' in Sociolinguistics in Hindi Contexts, De Gruyter 1985; 'Conventionalized Politeness Structures: Hindi/Urdu', J. Politeness Research 2017; Unpaywall is_oa=false for both) or from a banned publisher (QJEP 2026 on Hindi pronouns is SAGE). The post rests on public-domain Platts (1884) and Kellogg (1893), which BRIEF §A accepts. Closes if an open-access, non-banned study of Hindi आप/तुम address is located."
         },
         {
           "item": "At least one table column uses first-party data",
           "why": "Structural. The table compares forms of address with dictionary meanings; SubhSandesh holds no data on the pronouns or language people use in pages, and a platform-wide figure beside these rows would not measure them."
         }
       ],
-      "honestAssessment": "The ranking Hindi pages are generic partner lists with stale years and mixed तू/तुम; this is the only one written for a wife that explains, from Platts, Kellogg and Wiktionary, how आप and तुम (and the verb that goes with each) change how a wish lands, and gives 12 original lines in Devanagari, Roman and English by household situation. News incumbents like Aaj Tak and Amar Ujala hold far more authority, and no native speaker has reviewed the lines."
+      "honestAssessment": "The ranking Hindi pages are generic partner lists with stale years and mixed तू/तुम; this is the only one written for a wife that explains, from Platts, Kellogg and Wiktionary, how आप and तुम (and the verb that goes with each) change how a wish lands, and gives 12 original lines in Devanagari, Roman and English by household situation. News incumbents like Aaj Tak and Amar Ujala hold far more authority, no native speaker has reviewed the lines, no open-access peer-reviewed study of Hindi spousal address could be found to cite, and the table holds no first-party data."
     },
     "checklistCount": 50,
     "generatedAt": "2026-12-10T08:23:36.598Z"

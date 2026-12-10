@@ -366,19 +366,16 @@
         "article.faqs drives the FAQPage the renderer builds, and matches it exactly",
         "categorySlug matches a real Strapi category slug",
         "templateUrls all exist in TEMPLATE_LINKS",
-        "Batch JSON validates against references/article-json-schema.md"
+        "Batch JSON validates against references/article-json-schema.md",
+        "No banned booster in metaTitle (Best, Top, Ultimate, Complete Guide, Everything You Need to Know)"
       ],
       "failed": [
         {
           "item": "At least one table column uses first-party data",
           "why": "Structural: facts.md has no mood-level or Teddy Day usage data, and a platform-wide figure beside mood rows it does not measure would not pass (BRIEF §A). Closes if Teddy Day 2027 page data is queried with prod-DB read access."
-        },
-        {
-          "item": "No banned booster in metaTitle (Best, Top, Ultimate, Complete Guide, Everything You Need to Know)",
-          "why": "Structural: the target keyword 'teddy day best wishes for girlfriend' contains 'Best', and BRIEF §A requires the keyword within the metaTitle's first five words. Closes only if the keyword assignment changes."
         }
       ],
-      "honestAssessment": "It is the only page we saw that sorts girlfriend wishes by her mood on the day, with a skip list, length and send time per mood, grounded in three studies on support fit; none of the ten results mention exams, illness or homesickness. It is still a small domain against list pages with years of links, one study was read as abstract only, and the per-mood timings are judgement rather than measurement."
+      "honestAssessment": "It is the only page we saw that sorts girlfriend wishes by her mood on the day, with a skip list, length and send time per mood, grounded in three studies on support fit; none of the ten results mention exams, illness or homesickness. It is still a small domain against list pages with years of links, one study was read as abstract only, the per-mood timings are judgement rather than measurement, and its table carries no SubhSandesh data because none exists at mood level."
     },
     "generatedAt": "2026-12-10T08:41:18.002Z"
   }

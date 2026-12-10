@@ -315,11 +315,11 @@
       "failed": [
         {
           "item": "At least one table column uses first-party data",
-          "why": "Structural: SubhSandesh has no data on where recipients receive physical gifts; a platform-wide column would not vary by row."
+          "why": "Structural: SubhSandesh has no data on where recipients receive physical gifts; a platform-wide column (edit gap, password share) would be identical on every delivery row. Closes only if delivery-setting data is collected, which the product does not do."
         },
         {
           "item": "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
-          "why": "Partial: Valenzuela et al. (surprise and culture) could sit in any surprise post; Koleva et al. is specific to the abroad/digital-plus-physical case. Closes with a study of gift delivery settings (office vs home), which we could not find in open access."
+          "why": "Still failing after Phase 8 (10 Dec 2026). Valenzuela, Mellers and Strebel (2010, surprise and culture) is about surprise in general and could sit unchanged in teddy-bear-gift-holder, whose PLAN phenomenon is surprise in unwrapping; Koleva et al. (2020, hybrid physical-digital gifts) is specific to the abroad case. Phase 8 searched for a study of receiving gifts in public versus private settings (OpenAlex: 'public versus private gift opening recipient', 'gifts at workplace coworkers'; Europe PMC: 'surprise AND gift', 'unexpected gift'; one web search on opening gifts in front of others): the only peer-reviewed hit (Soliman 2024, embarrassment in public vs private) is Frontiers (banned), and the Linkoping 'Public and Non-Public Gifting' thesis timed out. Closes with an allowed open study of gift receipt by setting."
         }
       ],
       "honestAssessment": "This is the only page in the results organised by where the gift lands, with a route, a who-sees-it-first column and an EST cost for each situation. Its research is abstract-only and only partly specific, the courier timings are estimates, and the SERP is dominated by news and retail domains, so expect it to win long-tail delivery queries before the head term."
