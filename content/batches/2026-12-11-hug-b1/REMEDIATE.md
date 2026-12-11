@@ -77,3 +77,14 @@ Rules:
   - Every post needs a short consent / read-the-room line about hugging; health claims only as the cited source states them.
   - "4 hugs a day for survival" must not be attributed to Virginia Satir unless found in her own work.
   - SAGE (Psychological Science) and Elsevier (Biological Psychology, Acta Psychologica) host many hug studies — banned.
+
+## Batch-specific remediation items (orchestrator, after writers — 11 Dec)
+- Caps after writers: FULL (3) journals — PNAS, eLife, SCAN, Appl Psychol Health Well Being, Eur J Investig Health Psychol Educ. URLs at cap 2: PMC10528245, PMC6845267, PMC10229112, IANA northamerica. Packheiser 2024 (Nature Human Behaviour touch meta-analysis) is cited in hug-day-quotes and hug-day-messages-best-friend (and possibly hug-day-quotes-kannada) — keep it in at most 2 posts, and only where it makes a different point.
+- Research APIs: Europe PMC search often 503s, OpenAlex/Semantic Scholar 429. Use findpapers.mjs, Crossref, DOAJ, NCBI E-utilities.
+- hug-day-captions-love: the Psychologia (pelnus.ac.id) soft-launch study reads like a plan (methods in future tense) — check journal quality; if it is not a credible peer-reviewed journal, replace it or cut the claim.
+- hug-day-messages-best-friend: has a self-harm line — try to verify India's Tele-MANAS helpline (14416, telemanas.mohfw.gov.in) and add it if verified; otherwise keep the general wording and note why.
+- happy-hug-day-reply: subject test fails — look once more for an allowed OA study on declining or negotiating touch / consent.
+- hug-day-messages-love: cites Keats letters — promise-b1/promises-boyfriend-letters already cites a 1819 Keats letter; confirm a different letter AND point, else swap.
+- Language rows (Marathi, Kannada, Tamil, Hindi, Bengali): retry for an allowed OA paper before calling the OA item structural; record queries. Native review stays owed.
+- Every post: confirm the consent / read-the-room line is present; health claims as the cited source states them; "4 hugs a day" never attributed to Satir as fact.
+- "first-party table column" is structural in nearly every post — leave it with a precise why.
