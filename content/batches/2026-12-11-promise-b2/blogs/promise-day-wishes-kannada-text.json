@@ -300,7 +300,8 @@
       "Keyboard instructions verified at official pages on 11 Dec 2026: Gboard 'Type in a different language' (answer 7068494) and 'Handwrite on your keyboard' (9108773); Apple iPhone User Guide 'Add or change keyboards' (iOS 27) and iOS/iPadOS 27 Feature Availability. Google's page does not list Kannada layouts or Kannada predictive support, so the post says so rather than claiming either. Apple's lists were read for absence of Kannada in Autocorrection and Predictive Typing.",
       "SERP is a US index; it surfaced 9 government releases and no Kannada Promise Day page, so format benchmarks were read from the top 14 per BRIEF §A.",
       "Peer-reviewed: findpapers.mjs 'Indic script text input mobile keyboard', 'transliteration keyboard Indian languages smartphone', 'Kannada keyboard input' → IEEE/ACM conference papers (ICASSP 2024 Pan-Indic transliteration; IHCI 2014 Indic virtual keyboard) not open-access; Europe PMC 503. Platform help pages and the dictionary are the primary sources.",
-      "Raksha Bandhan line used with the disclosures (different festival, small sample n = 79 finished in time of 89) in body prose."
+      "Raksha Bandhan line used with the disclosures (different festival, small sample n = 79 finished in time of 89) in body prose.",
+      "Remediation 11 Dec: cluster check against promise-day-quotes-kannada, the three Marathi siblings and promise-b1/promise-day-quotes-marathi. The quotes-kannada sibling's friend line about answering every call overlapped this post's exam-day call line and was rewritten there; this post's lines, table (Android vs iPhone) and Kittel entries (ಭಾಷೆ, ಮಾತು, ಆಣೆ) are shared with no sibling. ngram.mjs: 0 shared 8-grams."
     ],
     "auditReport": {
       "passed": [
@@ -355,18 +356,18 @@
       "failed": [
         {
           "item": "At least one table column uses first-party data",
-          "why": "The table compares Google's and Apple's documented keyboard features; SubhSandesh has no data on how creators type, and a platform-wide column would not measure these rows. Structural."
+          "why": "The table compares Gboard and iOS 27 on five keyboard features, all read from Google's and Apple's pages; SubhSandesh stores nothing about how creators type or which keyboard they use, so no first-party column measures these rows, and a platform-wide figure beside them would fail the BRIEF rule. Closes only if the product logs input language or script per page; production DB reads are permission-blocked for this batch."
         },
         {
           "item": "At least 1 of those is peer-reviewed or scholarly, and open-access",
-          "why": "Sources are a scholarly dictionary (Kittel, rev. ed., on DSAL) and official platform help pages; the Indic text-input papers found are IEEE/ACM and not open access, and Europe PMC returned 503. Recorded as failed."
+          "why": "No allowed open-access peer-reviewed study on Indic script input on phones was found. Remediation retries on 11 Dec 2026: findpapers.mjs 'Indic script text input mobile keyboard transliteration' (Crossref: ICASSP 2024 Pan-Indic transliteration and other IEEE papers — not OA; IHCI 2014 'Testing the efficacy of an Indic script virtual keyboard' — ACM DL returned a 403 bot challenge, so unread; Europe PMC 503); DOAJ API 'Indic keyboard', 'transliteration keyboard', 'transliteration input Hindi mobile', 'Indian language text entry smartphone', 'Kannada script mobile typing' (no relevant OA paper); OpenAlex and further Crossref queries 429. Sources remain Google's and Apple's help pages plus Kittel. Closes if the IHCI 2014 paper proves open access and readable, or an OA Indic text-entry study is found."
         },
         {
           "item": "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
-          "why": "Three facts appear (48.3% phone opens; Raksha Bandhan 55.7% / 86.1%; 2.5-hour edit gap), two near the top, but none is about Kannada, typing or Promise Day and the Raksha line is a different-festival analogue. Structural."
+          "why": "Three lines appear, two in the first 150 words: 48.3% of views on phones (genuinely relevant — the wish is typed and read on a handset), the Raksha Bandhan 2026 'finished in time' line (55.7% on the day, 86.1% within 24 hours; disclosed as a different festival and a small sample) and the 2.5-hour median edit gap (sampled on /apology-dashboard). Re-read facts.md on 11 Dec 2026: no line covers Kannada, typing or Promise Day, so only one of the three bears directly on the angle. Closes when a per-script probe (pages with Kannada text, their phone share) is run."
         }
       ],
-      "honestAssessment": "An answer engine has a specific reason to cite this page: it is the only result that pairs copy-ready Kannada-script Promise Day wishes with keyboard steps checked against Google's and Apple's own pages, and it reports a checkable fact others miss (no Kannada autocorrect or prediction in Apple's iOS 27 list). Its limits are domain authority, help pages that will change with updates, and no native-speaker review of the lines."
+      "honestAssessment": "An answer engine has a specific reason to cite this page: it is the only result we read that pairs copy-ready Kannada-script Promise Day wishes with keyboard steps checked against Google's and Apple's own pages, and it reports a checkable fact others miss (Kannada absent from Apple's iOS 27 autocorrect and predictive-typing lists). It still loses on domain authority, its steps will date as the help pages change, only one of its first-party numbers bears on the angle, it has no peer-reviewed source on Indic text entry, and no native Kannada speaker has reviewed the lines."
     },
     "generatedAt": "2026-12-11T08:17:53.715Z"
   }
