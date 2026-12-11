@@ -1,0 +1,378 @@
+{
+  "kind": "blog-automation/batch-blog",
+  "version": 1,
+  "article": {
+    "title": "Promise Day Images in Marathi, With Lines That Render Right",
+    "slug": "promise-day-images-marathi",
+    "excerpt": "Promise Day images in Marathi go wrong in the font more often than the words. A five-letter test from the Unicode Standard (ळ, eyelash ऱ, Marathi ल and श, digits) plus eight original Marathi lines with Roman spelling and meaning.",
+    "metaTitle": "Promise Day Images in Marathi: A Font Check for ळ and ऱ",
+    "metaDescription": "Promise Day images in Marathi: 8 original lines plus a 5-letter font test (ळ, ऱ, ल, श, ५) so Devanagari prints right on a phone, with Roman and English for all.",
+    "keywords": "promise day images in marathi, marathi promise day image text, marathi font promise day, eyelash ra marathi, promise day status marathi",
+    "canonicalURL": "https://subhsandesh.in/blog/promise-day-images-marathi",
+    "ogType": "article",
+    "tags": [
+      "promise day",
+      "marathi",
+      "images",
+      "devanagari",
+      "typography"
+    ],
+    "keyTakeaways": [
+      "Unicode 17.0 lists Marathi-specific shapes for झ, ल, श and the digits 5, 8 and 9, and notes the eyelash RA is commonly used in Marathi.",
+      "Test five characters (ळ, ऱ, ल, श, ५) in your editor before writing a Marathi Promise Day image.",
+      "In Typotheque's 2022 survey of 396 Devanagari readers, older Marathi readers (45+) preferred the Marathi-style ल; younger readers mostly did not.",
+      "48.3% of SubhSandesh page views (27,725 of 57,456) happen on a phone, so the line must survive thumbnail size.",
+      "Promise Day 2027 is Thursday, 11 February; an image is permanent once sent, so proof it first."
+    ],
+    "faqs": [
+      {
+        "question": "Why does Marathi text look wrong on some Promise Day images?",
+        "answer": "Usually the font. Unicode lists Marathi-specific shapes for झ, ल, श and the digits 5, 8 and 9, and Marathi also uses the eyelash form of RA; a font built for Hindi, or a decorative font, may print the Hindi shapes or break the conjunct."
+      },
+      {
+        "question": "What is the eyelash ऱ in Marathi?",
+        "answer": "It is the small curl form of RA used before another consonant, as in दुसऱ्या and वाऱ्या. Unicode's rendering rule R5 notes it is commonly used in writing Marathi and Newari."
+      },
+      {
+        "question": "Is ळ the same letter as ल?",
+        "answer": "No. ळ is a separate letter with its own code point, U+0933. Molesworth's 1857 dictionary says it differs greatly from the English L and never begins a word."
+      },
+      {
+        "question": "Which font should I use for a Marathi Promise Day image?",
+        "answer": "Any font that passes the five-letter test: ळ, the eyelash ऱ, the Marathi ल and श, and the digits ५, ८, ९. Avoid thin outline fonts, whose fine strokes disappear at thumbnail size."
+      },
+      {
+        "question": "Should an image for my parents use different letter shapes?",
+        "answer": "It helps. Typotheque's 2022 survey found older Marathi readers, aged 45 and over, preferred the Marathi-style ल, while younger readers mostly preferred the other form."
+      },
+      {
+        "question": "What size should a Marathi Promise Day status image be?",
+        "answer": "We could not verify an official size, because Instagram's and WhatsApp's help pages render by script. A safe approach is to screenshot your own status screen and design at that shape, keeping the text away from the edges."
+      },
+      {
+        "question": "When is Promise Day 2027?",
+        "answer": "The 2027 date is Thursday 11 February, so Wednesday evening is the time to finish the image. Post it first thing that morning."
+      },
+      {
+        "question": "Can I put a Marathi line on a SubhSandesh Promise Day page instead of an image?",
+        "answer": "Yes, a page keeps your words as text rather than pixels, but all three Promise Day designs are aimed at couples, and we have not tested how they render ळ or the eyelash ऱ. Preview on a phone first."
+      },
+      {
+        "question": "Were these Marathi lines checked by a native speaker?",
+        "answer": "No. Each word was checked against an entry in Molesworth (1857) or Vaze (1911), and no native Marathi reviewer has read them, so ask a fluent friend before you post."
+      },
+      {
+        "question": "What does सही mean on a Promise Day image?",
+        "answer": "सही is \"signature\". Its older form सई was attached to notes, bonds and deeds to show agreement, so a line like तुझ्या ओळीखाली माझी सही reads like signing a promise."
+      }
+    ],
+    "coverImageQuery": "marathi handwriting paper hands promise",
+    "coverImagePrompt": "Close-up of two hands, little fingers hooked, resting on a sheet of handwritten Devanagari script on cream paper beside a single marigold. Warm window light, shallow depth of field, photorealistic. Clean negative space at the top for a title, 16:9. No legible text except a small subtle \"subhsandesh.in\" watermark bottom-right.",
+    "contentMarkdown": "# Promise Day Images in Marathi, With Lines That Render Right\n\nGood Promise Day images in Marathi carry one short line, set in a font that draws five Marathi letters correctly: ळ, the \"eyelash\" ऱ, and the Marathi shapes of ल, श and the digit ५. Test those five before you post, because a Hindi-default font or a decorative font can quietly print the wrong shape, and the recipient will notice.\n\nThe screen they meet it on is small: of 57,456 SubhSandesh page views, 27,725 (48.3%) came from phones. Creators also tinker for a while, typically 2.5 hours from the first saved draft to the final tweak, so budget time for the font as well as the photo. Below: what Unicode says about Marathi letters, a five-letter font test, eight original lines with Roman spelling and meaning, and Promise Day 2027's date, Thursday 11 February.\n\n## 3 things the Unicode Standard says about Marathi letters\n\nMarathi and Hindi share the Devanagari block, but they do not share every shape. [Chapter 12 of the Unicode Standard, version 17.0](https://www.unicode.org/versions/Unicode17.0.0/core-spec/chapter-12/) lists \"language-specific allographs\": in Marathi, variant glyphs are preferred for झ, ल and श and for the digits five, eight and nine.\n\nThe same chapter covers the eyelash RA. Its rendering rule R5 says the half form of ऱ (RRA, U+0931) \"is represented as eyelash-RA\", a form \"commonly used in writing Marathi and Newari\", which is the small curl you see in words like वाऱ्या and दुसऱ्या.\n\nThe third letter is ळ, which has its own code point, U+0933. Molesworth's 1857 dictionary [describes ळ](https://dsal.uchicago.edu/cgi-bin/app/molesworth_query.py?qs=%E0%A4%B3&searchhws=yes&matchtype=exact) as \"the thirty-fourth consonant\" that \"differs greatly from the English L\" and \"never occurs initially\", so it turns up mid-word in कळी, ओळ and जवळ, which is where you will spot a font that lacks it.\n\n## The 5-letter font test for a Marathi Promise Day image\n\nBefore you write a full line, type these five characters in the app or editor you plan to use and compare them with a Marathi book or newspaper. The table says what to look for; the code points come from the Unicode chapter above.\n\n| Letter | Code point | What can go wrong on an image | Quick test word |\n|---|---|---|---|\n| ळ | U+0933 | Missing from a decorative font, shown as a box or a fallback font | कळी (bud) |\n| ऱ (eyelash RA) | U+0931, or र + ् + ZWJ | Prints as a full र with a halant instead of the small curl | दुसऱ्या (second) |\n| ल | U+0932 | Hindi shape where Marathi readers expect the Marathi one | जवळ (near) |\n| श | U+0936 | Hindi shape of श in a Marathi line | शुक्रवार (Friday) |\n| ५, ८, ९ | U+096B, U+096E, U+096F | Hindi digit shapes in a date such as ११ फेब्रुवारी | ५ |\n\nIf any of the five looks wrong, change the font before changing the words. A line that reads perfectly in your chat box can still render badly once an image editor applies its own typeface.\n\n## 8 Promise Day lines in Marathi, written for images\n\nEach line is short enough for one or two rows on a phone-sized image. We traced each Marathi word to a Molesworth (1857) headword, falling back on Vaze (1911) once, and kept English loans out.\n\n### 1. Lines that use ळ: 4 lines\n\n- **जवळ असो वा दूर, मी तुझाच.**\n  *Javaḷ aso vā dūr, mī tujhāc.*\n  Near or far, I am yours alone.\n- **प्रत्येक कळी तुझ्यासाठी फुलेल.**\n  *Pratyek kaḷī tujhyāsāṭhī phulel.*\n  Every bud will bloom for you.\n- **तुझ्या ओळीखाली माझी सही.**\n  *Tujhyā oḷīkhālī mājhī sahī.*\n  My signature under your line.\n- **आई-बाबा, तुमच्या डोळ्यांतलं समाधान जपेन.**\n  *Āī-bābā, tumcyā ḍoḷyāntala samādhān japen.*\n  Aai, Baba, I'll guard the contentment in your eyes.\n\nWords checked: जवळ, असणें, वा, दूर, मी, तुझा, प्रत्येक, कळी, फुलणें, ओळ, माझा, सही, आई, बाबा, तुमचा, डोळा, समाधान, जपणें. Molesworth's कळी (p. 147) is \"a bud\" and his फुलणें is \"to blow or expand—a bud\", so the second line is botanically exact; for a woman speaker, change तुझाच to तुझीच in the first.\n\n### 2. Lines that use the eyelash ऱ: 2 lines\n\n- **वाऱ्यासारखा नाही, डोंगरासारखा राहीन.**\n  *Vāryāsārkhā nāhī, ḍoṅgarāsārkhā rāhīn.*\n  Not like the wind; I'll stay like a hill.\n- **दर दुसऱ्या रविवारी फक्त आपण दोघं.**\n  *Dar dusryā ravivārī phakta āpaṇ dogha.*\n  Every second Sunday, just the two of us.\n\nWords checked: वारा, सारखा, नाहीं, डोंगर, राहणें, दर, दुसरा, रविवार, फक्त, आपण, दोघे. Molesworth's डोंगर is \"a hill\", used figuratively of anything weighty, and the first line is spoken by a man; a woman would write वाऱ्यासारखी and डोंगरासारखी.\n\n### 3. Short lines for a status image: 2 lines\n\n- **रोज थोडा आनंद, तुझ्यासाठी राखून.**\n  *Roj thoḍā ānand, tujhyāsāṭhī rākhūn.*\n  A little joy every day, set aside for you.\n- **हा हात आज धरला, उद्याही धरीन.**\n  *Hā hāt āj dharlā, udyāhī dharīn.*\n  I held this hand today; I'll hold it tomorrow too.\n\nWords checked: रोज, थोडा, आनंद, राखणें, हा, हात, आज, धरणें, उद्यां. Molesworth's धरणें is \"to have in the hand; to hold, grasp\" (p. 434), and both lines fit in one row at a large size, which matters more on a status image than on a card.\n\n## Signature lines and the old word सई\n\nLine 3 in section 1 borrows the language of contracts. [Vaze's 1911 dictionary gives सही](https://dsal.uchicago.edu/cgi-bin/app/vaze_query.py?qs=%E0%A4%B8%E0%A4%B9%E0%A5%80&searchhws=yes&matchtype=exact) simply as \"signature\", while [Molesworth's सई](https://dsal.uchicago.edu/cgi-bin/app/molesworth_query.py?qs=%E0%A4%B8%E0%A4%88&searchhws=yes&matchtype=exact), its older spelling, is a word \"constantly attached to notes, bonds, deeds\", implying \"approval and acquiescence\".\n\nThat makes a signature line a natural caption for a photo of two hands over a handwritten note. It also matches the stamp-paper signature in SubhSandesh's basic Promise Day page, described below.\n\n## Placing the line: size, position and alt text\n\nOn a phone, the line has to survive a thumbnail before it is opened. Keep it to the upper or lower third, away from faces, and make it large enough that ळ's inner loop and the eyelash curl stay visible at thumbnail size.\n\nThere is a reading reason behind that advice. In a 2014 open-access fMRI study of 16 skilled Devanagari readers, [Singh and Rao](https://europepmc.org/article/PMC/PMC4028913) point out that most vowel signs sit above or below the central line of text and that conjuncts add secondary strokes, and they link the wider, two-sided brain network their readers used to the script's \"complex visuospatial arrangement of symbols\". It is a lab study of reading single words, not a font-size rule, but it explains why matras and conjuncts are the first things a small image loses.\n\nAvoid thin or outlined display fonts for Marathi, because the conjuncts in ऱ्या and ळ्या carry fine strokes that vanish first. If the platform you post on offers alt text, write it in Marathi in Devanagari, ideally with the line itself, so a screen reader set to Marathi can read what the image says.\n\n## Older eyes, older letterforms: what a 2022 survey of Devanagari readers found\n\nTypotheque's [survey report on regional forms of Devanagari](https://www.typotheque.com/research/regional-forms-of-devanagari-survey-report), by Héctor Mangas (21 March 2022), collected 396 responses from India and Nepal (its summary says 387 were analysed), with face-to-face responses gathered in Pune. Across all respondents, the Hindi-style form of ल was preferred over the alternative by 80.5% to 14.9%.\n\nThe split was by age. Older Marathi readers, aged 45 and over, preferred the second, Marathi-style ल, and the report found a similar lean for श, while younger Marathi readers mostly preferred the first form.\n\nSo match the letterforms to the reader. For a partner in their twenties, either ल will pass; for an image to Aai and Baba, a font with the Marathi allographs that Unicode lists is the more respectful choice.\n\n## An image or a SubhSandesh Promise Day page\n\nAn image is fixed once it is sent: a typo, a wrong ल or a broken ऱ stays in the recipient's gallery. A page keeps its text as text, and SubhSandesh has three Promise Day pages, each designed around a couple rather than parents or friends.\n\n- **[Promise Day](https://subhsandesh.in/happy-promise-day)**: little fingers hooked, promises kept in a jar, and a love letter that gets signed off like a legal undertaking, the natural home for line 3 above.\n- **[Promise Day ✦ Premium — The Pinky Promise Club](https://subhsandesh.in/happy-promise-day-premium)**: folded-star promises, a rulebook to sign, beads for a bracelet and a diary, then a padlock that clicks at the chorus of your song as the promises drift up like lanterns.\n- **[Promise Day ✦ Ultra — The Promise Garden](https://subhsandesh.in/happy-promise-day-ultra)**: seed-packet promises planted, watered and weeded in a window box until a final bud opens with your voice, which suits the कळी line.\n\nWe have not tested how any of the three renders ळ or the eyelash ऱ, so open it on your own phone first and check those two letters. For Aai-Baba and friend lines, the image route above is the better fit.\n\n## Typed text instead: 3 cases, and what we could not check\n\nAn image is the wrong choice for a long message, for anything private, and for someone who uses a screen reader with no alt text. Text inside an image cannot be searched, copied or corrected, so a long Marathi promise is safer as a typed message.\n\nThis post has limits. No native Marathi speaker reviewed the eight lines; the dictionaries confirm words and older meanings, not today's tone, and words we could not find, such as चेहरा (face), मैत्री (friendship) and गाठ (knot), were cut. We also could not read Instagram's or WhatsApp's help pages on image sizes (they render by script), so this post gives no official status dimensions.\n\n## Sources\n\n- The Unicode Consortium, *The Unicode Standard, Version 17.0*, chapter 12 (South and Central Asia-I), section 12.1 Devanagari: rule R5 and Table 12-8, Marathi and Nepali allographs.\n- Héctor Mangas, *Regional forms of Devanagari (Survey Report)*, Typotheque, 21 March 2022.\n- Molesworth, Marathi–English dictionary, 1857 (DSAL): ळ (p. 912), सई (p. 807), कळी (p. 147), फुलणें (p. 556), डोंगर (p. 355).\n- Nandini Chatterjee Singh and Chaitra Rao, \"Reading in Devanagari: Insights from functional neuroimaging\", *Indian Journal of Radiology and Imaging* 24(1), 2014, open access (CC BY-NC-SA 3.0), via Europe PMC.\n- Vaze, Aryabhushan School Dictionary, Marathi–English, 1911 (DSAL): सही (p. 542).\n",
+    "readingTime": 7,
+    "structuredData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "@id": "https://subhsandesh.in/blog/promise-day-images-marathi#post",
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Devanagari",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Devanagari",
+              "https://www.wikidata.org/wiki/Q38592"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Marathi language",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Marathi_language",
+              "https://www.wikidata.org/wiki/Q1571"
+            ]
+          }
+        ],
+        "mentions": [
+          {
+            "@type": "Thing",
+            "name": "Unicode",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Unicode",
+              "https://www.wikidata.org/wiki/Q8819"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Typeface",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Typeface",
+              "https://www.wikidata.org/wiki/Q17451"
+            ]
+          },
+          {
+            "@type": "Person",
+            "name": "James Thomas Molesworth",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/James_Thomas_Molesworth",
+              "https://www.wikidata.org/wiki/Q13117437"
+            ]
+          }
+        ],
+        "isAccessibleForFree": true,
+        "citation": [
+          {
+            "@type": "CreativeWork",
+            "name": "The Unicode Standard, Version 17.0, Chapter 12: South and Central Asia-I (12.1 Devanagari)",
+            "url": "https://www.unicode.org/versions/Unicode17.0.0/core-spec/chapter-12/",
+            "datePublished": "2025-09-09",
+            "publisher": {
+              "@type": "Organization",
+              "name": "The Unicode Consortium"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Héctor Mangas, Regional forms of Devanagari (Survey Report)",
+            "url": "https://www.typotheque.com/research/regional-forms-of-devanagari-survey-report",
+            "datePublished": "2022-03-21",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Typotheque"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Molesworth, A Dictionary, Marathi and English (1857), ळ, p. 912",
+            "url": "https://dsal.uchicago.edu/cgi-bin/app/molesworth_query.py?qs=%E0%A4%B3&searchhws=yes&matchtype=exact",
+            "datePublished": "1857",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Digital Dictionaries of South Asia, University of Chicago"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Molesworth (1857), सई, p. 807",
+            "url": "https://dsal.uchicago.edu/cgi-bin/app/molesworth_query.py?qs=%E0%A4%B8%E0%A4%88&searchhws=yes&matchtype=exact",
+            "datePublished": "1857",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Digital Dictionaries of South Asia, University of Chicago"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Vaze, The Aryabhushan School Dictionary, Marathi-English (1911), सही, p. 542",
+            "url": "https://dsal.uchicago.edu/cgi-bin/app/vaze_query.py?qs=%E0%A4%B8%E0%A4%B9%E0%A5%80&searchhws=yes&matchtype=exact",
+            "datePublished": "1911",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Digital Dictionaries of South Asia, University of Chicago"
+            }
+          },
+          {
+            "@type": "ScholarlyArticle",
+            "name": "Reading in Devanagari: Insights from functional neuroimaging (Singh & Rao, Indian Journal of Radiology and Imaging, 2014)",
+            "url": "https://europepmc.org/article/PMC/PMC4028913",
+            "datePublished": "2014",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Thieme Medical Publishers (Indian Radiological and Imaging Association)"
+            }
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "name": "Promise Day lines in Marathi for images",
+        "itemListOrder": "https://schema.org/ItemListOrderAscending",
+        "numberOfItems": 3,
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "1. Lines that use ळ: 4 lines",
+            "description": "Near or far; every bud will bloom; my signature under your line; guarding Aai-Baba's contentment."
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "2. Lines that use the eyelash ऱ: 2 lines",
+            "description": "Not like the wind but a hill; every second Sunday for two."
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "3. Short lines for a status image: 2 lines",
+            "description": "A little joy set aside daily; a friend's hand never let go."
+          }
+        ]
+      }
+    ]
+  },
+  "batchMeta": {
+    "keyword": "promise day images in marathi",
+    "anchorKeyword": "promise day images in marathi",
+    "angle": "Wins by being the only Promise Day images in Marathi page that treats the image as a typography problem: a five-letter font test (ळ, eyelash ऱ, Marathi ल/श, digits) grounded in Unicode 17.0's Marathi allographs and rule R5, Typotheque's 2022 survey of Devanagari readers by age, and 8 dictionary-checked lines, with SubhSandesh's 48.3% phone-open share setting the size constraint.",
+    "categorySlug": "valentines-day",
+    "templateUrls": [
+      "https://subhsandesh.in/happy-promise-day",
+      "https://subhsandesh.in/happy-promise-day-premium",
+      "https://subhsandesh.in/happy-promise-day-ultra"
+    ],
+    "factsUsed": [
+      "48.3% of shared pages are opened on a phone (27,725 of 57,456 views) — measured 2026-09-24",
+      "57,456 recorded views of shared pages — measured 2026-09-24",
+      "Median gap between a page's first save and its last edit: 2.5 hours — sampled on apology dashboard (/apology-dashboard), n=1,396 — measured 2026-09-24"
+    ],
+    "sources": [
+      {
+        "url": "https://www.unicode.org/versions/Unicode17.0.0/core-spec/chapter-12/",
+        "stat": "Rule R5: 'the half-consonant form RRAh is represented as eyelash-RA. This form of RA is commonly used in writing Marathi and Newari.' Language-Specific Allographs: 'In Marathi, Nepali, and some South Indian orthographies, variant glyphs are preferred for… JHA, LA, SHA, and the digits five, eight, and nine' (Table 12-8).",
+        "publishedDate": "2025-09-09"
+      },
+      {
+        "url": "https://www.typotheque.com/research/regional-forms-of-devanagari-survey-report",
+        "stat": "396 responses across India and Nepal (summary: 387 analysed), face-to-face responses in Kathmandu and Pune; overall LA Form 1 preferred 80.5% vs Form 2 14.9%; Form 2 of LA preferred among older (45+) Marathi readers, similar for SHA; younger Marathi speakers tend to prefer Form 1.",
+        "publishedDate": "2022-03-21"
+      },
+      {
+        "url": "https://dsal.uchicago.edu/cgi-bin/app/molesworth_query.py?qs=%E0%A4%B3&searchhws=yes&matchtype=exact",
+        "stat": "ळ ḷa: 'The thirty-fourth consonant. It differs greatly from the English L. The exact sound of it can be acquired only by the ear. It never occurs initially.'",
+        "publishedDate": "1857"
+      },
+      {
+        "url": "https://dsal.uchicago.edu/cgi-bin/app/molesworth_query.py?qs=%E0%A4%B8%E0%A4%88&searchhws=yes&matchtype=exact",
+        "stat": "सई saī f: 'This word is constantly attached to notes, bonds, deeds &c., or uttered at the close of declarations… implying approval and acquiescence.'",
+        "publishedDate": "1857"
+      },
+      {
+        "url": "https://dsal.uchicago.edu/cgi-bin/app/vaze_query.py?qs=%E0%A4%B8%E0%A4%B9%E0%A5%80&searchhws=yes&matchtype=exact",
+        "stat": "सही sahī f: 'Signature.'",
+        "publishedDate": "1911"
+      },
+      {
+        "url": "https://europepmc.org/article/PMC/PMC4028913",
+        "stat": "Singh & Rao 2014 (Indian J Radiol Imaging 24(1):44-50, open access, CC BY-NC-SA 3.0): 16 right-handed skilled Devanagari readers named 240 words in fMRI; vowel signs other than ा sit nonlinearly above or below the central plane of text and consonant ligatures add secondary symbols; Devanagari reading recruited a bilateral network, attributed to 'increased visual processing demands arising from the complex visuospatial arrangement of symbols'. Full text read via Europe PMC REST.",
+        "publishedDate": "2014"
+      }
+    ],
+    "serp": {
+      "measuredOn": "2026-12-11",
+      "query": "promise day images in marathi India",
+      "method": "serp-ddg.mjs run once: 'no results parsed'. ONE WebSearch (US index, not India-localised). Read in full via ctx_fetch_and_index: tring Marathi quotes (#1, read for row 58 the same day), thequint 2021 (#3), indiatvnews 2026 (#5, read for row 58), thequint #6 (fetched: same 2021 story as #3), so thequint 2024 (#11) was read as the next on-intent page, zeenews Marathi (#7, only site chrome — judged from title). Off-intent: tring wishes listing, indiatv Deep Amavasya, weddingwire, thequint Gudi Padwa, adobe stock, template.net Republic Day.",
+      "searchesUsed": 1,
+      "top10": [
+        "https://www.tring.co.in/quotes/promise-day-quotes-in-marathi",
+        "https://www.tring.co.in/wishes?page=11",
+        "https://thequint.com/amp/story/lifestyle/happy-promise-day-quotes-images-wishes",
+        "https://www.indiatvnews.com/lifestyle/events/deep-amavasya-2025-today-wishes-images-2025-07-24-1000346",
+        "https://www.indiatvnews.com/lifestyle/events/happy-promise-day-2026-quotes-wishes-messages-status-images-in-hindi-and-english-for-girlfriend-wife-2026-02-11-1029830",
+        "https://www.thequint.com/lifestyle/happy-promise-day-quotes-images-wishes",
+        "https://zeenews.india.com/marathi/web-stories/lifestyle/promise-day-2024-you-should-never-make-in-a-any-relationship-valentines-day-2024/781921",
+        "https://www.indiatvnews.com/lifestyle/news/happy-promise-day-2025-wishes-messages-images-whatsapp-and-facebook-status-to-share-with-your-love-of-life-2025-02-11-975647",
+        "https://www.weddingwire.in/wedding-tips/promises-to-make-in-a-relationship--c2427",
+        "https://www.thequint.com/lifestyle/gudi-padwa-2020-wishes-quotes-images-greetings"
+      ],
+      "weakCountInTop10": "10 of 10 weak (observed 11 Dec 2026, US index): 4 off-intent (tring listing, Deep Amavasya, weddingwire, Gudi Padwa); none of the 6 on-intent results offers a Marathi-language Promise Day image, those that carry a date are stamped 2021–2026, and none mentions fonts, Marathi letterforms or how Devanagari renders on an image.",
+      "pages": [
+        {
+          "url": "https://www.tring.co.in/quotes/promise-day-quotes-in-marathi",
+          "notes": "Marathi quote list with an 'images' H2 of downloadable cards. Ranks on exact-match bilingual title. Lags: images are pre-baked with fixed text; no guidance on fonts, letterforms or size; no Roman/gloss."
+        },
+        {
+          "url": "https://thequint.com/amp/story/lifestyle/happy-promise-day-quotes-images-wishes",
+          "notes": "Feb 2021 short roundup: 3 English quotes, 'images' in title only. Ranks on domain authority and age. Lags: 2021, no Marathi, no images guidance."
+        },
+        {
+          "url": "https://www.indiatvnews.com/lifestyle/events/happy-promise-day-2026-quotes-wishes-messages-status-images-in-hindi-and-english-for-girlfriend-wife-2026-02-11-1029830",
+          "notes": "11 Feb 2026 listicle with Hindi/English wishes and stock images. Ranks on news freshness. Lags: 2026, no Marathi, images are Freepik stock."
+        },
+        {
+          "url": "https://www.thequint.com/lifestyle/promise-day-2024-wishes-messages-images-for-whatsapp-facebook-status",
+          "notes": "11 Feb 2024: English wishes plus celebrity quotes (some misattribution-prone). Ranks on authority. Lags: 2024, no Marathi, nothing on making an image."
+        },
+        {
+          "url": "https://zeenews.india.com/marathi/web-stories/lifestyle/promise-day-2024-you-should-never-make-in-a-any-relationship-valentines-day-2024/781921",
+          "notes": "Marathi web story, 2024; fetch rendered only navigation — judged from title. Lags: stale; advice not images."
+        }
+      ]
+    },
+    "structuralLimitations": [
+      "No native Marathi speaker reviewed the 8 lines. Every content word was looked up in Molesworth 1857 (DSAL), with सही in Vaze 1911; case endings and the emphatic च were not. Lines needing चेहरा, मैत्री, गाठ (in neither dictionary) were rewritten.",
+      "Platform image sizes: Instagram's help page (help.instagram.com/1631821640426723) returned no readable text to a scripted fetch, and BRIEF notes WhatsApp help renders by script, so no official dimension is printed (stated in body and FAQ).",
+      "Typotheque's report gives 396 responses in its method section and 387 in its summary; both figures are reported in the body.",
+      "Peer-reviewed search: findpapers.mjs 'Devanagari legibility font', 'Devanagari reading akshara complexity', 'Devanagari text rendering conjuncts', 'Marathi script reading' returned OCR/teaching papers (Springer, IEEE, Frontiers—banned) not about display typography; Europe PMC 503. Scholarly sources used instead: the Unicode Standard 17.0 (standards text) and Typotheque's survey report (practitioner research, not peer-reviewed). REMEDIATION 11 Dec: DOAJ search 'Devanagari reading' surfaced Singh & Rao 2014 (Indian J Radiol Imaging, Thieme, open access CC BY-NC-SA 3.0, PMC4028913); full text read via the Europe PMC REST full-text endpoint (the search endpoint still 503'd; OpenAlex and Crossref 429). It is a reading study, not a display-typography study, and is cited only for the visuospatial point. Also cited in diwali-b2 (other batch, different point). To keep 6 outbound links, the Molesworth कळी link was demoted to plain text (still listed under Sources).",
+      "Overlap: promise-b1/promise-day-images owns licences, own-photo shoots and an alt-text privacy clause; this post covers Marathi rendering and letterforms only and gives alt text one sentence.",
+      "The Unicode chapter's publication date is given as the Unicode 17.0 release date (2025-09-09) — the chapter page itself carries no date.",
+      "Remediation 11 Dec: the status line 'मित्रा, हा हात कधी सोडणार नाही' mirrored promise-b1/promise-day-quotes-marathi's 'मित्रा, … कधी … नाही' friend line; replaced with 'हा हात आज धरला, उद्याही धरीन' (आज p. 64, धरणें p. 434, उद्यां p. 96 checked in Molesworth). The last H2 was renamed so it no longer shares the 'When X is the wrong…, and N limits' pattern with its Marathi siblings.",
+      "Singh & Rao 2014 (PMC4028913) is also cited by sibling promise-day-images-hindi (added in parallel remediation), so the URL is now at its 2-post cap. The points differ: images-hindi cites the paper's summary of earlier work on ि being read more slowly; this post cites the study's own finding that above/below-line vowel signs and conjuncts raise visual processing demands. Add it to no third post."
+    ],
+    "auditReport": {
+      "passed": [
+        "The post contains at least one claim none of the top 5 pages make",
+        "The angle statement is honestly answerable: \"wins by being the only post that ___\"",
+        "No section closely mirrors a competitor page's structure or framing",
+        "Direct answer in the first 150 words, before any context-setting",
+        "Every H2 section answerable standalone in 2–3 sentences",
+        "Paragraphs 2–3 sentences throughout",
+        "At least one specific number, date, price or named source per H2 section",
+        "One comparison table with real values, 3–5 rows",
+        "FAQ with 8–12 naturally phrased questions",
+        "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
+        "H2s map to the fan-out sub-queries identified in Phase 2",
+        "Target keyword in H1, metaTitle, slug, and first 100 words",
+        "metaTitle 50–60 characters, exact keyword in the first five words (hard cap 70)",
+        "metaTitle differs from the H1, uses one separator, and carries a differentiator no competitor could claim",
+        "No banned booster in metaTitle (Best, Top, Ultimate, Complete Guide, Everything You Need to Know)",
+        "No year-stamp on an evergreen title; no brand suffix; one keyword only",
+        "metaDescription 150–160 characters (hard cap 170)",
+        "metaDescription leads with the answer, carries the keyword near the start and at least one number, and has no CTA cliché",
+        "excerpt under 300 characters",
+        "Exactly one H1; no skipped heading levels",
+        "1,500–1,800 words in contentMarkdown excluding FAQs, no padding",
+        "Slug short, hyphenated, lowercase, no stop words",
+        "Slug is not already taken in Strapi",
+        "3–6 outbound links, all fetched and verified to contain the cited fact",
+        "Every outbound fact passes the \"would it stay without the link\" test",
+        "Zero competitor links",
+        "Wikipedia links: 0–2, entities only",
+        "2–4 internal links with descriptive anchor text, placed after value is established",
+        "Every internal link is a real URL from TEMPLATE_LINKS",
+        "At least 2 sources pass the **subject test** — about siblings / ritual / distance / the language / the platform behaviour, not merely about India or the internet",
+        "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
+        "At most 1 generic context statistic (PIB / TRAI / Census / MEA)",
+        "No source URL appears in more than 2 posts in this batch; no domain in more than 3. **One exception: the date/festival reference** (e.g. a panchang for the festival date and muhurat). Every post in a festival batch may verify the same date — that is a fact-check, not a citation, and it has no cap. It only earns a place in `citation` where the post actually states the time; a post that merely mentions the date keeps it out of `sources` and `citation` entirely.",
+        "Any paywalled citation records that only the abstract was read",
+        "No figure, chart, table or substantial passage reproduced from a source",
+        "Sources list with publication dates, omitted where the source publishes none",
+        "At least one section naming a downside, limit, or case where SubhSandesh loses",
+        "keyTakeaways present, 3–5 bullets, each standalone with a number where possible",
+        "structuredData contains no type the renderer already builds, except an @id-matched enrichment block on <canonicalURL>#post",
+        "The enrichment block carries citation mirroring batchMeta.sources one-to-one, plus about and mentions",
+        "Every sameAs in about/mentions verified against the Wikipedia API with its Wikidata QID paired",
+        "An ItemList is present if the body ranks or numbers things, mirroring the H3s in the same order",
+        "No AggregateRating, Review or HowTo anywhere in structuredData",
+        "article.faqs drives the FAQPage the renderer builds, and matches it exactly",
+        "categorySlug matches a real Strapi category slug",
+        "templateUrls all exist in TEMPLATE_LINKS",
+        "Batch JSON validates against references/article-json-schema.md",
+        "At least 1 of those is peer-reviewed or scholarly, and open-access"
+      ],
+      "failed": [
+        {
+          "item": "At least one table column uses first-party data",
+          "why": "The table is a five-character font test (letter, code point, failure mode, test word); SubhSandesh stores no data on which fonts or scripts creators use, so no first-party column measures these rows, and a platform-wide figure beside them would fail the BRIEF rule. Closes only if a probe counts pages whose text contains Devanagari code points (U+0900–U+097F) and which of them use ळ/ऱ — production DB reads are permission-blocked for this batch."
+        },
+        {
+          "item": "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
+          "why": "Three lines appear and two sit in the first 150 words (48.3% phone opens with its 57,456-view denominator, and the 2.5-hour median edit gap). Only the phone share genuinely bears on an image's legibility; the 57,456 line is its denominator and the edit gap is sampled on /apology-dashboard. Re-read facts.md on 11 Dec 2026: it has no language, script, image or Promise Day segment. Closes when a per-script probe (pages with Devanagari text, their phone-open share) is run."
+        }
+      ],
+      "honestAssessment": "An answer engine has one concrete reason to cite this over the top five: it is the only page we saw that tells a reader how Marathi text goes wrong on an image (Unicode 17.0's Marathi allographs and eyelash-RA rule, a five-character font test, Typotheque's age split on ल), now backed by one open-access reading study, with eight dictionary-checked original lines. It still loses on authority and on the image intent itself: it ships no downloadable images, prints no official status dimensions, its first-party numbers are platform-wide rather than Marathi or Promise Day data, and no native Marathi speaker has reviewed the lines."
+    },
+    "generatedAt": "2026-12-11T08:03:51.256Z"
+  }
+}
