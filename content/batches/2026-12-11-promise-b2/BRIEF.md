@@ -18,7 +18,7 @@ Phase 8 (remediation) is run later by the orchestrator. **Do not spawn agents.**
   something new. Copy no line, table design, H2 or research point from it — the n-gram checker covers Promise b1 too.
 - **Caps are per batch** (other batches' usage does not count toward caps) — but the cross-batch rule applies:
   a source used in a Promise b1 / Teddy b1/b2 / Chocolate b1–b3 / Rose / Valentine post must not be used to make the SAME point again.
-  Live cap notes (orchestrator appends as domains/journals fill): none yet. Run `capcheck.mjs` and `jcheck.mjs`
+  Live cap notes (orchestrator appends as domains/journals fill): FULL (3) — en.wikipedia.org (use wiktionary), cyberpsychology.eu, doi.org (link via europepmc), journals PLOS ONE, Scientific Reports. Europe PMC search often 503s and OpenAlex/Semantic Scholar rate-limit — retry or use Crossref. Run `capcheck.mjs` and `jcheck.mjs`
   before finishing — siblings write in parallel.
   Journals the Valentine-week and Promise b1 batches leaned on hardest (prefer others): PLOS ONE, Scientific Reports,
   PNAS, Foods, Behavioral Sciences, BMC Psychology, IJERPH, BMC Public Health, J Exp Psychol Gen, JPSP. Wiley journals

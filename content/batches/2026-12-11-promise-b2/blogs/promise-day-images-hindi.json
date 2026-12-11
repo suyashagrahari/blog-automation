@@ -1,0 +1,367 @@
+{
+  "kind": "blog-automation/batch-blog",
+  "version": 1,
+  "article": {
+    "title": "Promise Day Images in Hindi: Getting the Devanagari Right",
+    "slug": "promise-day-images-hindi",
+    "excerpt": "Hindi on a Promise Day image breaks in the lettering: ि on the wrong side, split conjuncts, a missing र-hook. Three test words catch it in two minutes, four OFL fonts carry Devanagari, and eight original Hindi lines with Roman and English are ready to place.",
+    "metaTitle": "Promise Day Images in Hindi: 3 Test Words Before You Share",
+    "metaDescription": "Promise Day images in Hindi break when apps can't shape Devanagari. Type 3 test words first, pick from 4 Devanagari fonts, then place 8 original Hindi lines.",
+    "keywords": "promise day images in hindi, promise day image hindi, promise day photo hindi text, hindi font for images, devanagari text on image, promise day hindi status image",
+    "canonicalURL": "https://subhsandesh.in/blog/promise-day-images-hindi",
+    "ogType": "article",
+    "tags": [
+      "promise day",
+      "hindi",
+      "images",
+      "devanagari",
+      "typography"
+    ],
+    "keyTakeaways": [
+      "Devanagari is stored in spoken order but drawn in a different order: Microsoft's OpenType Devanagari spec moves matras like ि in front of the consonant and turns र् into a reph above the next letter.",
+      "Apps without a Devanagari shaper skip that step, so type विश्वास, वर्षों and प्रतिज्ञा in your app before designing a Promise Day image.",
+      "Kalam, Yatra One, Tiro Devanagari Hindi and Martel all list Devanagari and an OFL licence in the google/fonts repository.",
+      "48.3% of 57,456 views of SubhSandesh pages were on a phone (measured 24 Sept 2026), so keep the Hindi line to one or two rows.",
+      "Write alt text in one language; W3C notes there is no way to mark mixed languages inside an attribute value."
+    ],
+    "faqs": [
+      {
+        "question": "Why does Hindi text look broken when I add it to a photo?",
+        "answer": "Usually the app can't shape Devanagari. Vowel signs like ि are typed after a consonant but drawn before it, and र् becomes a hook above the next letter; Microsoft's OpenType Devanagari specification describes this reordering, and apps without a shaping engine skip it."
+      },
+      {
+        "question": "How do I check if my app supports Hindi properly?",
+        "answer": "Type विश्वास, वर्षों and प्रतिज्ञा in the app and font you plan to use. If ि sits before व, र् is a hook above ष and ज्ञ is one joined letter, the app is shaping the script correctly."
+      },
+      {
+        "question": "Which fonts work for Promise Day images in Hindi?",
+        "answer": "Use a font that lists Devanagari, such as Kalam for a handwritten look, Yatra One for a bold headline, or Tiro Devanagari Hindi and Martel for a serif. All four are on Google Fonts under the OFL licence, per the google/fonts repository."
+      },
+      {
+        "question": "What if my editing app can't show Hindi correctly?",
+        "answer": "Type the line in your phone's notes app, which uses the phone's own text shaping, take a screenshot and place that on the image. Changing the font rarely helps when the app itself isn't shaping Devanagari."
+      },
+      {
+        "question": "Should alt text for a Hindi image be in Hindi?",
+        "answer": "Yes, describe it in the language of the words on the image. W3C's internationalisation guidance notes you can't mark different languages inside one attribute value, so a mixed Hindi-English description may be pronounced wrongly."
+      },
+      {
+        "question": "How long should the Hindi line on a Promise Day image be?",
+        "answer": "One or two rows at phone size, roughly 6 to 9 words. In our September 2026 count, 48.3% of SubhSandesh page views happened on phones, and longer promises read better as a message beside the image."
+      },
+      {
+        "question": "When should I make my Promise Day image for 2027?",
+        "answer": "Promise Day 2027 is Thursday 11 February. Make and test the image on the evening of Wednesday 10 February so there is time to switch apps if the Devanagari breaks."
+      },
+      {
+        "question": "Are the Hindi lines on this page free to use?",
+        "answer": "They are original lines written for this page, and you're welcome to put them on your own image for your partner. Check the licence of any photo or font you combine them with."
+      },
+      {
+        "question": "Can I make a Promise Day image in Roman Hindi instead?",
+        "answer": "Yes, if your partner reads Hindi in Roman script more easily. Every line on this page has a Roman version you can use as it is."
+      },
+      {
+        "question": "Is a SubhSandesh Promise Day page better than an image?",
+        "answer": "For one line, an image or a message is enough. For several promises revealed one by one, the three Promise Day pages work better, and their text is rendered by the phone's browser rather than baked into a picture."
+      }
+    ],
+    "coverImageQuery": "hindi calligraphy phone screen",
+    "coverImagePrompt": "A clean, photorealistic flat-lay of a smartphone on a pastel pink desk, its screen showing a simple image with a short handwritten-style line in Hindi Devanagari script, beside a small paper heart and a pencil. Soft daylight, crisp focus on the phone. Clean negative space at the top for a title overlay, 16:9. No text except a small subtle \"subhsandesh.in\" watermark bottom-right.",
+    "contentMarkdown": "# Promise Day Images in Hindi: Getting the Devanagari Right\n\nPromise Day images in Hindi usually go wrong in the lettering, not the picture: the ि vowel sign lands on the wrong side, a conjunct splits into a letter with a visible halant, or the small र-hook above a letter vanishes. These happen when the app you design in cannot shape Devanagari, and you can catch all of them in two minutes by typing three test words before you write your line.\n\nMost of these images will be read on a small screen. SubhSandesh logged 57,456 views of shared pages by 24 September 2026; 48.3% came from phones and 48.4% from touch devices of any kind, so a broken matra at phone size is the first thing your partner sees. Below: why Hindi breaks, the three test words, fonts that carry Devanagari, eight original lines ready to place, and alt text in Hindi.\n\n## Why Hindi text breaks on images: the order you type is not the order you see\n\nDevanagari is stored in the order it is spoken, not the order it is drawn. Microsoft's [OpenType specification for Devanagari](https://learn.microsoft.com/en-us/typography/script-development/devanagari) describes how a shaping engine finds the base consonant of each syllable and then moves vowel signs into position, including placing a matra \"before first half form in the syllable\", which is how the ि you type after त ends up drawn in front of it in ति.\n\nThe same document notes that in Devanagari \"only the consonant Ra has an above-base form, known as 'reph'\": the र् in वर्ष is typed first but drawn as a hook over the ष. A photo editor or poster app without a complex-text shaper skips both steps, so you get त followed by a stray ि, and र् sitting on the line with a visible halant.\n\n## 3 test words to type before you design anything\n\nType these three words in the exact app and font you plan to use, at the size you plan to use. If all three look the way they do in this paragraph on your phone, the app shapes Devanagari properly.\n\n| Test word | What it checks | What broken looks like | Fix |\n|---|---|---|---|\n| विश्वास *vishvaas* (trust) | ि drawn before व; श्व as a half-form join | ि after व; श् with a visible halant stroke | Switch app, or a font with Devanagari glyphs |\n| वर्षों *varshon* (years) | reph over ष, plus ो and ं stacked | र् on the baseline before ष | Switch app; reph needs a shaper |\n| प्रतिज्ञा *pratigya* (pledge) | र-stroke under प, ि before त, the ज्ञ ligature | प् र split apart; ज्ञ as ज् + ञ | Try another font first, then another app |\n\nDo this on Wednesday 10 February, the night before Promise Day 2027, not on Thursday morning: if your usual app fails, you need time to move the line to another app or to a screenshot. If only the third word fails, the font is usually missing a ligature and a different Devanagari font fixes it. If the first two fail, the app itself is usually not shaping the script, and a new font rarely helps; type the line in your phone's notes app, screenshot it, and place the screenshot instead.\n\n## Fonts that carry Devanagari, and which mood each suits\n\nA Latin-only display font has no Devanagari glyphs at all, so the app falls back to a system font mid-word or shows empty boxes. Pick a font that lists Devanagari among its scripts; four on Google Fonts with an OFL licence, checked in the [google/fonts repository's METADATA files](https://github.com/google/fonts/blob/main/ofl/kalam/METADATA.pb), are:\n\n- **Kalam** (Indian Type Foundry, added 2014): handwriting style, the closest to a note written by hand.\n- **Yatra One** (Catherine Leigh Schmidt, 2016): a bold display face for a short headline line.\n- **Tiro Devanagari Hindi** (Tiro Typeworks, John Hudson, Fiona Ross, Paul Hanslow, 2022): a book serif for a longer, quieter line.\n- **Martel** (Dan Reynolds, 2015): a sturdy serif that stays readable when the image is shrunk.\n\nWhichever you choose, keep the line to one or two rows at phone size. Then run the three test words again in that font, because a font that lists Devanagari can still lack a rare conjunct.\n\n## 8 original Hindi lines ready to place on an image\n\nEvery line fits a phone-width image in a row or two, and every promise is small enough to keep. All are written for this page; the verbs are masculine, so a woman writing changes -ūngā to -ūngī.\n\n### 1. For a girlfriend or boyfriend\n\n> \"कल से हर देरी की ख़बर पहले दूँगा।\"\n\n*Kal se har deri ki khabar pehle doonga.* English: from tomorrow, you'll hear about every delay before it happens.\n\n> \"तुम्हारी बात पूरी होने तक फ़ोन उल्टा रहेगा।\"\n\n*Tumhaari baat poori hone tak phone ulta rahega.* English: my phone stays face-down until you finish talking.\n\n### 2. For a wife or husband\n\n> \"इस साल भी, बिना गिने, बर्तन आधे-आधे।\"\n\n*Is saal bhi, bina gine, bartan aadhe-aadhe.* English: this year too, no counting, the dishes are half each.\n\n> \"वर्षों बाद भी, तुम्हारी चाय मेरे ज़िम्मे।\"\n\n*Varshon baad bhi, tumhaari chai mere zimme.* English: years on, your tea is still my job.\n\n### 3. For a long-distance partner\n\n> \"हर रविवार दस बजे, कैमरा ऑन, बहाने ऑफ़।\"\n\n*Har Ravivaar das baje, camera on, bahaane off.* English: every Sunday at ten, camera on, excuses off.\n\n> \"दूरी नापेंगे नहीं, अगली मुलाक़ात की तारीख़ गिनेंगे।\"\n\n*Doori naapenge nahin, agli mulaaqaat ki taareekh ginenge.* English: we won't measure the distance; we'll count down to the next visit.\n\n### 4. For a first Promise Day\n\n> \"आज बस इतना: तुम्हारे जवाब का इंतज़ार, बिना जल्दबाज़ी के।\"\n\n*Aaj bas itna: tumhaare jawaab ka intezaar, bina jaldbaazi ke.* English: just this today: I'll wait for your answer, without hurrying you.\n\n> \"विश्वास धीरे बनता है; मैं धीरे चलूँगा।\"\n\n*Vishvaas dheere banta hai; main dheere chaloonga.* English: trust builds slowly; I'll go slowly.\n\nTwo of these double as test words, वर्षों and विश्वास, so if they render cleanly in your app, the rest of the line will too. For a first Promise Day image, read the room before posting it publicly; a private message is gentler.\n\n## Alt text in Hindi: one language per description\n\nIf you post your image on Instagram, a blog or a website, the alt text is what a screen reader speaks. Write it in the language of the words on the image, so a Hindi line gets a Hindi description, for example: \"गुलाबी पृष्ठभूमि पर हाथ से लिखी पंक्ति: विश्वास धीरे बनता है; मैं धीरे चलूँगा।\"\n\nKeep each description in one language. The W3C's guidance on [declaring language in HTML](https://www.w3.org/International/questions/qa-html-language-declarations) notes that you cannot mark up different languages inside an attribute value, and that \"there is no good solution for this at the moment\", so a mixed Hindi-English alt text may be read with the wrong pronunciation for half of it.\n\n## When an image is too small: 3 SubhSandesh Promise Day pages\n\nA single image works for a status or a story. If you want several promises in one place, with each revealed as your partner taps, SubhSandesh has three Promise Day designs, and because they are web pages rather than pictures, their text is rendered live by the phone's browser instead of baked into pixels.\n\n- The standard [Promise Day page (little-finger swear, jar of promises, then a love letter they sign like a legal deed)](https://subhsandesh.in/happy-promise-day) needs the least setup and holds a handful of lines.\n- [Promise Day ✦ Premium — The Pinky Promise Club](https://subhsandesh.in/happy-promise-day-premium) is a sequence of small rituals, from a linked pinky and promises on paper stars to signed club rules, a beaded band and a diary of yours, ending when the chorus of your song locks a padlock and lifts the promises away as lanterns.\n- [Promise Day ✦ Ultra — The Promise Garden](https://subhsandesh.in/happy-promise-day-ultra) turns each promise into a seed packet for a window box, with worries to weed and a year of sun to pull across, and a final bloom that plays your recorded voice.\n\nAll three are made for couples. The template notes don't say whether Hindi text or a password are supported, so preview your Devanagari line on your own phone before sending, and look for a password option if the page is private.\n\n## When a Promise Day image in Hindi is the wrong choice\n\nFor a partner more at home with Hindi in Roman letters, an all-Devanagari image asks them to decode it. Put the Roman line in the caption, or make the image in Roman Hindi.\n\nIf the line runs past two rows at phone size, it belongs in a message, not a picture. Text inside an image cannot be resized, copied or translated by the reader, so long promises are better sent as text with the image alongside.\n\n## Sources\n\n- Microsoft, Developing OpenType Fonts for Devanagari Script (Microsoft Learn; reflects the 2005 Indic shaping recommendations).\n- google/fonts repository, METADATA.pb for Kalam, Yatra One, Tiro Devanagari Hindi and Martel (read December 2026).\n- W3C Internationalization, Declaring language in HTML.\n- SubhSandesh platform data, measured 24 September 2026.\n",
+    "readingTime": 7,
+    "structuredData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "@id": "https://subhsandesh.in/blog/promise-day-images-hindi#post",
+        "inLanguage": "en",
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Devanagari",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Devanagari",
+              "https://www.wikidata.org/wiki/Q38592"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Typeface",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Typeface",
+              "https://www.wikidata.org/wiki/Q17451"
+            ]
+          }
+        ],
+        "mentions": [
+          {
+            "@type": "Thing",
+            "name": "Alt attribute",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Alt_attribute",
+              "https://www.wikidata.org/wiki/Q1067764"
+            ]
+          },
+          {
+            "@type": "Language",
+            "name": "Hindi",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Hindi",
+              "https://www.wikidata.org/wiki/Q1568"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Valentine's Day",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Valentine%27s_Day",
+              "https://www.wikidata.org/wiki/Q37587"
+            ]
+          }
+        ],
+        "citation": [
+          {
+            "@type": "TechArticle",
+            "name": "Developing OpenType Fonts for Devanagari Script",
+            "url": "https://learn.microsoft.com/en-us/typography/script-development/devanagari",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Microsoft"
+            }
+          },
+          {
+            "@type": "Dataset",
+            "name": "google/fonts METADATA.pb (Kalam, Yatra One, Tiro Devanagari Hindi, Martel)",
+            "url": "https://github.com/google/fonts/blob/main/ofl/kalam/METADATA.pb",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Google Fonts"
+            }
+          },
+          {
+            "@type": "TechArticle",
+            "name": "Declaring language in HTML",
+            "url": "https://www.w3.org/International/questions/qa-html-language-declarations",
+            "publisher": {
+              "@type": "Organization",
+              "name": "W3C Internationalization"
+            }
+          }
+        ],
+        "isAccessibleForFree": true
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "name": "8 original Hindi lines ready to place on an image",
+        "itemListOrder": "https://schema.org/ItemListOrderAscending",
+        "numberOfItems": 4,
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "For a girlfriend or boyfriend"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "For a wife or husband"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "For a long-distance partner"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "For a first Promise Day"
+          }
+        ]
+      }
+    ]
+  },
+  "batchMeta": {
+    "keyword": "promise day images in hindi",
+    "anchorKeyword": "promise day images in hindi",
+    "angle": "Wins by being the only Promise Day images in Hindi page that explains why Devanagari breaks on images (matra reordering and reph, per Microsoft's OpenType Devanagari spec), gives three test words to catch it, names four OFL Devanagari fonts, and supplies eight original Hindi lines with Roman and English, sized for the 48.3% of views that happen on a phone.",
+    "categorySlug": "valentines-day",
+    "templateUrls": [
+      "https://subhsandesh.in/happy-promise-day",
+      "https://subhsandesh.in/happy-promise-day-premium",
+      "https://subhsandesh.in/happy-promise-day-ultra"
+    ],
+    "factsUsed": [
+      "57,456 recorded views of shared pages — measured 2026-09-24",
+      "48.3% of shared pages are opened on a phone (27,725 of 57,456 views) — measured 2026-09-24",
+      "48.4% of views are on a touch device (phone or tablet) — measured 2026-09-24"
+    ],
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/typography/script-development/devanagari",
+        "stat": "Microsoft Learn, 'Developing OpenType Fonts for Devanagari Script' (reflects the 2005 Indic shaping recommendations), read 2026-12-11: the shaping engine finds the base consonant, then decomposes and reorders matras to positions including 'Before first half form in the syllable'; glossary: 'In Devanagari, only the consonant Ra has an above-base form, known as \"reph\"' and only Ra has a below-base form; akhand ligatures are required ligatures formed first."
+      },
+      {
+        "url": "https://github.com/google/fonts/blob/main/ofl/kalam/METADATA.pb",
+        "stat": "google/fonts METADATA.pb files read 2026-12-11 (raw.githubusercontent.com): Kalam — designer Indian Type Foundry, license OFL, category HANDWRITING, date_added 2014-10-17, subsets include devanagari; Yatra One — Catherine Leigh Schmidt, OFL, DISPLAY, 2016-06-20, devanagari; Tiro Devanagari Hindi — Tiro Typeworks, John Hudson, Fiona Ross, Paul Hanslow, OFL, SERIF, 2022-03-30, devanagari; Martel — Dan Reynolds, OFL, SERIF, 2015-04-20, devanagari."
+      },
+      {
+        "url": "https://www.w3.org/International/questions/qa-html-language-declarations",
+        "stat": "W3C Internationalization, 'Declaring language in HTML', read 2026-12-11: use the lang attribute for content in another language; 'If you have multilingual text in the title element, you cannot mark up parts of the text for different languages because the title attribute only allows characters – no markup. The same goes for multiple languages in attribute values. There is no good solution for this at the moment.'"
+      }
+    ],
+    "serp": {
+      "measuredOn": "2026-12-11",
+      "query": "promise day images in hindi",
+      "anchorKeyword": "promise day images in hindi",
+      "method": "serp-ddg.mjs not retried (failed for row 62 the same session). One WebSearch ('promise day images in hindi India'), US-served index. Read in full: indiatvnews 2026 (#1) and aajtak 2024 (#3), aajtak 2025 (#6) (fetched for row 62 the same day), indiatvnews 2025 images (#4), thequint 2024 images (#11). Skipped: indiatvnews /topic/images (#2, a tag listing), thequint Republic Day pages (#5, #10, off-intent), presidentofindia PDF (#9, off-intent); apnlive (#7) returned 403.",
+      "searchesUsed": 1,
+      "top10": [
+        "https://www.indiatvnews.com/lifestyle/events/happy-promise-day-2026-quotes-wishes-messages-status-images-in-hindi-and-english-for-girlfriend-wife-2026-02-11-1029830",
+        "https://www.indiatvnews.com/topic/images",
+        "https://www.aajtak.in/india/news/story/happy-promise-day-2024-wishes-in-hindi-share-these-wish-message-to-your-loved-and-beloved-valentines-day-status-quotes-arlbs-1872216-2024-02-11",
+        "https://www.indiatvnews.com/lifestyle/news/happy-promise-day-2025-wishes-messages-images-whatsapp-and-facebook-status-to-share-with-your-love-of-life-2025-02-11-975647",
+        "https://www.thequint.com/lifestyle/republic-day-wishes-images-quotes-cards-images",
+        "https://www.aajtak.in/india/news/story/happy-promise-day-2025-wishes-gift-idea-quotes-whatsapp-status-love-quotes-valentine-day-wishes-in-hindi-ahlbs-dskc-2163398-2025-02-11",
+        "https://apnlive.com/?p=445565",
+        "https://www.weddingwire.in/wedding-tips/promise-day-quotes--c10641",
+        "https://presidentofindia.gov.in/sites/default/files/sph250117.pdf",
+        "https://www.thequint.com/lifestyle/happy-republic-day-wishes-images-quotes-and-greeting-cards"
+      ],
+      "weakCountInTop10": "10 of 10 weak (observed 11 Dec 2026): 4 are off-intent (a tag page, two Republic Day pages, a presidential speech PDF); the rest are 2024–2026-stamped; India TV's images are credited 'Image Source: Social' with English text; The Quint 2024 (#11) mixes in cynical quotes ('to make people disappear, ask them to fulfill their promises'); none explains Hindi rendering, fonts or Hindi alt text.",
+      "pages": [
+        {
+          "rank": 1,
+          "url": "indiatvnews.com happy-promise-day-2026-quotes",
+          "structure": "~1,300 words; Roman Hindi quotes, English quotes, images",
+          "answerPosition": "H2 summary first",
+          "tone": "English + Roman Hindi",
+          "whyRanks": "fresh, 'images in hindi' in URL",
+          "lags": "no Devanagari on images; 2026-stamped"
+        },
+        {
+          "rank": 3,
+          "url": "aajtak.in happy-promise-day-2024-wishes",
+          "structure": "~600 words; Hindi rhymes",
+          "answerPosition": "after intro",
+          "tone": "Hindi news",
+          "whyRanks": "Devanagari brand",
+          "lags": "2024; text, few images"
+        },
+        {
+          "rank": 4,
+          "url": "indiatvnews.com happy-promise-day-2025 images",
+          "structure": "~900 words; English wishes + image gallery",
+          "answerPosition": "after 2 paragraphs",
+          "tone": "English",
+          "whyRanks": "'images' + Promise Day match",
+          "lags": "English images; 'Image Source: Social' (licensing unclear); 2025"
+        },
+        {
+          "rank": 6,
+          "url": "aajtak.in happy-promise-day-2025-wishes",
+          "structure": "~700 words; 7 rhymes",
+          "answerPosition": "after intro",
+          "tone": "Hindi news",
+          "whyRanks": "brand",
+          "lags": "2025; generic rhymes"
+        },
+        {
+          "rank": 11,
+          "url": "thequint.com promise-day-2024 images",
+          "structure": "~600 words; wishes + famous quotes",
+          "answerPosition": "after intro",
+          "tone": "English",
+          "whyRanks": "authority",
+          "lags": "cynical quotes off-tone; English only; 2024"
+        }
+      ],
+      "tableStakes": [
+        "images or image-ready lines for Promise Day",
+        "Hindi text",
+        "11 February date",
+        "WhatsApp/status use"
+      ],
+      "gaps": [
+        "nobody explains why Hindi breaks on images",
+        "no test to check an app's Devanagari support",
+        "no font names with licences",
+        "no Hindi alt-text guidance",
+        "no Devanagari + Roman + English lines sized for an image"
+      ]
+    },
+    "structuralLimitations": [
+      "SERP overlap: 5 of this row's top-10 URLs also appear in promise-day-messages-hindi's top 10 (same writer); sharpened to Devanagari rendering on images.",
+      "Rendering points avoid those already made in the batch family: Unicode ch. 12 conjunct fallback (chocolate-b3), Unicode Indic FAQ and W3C ilreq letter-spacing/syllables (rose-b2, teddy-b2), Noto/Mukta OFL (rose-b2, teddy-b2). This post uses Microsoft's shaping-order description, four different fonts, and W3C language-declaration guidance.",
+      "We did not test specific image apps; the post tells readers how to test their own rather than naming apps that pass or fail.",
+      "No native speaker reviewed the Hindi lines; words checked by the writer.",
+      "The Microsoft page shows no publication date; it states it reflects the 2005 Indic shaping recommendations.",
+      "Template-spec does not say whether the Promise Day pages accept Devanagari text or offer a password; both worded conditionally."
+    ],
+    "auditReport": {
+      "passed": [
+        "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
+        "The post contains at least one claim none of the top 5 pages make",
+        "The angle statement is honestly answerable: \"wins by being the only post that ___\"",
+        "No section closely mirrors a competitor page's structure or framing",
+        "Direct answer in the first 150 words, before any context-setting",
+        "Every H2 section answerable standalone in 2–3 sentences",
+        "Paragraphs 2–3 sentences throughout",
+        "At least one specific number, date, price or named source per H2 section",
+        "One comparison table with real values, 3–5 rows",
+        "FAQ with 8–12 naturally phrased questions",
+        "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
+        "H2s map to the fan-out sub-queries identified in Phase 2",
+        "Target keyword in H1, metaTitle, slug, and first 100 words",
+        "metaTitle 50–60 characters, exact keyword in the first five words (hard cap 70)",
+        "metaTitle differs from the H1, uses one separator, and carries a differentiator no competitor could claim",
+        "No banned booster in metaTitle (Best, Top, Ultimate, Complete Guide, Everything You Need to Know)",
+        "No year-stamp on an evergreen title; no brand suffix; one keyword only",
+        "metaDescription 150–160 characters (hard cap 170)",
+        "metaDescription leads with the answer, carries the keyword near the start and at least one number, and has no CTA cliché",
+        "excerpt under 300 characters",
+        "Exactly one H1; no skipped heading levels",
+        "1,500–1,800 words in contentMarkdown excluding FAQs, no padding",
+        "Slug short, hyphenated, lowercase, no stop words",
+        "Slug is not already taken in Strapi",
+        "3–6 outbound links, all fetched and verified to contain the cited fact",
+        "Every outbound fact passes the \"would it stay without the link\" test",
+        "Zero competitor links",
+        "Wikipedia links: 0–2, entities only",
+        "2–4 internal links with descriptive anchor text, placed after value is established",
+        "Every internal link is a real URL from TEMPLATE_LINKS",
+        "At least 2 sources pass the **subject test** — about siblings / ritual / distance / the language / the platform behaviour, not merely about India or the internet",
+        "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
+        "At most 1 generic context statistic (PIB / TRAI / Census / MEA)",
+        "No source URL appears in more than 2 posts in this batch; no domain in more than 3. **One exception: the date/festival reference** (e.g. a panchang for the festival date and muhurat). Every post in a festival batch may verify the same date — that is a fact-check, not a citation, and it has no cap. It only earns a place in `citation` where the post actually states the time; a post that merely mentions the date keeps it out of `sources` and `citation` entirely.",
+        "Any paywalled citation records that only the abstract was read",
+        "No figure, chart, table or substantial passage reproduced from a source",
+        "Sources list with publication dates, omitted where the source publishes none",
+        "At least one section naming a downside, limit, or case where SubhSandesh loses",
+        "keyTakeaways present, 3–5 bullets, each standalone with a number where possible",
+        "structuredData contains no type the renderer already builds, except an @id-matched enrichment block on <canonicalURL>#post",
+        "The enrichment block carries citation mirroring batchMeta.sources one-to-one, plus about and mentions",
+        "Every sameAs in about/mentions verified against the Wikipedia API with its Wikidata QID paired",
+        "An ItemList is present if the body ranks or numbers things, mirroring the H3s in the same order",
+        "No AggregateRating, Review or HowTo anywhere in structuredData",
+        "article.faqs drives the FAQPage the renderer builds, and matches it exactly",
+        "categorySlug matches a real Strapi category slug",
+        "templateUrls all exist in TEMPLATE_LINKS",
+        "Batch JSON validates against references/article-json-schema.md"
+      ],
+      "failed": [
+        {
+          "item": "At least one table column uses first-party data",
+          "why": "Structural: the table lists three Devanagari test words and how each fails; SubhSandesh has no data on how images render in third-party editors, so no first-party column is possible. Closes only if SubhSandesh tests or logs Devanagari rendering across apps."
+        },
+        {
+          "item": "At least 1 of those is peer-reviewed or scholarly, and open-access",
+          "why": "Structural: findpapers.mjs ('Devanagari typeface legibility', 'akshara visual complexity reading Hindi') and NCBI PMC searches ('Devanagari reading font', 'Devanagari legibility', 'Devanagari visual crowding akshara') found only closed or banned-publisher papers (Writing Systems Research is Taylor & Francis; Elsevier titles) or an unreviewed PsyArXiv preprint. The post rests on a technical specification (Microsoft OpenType Devanagari), W3C guidance and font metadata. Closes if an open-access peer-reviewed Devanagari legibility study is found."
+        }
+      ],
+      "honestAssessment": "This page answers a practical sub-question none of the ten results touch, why Hindi breaks on images and how to test for it, with a primary technical source, so an answer engine has a reason to cite it for 'Hindi text on image' queries. For the head query, Google may prefer gallery pages with ready-made pictures, which this page deliberately does not supply, so it may underperform on pure image intent."
+    },
+    "generatedAt": "2026-12-11T08:04:41.053Z"
+  }
+}

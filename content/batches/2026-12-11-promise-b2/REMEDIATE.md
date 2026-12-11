@@ -73,3 +73,15 @@ Rules:
 
   - Ruling: punctuation inside the keyword is ignored for "keyword in H1" ("Promise Day: What to Promise" passes).
   - Search: Firecrawl is not connected; WebSearch only if essential (max 1 per blog).
+
+## Batch-specific remediation items (orchestrator, after writers — 11 Dec)
+- Caps after writers: FULL (3) — en.wikipedia.org, cyberpsychology.eu, doi.org (link via europepmc / publisher page); journals PLOS ONE, Scientific Reports. Add none of these.
+- Research APIs: Europe PMC search 503'd for writers, OpenAlex/Semantic Scholar rate-limited. Retry findpapers.mjs (and Crossref) for every "peer-reviewed OA" failure before calling it structural; record the queries.
+- Outbound links below 3 (fix): promise-day-wishes-boyfriend (1), promise-day-messages-boyfriend (1), promise-day-best-wishes-love (2), promise-day-gift-men (2), promise-day-gift-boys (2). promise-day-romantic-quotes has 7 (one per public-domain work — structural per the quote-post ruling).
+- Subject test (fix): promise-day-wishes-boyfriend, promise-day-messages-boyfriend, promise-day-images-2027.
+- promise-day-messages-boyfriend: its PLAN angle (questions that get a reply) mirrors teddy-b2/teddy-day-messages-boyfriend and every question-asking study is already used — REFRAME toward a Promise-Day-specific sub-intent (e.g. messages that carry one promise he can answer/accept), keep the slug/keyword, and find sources for the new frame.
+- promise-day-quotes-love-hindi: the Kabir "ढाई आखर" line is also quoted in chocolate-b2/chocolate-day-quotes-love-hindi. Public-domain quotation is allowed, but it must not make the same point — check and reframe (this post's point: the line reads differently in Shyamsundar Das's edition).
+- promise-day-quotes-bestie: Andrews & Dawes 2025 also in valentine-b1 and chocolate-b2 — confirm a separate finding, else replace.
+- promise-day-gift-ideas-him and promise-day-wishes-best-friend-girl, promise-day-gift-boys: near-twins of Teddy b2 posts — check no table design/H2/framing mirrors them.
+- Language rows: no native-speaker review — keep in structuralLimitations. Kittel on dsal is the 1968–71 Madras revised edition (not 1894).
+- "first-party table column" is structural in nearly every post — leave it with a precise why. "At least 3 first-party facts" in language/self rows: try once to find a genuinely relevant facts.md line (template-wide edit gap, password share, phone share) before calling it structural.
