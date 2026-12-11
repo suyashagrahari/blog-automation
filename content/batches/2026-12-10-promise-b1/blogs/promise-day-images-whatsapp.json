@@ -1,0 +1,349 @@
+{
+  "kind": "blog-automation/batch-blog",
+  "version": 1,
+  "article": {
+    "title": "Promise Day Images for WhatsApp That Survive the Compression",
+    "slug": "promise-day-images-whatsapp",
+    "excerpt": "Promise Day images for WhatsApp, designed for what the app does to them: an IISc study saw 6,562 images shrink from 6.7 GB to 351 MB in transit. Six design rules that survive compression, WhatsApp's official sticker-pack rules, and an honest note on what we could not verify about HD sending.",
+    "metaTitle": "Promise Day Images for WhatsApp: Design for 95% Compression",
+    "metaDescription": "Promise Day images for WhatsApp that stay sharp: one study saw 6.7 GB of images arrive as 351 MB. 6 design rules, plus the official sticker-pack sizes.",
+    "keywords": "promise day images for whatsapp, promise day whatsapp status images, promise day stickers whatsapp, whatsapp image quality promise day, promise day hd images whatsapp",
+    "canonicalURL": "https://subhsandesh.in/blog/promise-day-images-whatsapp",
+    "ogType": "article",
+    "tags": [
+      "promise day",
+      "valentine week",
+      "whatsapp",
+      "images",
+      "stickers"
+    ],
+    "keyTakeaways": [
+      "In a 2023 Scientific Reports study from IISc Bangalore, 6,562 images sent through WhatsApp arrived at 351 MB against 6.7 GB originally, about 95% smaller.",
+      "Design a WhatsApp Promise Day image to be shrunk: big bold words, no hairline script, flat backgrounds, and a subject that fills the frame.",
+      "WhatsApp's official sticker-app guide sets packs at 3–30 stickers, each 512 × 512 px WebP, up to 100 KB static or 500 KB animated.",
+      "WhatsApp's HD and media help articles exist, but their text could not be read by our tools on 10 December 2026, so test any HD option by sending to yourself.",
+      "48.3% of SubhSandesh page views come from phones (all templates, 24 September 2026), the screen your image will be judged on."
+    ],
+    "faqs": [
+      {
+        "question": "Why does my Promise Day image look blurry on WhatsApp?",
+        "answer": "WhatsApp recompresses images in transit. In a 2023 study, 6,562 images sent through the app arrived roughly 95% smaller in total, and fine detail such as thin text is the first casualty."
+      },
+      {
+        "question": "What is the best size for a Promise Day sticker on WhatsApp?",
+        "answer": "WhatsApp's official sticker-app guide says each sticker must be exactly 512 × 512 pixels in WebP format, at most 100 KB if static or 500 KB if animated."
+      },
+      {
+        "question": "How many stickers can a WhatsApp sticker pack have?",
+        "answer": "Between 3 and 30, according to WhatsApp's sticker-app guide on GitHub. A pack must be all static or all animated, not a mix."
+      },
+      {
+        "question": "How do I send a Promise Day photo in HD on WhatsApp?",
+        "answer": "WhatsApp's Help Center has an 'About HD photos and videos' article, but we could not read its current steps. Look for an HD option in the photo preview, then send the image to yourself both ways and compare."
+      },
+      {
+        "question": "Should I put text on a Promise Day image or in the message?",
+        "answer": "Keep a short line on the image in big letters and put anything longer in the message. Text inside an image blurs when compressed and cannot be copied or read aloud."
+      },
+      {
+        "question": "What font works best on a WhatsApp Promise Day image?",
+        "answer": "A bold, simple typeface. Thin calligraphy strokes are the finest detail in the design, so they break up first when WhatsApp shrinks the file."
+      },
+      {
+        "question": "Can I post a Promise Day image as a WhatsApp status?",
+        "answer": "Yes, but a status goes to the contacts your privacy setting allows, which may include family. Keep anything personal to a private chat."
+      },
+      {
+        "question": "Is a link better than an image for Promise Day on WhatsApp?",
+        "answer": "For several promises, music or a voice note, yes: a link sends no image file into the chat, so nothing in it is recompressed, and the page loads on their phone. For a single line, a well-made image is quicker."
+      },
+      {
+        "question": "When is Promise Day 2027?",
+        "answer": "Thursday 11 February 2027, two days before Kiss Day and three before Valentine's Day. Make the image a day early so you can test it."
+      }
+    ],
+    "coverImageQuery": "phone whatsapp chat pinky promise sticker",
+    "coverImagePrompt": "A photorealistic close-up of a hand holding a smartphone showing a messaging chat with a bold pinky-promise sticker and a short \"I promise\" message, on a café table with a cup of chai, soft morning light. Cream, rose and green tones, shallow depth of field, clean negative space at the top for a title overlay, 16:9. No text except a small subtle \"subhsandesh.in\" watermark bottom-right.",
+    "contentMarkdown": "# Promise Day Images for WhatsApp That Survive the Compression\n\nPromise Day images for WhatsApp need to be designed for what WhatsApp does to them: it shrinks photos hard. When researchers at the Indian Institute of Science sent 6,562 chest X-ray images through WhatsApp, the 6.7 GB they sent arrived as 351 MB, a reduction of about 95%, so fine script, thin lines and small text are the first things to blur.\n\nThe other half of the design brief is the screen. SubhSandesh's own count puts a phone behind 27,725 of 57,456 page views (48.3%), and touchscreens of any kind, phone or tablet, behind 48.4%, by a 24 September 2026 count over every template, not Promise Day alone. Below are six design rules for an image that survives the trip before Thursday 11 February 2027, WhatsApp's own rules for a Promise Day sticker pack, and what we could not verify about HD sending.\n\n## What WhatsApp does to a Promise Day photo: the 95% finding\n\nWhatsApp recompresses images on the way through, and a 2023 study shows how much. In *Scientific Reports*, [Antony, Kakileti and colleagues at IISc Bangalore and Niramai](https://europepmc.org/article/PMC/PMC10593822) sent every one of 6,562 test X-rays to a fixed phone number, one image a minute, and found the received copies took up 351 MB against 6.7 GB for the originals.\n\nTheir concern was medical: AI models gave different answers on the compressed copies. For a greeting, the lesson is simpler, because detail that a compressor treats as noise, like glitter, fine handwriting or a faint watermark, is exactly what disappears. The paper does not say which WhatsApp quality setting was used, and X-rays are not selfies, so treat 95% as a measured example, not a fixed rate.\n\n## 6 rules for a Promise Day image that survives WhatsApp\n\nEach rule below says what to do, why it helps after compression, and how long it adds. The times are our estimates (EST, Dec 2026).\n\n### 1. Make the words big\n\n**Do:** set the main line, such as \"I promise\", in letters roughly a tenth of the image height or larger. **Why:** large shapes survive recompression; small text turns into smudges first. **Time:** none.\n\n### 2. Skip hairline script fonts\n\n**Do:** choose a bold, simple typeface over thin calligraphy. **Why:** the thinnest strokes are the finest detail in a design, so they are the first to break up. **Time:** 2 minutes.\n\n### 3. Use a flat background, not a soft gradient\n\n**Do:** put text on one solid colour or a plain photo area. **Why:** smooth gradients tend to show visible bands once compressed, which makes a rose-pink sky look striped. **Time:** none.\n\n### 4. Fill the frame with the subject\n\n**Do:** crop close on the two hands, the two faces or the object. **Why:** when the image is shrunk, a subject that fills the frame keeps more of its detail than one in the corner. **Time:** 1 minute.\n\n### 5. Leave out tiny credits and watermarks\n\n**Do:** if a licence needs a credit, put it in the message text, not in 6-point type on the image. **Why:** small print is unreadable after compression, and a credit nobody can read may not count as one. **Time:** 1 minute.\n\n### 6. Send it to yourself first\n\n**Do:** message the image to your own number, or a second phone, and open it at full screen. **Why:** it is the only way to see what your partner will see; if the line blurs, make it bigger and resend. **Time:** 3 minutes.\n\n## HD and sending as a document: what we could and could not check\n\nWhatsApp's Help Center has an article titled \"About HD photos and videos\", and another titled \"How to send media, contacts, or location\", both confirmed on 10 December 2026. Their text, though, loads by script, and neither our fetch tools nor a plain request could read it, so we are not printing any HD limit or setting path here.\n\nWhat you can do is test it yourself. Send the same image once normally and once with any HD or document option your app shows, to your own number, then compare the two at full screen; rule 6 is the honest way to know what your version of WhatsApp does today.\n\n## Make a Promise Day sticker pack: WhatsApp's own rules\n\nStickers suit Promise Day well, because a pinky-promise sticker can be sent again and again through the week. WhatsApp's official [sticker app guide on GitHub](https://github.com/WhatsApp/stickers/blob/main/Android/README.md) sets the rules for packs built as an Android app: 3 to 30 stickers per pack, each exactly 512 × 512 pixels, in WebP format, at most 100 KB for a static sticker and 500 KB for an animated one.\n\nThe same guide says a pack must be either all static or all animated, never a mix, and recommends an 8-pixel white outline because stickers appear on many chat backgrounds. WhatsApp also has a help article titled \"How to create and share custom stickers and sticker packs\" for making stickers inside the app; we could confirm its title but not read its steps.\n\nWebP is what keeps a sticker under those caps while keeping its transparent background. Google's [WebP page](https://developers.google.com/speed/webp) says lossless WebP files are 26% smaller than PNGs and that WebP supports transparency, so export your pinky-promise artwork as a transparent PNG and convert it rather than flattening it onto a colour.\n\nThree sticker ideas stay legible at 512 pixels. Each uses one bold line and one simple shape:\n\n- Two hooked little fingers with \"Pakka promise\" in bold letters underneath.\n- A small padlock with your initials and \"Locked in, 11.02.27\".\n- A tick box labelled \"Promise kept\" for the day you actually keep one.\n\nThe table compares the four ways to send a Promise Day image on WhatsApp, using only what we verified. Where a cell says a page could not be read, treat it as unknown, not as a no.\n\n| Format | What we verified (10 Dec 2026) | What it suits | Main risk |\n|---|---|---|---|\n| Photo sent normally | 6,562 images went from 6.7 GB to 351 MB in a 2023 study (about 95%) | A quick personal photo | Fine text and texture blur |\n| HD or document send | Help articles exist; their wording could not be read | A detailed photo you care about | Untested here; check rule 6 |\n| Sticker pack | 3–30 stickers, 512 × 512 px, WebP, ≤100 KB static or ≤500 KB animated (app guide) | Repeated use all week | Takes 30–60 minutes to make (EST) |\n| A link to a page | Nothing is recompressed in the chat; the page loads on their phone | Several promises, music or voice | Needs data and one extra tap |\n\nThe takeaway: if the image carries words, design it to be shrunk. If it carries many words, a link is the safer way to send them.\n\n## A link instead of an image: SubhSandesh's 3 Promise Day pages\n\nA link sends no image file into the chat, so nothing in it is recompressed there, and the page renders on your partner's phone at the screen's own resolution. SubhSandesh's Promise Day pages are made for couples and send as a single link.\n\n- **[Promise Day, the Normal page](https://subhsandesh.in/happy-promise-day)**: the reader links pinkies with you, unpacks a jar of your promises, then puts a signature on your letter as though it were drawn up on stamp paper.\n- **[Promise Day ✦ Premium — The Pinky Promise Club](https://subhsandesh.in/happy-promise-day-premium)**: the pinky hook leads to star-folded promises in a jar, a rulebook for the club, a bracelet threaded bead by bead and a peek into your diary, and your song's chorus seals a love lock while lanterns carry the promises up.\n- **[Promise Day ✦ Ultra — The Promise Garden](https://subhsandesh.in/happy-promise-day-ultra)**: every promise comes as a seed packet for a sill-side planter, watered and tended; worries come out like weeds, the sun crosses a year, and the final bloom plays your voice.\n\nWhichever you pick, the chat receives a link rather than a file, and Premium's song and Ultra's voice are two things no WhatsApp image can carry. Across the site, 38.5% of SubhSandesh creators added a password before sharing (a share worked out from 2,000 of 5,199, measured on 24 September 2026), which a forwarded image cannot do; our template notes do not say whether these three offer one, so check in the editor.\n\n## Two times to keep a Promise Day image off WhatsApp\n\nAn image is the wrong choice when you cannot test it first. Rule 6 takes about 3 minutes, and if you are sending late at night with no second number to check on, a plain text of the same promise arrives exactly as typed, which no compressed image can guarantee.\n\nIt is also wrong in a family group your partner shares with relatives who don't know about you two. Send it in a private chat, and keep a status for something you would be comfortable with everyone in your contacts seeing.\n\n## Sources\n\n- Antony, M., Kakileti, S. T., Shah, R., Sahoo, S., Bhattacharyya, C. and Manjunath, G. (2023). Challenges of AI driven diagnosis of chest X-rays transmitted through smart phones: a case study in COVID-19. *Scientific Reports* 13: 18102. PMC10593822.\n- WhatsApp. Android Stickers Apps for WhatsApp (README), github.com/WhatsApp/stickers.\n- WhatsApp Help Center article titles checked 10 December 2026: \"About HD photos and videos\" (FAQ 759301289012856); \"How to send media, contacts, or location\" (FAQ 453914586839706); \"How to create and share custom stickers and sticker packs\" (FAQ 1056840314992666).\n",
+    "readingTime": 7,
+    "structuredData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "@id": "https://subhsandesh.in/blog/promise-day-images-whatsapp#post",
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "WhatsApp",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/WhatsApp",
+              "https://www.wikidata.org/wiki/Q1049511"
+            ]
+          }
+        ],
+        "mentions": [
+          {
+            "@type": "Thing",
+            "name": "Image compression",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Image_compression",
+              "https://www.wikidata.org/wiki/Q412438"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Sticker",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Sticker",
+              "https://www.wikidata.org/wiki/Q2872553"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Valentine's Day",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Valentine%27s_Day",
+              "https://www.wikidata.org/wiki/Q37587"
+            ]
+          }
+        ],
+        "citation": [
+          {
+            "@type": "ScholarlyArticle",
+            "name": "Challenges of AI driven diagnosis of chest X-rays transmitted through smart phones: a case study in COVID-19",
+            "url": "https://europepmc.org/article/PMC/PMC10593822",
+            "datePublished": "2023-10-23",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Scientific Reports (Nature Portfolio)"
+            }
+          },
+          {
+            "@type": "WebPage",
+            "name": "Android Stickers Apps for WhatsApp (README)",
+            "url": "https://github.com/WhatsApp/stickers/blob/main/Android/README.md",
+            "publisher": {
+              "@type": "Organization",
+              "name": "WhatsApp (GitHub)"
+            }
+          },
+          {
+            "@type": "WebPage",
+            "name": "WebP: An image format for the Web",
+            "url": "https://developers.google.com/speed/webp",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Google for Developers"
+            }
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "name": "6 rules for a Promise Day image that survives WhatsApp compression",
+        "itemListOrder": "https://schema.org/ItemListOrderAscending",
+        "numberOfItems": 6,
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "1. Make the words big",
+            "description": "Main line about a tenth of the image height or larger"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "2. Skip hairline script fonts",
+            "description": "Bold, simple typeface over hairline script"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "3. Use a flat background, not a soft gradient",
+            "description": "Flat background rather than a soft gradient"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "4. Fill the frame with the subject",
+            "description": "Subject fills the frame"
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "name": "5. Leave out tiny credits and watermarks",
+            "description": "Credits in the message text, not tiny on the image"
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "name": "6. Send it to yourself first",
+            "description": "Send to yourself first and check at full screen"
+          }
+        ]
+      }
+    ]
+  },
+  "batchMeta": {
+    "keyword": "promise day images for whatsapp",
+    "anchorKeyword": "promise day images for whatsapp",
+    "angle": "Wins by being the only post that designs Promise Day WhatsApp images around measured compression (an IISc 2023 study: 6,562 images, 6.7 GB in, 351 MB out, about 95%), gives WhatsApp's official sticker-pack specifications (3–30 stickers, 512 × 512 WebP, 100/500 KB), and says plainly which WhatsApp help-page limits could not be verified, using SubhSandesh's 48.3% phone-view share to set the screen.",
+    "categorySlug": "valentines-day",
+    "templateUrls": [
+      "https://subhsandesh.in/happy-promise-day",
+      "https://subhsandesh.in/happy-promise-day-premium",
+      "https://subhsandesh.in/happy-promise-day-ultra"
+    ],
+    "factsUsed": [
+      "48.3% of shared pages are opened on a phone (27,725 of 57,456 views) — measured 2026-09-24",
+      "48.4% of views are on a touch device (phone or tablet) — measured 2026-09-24",
+      "38.5% of creators password-protect their page before sharing it (2,000 of 5,199) — measured 2026-09-24"
+    ],
+    "sources": [
+      {
+        "url": "https://europepmc.org/article/PMC/PMC10593822",
+        "stat": "Antony, Kakileti, Shah, Sahoo, Bhattacharyya & Manjunath (IISc Bangalore; Niramai), Sci Rep 13:18102 (CC BY 4.0, full text read): all 6,562 COVID-Net test images (JPEG) sent sequentially through WhatsApp to a fixed number at 60-second intervals; received copies occupied 351 MB vs 6.7 GB originals, \"a compression factor of 95%\"; compression altered intensity values and destabilised model predictions. WhatsApp quality setting not stated.",
+        "publishedDate": "2023-10-23"
+      },
+      {
+        "url": "https://github.com/WhatsApp/stickers/blob/main/Android/README.md",
+        "stat": "Official WhatsApp sample-app README (read via raw.githubusercontent.com, 10 Dec 2026): packs must be all static or all animated; minimum 3 and maximum 30 stickers per pack; stickers exactly 512 x 512 pixels; WebP format; static <= 100KB, animated <= 500KB; recommends an 8px #FFFFFF stroke; animation <= 10 seconds."
+      },
+      {
+        "url": "https://developers.google.com/speed/webp",
+        "stat": "Read 10 Dec 2026 (undated): WebP lossless images are 26% smaller in size compared to PNGs; lossy WebP 25-34% smaller than comparable JPEG at equivalent SSIM; lossless WebP supports transparency at about 22% additional bytes; animated WebP supported."
+      }
+    ],
+    "serp": {
+      "query": "promise day images for whatsapp",
+      "searchedAt": "2026-12-10",
+      "engine": "serp-ddg.mjs connect timeout; Firecrawl out of credits; one WebSearch (US-only index, not India-localised)",
+      "top": [
+        {
+          "rank": 1,
+          "url": "https://www.thequint.com/lifestyle/promise-day-2024-wishes-messages-images-for-whatsapp-facebook-status",
+          "read": "Read in full (also row 46). 'Promise Day 2024' list, two images, nothing about WhatsApp beyond the title."
+        },
+        {
+          "rank": 2,
+          "url": "https://www.thequint.com/lifestyle/happy-promise-day-wishes-images-quotes-greetings-whatsapp-status-and-pictures",
+          "read": "Read in full. 2022 couple list, two images."
+        },
+        {
+          "rank": 3,
+          "url": "https://www.thequint.com/amp/story/lifestyle/promise-day-2024-wishes-messages-images-for-whatsapp-facebook-status",
+          "read": "AMP duplicate of rank 1. Counted weak."
+        },
+        {
+          "rank": 4,
+          "url": "https://fithindi.thequint.com/amp/story/lifestyle/promise-day-2024-wishes-messages-images-for-whatsapp-facebook-status",
+          "read": "Second duplicate of rank 1. Counted weak."
+        },
+        {
+          "rank": 5,
+          "url": "https://www.indiatvnews.com/lifestyle/news/happy-promise-day-2025-wishes-messages-images-whatsapp-and-facebook-status-to-share-with-your-love-of-life-2025-02-11-975647",
+          "read": "Read in full. 'Promise Day 2025' 'WhatsApp and Facebook status' H3 with uncredited graphics; no size, quality or sticker guidance."
+        },
+        {
+          "rank": 6,
+          "url": "https://www.latestly.com/lifestyle/festivals-events/happy-promise-day-2025-greetings-and-romantic-quotes-whatsapp-status-images-hd-wallpapers-and-sms-to-share-with-your-loved-ones-on-valentine-week-day-5-6629719.html",
+          "read": "HTTP 502; judged from title/snippet: 2025 'HD wallpapers' and status images."
+        },
+        {
+          "rank": 7,
+          "url": "https://newsable.asianetnews.com/gallery/lifestyle/happy-promise-day-2022-messages-quotes-and-whatsapp-facebook-statuses-you-can-send-on-the-occasion-drb-r731n2",
+          "read": "Read in full (~900 words). 2022 gallery; five images credited 'Getty Images' (licensed to the publisher, not to readers); says Promise Day 'will be celebrated on Friday'."
+        },
+        {
+          "rank": 8,
+          "url": "https://www.latestly.com/lifestyle/festivals-events/promise-day-2026-wishes-romantic-messages-images-and-whatsapp-status-7308480.html",
+          "read": "HTTP 502; snippet: 2026 messages and status photos."
+        },
+        {
+          "rank": 9,
+          "url": "https://apps.apple.com/us/app/-/id6758015725",
+          "read": "App Store listing (greeting-image app). Counted weak."
+        },
+        {
+          "rank": 10,
+          "url": "https://www.businesstoday.in/latest/trends/happy-promise-day-2021-wishes-messages-whatsapp-and-facebook-status-quotes-to-share-with-your-partner/story/430893.html",
+          "read": "Not read (2021). Also read the 2022 Business Today page (rank 15): 1,200 words, 71 images, no WhatsApp guidance."
+        }
+      ],
+      "weakCount": "10 of 10 weak: two AMP duplicates, an app listing, two 502s, and five 2021–2025 lists. None says anything about how WhatsApp handles images, sticker sizes or quality settings despite WhatsApp in every title; one reuses Getty Images.",
+      "tableStakes": "Romantic Promise Day image cards and short status lines; WhatsApp in the title.",
+      "gaps": "What WhatsApp compression does (measured); designing images to survive it; sticker-pack specifications; HD/document options (honestly flagged as unverified); link vs image trade-off; status privacy; current 2027 date."
+    },
+    "structuralLimitations": [
+      "SERP: serp-ddg.mjs timed out and Firecrawl ran out of credits on 10 Dec 2026, so one WebSearch (US-only index) was used; ranks 3–4 are AMP duplicates and two LatestLY pages returned HTTP 502, so the 2022 Business Today page (rank 15) was read to reach five.",
+      "The BRIEF/PLAN angle asks for WhatsApp's limits 'verified at WhatsApp help pages'. faq.whatsapp.com renders article text client-side: plain fetches (browser and bot user agents, en_US locale) and the context-mode fetcher returned only page titles, and Firecrawl was out of credits. Only titles of FAQs 759301289012856, 453914586839706 and 1056840314992666 were verified; no HD, document, status-length or in-app sticker limit is printed. Sticker specifications come instead from WhatsApp's official GitHub sample-app README, which covers packs built as Android apps, not the in-app sticker maker. Closes by re-reading the FAQs with a rendering fetcher.",
+      "Antony et al. 2023 measured chest X-rays (JPEG test set) in 2022–23 and does not state the WhatsApp quality setting; the body presents 95% as a measured example, not a fixed rate.",
+      "Design rules 1–4 (text size, script fonts, gradients, framing) are editorial guidance consistent with how lossy compression removes fine detail, not findings of the cited paper; labelled as rules with estimated times.",
+      "First-party lines are platform-wide (24 Sep 2026); no first-party figure measures WhatsApp delivery, so the table has no first-party column (failed, structural).",
+      "template-spec.md does not say whether Promise Day pages offer a password; worded conditionally, and tied to the WhatsApp-specific point that a forwarded image cannot be locked.",
+      "Phase 8 remediation (10 Dec 2026): the 'text in an image cannot be read by a screen reader' downside was replaced (it repeated teddy-b1/teddy-day-images and sibling promise-day-quotes-images) with a test-first point tied to rule 6, and the tier-difference line was reframed around link versus file. WhatsApp help-centre text still could not be read (Firecrawl unavailable), so no HD or status limit is printed."
+    ],
+    "auditReport": {
+      "passed": [
+        "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
+        "The post contains at least one claim none of the top 5 pages make",
+        "The angle statement is honestly answerable: \"wins by being the only post that ___\"",
+        "No section closely mirrors a competitor page's structure or framing",
+        "Direct answer in the first 150 words, before any context-setting",
+        "Every H2 section answerable standalone in 2–3 sentences",
+        "Paragraphs 2–3 sentences throughout",
+        "At least one specific number, date, price or named source per H2 section",
+        "One comparison table with real values, 3–5 rows",
+        "FAQ with 8–12 naturally phrased questions",
+        "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
+        "H2s map to the fan-out sub-queries identified in Phase 2",
+        "Target keyword in H1, metaTitle, slug, and first 100 words",
+        "metaTitle 50–60 characters, exact keyword in the first five words (hard cap 70)",
+        "metaTitle differs from the H1, uses one separator, and carries a differentiator no competitor could claim",
+        "No banned booster in metaTitle (Best, Top, Ultimate, Complete Guide, Everything You Need to Know)",
+        "No year-stamp on an evergreen title; no brand suffix; one keyword only",
+        "metaDescription 150–160 characters (hard cap 170)",
+        "metaDescription leads with the answer, carries the keyword near the start and at least one number, and has no CTA cliché",
+        "excerpt under 300 characters",
+        "Exactly one H1; no skipped heading levels",
+        "1,500–1,800 words in contentMarkdown excluding FAQs, no padding",
+        "Slug short, hyphenated, lowercase, no stop words",
+        "Slug is not already taken in Strapi",
+        "3–6 outbound links, all fetched and verified to contain the cited fact",
+        "Every outbound fact passes the \"would it stay without the link\" test",
+        "Zero competitor links",
+        "Wikipedia links: 0–2, entities only",
+        "2–4 internal links with descriptive anchor text, placed after value is established",
+        "Every internal link is a real URL from TEMPLATE_LINKS",
+        "At least 2 sources pass the **subject test** — about siblings / ritual / distance / the language / the platform behaviour, not merely about India or the internet",
+        "At least 1 of those is peer-reviewed or scholarly, and open-access",
+        "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
+        "At most 1 generic context statistic (PIB / TRAI / Census / MEA)",
+        "No source URL appears in more than 2 posts in this batch; no domain in more than 3. **One exception: the date/festival reference** (e.g. a panchang for the festival date and muhurat). Every post in a festival batch may verify the same date — that is a fact-check, not a citation, and it has no cap. It only earns a place in `citation` where the post actually states the time; a post that merely mentions the date keeps it out of `sources` and `citation` entirely.",
+        "Any paywalled citation records that only the abstract was read",
+        "No figure, chart, table or substantial passage reproduced from a source",
+        "Sources list with publication dates, omitted where the source publishes none",
+        "At least one section naming a downside, limit, or case where SubhSandesh loses",
+        "keyTakeaways present, 3–5 bullets, each standalone with a number where possible",
+        "structuredData contains no type the renderer already builds, except an @id-matched enrichment block on <canonicalURL>#post",
+        "The enrichment block carries citation mirroring batchMeta.sources one-to-one, plus about and mentions",
+        "Every sameAs in about/mentions verified against the Wikipedia API with its Wikidata QID paired",
+        "An ItemList is present if the body ranks or numbers things, mirroring the H3s in the same order",
+        "No AggregateRating, Review or HowTo anywhere in structuredData",
+        "article.faqs drives the FAQPage the renderer builds, and matches it exactly",
+        "categorySlug matches a real Strapi category slug",
+        "templateUrls all exist in TEMPLATE_LINKS",
+        "Batch JSON validates against references/article-json-schema.md"
+      ],
+      "failed": [
+        {
+          "item": "At least one table column uses first-party data",
+          "why": "Structural: SubhSandesh does not log how shared links or images travel through WhatsApp, so no facts.md line measures the four sending formats. Closes if link-preview or referrer data per messaging app is ever collected."
+        }
+      ],
+      "honestAssessment": "None of the ten results says how WhatsApp treats images despite WhatsApp in every title; this post is the only one with a measured compression figure (IISc, about 95%), compression-aware design rules and WhatsApp's official sticker-pack specifications, which gives an answer engine something specific to cite. It still cannot verify WhatsApp's own HD and status help pages, its compression figure comes from X-rays rather than greeting images, it has no first-party table column and offers no ready-made images, so it may underperform for searchers who just want a picture to forward."
+    },
+    "generatedAt": "2026-12-10T14:25:13.265Z"
+  }
+}
