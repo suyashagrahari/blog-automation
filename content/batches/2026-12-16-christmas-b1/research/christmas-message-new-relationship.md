@@ -1,6 +1,6 @@
 # Research: christmas message for new relationship (2026-12-16)
 
-SERP tool: scripts/serp-ddg.mjs returned no results today; WebSearch (US index, standard), 2 searches: the keyword and "first christmas message to new boyfriend". Order below is WebSearch order, not Google positions.
+SERP tool: scripts/serp-ddg.mjs was run for two queries and reported "no results parsed" for both; WebSearch (US index, standard), 2 searches: the keyword and "first christmas message to new boyfriend". Order below is WebSearch order, not Google positions.
 
 Top 10 for the keyword: quillbot FAQ; theknot newlywed wishes; quillbot 50+ card sayings; marriage.com 40 quotes (listed 3 times); calm.com 63 greetings; theknot husband; adobe express; paperlesspost 80 messages; crosswalk newly single; theknot wife. Also returned: minted, christianmingle first Christmas.
 

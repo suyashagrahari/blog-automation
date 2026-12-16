@@ -1,6 +1,6 @@
 # Research: christmas messages for boyfriend (2026-12-16)
 
-SERP tool: scripts/serp-ddg.mjs returned no results today; WebSearch (US index, standard), 1 search. WebSearch order, not Google positions.
+SERP tool: WebSearch (US index, standard), 1 search. scripts/serp-ddg.mjs was not run for this keyword. WebSearch order, not Google positions.
 
 Top 10: latintimes; swifdoo (amp and main); gauthmath; theknot husband; aol 100 messages (404); marriage.com 40 quotes (2 URLs); ghstudents 150; elitedaily 15 texts. Then cewe, angelfallschristmas, cardfactory, zazzle, needsomefun.
 

@@ -21,7 +21,7 @@ Not readable: adobe (403, or a generic page), wikiquote (429), xavier (404), day
 - 12 actual messages (poem, editorial, broadcast, satellite, Moon, SMS) with date, speaker and an opened original.
 - Scripted word counts: SMS 2, Apollo 8 sign-off 30, Eisenhower 58, Coolidge 61, Sun editorial 417, George V 230.
 - Five checked corrections, with the number of read pages that carry each.
-- One new line per message, plus a four-step method and a 41-word example.
+- One new line per message, plus a four-step method and a 34-word example.
 - Copyright status explained by date and country.
 
 ## Sources and checks

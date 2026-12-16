@@ -1,6 +1,6 @@
 # Research: christmas wishes for wife (2026-12-16)
 
-SERP tool: scripts/serp-ddg.mjs returned no results today; WebSearch (US index, standard), 1 search. WebSearch order, not Google positions.
+SERP tool: WebSearch (US index, standard), 1 search. scripts/serp-ddg.mjs was not run for this keyword. WebSearch order, not Google positions.
 
 Top 10: theknot wife; theknot husband; scoopwhoop wife (3 URLs, 404); lovetoknow 65; theknot newlyweds; crosswalk 7 things (2 URLs); ghstudents 150; familylife; adobe; mindstick; americangreetings gift ideas.
 

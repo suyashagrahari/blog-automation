@@ -294,7 +294,7 @@
       "first christmas message to new boyfriend"
     ],
     "serp": {
-      "method": "DuckDuckGo script returned no results on 16 Dec 2026; WebSearch (US index, standard) used, 2 searches. Order is WebSearch order, not Google positions.",
+      "method": "serp-ddg.mjs was run for two queries on 16 Dec 2026 and reported \"no results parsed\" for both; WebSearch (US index, standard) used, 2 searches. Order is WebSearch order, not Google positions.",
       "top5Read": [
         "quillbot.com FAQ on new-relationship message",
         "marriage.com 40 Christmas quotes",
@@ -316,6 +316,6 @@
       "Three of four papers (APA journals) were read as abstracts only.",
       "findpapers.mjs was not run as written because its User-Agent carries the project name and an email; the same two APIs were queried with a generic client."
     ],
-    "generatedAt": "2026-12-16T15:35:32.280Z"
+    "generatedAt": "2026-12-16T15:39:08.295Z"
   }
 }

@@ -1,6 +1,6 @@
 # Research: christmas messages for girlfriend (2026-12-16)
 
-SERP tool: scripts/serp-ddg.mjs returned no results today; WebSearch (US index, standard), 1 search. WebSearch order, not Google positions.
+SERP tool: WebSearch (US index, standard), 1 search. scripts/serp-ddg.mjs was not run for this keyword. WebSearch order, not Google positions.
 
 Top 10: americangreetings; scoopwhoop 120+ (2 URLs, both 404); swifdoo 42 (2 URLs); ghstudents 150; aol 100 messages (404); adobe express; cewe; theknot wife. Then tutkit, shutterfly, cardfactory, lovetoknow.
 

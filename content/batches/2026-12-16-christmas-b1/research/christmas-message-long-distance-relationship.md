@@ -1,6 +1,6 @@
 # Research: christmas message long distance relationship (2026-12-16)
 
-SERP tool: scripts/serp-ddg.mjs returned no results today; WebSearch (US index, standard), 1 search. WebSearch order, not Google positions.
+SERP tool: WebSearch (US index, standard), 1 search. scripts/serp-ddg.mjs was not run for this keyword. WebSearch order, not Google positions.
 
 Top 10: calm.com; catholicmatch "Why I Won't Text You"; catholicmatch "Christmas in a Long-Distance Relationship"; aol card messages (404); needsomefun.net (3 URLs, one post); xonecole; elitedaily 8 texts; aol what to write; stylist.co.uk; catholicmatch how to celebrate. Then philstar, lovetoknow, travelpander (2).
 
