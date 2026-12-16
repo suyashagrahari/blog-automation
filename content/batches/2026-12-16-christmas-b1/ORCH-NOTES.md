@@ -7,3 +7,4 @@
 - For remediation: christmas-wishes-best-friend was 1,807 words; famous-christmas-messages had 1 fact.
 - B follow-up done: SERP notes corrected, 3 abstract-only claims softened.
 - C: 5 rows 48-49. Time-sensitive: USPS/Royal Mail dates are 2026 (recheck Oct 2027); gift post says USPS suspended mail to Canada from 29 Nov 2026 (strike), stated but UNLINKED -> remediation must verify and link, or cut. US $100 gift exemption (19 CFR 10.152): confirm still in force given 2025-26 de minimis changes. LDR-date studies did not study couples. Eve post: shop hours unconfirmed.
+- A: 5 rows. Sun 1897 editorial in kids + famous-messages (cap 2); Pew 2017 in friends + colleagues (cap 2). Slug "from" in grandson row is PLAN-mandated. wishes-family cites a Diwali study (disclosed).

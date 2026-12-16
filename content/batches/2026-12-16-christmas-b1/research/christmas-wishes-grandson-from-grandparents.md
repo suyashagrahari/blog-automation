@@ -16,4 +16,4 @@ Skipped: tulsakids (429); Dunelm, Hallmark, Thortful (shops); Age UK (news).
 
 **Angle:** PLAN angle kept.
 
-**Sources:** Xu 2026 (PMC13404469); BMC Psychology 2023 (PMC10521500); Education Week, November 2023. Not used: PMC7226052 (protocol only, no results).
+**Sources:** Xu 2026 (PMC13404469); Döring 2022 (PMC9734620); Education Week, November 2023. Not used: PMC7226052 (protocol only, no results); PMC10521500 (BMC Psychology was over the batch journal cap); PMC13143431 (halloween b1 grandchildren post used it).
