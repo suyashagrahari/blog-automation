@@ -106,6 +106,11 @@ export const TEMPLATE_LINKS: { url: string; what: string }[] = [
   // Added 2026-10-22. Verified HTTP 200; `what` taken from the page's own CreativeWork description.
   // Not yet seeded into the CMS template picker — run scripts/add-template.mjs for it, else relatedTemplates shows an amber "missing" warning.
   { url: `${SITE_ROOT}/happy-diwali`, what: "Interactive Diwali card they play: light a diya at their door, light a row of wish diyas, colour a rangoli, write with a sparkler, light a tray of crackers, open a red-and-gold liffafa and a box of mithai" },
+  // Added 2026-12-16. Verified HTTP 200; `what` taken from each page's own description. Still hidden in
+  // /admin/templates (release before publishing posts) and not seeded into the CMS template picker.
+  { url: `${SITE_ROOT}/christmas`, what: "Interactive Christmas card they play: crack a North Pole wax seal, light their tree, catch presents full of Nice List reasons and read your letter under the star" },
+  { url: `${SITE_ROOT}/christmas-premium`, what: "Christmas ✦ Premium (The Cosy Christmas House): they wipe the frost off a window, flip Snowy Day to Silent Night, open 8 photo baubles, build a snowman and read a candle-lit letter" },
+  { url: `${SITE_ROOT}/christmas-ultra`, what: "Christmas ✦ Ultra (Our Christmas Sky): falling snow gathers into a Christmas tree of light hung with up to 12 of your photos, with 12 advent doors, a music box and a letter by reindeer" },
   { url: `${SITE_ROOT}/legal-notice`, what: "Legal Notice — a mock formal notice served on your person; they must accept or contest every demand, with seven days to comply" },
   // ── Valentine Week (7–14 Feb). Added 2026-12-02. All 16 verified HTTP 200 and
   // present in the CMS template picker (category "Valentine"); `what` is taken
