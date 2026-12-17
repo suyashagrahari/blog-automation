@@ -16,10 +16,15 @@ Top 10: latintimes, theknot husband, aol 100 messages, swifdoo amp, photobox, ma
 ## Table stakes
 A finished example, a funny option, letter advice, what to avoid.
 ## What we add
-- Five full paragraphs (79-148 words, counted by script) by how he reads, each with a text of 25 words or fewer and what to change.
+- Five full paragraphs (79-142 words, counted by script) by how he reads, each with a text of 25 words or fewer and what to change.
 - A three-step cut from paragraph to text.
 - Research on men and partner support, a randomized gratitude test, and a diary study for the stressed reader.
 ## Sibling separation
 Batch 1 boyfriend = moments of the day plus a type table with one-line openers; this row = full paragraphs and cut-downs. Halloween paragraph post = by situation.
 ## Searches with no usable result
 Open studies of men receiving compliments or long messages (Europe PMC). The closest compliment study (PMC5928412) recruited women only, so it was not used. Tissera 2022 is SAGE (banned).
+## Remediation (18 Dec 2026)
+- 49% and 20% confirmed on the review's page as a citation of Umberson et al. 1996; the body and takeaway now say the review reports it and that we have not read the original.
+- "Other researchers dispute parts of it" confirmed: the journal's 2026 commentaries include "Scant evidence, sweeping claim" and "Concluding that ... is too simple" (titles seen on Crossref).
+- Diary study says nothing about timing, so that sentence now speaks of help. Gratitude experiment (63 and 62 couples) re-read: matches.
+- Paragraph openings and endings varied; comparison claims corrected to the seven pages listed.

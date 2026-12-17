@@ -25,3 +25,8 @@ Pooh goodbye line: search results credit Milne without a page; one list credits 
 PLAN angle held. Family, friend and deployment groups added because the ranking pages serve them.
 ## Recheck autumn 2027
 None (no postal dates or helplines printed).
+## Remediation (18 Dec 2026)
+- All 10 classics re-read word for word at the linked texts (Gutenberg 580, 46, 514, 1041, 48688, 1279, 967, 2002, 12242; MHS letter L17821223aa): all match. Holmes checked in Gutenberg 2666.
+- Basis for the miscredited lines: Goodreads lists the goodbye line under Milne and the "hundred minus one day" line under Joan Powers, Pooh's Little Instruction Book, tagged as misattributed to Milne; travelpander.com credits "not only for what you are" to Barrett Browning, and Wikipedia's Roy Croft page gives it as the start of "Love". Both Milne books (Gutenberg 67098, 73011) searched again: absent.
+- TIME refused the re-fetch (406), so the altered Dickens wording rests on the writer's reading.
+- Platform figures moved out of the opening; three stock lines replaced.

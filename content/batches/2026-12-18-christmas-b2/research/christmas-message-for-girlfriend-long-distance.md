@@ -17,9 +17,13 @@ Copyable "I miss you" lines, reassurance, humor, a longer message.
 ## What we add
 - 36 lines by need; a table from what she says to what to send (our guide, labelled).
 - 14 lines for opening a parcel on video, including a late one.
-- An 88-word voice note script; one 91-word message.
-- Four sources on distance or voice (full text: 3; abstract: 1).
+- An 88-word voice note script; one 97-word message.
+- Three sources on distance or voice (one abstract-only).
 ## Sibling separation
 Boyfriend row = clock and reason apart. This row = need, video, voice. Batch 1 girlfriend row = sizes of card.
 ## Searches with no usable result
 Open papers on voice notes between long-distance partners (OpenAlex, Europe PMC): none peer-reviewed and suitable; Holtzman 2021 is SAGE (banned); Sherman 2013 already used for the same point in a Halloween post.
+## Remediation (18 Dec 2026)
+- Cut the Iranian survey (PMC12798524): the paper says the gender difference in holding back emotions was not significant within the long-distance group on its own, so the sentence overstated it.
+- Interpersona PDF re-read: 588 people, seven channels, only Skype linked with relationship satisfaction. Kraus and Jiang & Hancock re-checked by abstract (OpenAlex); the publisher pages refused our requests this time.
+- Longer message rewritten; hug-tap figure cut. Sources now 3.

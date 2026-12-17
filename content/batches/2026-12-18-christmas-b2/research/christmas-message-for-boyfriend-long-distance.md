@@ -17,7 +17,7 @@ Top 10: needsomefun tag, needsomefun 20 messages, needsomefun tag, travelpander 
 Copyable lines, a longer message, calls and parcels, next visit.
 ## What we add
 - New York send times for 4 cities at 3 moments (computed with the Intl API, checked both ways).
-- 26 lines by his time of day; 20 by why he is away; 7 on the next visit; 2 full notes (66 and 65 words).
+- 26 lines by his time of day; 20 by why he is away; 7 on the next visit; 2 full notes (73 and 70 words).
 - Official OPSEC note for deployed partners; Apple's 14-day scheduling limit.
 - Two studies read in full text (PLOS ONE 2025; IJERPH 2025).
 ## Sibling separation
@@ -26,3 +26,8 @@ Batch 1's long-distance post is for any couple by whose Christmas starts first; 
 None found false.
 ## Recheck autumn 2027
 Apple scheduling limit; Army OPSEC article still live.
+## Remediation (18 Dec 2026)
+- All 12 table times recomputed with the Intl API for 24-25 December 2027: correct.
+- Apple page (14 days, recipient not told) and army.mil article (7 May 2025, quoted sentence) re-read: both support the text. Avoiding countdowns is our reading of "deployment or redeployment date".
+- PLOS ONE and IJERPH papers re-read in full text. Navy finding narrowed to the 25 women in the affectionate-writing group.
+- Comparison claims corrected from five pages to the seven listed above. Both longer messages rewritten; platform figures moved out of the opening.

@@ -15,7 +15,7 @@ Top 10: americangreetings, marriage.com 40 quotes, aol 100 messages, pagepop, th
 ## Table stakes
 Romantic lines, funny lines, a letter example, advice to be personal.
 ## What we add
-- Six full paragraphs (91-147 words, counted by script) by relationship length, each with what it does and what to swap.
+- Six full paragraphs (90-138 words, counted by script) by relationship length, each with what it does and what to swap.
 - A length guide (ours, labelled) and a five-sentence build.
 - Two real Christmas letters by Nathaniel Hawthorne (20 Dec 1844, 24 Dec 1839), checked in Gutenberg plain text.
 - What research says about writing awkwardness (487 people) and suspected AI replies (361 people).
@@ -23,3 +23,7 @@ Romantic lines, funny lines, a letter example, advice to be personal.
 Halloween paragraph post = by job. Batch 1 girlfriend = by card size. Row 92 = by his reading style with text versions.
 ## Searches with no usable result
 Open studies of love letters, AI-written love letters, affectionate writing (Europe PMC): none in an allowed journal.
+## Remediation (18 Dec 2026)
+- Both Hawthorne letters re-read in the Gutenberg plain text: dates, quotation and the New Year promise match (25 December 1844 was a Wednesday, as he says).
+- Behavioral Sciences (487; 185 in the Backfired group) and Scientific Reports (361) re-read in full text: both match.
+- Paragraph openings and endings varied; four stock lines replaced. "None offers more than one long example" applies to the six pages above only: Angel Falls and justmeantforyou, read for the boyfriend rows, have four letters each.
