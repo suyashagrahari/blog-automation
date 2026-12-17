@@ -24,3 +24,4 @@
 - J: 5 rows 48/2, audit items auto-passed by script -> full re-check in remediation. SERP reading incomplete on grief (4), in-law (1) and nieces (1) -> remediator completes it. Native review owed: Spanish, French. Grief post factsUsed 1: left short on purpose (no usage numbers in a grief post). Helplines: recheck autumn 2027.
 - H remediated (47-48). "Play-tested" = on paper only; times are estimates. OWNER: play a few games with real groups before autumn 2027; timed results would be original data.
 - Orchestrator: removed /templates from templateUrls in wishes-teacher and nursing-home (not a template). Crossover check (H1/slug/keyword/template links/category) clean on all 50.
+- J remediated (46-48): competitor reading completed (grief 7, in-law 5, nieces 7). Grief post factsUsed now empty on purpose.

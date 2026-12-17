@@ -19,3 +19,7 @@ clozemaster.com returned 404.
 **Checks:** every Spanish word in the lines found in Wiktionary (Spanish section). DLE read for feliz, nochebuena, nochevieja, pascua, próspero, igualmente, aguinaldo, villancico, roscón. DLE navidad and DPD Navidad returned 403. **Native review owed.**
 
 **Sources:** Wiktionary feliz Navidad; Brain Sciences 2024 (PMC11429641); DLE pascua; gob.mx posadas 2017; RAE Libro de estilo.
+
+## Remediation (17 Dec 2026)
+
+All 30 lines re-read for grammar, accents and tú/usted agreement; every word is in Wiktionary's Spanish section ("a" excepted by the script only). Fixed: "Cerramos hasta el 7 de enero" (in Mexico this can mean closing begins on the 7th) is now "Volvemos a abrir"; "se comió" is more natural; the intro mentioned -o/-a endings that no line had; a note now gives the Spain forms. Sources re-read and correct. **Native review still owed.**

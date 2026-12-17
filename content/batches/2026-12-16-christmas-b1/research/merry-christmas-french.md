@@ -20,3 +20,7 @@ SERP: WebSearch (US index), one SERP search plus one OQLF lookup. Order is not a
 **Checks:** every French word in the lines found in Wiktionary (French section). Pronunciation from CNRTL and Wiktionary. Larousse and Académie lookups returned the wrong entry and were not used. **Native review owed.**
 
 **Sources:** CNRTL Noël; OQLF fêtes; OQLF Nouvel An; Wiktionnaire bonne fête. OQLF 2012 release read for l'Après-Noël.
+
+## Remediation (17 Dec 2026)
+
+All 28 lines and the card re-read for grammar, accents and tu/vous agreement; words checked in Wiktionary's French section. Fixed: "toujours pas assez" to match its English; comma after "Ici"; the intro mentioned (e) endings that no line had; the tu to vous swap now covers tu and its verb. Sources re-read and correct. **Native review still owed.**
