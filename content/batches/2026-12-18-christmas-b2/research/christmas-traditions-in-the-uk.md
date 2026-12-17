@@ -27,3 +27,11 @@ Weak pages in top 10: 4 (Yahoo x2, Liebherr blog, Citizen syndication).
 
 ## Recheck autumn 2027
 Broadcast time; bank holiday list; V&A URLs.
+
+## Remediation (18 Dec 2026, fresh reviewer)
+- Stir-up Sunday collect verified and linked at the Church of England's Book of Common Prayer page (Twenty-Fifth Sunday after Trinity; rubric: used on the Sunday next before Advent). 21 Nov 2027 is a Sunday, 34 days before Christmas (computed).
+- Bank holidays re-read in gov.uk/bank-holidays.json (not linked): all nations Mon 27 + Tue 28 Dec 2027 and Mon 3 Jan 2028; Scotland also Tue 4 Jan 2028 ("2nd January").
+- Re-read and confirmed: V&A pantomime (1843 Act wording softened; Boxing Day openings Victorian), V&A O134520, BHO 1647 ordinance (no pies; England and Wales only), Pepys 19 Dec 1663 at Gutenberg.
+- Royal broadcast: dropped the royal.uk 2012 statement link and the unlinked royal.uk history details (that page is the batch-1 source); now cites the Wikipedia entity page (1932, Empire Service, Sandringham, Reith 1922, usually 3 pm). Daventry/Post Office lines cut (not re-verified).
+- Cut unverified: Plygain, Mari Lwyd, Gaelic greeting, "laws lapsed at the Restoration". Differences section is now 3 ways.
+- No custom or table design shared with around-the-world (checked).
