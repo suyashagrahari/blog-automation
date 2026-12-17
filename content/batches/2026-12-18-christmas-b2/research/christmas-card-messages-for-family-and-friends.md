@@ -26,3 +26,6 @@ Text search across the five pages: apostrophe 0, divorce 0, widow 0, died 0, sur
 - Angle kept. Analogs christmas-card-ideas (making) and christmas-quotes-cards (quotes) do not overlap. christmas-wishes-family/friends own spoken and texted wishes; this page is about the card list.
 - "Surprise of Reaching Out" and the KindnessByPost interviews were rejected: already used for the same point in earlier batches.
 - Autumn 2027 recheck: none of the facts is time-sensitive except the platform figures.
+
+## Remediation (18 Dec 2026)
+Sources reopened: Purdue, Surrey (492 cards, 88% me-first), Hill and Dunbar abstract: all confirmed. Counts re-run (42 lines, 8x8x8, 19 and 31 words). Two unsupported asides cut. Hill and Dunbar's 21% also appears in the Diwali family-and-friends post.

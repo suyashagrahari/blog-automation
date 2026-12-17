@@ -29,3 +29,6 @@ WEB, ebible.org/engwebp: John 1:5; Psalm 34:18 (part); Romans 15:13 (part); Isai
 ## Decisions
 - Analog christmas-quotes-cards quotes Luke 2:14 and Rossetti as card lines; here Luke 2:14 appears only in the translation table.
 - Autumn 2027 recheck: whether Gallup has repeated the question; USCCB URL.
+
+## Remediation (18 Dec 2026)
+All 10 verses, the opening quotation and every table cell matched to Gutenberg 10 and eBible WEB by script; counts confirmed (Luke 2:8-14 = 139). Romans 6:23 confirmed on Yahoo (twice), Crosswalk, Christianity.com. UK King James rights now sourced to eBible.org's copyright note (Cambridge page 403). Two lines that added details not in the Gospels rewritten.

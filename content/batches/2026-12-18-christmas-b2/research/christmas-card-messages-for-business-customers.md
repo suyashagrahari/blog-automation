@@ -28,3 +28,6 @@ Text search across the five: consent 0, opt out 0, CAN-SPAM 0, complain 0.
 - Angle kept. Analog christmas-messages-colleagues has six client lines; none reused.
 - Ultra, Premium and the card are placed as "the people at home", because none suits a customer list; the page says so.
 - Autumn 2027 recheck: FTC penalty amount, ICO page, IRS Pub. 463 for 2026 returns.
+
+## Remediation (18 Dec 2026)
+FTC, ICO (two pages), IRS and MDPI reopened. FTC mixed-message test corrected to subject line OR body. UK wording now has 'similar' purchase, opt-out in every message, companies exempt. ICO email page is marked under review (Data (Use and Access) Act): recheck autumn 2027. Milk-tea note asked for a POSITIVE review. Greeting split counted: 14 Christmas, 8 holiday/season, 24 neutral.

@@ -29,7 +29,7 @@ Ideas first, with a strong second need: permission and family pressure. PLAN ang
 ## Sources
 Queries: couple rituals commitment; childfree adults prevalence; involuntary childlessness holidays; infertility comments; shared leisure couples. Rejected: SAGE, Taylor & Francis, Elsevier ("Childless by circumstance"), PLOS ONE (batch cap).
 - HBS Working Knowledge summary used because Garcia-Rada, Sezer and Norton (2019) is paywalled.
-- Scientific Reports PMC9314368: abstract read; Europe PMC full-text service returned 503 and nature.com an empty page. Recheck the sample description in full text.
+- Scientific Reports PMC9314368: full text opened. The abstract says "a representative sample in the United States", but the methods say 1,500 adults in Michigan, so the post says Michigan.
 
 ## Recheck autumn 2027
 RESOLVE page, FDA list, template pages, cost estimates.

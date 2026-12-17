@@ -28,3 +28,6 @@ Lines from the family, to parents, to the baby, twins, adoption, hard circumstan
 - "They're both asleep as we write this, so merry Chr" is deliberately cut off.
 - childwelfare.gov adoption-language page 404; adoption wording advice is editorial, in line with Hallmark's tip about inherited features.
 - Autumn 2027 recheck: Sands page wording (changes yearly), AAP page.
+
+## Remediation (18 Dec 2026)
+PLOS ONE, AAP, Sands and Arola abstract reopened and confirmed. Body now says 14 interviews, not a survey, and that only table row 1 rests on it. Hospital line no longer promises homecoming or growth; 'kept a whole person alive' removed. A bereaved-parent or charity read of the loss lines is still worth having.
