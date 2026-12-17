@@ -1,0 +1,27 @@
+# Orchestrator notes (for remediation and REPORT.md)
+- findpapers.mjs sent "SubhSandesh-research (mailto:research@subhsandesh.in)" to Crossref / Europe PMC; made generic 16 Dec 21:07. 30+ older batches' copies still have it. Writers A, C, F may have used the old version.
+- serp-ddg worked once for the orchestrator, then returned nothing. Writers used WebSearch (US index); order is not a Google position.
+- B: 5 rows 48/2. Inaccurate "DDG returned no results" notes sent back for correction. Shared 8-word runs remain. Wife post: 3 of 4 papers abstract-only; table hours are labelled guesses. Estrada 2010 is a dissertation.
+- D: 6 rows 47/3 (facts in first 150 words; table column; swap test). Facts item is FIXABLE if a genuine fact fits. cards post needs doodle pictures. teachers: both classroom studies are college students.
+- E: 5 rows 47-48. quotes-cards: 13 links (per-quote), four dates only checked on Wikipedia -> verify. teacher gift rules Massachusetts only. card-ideas postal prices Dec 2026: recheck autumn 2027. Facts in first 150 words failing on all five.
+- For remediation: christmas-wishes-best-friend was 1,807 words; famous-christmas-messages had 1 fact.
+- B follow-up done: SERP notes corrected, 3 abstract-only claims softened.
+- C: 5 rows 48-49. Time-sensitive: USPS/Royal Mail dates are 2026 (recheck Oct 2027); gift post says USPS suspended mail to Canada from 29 Nov 2026 (strike), stated but UNLINKED -> remediation must verify and link, or cut. US $100 gift exemption (19 CFR 10.152): confirm still in force given 2025-26 de minimis changes. LDR-date studies did not study couples. Eve post: shop hours unconfirmed.
+- A: 5 rows. Sun 1897 editorial in kids + famous-messages (cap 2); Pew 2017 in friends + colleagues (cap 2). Slug "from" in grandson row is PLAN-mandated. wishes-family cites a Diwali study (disclosed).
+- F: 5 rows 48/2 (famous 47/3, no peer-reviewed paper). All five trip the verifier's factsUsed >= 3. Letter-board reading-distance column overlaps halloween-sayings-for-signs (ADA). Twain telephone line via twainquotes.com only. Coolidge: "or a season". Churchill / George VI quoted briefly (UK copyright unsettled).
+- A remediated (47-48). halloween-ideas-for-family-of-3 cites PMC9645319: check 700 vs 424 valid questionnaires.
+- D remediated (47/3 each). Swap-test look-once search NOT done. No photos of doodles in puns-cards. Santa mention near end of jokes-kids (adult section).
+- B remediated (47-48). wife: 3 of 4 papers abstract-only.
+- C remediated (48-49). OWNER: Oct 2027 recheck USPS/Royal Mail dates and US customs ($800 exemption ends by law 1 Jul 2027; $100 gift exemption confirmed Dec 2026). Nov 2027 recheck the Eve opening table. USPS-Canada suspension true but cut as seasonal. Prices are our estimates.
+- G: 5 caption rows 48ish. Hashtag limit: @creators says 5, developer page 30; post states both. UNICEF page in baby+kids (cap 2). One attempt to fetch Meta as Facebook crawler was blocked by auto mode, not retried.
+- E remediated (47-48). "Christmas Bells" first printed Feb 1865, not 1864. Nursing home: dementia lines need a read by someone with dementia-care experience. card-ideas needs real photos. Moore line: quotes-cards cites 1844 "good night"; famous + kids cite 1912 "good-night" (valid).
+- H: 4 game rows 47-48. Times/ages/costs are editorial estimates; adults, family, party do not say so for times -> remediation. gov.uk at 4 posts: day-week post should carry the date-reference exception.
+- I: 5 rows 47-48. Ruling: 12-row weekday table in day-week is justified (the answer is the table); keep beside the 4-row comparison. gov.uk / opm.gov overage is the date-reference exception. ItemList covering groups only = FIXABLE. letter-template: owner should add a downloadable Word/Google Docs version. Community Christmas count is live: recheck autumn 2027.
+- F remediated (48/2 each). Ruling: factsUsed < 3 on quotes-short (1), -funny (0), -kids (2), -letter-board (0) stays flagged by the verifier; no more platform figures honestly fit. Report it, do not pad. quotes-funny: some lines give Santa away (flagged in post). Rhyme study gap p=.081 in results vs "significant" in abstract; post gives averages only.
+- G remediated (47-48). OWNER: recheck Instagram limits before publishing. Couples/kids/Instagram lean partly on abstract-only studies (OpenAlex abstracts). UNICEF replaced by CNIL (baby) and Ireland DPC (kids).
+- I remediated (48/2 each). day-week: expect few clicks (answered in results). letter-template: owner to add a downloadable file. Recheck helplines Nov 2027. CiteSeerX download was blocked by auto mode, not retried.
+- traditions-kids: the four Fiese 2002 points CONFIRMED against saved full text; owner check closed.
+- J: 5 rows 48/2, audit items auto-passed by script -> full re-check in remediation. SERP reading incomplete on grief (4), in-law (1) and nieces (1) -> remediator completes it. Native review owed: Spanish, French. Grief post factsUsed 1: left short on purpose (no usage numbers in a grief post). Helplines: recheck autumn 2027.
+- H remediated (47-48). "Play-tested" = on paper only; times are estimates. OWNER: play a few games with real groups before autumn 2027; timed results would be original data.
+- Orchestrator: removed /templates from templateUrls in wishes-teacher and nursing-home (not a template). Crossover check (H1/slug/keyword/template links/category) clean on all 50.
+- J remediated (46-48): competitor reading completed (grief 7, in-law 5, nieces 7). Grief post factsUsed now empty on purpose.
