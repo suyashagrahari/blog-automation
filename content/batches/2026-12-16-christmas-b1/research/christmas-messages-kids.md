@@ -19,3 +19,7 @@ Skipped: churchleaders (3), ncregister, childrensministry: sermons and op-eds.
 **Angle:** PLAN angle kept. Our own template uses a Nice List, so the post tells readers to fill it with actions.
 
 **Sources:** CDC milestones; Gunderson 2013 (PMC3655123; halloween picture-comments used the abstract for praise of effort, here it is the recorded-family design and the limits); Brummelman 2022 (PMC8943146); Church 1897. Not used: Gunderson 2018 follow-up (abstract only, used in halloween b6).
+
+## Remediation (17 Dec 2026)
+
+Restated Brummelman 2022 (PMC8943146) to say what was measured: movement in a VR task after a miss. The Sun quotation matches Wikisource. The CDC page returned 403 and PMC3655123 returned server errors. The abstract of PMC3655123 matches; the CDC claim and the Chicago-area detail rest on the writer's reading.

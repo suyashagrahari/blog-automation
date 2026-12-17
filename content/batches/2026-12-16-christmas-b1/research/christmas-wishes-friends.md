@@ -21,3 +21,7 @@ Counted: none of the seven has lines for a friend who doesn't celebrate, a neigh
 **Angle:** PLAN angle kept, plus the one-place friend.
 
 **Sources:** Dunbar 2016 (PMC4736918); Coleman 2021 (PMC8669570); Pew 2017 (second and last use in this batch). Not used: Huh 2025 on emoji (already used for that point in several halloween posts); Metskas 2024 preprint (halloween b1 made the reach-out point).
+
+## Remediation (17 Dec 2026)
+
+Added six lines for any friend (43 lines, seven groups) because the post lacked plain short wishes. Softened two claims about the BMJ card trial. Full text of PMC4736918 searched: 4.1, 13.6 and 27.6% match. PMC8669570 and Pew 2017 figures match.

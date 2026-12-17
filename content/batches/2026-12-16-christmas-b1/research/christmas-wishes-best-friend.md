@@ -17,3 +17,7 @@ SERP: serp-ddg.mjs, DuckDuckGo us-en (not Google). Rank 5 did not load, so rank 
 **Angle:** PLAN angle kept. Intent on the SERP is a list, so 41 lines come first.
 
 **Sources:** Emerson 1841 (Gutenberg 2944, opened); American Friendship Project (PMC11288408, full text; used in halloween b2 for a different point, share of friends living far away); Templeton 2023 (PMC9985966, full text). Rejected: Aknin & Sandstrom 2024 (halloween b3 made the same point); Liu 2022 JPSP (PDF and APA page not readable).
+
+## Remediation (17 Dec 2026)
+
+Reworded two lines that echoed the friends and girlfriend posts, cut an overclaim about silence, moved wording towards US usage. Full texts of PMC11288408 and PMC9985966 and the Emerson text were searched again: figures and both quotations match.
