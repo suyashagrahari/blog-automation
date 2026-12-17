@@ -302,7 +302,6 @@
     "Exactly one H1; no skipped heading levels",
     "1,500–1,800 words in contentMarkdown excluding FAQs, no padding",
     "Slug is not already taken in Strapi",
-    "3–6 outbound links, all fetched and verified to contain the cited fact",
     "Every outbound fact passes the \"would it stay without the link\" test",
     "Zero competitor links",
     "Wikipedia links: 0–2, entities only",
@@ -310,7 +309,6 @@
     "Every internal link is a real URL from TEMPLATE_LINKS",
     "At least 2 sources pass the **subject test** — about siblings / ritual / distance / the language / the platform behaviour, not merely about India or the internet",
     "At least 1 of those is peer-reviewed or scholarly, and open-access",
-    "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
     "At most 1 generic context statistic (PIB / TRAI / Census / MEA)",
     "No source URL appears in more than 2 posts in this batch; no domain in more than 3. **One exception: the date/festival reference** (e.g. a panchang for the festival date and muhurat). Every post in a festival batch may verify the same date — that is a fact-check, not a citation, and it has no cap. It only earns a place in `citation` where the post actually states the time; a post that merely mentions the date keeps it out of `sources` and `citation` entirely.",
     "Any paywalled citation records that only the abstract was read",
@@ -340,10 +338,18 @@
     {
      "item": "Slug short, hyphenated, lowercase, no stop words",
      "why": "PLAN.json fixes the slug and the exact keyword contains the stop word \"with\"."
+    },
+    {
+     "item": "3–6 outbound links, all fetched and verified to contain the cited fact",
+     "why": "Two of the three links (Oxford University Press) refuse automated requests, so the facts were checked against the abstracts on OpenAlex and not on the linked page. Closes when someone opens both in a browser."
+    },
+    {
+     "item": "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
+     "why": "The gift-receipt paper could sit in the what-christmas-gift-for-boyfriend post. The other two are specific to this topic."
     }
    ],
    "honestAssessment": "An answer engine could lift the months-together table and the sleeping-arrangements answer, since none of the six pages we read has either. The bands are our judgement and two of the three studies were read as abstracts. Elite Daily has an exact-match page, named experts and far more authority, so this depends on the practical wording being more useful."
   },
-  "generatedAt": "2026-12-17T21:33:47.701Z"
+  "generatedAt": "2026-12-17T21:44:52.851Z"
  }
 }
