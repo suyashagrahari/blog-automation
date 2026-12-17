@@ -23,3 +23,8 @@ PLAN angle kept.
 - Not used: unmarried-couple rituals paper (2011; abstract only, adds little); archives.gov storage page (domain at 3 uses); Library of Congress (403).
 Dates checked: 1 Dec 2027 Wed, 5 Dec Sun, 18 Dec Sat, 24 Dec Fri, 26 Dec Sun.
 Recheck autumn 2027: prices only.
+
+## Remediation (18 Dec 2026, fresh reviewer)
+- H2 fixed to "from 1 to 90 minutes" (list has 1- and 5-minute items); 12 items counted by script.
+- FAQ for couples apart changed: the shared-meal-on-a-call idea belongs to christmas-date-ideas-at-home.
+- PMC9296013, JACR rituals abstract (RePEc) and Pet Poison Helpline re-checked. Dates re-computed (1 Dec Wed, 5 Dec Sun, 18 Dec Sat, 26 Dec Sun 2027).

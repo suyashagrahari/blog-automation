@@ -26,3 +26,9 @@ PLAN angle kept.
 - Rejected: JPSP 2022 pooling paper (journal already in 3 posts), PMC9550889 (Italian property regimes), PMC9819871 (sleep and money, off topic), Fiese and Tomcho 2001 (couples married 9 years on average).
 Dates checked: 7 Nov 2027 Sun; Thanksgiving 25 Nov; 25 Dec Sat; 11 Dec Sat; 1-2 Jan 2028 Sat-Sun.
 Recheck autumn 2027: GOV.UK and SSA wording, prices.
+
+## Remediation (18 Dec 2026, fresh reviewer)
+- Removed Olson et al. 2023 (Journal of Consumer Research over cap). One look for an open-access replacement (Europe PMC joint account/pooling AND couples; newlywed AND holiday/in-law/ritual; findpapers newlywed money, in-law newlyweds): only Frontiers/SAGE, PLOS ONE (full) or off-topic. None added.
+- Budget re-added: 400+150+170+80 = 800; added the $300 version (150 + 56.25 + 63.75 + 30 = 300).
+- GOV.UK re-read: name must match booking; "do not book travel until you have a valid passport", new number. Body now says so. SSA: card by mail 5 to 10 business days after the request is complete.
+- Unsourced "flights cheaper in early December" claim replaced with "compare fares". Ornament FAQs reworded so they do not repeat the together post's dated-ornament keepsake.

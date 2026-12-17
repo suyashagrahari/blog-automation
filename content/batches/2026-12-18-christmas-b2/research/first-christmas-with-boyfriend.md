@@ -22,3 +22,9 @@ PLAN angle kept.
 - Rejected: MED/21319910 and MED/17144764 (banned, batch 1), PMC10783164 and PMC12016464 (Halloween first-together post), sliding-versus-deciding paper (Taylor & Francis).
 Calendar: Thanksgiving 2027 = Thursday 25 November (computed). 25 Dec 2027 = Saturday; 27 Dec = Monday.
 Recheck autumn 2027: prices only.
+
+## Remediation (18 Dec 2026, fresh reviewer)
+- Removed Ruth, Otnes and Brunel 1999 (Journal of Consumer Research was in 5 posts, cap 3). Looked once for an allowed open-access gift/dating source (Europe PMC title:gift AND romantic; relational uncertainty AND dating; findpapers "gift giving romantic partners"): only Elsevier/SAGE/Frontiers or PMC13603195, which 16 earlier posts already use for gift points. No replacement; the gift paragraph is now our advice.
+- Added OPM 2027 federal holiday table as the date check for Thanksgiving (Thu 25 Nov 2027).
+- Replaced "Six small things" list and one FAQ: the photo-in-the-same-spot, walk, food swap and Christmas Eve present ideas duplicated first-christmas-together-ideas. "Open something together on a call" also cut (at-home owns it).
+- Interpersona abstract and Baxter and Bullis abstract (OpenAlex) re-checked.

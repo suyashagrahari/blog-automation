@@ -23,3 +23,7 @@ PLAN angle kept.
 - europepmc.org answers scripts with 403 but opens in a browser; text was read through NCBI.
 Counts by script: 5 evenings, 15 smaller ideas, 10 award names. Songs at 3.5 min: 45→13, 60→17, 30→9, 90→26, 120→34.
 Recheck autumn 2027: FoodSafety.gov 2-hour and 3–4 day rules; prices.
+
+## Remediation (18 Dec 2026, fresh reviewer)
+- SocArXiv k7nxm re-opened (OSF API, full PDF): 43.8 min (men, p<0.05) / 34.3 min (women, p<0.10) more talk; very satisfied couples "tend to watch less TV together". Still a preprint (no journal DOI in Crossref): body and keyTakeaways now say "not peer reviewed".
+- PMC9951155, PMC12143106, FoodSafety.gov re-checked; song counts and timelines re-computed. Template claims match template-spec.

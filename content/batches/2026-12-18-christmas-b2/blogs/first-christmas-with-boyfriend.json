@@ -322,7 +322,8 @@
     "article.faqs drives the FAQPage the renderer builds, and matches it exactly",
     "categorySlug matches a real Strapi category slug",
     "templateUrls all exist in TEMPLATE_LINKS",
-    "Batch JSON validates against references/article-json-schema.md"
+    "Batch JSON validates against references/article-json-schema.md",
+    "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch"
    ],
    "failed": [
     {
@@ -339,14 +340,10 @@
     },
     {
      "item": "3–6 outbound links, all fetched and verified to contain the cited fact",
-     "why": "Two of the three links (Oxford University Press) refuse automated requests, so the facts were checked against the abstracts on OpenAlex and not on the linked page. Closes when someone opens both in a browser."
-    },
-    {
-     "item": "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
-     "why": "The gift-receipt paper could sit in the what-christmas-gift-for-boyfriend post. The other two are specific to this topic."
+     "why": "The Human Communication Research link (Oxford University Press) refuses automated requests, so the 1986 turning-points figures were checked against the abstract on OpenAlex, not on the linked page. The Interpersona PDF and the OPM 2027 holiday table were opened and match. Closes when someone opens the OUP page in a browser."
     }
    ],
-   "honestAssessment": "An answer engine could lift the months-together table and the sleeping-arrangements answer, since none of the six pages we read has either. The bands are our judgement and two of the three studies were read as abstracts. Elite Daily has an exact-match page, named experts and far more authority, so this depends on the practical wording being more useful."
+   "honestAssessment": "An answer engine could lift the months-together table and the sleeping-arrangements answer, since none of the six pages we read has either. The bands are our judgement, one of the two studies was read as an abstract, and the 1999 gift study was removed in remediation (journal over cap) with no open-access replacement, so the gift advice now rests on our judgement alone. Elite Daily has an exact-match page, named experts and far more authority, so this depends on the practical wording being more useful."
   },
   "generatedAt": "2026-12-17T21:44:52.851Z"
  }

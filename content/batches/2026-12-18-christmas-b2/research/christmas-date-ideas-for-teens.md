@@ -24,3 +24,9 @@ christmas-ideas-for-teens is for parents by age band; christmas-first-date-ideas
 - Rejected: PMC2078586 (fits group dating well but discusses sexual activity; unsuitable link for a teen page); PMC13106105, PMC13643634 and CDC teen page (used in the Halloween teen post); Childline (403, not bypassed).
 Counts by script: 8 + 7 + 7 = 22; under $10 = 15.
 Recheck autumn 2027: IIHS table (Kansas, California), love is respect number, prices.
+
+## Remediation (18 Dec 2026, fresh reviewer)
+- UK support: NSPCC page 403 (not bypassed); The Mix get-support page opened: PeerChat with trained peer supporters; urgent support by texting THEMIX to 85258, free, 24/7. Added with link. Recheck autumn 2027.
+- Roisman 2009 wording fixed: 45.3% had group dates and 46.9% dates for two (each under half), not "a pair or a group" combined.
+- IIHS Kansas 9 pm-5 am and California under-20 passenger rule re-checked (Dec 2026 table). love is respect 866-331-9474 and 24/7 re-checked.
+- Premium link now asks for everyone's OK before group photos are shared.
