@@ -14,3 +14,4 @@
 - B remediated (47-48). wife: 3 of 4 papers abstract-only.
 - C remediated (48-49). OWNER: Oct 2027 recheck USPS/Royal Mail dates and US customs ($800 exemption ends by law 1 Jul 2027; $100 gift exemption confirmed Dec 2026). Nov 2027 recheck the Eve opening table. USPS-Canada suspension true but cut as seasonal. Prices are our estimates.
 - G: 5 caption rows 48ish. Hashtag limit: @creators says 5, developer page 30; post states both. UNICEF page in baby+kids (cap 2). One attempt to fetch Meta as Facebook crawler was blocked by auto mode, not retried.
+- E remediated (47-48). "Christmas Bells" first printed Feb 1865, not 1864. Nursing home: dementia lines need a read by someone with dementia-care experience. card-ideas needs real photos. Moore line: quotes-cards cites 1844 "good night"; famous + kids cite 1912 "good-night" (valid).
