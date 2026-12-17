@@ -12,7 +12,7 @@
 | Romper | 1,600 | 18 numbered H2s | After 3 paragraphs | Forbidden word, candle naming, present stacking, cocktails | Exact keyword, big domain, updated 2024 | No times or player numbers per game; drink penalties |
 | LoveToKnow | 2,150 | Groups, then H3s with steps | After 2 paragraphs | People hunt, sticker stalker, plate drawing, 7 one-minute games | Best step-by-step rules of the five | Built for a party, not a small group; prompts in a PDF |
 | Game Rules | 2,650 | 35 H3s in classic / drinking / funny | After 2 paragraphs | Taboo cards, emoji quiz, 10 drinking games | Games authority, sample prompts | "12 Days of Shots" with no safety line; no times |
-| Camille Styles | 1,640 | 15 H2s, first person | After 4 paragraphs | Warm voice, Scattergories, phone hunt | Domain, readable tone | 2 or 3 players not considered; printables sold or linked elsewhere |
+| Camille Styles | 1,640 | 15 H2s, first person | After 4 paragraphs | Warm voice, Scattergories, phone hunt | Domain, readable tone | 2 or 3 players not considered; printables linked elsewhere |
 
 **Table stakes:** charades or sketching, would you rather, two truths, never have I ever, spoons, pong, wrapping race. All are here except charades, which the family post owns.
 
