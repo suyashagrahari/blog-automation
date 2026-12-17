@@ -30,3 +30,10 @@ Searched without a fitting open paper: husbands unseen household work appreciati
 
 ## Recheck in autumn 2027
 Cost estimates only.
+
+## Remediation (18 Dec 2026, fresh reviewer)
+- PMC9551243 re-read in full: the text group's edge over all other conditions was small and only in connectedness and support; the authors call that hypothesis "mostly unsupported". The old line overstated it. The section now answers "does a text count?", which is a different point from the one halloween-love-letter-for-girlfriend makes with this paper (private vs public).
+- UGA articles re-read: 468, phone survey, "most consistent significant predictor", Barton's question and the bedtime/conflict caution all match.
+- Added a 4-line romantic group (52 -> 56 lines, 13 -> 14 groups; ItemList, metaTitle, excerpt, takeaways updated) and a 60-word sample message, because The Knot and LoveToKnow have romantic lines and a longer message and this post had neither.
+- Cut or rewrote 6 greeting-card lines. The Ultra anchor no longer echoes the 12-months idea in merry-christmas-wishes-2027.
+- Searched for a husband-specific source: 7 queries. jomf.70029 is banned (batch 1). PMC13072604 makes the same routines-over-holidays point in halloween-ideas-for-husband and many older posts, so it was not used. The swap test is now recorded as failed.

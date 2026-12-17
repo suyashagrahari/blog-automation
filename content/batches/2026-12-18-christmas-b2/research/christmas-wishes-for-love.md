@@ -31,3 +31,9 @@ Searched without a usable open source: pet names in couples, first declaration o
 
 ## Recheck in autumn 2027
 Nothing time-sensitive.
+
+## Remediation (18 Dec 2026, fresh reviewer)
+- Removed PMC12221082: halloween-ideas-for-boyfriend already uses it for the same point (expressing love leads to feeling loved). Links now 3 (PMC4818109 plus two Wiktionary entries).
+- PMC4818109 Table 1 re-read: cares for them 0.97, told they are loved 0.95, wants to know where they are at all times 0.44 (consensus False). Wiktionary darling (OE dēorling) and sweetheart (ME swete hert; Q2 1599) also re-read.
+- First-time rules relabelled in the H2 and body as our suggestions. Added a 70-word sample message (ODM Daily and SwifDoo have paragraph messages). Replaced 6 greeting-card or UK-only lines (bins, kettle, mate, roast potato). The tone table was recounted (8 and 10 words for the new cells).
+- Fixed the sameAs for Romance: Q1189047's enwiki page is "Romance".

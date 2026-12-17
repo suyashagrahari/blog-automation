@@ -32,3 +32,8 @@ Matches the plan: usable short lines first.
 
 ## Recheck in autumn 2027
 Nothing time-sensitive. Platform limits are left to christmas-captions-instagram.
+
+## Remediation (18 Dec 2026, fresh reviewer)
+- All 120 recounted by script: 12 groups, two at each length 1-5, no duplicates. 24 weak or reused lines replaced, including "Plus one.", "Shoes off.", "Boots on." and "Coffee first." (all in earlier posts) and "Gravy on everything." (in b1 christmas-captions-instagram). Multi-word lines checked against all Halloween/Christmas posts and the five competitor pages: no matches. Table averages recomputed; the 2-word average is now 16.
+- Competitor claims re-checked on 18 Dec 2026: Adobe's short list includes an 11-word line ("Joy to the world, and to this little corner of it."). Bare "Tis" appears on Adobe, The Knot, CapCut and Romper; LanguageTool uses the apostrophe. So 4 of 5 holds.
+- Cut the academic-title paper (PMC4555861) as an off-topic aside. Softened the emoji paper wording to its themes.

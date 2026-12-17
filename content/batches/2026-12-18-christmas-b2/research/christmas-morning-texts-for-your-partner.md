@@ -26,3 +26,8 @@ Considered and not used: PMC12926883 (bedtimes of older couples, not mornings), 
 
 ## Recheck in autumn 2027
 Weekday (Saturday) and time-zone offsets.
+
+## Remediation (18 Dec 2026, fresh reviewer)
+- The Ultra passage was reworded so it no longer shares the doors-from-December-14 phrasing with merry-christmas-wishes-2027. It stays true to template-spec (one door a night from 14 Dec at their midnight, last on the 25th).
+- Time-zone table recomputed for 25 Dec 2027 with IANA zones: London 3 a.m. Sat, Chicago 9 a.m. Sat, Los Angeles 11 a.m. Sat, Mumbai 9:30 p.m. Fri, Sydney 4 p.m. Fri, all New York times. NIST, NIOSH (last reviewed 31 Mar 2020) and the dream study (204 analysed, voice recorder, 15 days, "rapidly lost") were re-read.
+- 4 card-like lines replaced. The sticky-note capacity is labelled as our estimate and now reads "about a dozen" words, because two lines run past ten. UK phrasing (kettle, ring me) changed.

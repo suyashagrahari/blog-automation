@@ -26,3 +26,8 @@ Not used: PMC8794835 (reply speed; about spoken gaps, full text would not load),
 
 ## Recheck in autumn 2027
 Weekday of December 25 (Saturday).
+
+## Remediation (18 Dec 2026, fresh reviewer)
+- The Pew blocking point (25%) overlapped halloween-texts-to-send-your-crush, so it was replaced with a different finding from the same page, read 18 Dec 2026: to ask someone out, 52% in person, 24% by text, 15% by phone; 26% would wait to be asked; 47% of girls vs 6% of boys. Pew is at 3 posts in this batch, the cap, and not over it.
+- The ladder table and the two-day wait are now labelled in the body as our suggestions. Added a "meet somewhere public" habit for teens. Mince pie lines changed to pie for US readers. Love is Respect's description checked on its About page (a National Domestic Violence Hotline program for ages 13 to 26).
+- Spanish paper re-read: N = 2,400, profiles 1 (261) and 2 (907) = 48.7%; older, more experienced teens rated themselves more skilled. It is cross-sectional, so "seems to get easier" replaces "gets easier".
