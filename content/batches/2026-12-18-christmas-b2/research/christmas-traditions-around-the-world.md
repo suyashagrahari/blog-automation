@@ -24,3 +24,9 @@ Refused or missing: sweden.se old URLs, Museum Wales, Smithsonian, Britannica, l
 
 ## Recheck autumn 2027
 National Museum of Iceland programme URL and hours; Kraków crib date; BBC figure is from 2016.
+
+## Remediation (18 Dec 2026, fresh reviewer)
+- Re-opened and confirmed: UNESCO szopka (01362: first Thursday of December, 19th century, museum Dec-Feb; 2 Dec 2027 is a Thursday), National Museum of Iceland (11 am, gifts in shoes, Yule Lasses on weekends), sweden.se/culture/celebrations/lucia-in-sweden (1927, died 304, glögg alcohol-free variants; updated 13 Nov 2026), Gutenberg 9364 Letter 30 (24 Dec 1840), PMC8322637 (Simbang Gabi 16-24 Dec, usually 4 am), finland.fi (three-quarters, 1920s), Ukraine.ua (12 meatless dishes, kutia, didukh), zakon.rada.gov.ua 3258-IX (14 July 2023, 25 Dec), UNESCO Bram/Sambai, BBC 2016, KFC Global, Japan Cabinet Office holiday CSV (no December holiday 2026-27), ENA 6 Jan 2026 (genna game to sunset, 40-day fast, feast).
+- KFC: conflict now stated plainly (BBC: spokeswoman credits manager Okawara; KFC Global: unnamed sales-team member). 
+- Cut or reworded what could not be re-opened: TODAY 2017 curator (URL not recorded, not found): spider dating and table row removed; Urbania "3 to 6 January" and the Magi line (not on Italia.it page); tella/tej (not on ENA page); "ordinary working days" in Japan (24 Dec 2027 is a Friday, 25th a Saturday) replaced with "not a public holiday".
+- Genna 2028: computation puts Tahsas 29 on 8 Jan 2028 (Ethiopian leap year); kept 7 January, owner to recheck.

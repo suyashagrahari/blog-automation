@@ -21,3 +21,9 @@ Not reached: dictionary.com (403 on three URLs). Omniglot is in the top 10, so i
 
 ## Owed
 Native-speaker review of every line; audio.
+
+## Remediation (18 Dec 2026, fresh reviewer)
+- 33 greeting bullets recounted by script. Wiktionary re-read (raw entries): Natal (via Malay from Portuguese), joulu (from Proto-Norse), Vánoce (partial calque of Weihnachten), kerstfeest (Kerst "Christ" + feest), Božić (diminutive of bog, baby Jesus), Crăciun (unclear), Késhmish (from English), Nollaig/Nadolig (Latin natalicia), बड़ा दिन ("big day"), Wesołych Świąt (Christmas, Easter, holidays). 135 translation lines under "merry Christmas". Korean ㄹ rule checked in the writer's saved korean.go.kr page (live host did not resolve today).
+- Phone-share fact kept: it backs a concrete step (preview scripts on a phone); "across all occasions" added.
+- Premium anchor changed so it no longer repeats the German/federal "voice on a radio" anchors.
+- Owner: "the template's buttons and scenes are in English" is inferred from template-spec copy, not stated in it; confirm. Native review of every line still owed; say-it guides for Icelandic, Navajo, Armenian and Vietnamese are the roughest.

@@ -26,3 +26,9 @@ IJERPH bedtime study in northern England (PMC8431293): journal at cap. Akacem 20
 
 ## Recheck autumn 2027
 NORAD release for 2027 hours; sunset times unchanged (astronomical).
+
+## Remediation (18 Dec 2026, fresh reviewer)
+- Re-checked: USNO rstt API for 24 Dec 2027 (NY 16:33, Chicago 16:24, LA 16:49, London 15:55: all match); 24 Dec 2027 = Friday; NORAD release (4 am-midnight MST, recorded line to 3 am); Mindell 2015 at PMC (10,085 mothers, 13 countries/regions, ages 0-5, online BabyCenter recruitment, dose-dependent, 1-2 nights/week worst on some variables).
+- Sleep advice kept inside the study: removed the screens-in-the-last-half-hour advice and the "bright screen works against the dim house" claim (no light/screen study cited); body now says the survey was online.
+- Santa safety: removed "put a stocking where an early riser can reach it", the Premium "letter signed by Santa" line and "assemble anything with batteries" (parent-as-gift-bringer cues).
+- Premium kids-mode wording now per template-spec (question and certificate change).

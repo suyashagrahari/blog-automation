@@ -31,3 +31,9 @@ Queries: family rituals identity; stepfamily rituals; intergenerational transmis
 
 ## Recheck autumn 2027
 Retraction status of the 2016 paper; Hanukkah date at a Jewish calendar site; template pages.
+
+## Remediation (18 Dec 2026, fresh reviewer)
+- Removed Sezer, Norton, Gino & Vohs 2016 (RePEc) and the Scientific American report of the same work, per the owner ruling. Research section rewritten as our own advice plus the Spain grandparents survey (full text re-read at PMC: 357 grandparents, 8 northern provinces, 80.4 / 78.7 / 67.9 / 15.7% confirmed; "festive leisure" is celebrations and outings, not Christmas, now said in the body).
+- Replacement search (one look): Europe PMC OA title/abstract queries (family rituals + holiday/Christmas; stepfamily rituals; interfaith holidays; family leisure) and one WebSearch. Rejected: Curr Psychol 2022 Chinese students (weak fit), Health Promot Int family-meal study (off topic), UConn Today (cites a Gino co-authored study, unsuitable line), APA 2002 release (Fiese 2002, spent in b1), raisingchildren.net.au (403), Chabad/timeanddate Hanukkah pages (403/404).
+- Added USCCB 2027 liturgical calendar PDF (First Sunday of Advent 28 Nov 2027; St Nicholas Mon 6 Dec) as date reference. All weekdays recomputed; USNO solstice 22 Dec 02:42 UT re-read; Hanukkah first candle 24 Dec 2027 confirmed (hebcal converter, not cited).
+- Subject test and swap test now failed honestly.

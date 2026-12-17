@@ -31,3 +31,9 @@ Not read: FedWeek (403), NC PDF (not extractable), publicholidays.com, saturdayg
 
 ## Re-check in autumn 2027
 OPM, USPS, Federal Reserve, NYSE pages; any executive order for 23 or 27 December.
+
+## Remediation (18 Dec 2026, fresh reviewer)
+- Federal Register API (presidential documents, terms "closing of executive departments", "Half-Day Closing", "closing government departments agencies", "December 23/24/26/27"), 1994 onward. Christmas closing orders: Dec 26 1997 (EO 13068); half day Dec 24 1998 (13109); Dec 24 2001 (13238); half day 2002 (13281); Dec 26 2003 (13320); Dec 24 2007 (13453); Dec 26 2008 (13482); half day 2009 (13523); Dec 24 2012 (13633); Dec 26 2014 (13682); half day 2015 (13713); Dec 24 2018 (13854), 2019 (13900), 2020 (13965), 2024 (14129); Dec 24 + 26 2025 (14371); Dec 24 2026 (14444, signed Dec 11). None in the weekend-Christmas years 1994, 1999, 2004, 2005, 2010, 2011, 2016, 2021, 2022. The draft listed only 2018-2026; corrected.
+- 6103(b)(1) and OPM in-lieu-of fact sheet re-read: Mon-Thu -> Thursday; Sun-Thu -> Thursday or Sunday if Saturday is the deemed Sunday; Tue-Sat works the Saturday; part-time none, administrative leave optional (63 Comp. Gen. 306). EO 11582 Feb 11, 1971 for Sundays. OPM 2027 table: Fri Dec 24; 2028 table: Fri Dec 31.
+- USPS: the writer's cached fetch was a 404; the quoted line was re-verified today at about.usps.com/newsroom/events/ (2027 table). NYSE (Dec 24 observed; no New Year 2028 holiday), FRB (Saturday -> Banks open Friday), DOL, Florida 110.117 re-read. CRS R41990 (1870 DC, 1885 all) checked in the writer's saved EveryCRSReport copy; live CRS 403. Texas page did not render; public.law copy stands.
+- Weekdays recomputed by script. Phone-share fact cut.
