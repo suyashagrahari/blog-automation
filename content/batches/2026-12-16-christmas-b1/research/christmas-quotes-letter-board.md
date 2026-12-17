@@ -27,3 +27,10 @@ Secondary keyword added hometalk.com, awortheyread.com, brit.co, hobbylobby.com.
 Scripts asserted each group's maximum characters per line and the missing letters. ADA text and the Journal of Vision full text were opened.
 
 Not used: MUTCD sign lettering (already cited in a Halloween signs post), retailer letter-set contents (store pages are barred as sources), film lines and lyrics.
+
+## Remediation (17 December 2026)
+- Reading-distance content removed (table column, paragraph, takeaway, FAQ): it repeated the ADA height rule used in halloween-sayings-for-signs. The table now shows a saying that fits each board, and distance is a test at home. The ADA page is cited only for line spacing (703.5.9, re-read).
+- Two sayings replaced because christmas-quotes-short has the same lines ("One more carol, then bed", "Saved you the good chair"). Tally re-run: 939 letters, E 14.1%, S 8.6%, W 2.9%.
+- "E is the first to go" became "the one you need most": a count of demand does not show what a set supplies.
+- The per-saying maximum now includes A (5), which had been missed.
+- Norvig's percentages and the Journal of Vision statement on capitals were re-read. No book quotations on this page, so none shared with christmas-quotes-cards.

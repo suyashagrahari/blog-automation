@@ -293,10 +293,10 @@
         },
         {
           "item": "At least one table column uses first-party data",
-          "why": "Structural: the table holds our own scripted character counts of the lines on the page, which is original data but not SubhSandesh usage data."
+          "why": "Structural: the table holds our own scripted character counts of the lines on the page, which is original data but not SubhSandesh usage data. Re-check after the database query planned for January 2027."
         }
       ],
-      "honestAssessment": "Useful and different in one clear way: every line obeys a stated limit and is sorted by it, which none of the five pages read does. One competitor, graciousquotes.com, already checks sources well and is longer, and Adobe, Shutterfly and The Knot have far more authority. The 60 new lines are the part most likely to be used, and they are not famous, so people wanting a known name have only 10 to choose from."
+      "honestAssessment": "Useful and different in one clear way: every line obeys a stated limit and is sorted by it, which none of the five pages read does. One competitor, graciousquotes.com, already checks sources well and is longer, and Adobe, Shutterfly and The Knot have far more authority. The 60 new lines are the part most likely to be used, and they are not famous, so people wanting a known name have only 10 to choose from. No first-party data supports the page beyond one phone figure."
     },
     "serp": {
       "tool": "WebSearch, mode standard (US index), one query; serp-ddg.mjs returned no parsed results",

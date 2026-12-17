@@ -27,3 +27,7 @@ The Conversation 2020 (full text); Human Ecology Research 2026 (full text opened
 
 ## Intent note
 The SERP wants copyable lines first, so method and studies come after the list. The PLAN angle held.
+
+## Remediation (2026-12-17)
+- 20 captions that fit any evening out or any holiday were rewritten with a Christmas detail; count still 57 in 10 groups (script-checked).
+- Sources reopened. The 2026 dyadic study abstract also reports a negative link for women's relationship updates and mixed messaging results; the body had left both out and now states the first and drops the messaging claim.
