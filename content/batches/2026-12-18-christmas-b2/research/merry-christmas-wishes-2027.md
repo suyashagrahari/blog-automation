@@ -33,3 +33,9 @@ Searches with no usable result: "personalized text message versus generic messag
 
 ## Recheck, November 2027
 Eclipse line and other year-event lines; OPM table.
+
+## Remediation (18 Dec 2026)
+- Weekdays recomputed by script: Saturday Christmases 2021, 2027, 2032; Dec 24 and Dec 31 2027 Fridays; Jan 1 and Jan 8 2028 Saturdays. OPM re-read: 2027 Christmas observed Fri Dec 24; 2028 table lists Fri Dec 31, 2027 as New Year's Day (added to the table).
+- NASA re-read: 2 Aug 2027 total; visibility list excludes North America (now said); "best morning" changed to "best day" (totality is midday or later in Spain and Egypt).
+- Aknin and Sandstrom: 42.6 words is Study 4 (N = 453), not Study 3; Study 7 is 194 people on a UK campus, mean age 23. Body, FAQ and takeaway corrected.
+- Replaced generic/sibling-overlapping lines (casserole, dishwasher, group chat, flexible Fridays). One findpapers search for the swap test: nothing.

@@ -17,3 +17,4 @@
 - J Consumer Research is in FIVE posts (mom, married, first-bf, gift-bf, gift-gf; jcheck can't see non-PMC links): G reviewer removes it from married and first-bf.
 - C remediated (46-48). OWNER: recheck Apple 14-day limit + Army page autumn 2027; watch GSC for overlap of bf-long-distance with b1 christmas-message-long-distance-relationship. TIME's altered Dickens wording rests on the writer's reading.
 - D remediated (46-47). Husband: 916-student paper was overstated, fixed. Captions: 24 lines replaced, all recounted. SITE ISSUE for owner: /blog/<unknown-slug> returns HTTP 200 "Post not found" (soft 404).
+- A remediated (46-47). Fixed: wrong study number, eclipse visibility, false cause in new-year window, eCFR rule now exact, "64%" not in paper. Wikidata IDs in sister/parents unchecked (429). OWNER recheck Nov 2027: OPM table, eCFR $10, overseas mail dates.

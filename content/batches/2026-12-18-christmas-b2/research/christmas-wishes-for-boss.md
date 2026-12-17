@@ -31,3 +31,7 @@ Considered and not used: PMC9823252 (company parties, used in Halloween batches)
 
 ## Recheck
 5 CFR 2635.304 dollar limit in November 2027.
+
+## Remediation (18 Dec 2026)
+- eCFR 2635.203(b)(2) and 2635.304(a), (c) Example 2 re-read. Body now states the rule exactly: non-cash items of $10 or less per occasion, food shared in the office, and a few other exceptions; no collection for a Christmas gift. Limited to federal executive branch staff.
+- PMC13296320 full text: sample is 272 employees in China; the brooding measure also went with more help for coworkers. Both now disclosed; "you may be the one who pays" cut as overclaiming.

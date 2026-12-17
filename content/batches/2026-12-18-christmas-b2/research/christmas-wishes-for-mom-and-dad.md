@@ -30,3 +30,8 @@ Considered and not used: PMC13476080 and PMC12937751 (used in several earlier ba
 
 ## Recheck
 Nothing seasonal.
+
+## Remediation (18 Dec 2026)
+- PMC4807606 full text: "64% text or e-mail" is not in the text; replaced with the paper's "two thirds had texted". Sample (Philadelphia area, 28% ethnic minority, 2013 diaries) disclosed.
+- NIA page footer says "Content reviewed: July 15, 2024", not 26 Jan 2026; date and quote ("may find it helpful") corrected. German divorce sample disclosed in the body.
+- One findpapers search for a more specific bereavement source: only general papers or SAGE (Omega, banned). Swap test stays failed.

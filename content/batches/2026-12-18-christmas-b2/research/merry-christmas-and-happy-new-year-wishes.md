@@ -4,7 +4,7 @@ SERP: two WebSearch calls (standard, US index), 18 Dec 2026. Order is not a Goog
 
 Not readable: WordStream 403, Minted 403, Paperless Post 406, Alibaba 404, Adobe UK 404, 1-800-Flowers ?p= link and Rosemood now open other pages.
 
-## Pages read in full: 5 (Hallmark and Adobe "Christmas card messages" read in large part)
+## Pages read: 6 (corrected in remediation from 5, per the writer's own count of six; the five in the table were read in full, Hallmark and Adobe "Christmas card messages" in large part)
 
 | Page | Words | Main points and structure | Answer position | Formats | Why it ranks | What it misses |
 |---|---|---|---|---|---|---|
@@ -31,3 +31,7 @@ Not searched: EEBO, newspaper archives (loc.gov returned 403 to automated access
 
 ## Recheck
 Nothing seasonal except the 2027 weekday sentence.
+
+## Remediation (18 Dec 2026)
+- Pages read corrected to 6 (see header). All four dated uses re-read at Wikisource and match: Swift entry 21 (Dec 1710), Edgeworth 26 Dec 1814, Dickens preface 17 Dec 1836 ("an old form"), Stevenson 5 Dec 1893. Wording now "the earliest we found", never "first"; the table credits the capitalised form to Edgeworth and Stevenson (Swift and Dickens wrote it lower case).
+- Fixed: "both Saturdays, so the window is six days" (false causation); "four dated letters" (Dickens is a preface); the edit-and-republish claim now names only the simple card (template-spec states it there).

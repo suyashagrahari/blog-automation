@@ -31,3 +31,7 @@ Considered and not used: PMC6840490 and PMC10737722 (conference abstracts only),
 
 ## Recheck
 Overseas mailing dates in November 2027.
+
+## Remediation (18 Dec 2026)
+- Full text of PMC7012710 (J Family Psychology) now read: white rural Midwestern sample, 90% aged 59 to 70, sister pairs warmest (post-hoc). PMC11910747: predominately White working- and middle-class families from one US state. Samples disclosed in the body.
+- Added a grieving-sister set (2 lines), so counts are now 41 + 4 + 10 = 55 (title, meta, ItemList updated). Opening example changed to avoid the ham joke in the 2027 post.
