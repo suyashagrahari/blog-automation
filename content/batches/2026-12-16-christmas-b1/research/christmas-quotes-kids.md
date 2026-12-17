@@ -27,3 +27,11 @@ SERP tool: WebSearch, mode standard, one query, 16 December 2026 (`serp-ddg.mjs`
 Matched in Gutenberg 17135, 10607, 76703, 2670, 289, 70516, 520. Moore poem counted at 539 words.
 
 The Pooh "togethery" line was left out because "Christmas" is absent from both story books. No lines or design reused from the Halloween kids post.
+
+## Remediation (17 December 2026)
+- All 9 classic lines matched again at Project Gutenberg. Age-band word counts and the 539-word Moore count re-run by script.
+- Fixed a factual error: the post said nobody was told about the memory test. The paper says the adults knew and the children did not.
+- Replaced two lines: "Ten more sleeps." also appears on the letter-board page, and the puddle line was too close to one in christmas-quotes-cards.
+- Added the touch-device share. factsUsed is now 2.
+- No quotation in the body is shared with christmas-quotes-cards. One FAQ answer here quotes Moore's last line, which that page also uses.
+- For the owner: the parent comparison in the study has p = .081 after correction in the results section, although the abstract calls it significant. The post gives the averages and does not say "significant".

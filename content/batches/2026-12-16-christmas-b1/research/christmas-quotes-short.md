@@ -27,3 +27,9 @@ Honest note: graciousquotes.com already verifies sources. Our difference is leng
 Word and character counts: script, plain whitespace split. Source matches: Gutenberg 77809, 289, 721, 10, 37106, 6016, 2776, 14572, 10592. "Remembrance" absent from Gutenberg 46; "Christmas" absent from Gutenberg 67098 and 73011.
 
 Dropped: Mabie's "conspiracy of love" line and Keller's line (both over 10 words); Franklin's "continual Christmas" (no original opened).
+
+## Remediation (17 December 2026)
+- All 10 book quotations matched again at Project Gutenberg, including both Ferber passages. All 70 lines re-counted: 10 words or fewer, and the table's longest and average character counts are right.
+- Both studies opened in full-text PDF. The "pudding" comparison is our own inference and is now worded that way. An unsupported claim that most people read captions in one glance was cut.
+- factsUsed stays at 1: see the audit.
+- No quotation is shared with christmas-quotes-cards (both quote van Dyke's *The Spirit of Christmas*, but different sentences).

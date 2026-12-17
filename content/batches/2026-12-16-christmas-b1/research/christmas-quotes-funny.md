@@ -28,3 +28,11 @@ Counted: Victor Borge on 6 of 6, Johnny Carson on 5 of 6, a book title with year
 Matched in Gutenberg 3200, 1993, 2830, 33174, 22537, 6340, 12444, 908 and archive.org OCR of *Abe Martin of Brown County*. The Hubbard "useful for Christmas" and "packs up and tears out" lines were not in the 1907 or 1914 books searched.
 
 George Ade (named in the plan): no usable Christmas line found in *Fables in Slang*. Ambrose Bierce: none found. Leacock's 1918 "Babylon" line was left out for length.
+
+## Remediation (17 December 2026)
+- All 14 book lines, plus Shaw's, matched again at Project Gutenberg and the Internet Archive. 35 + 14 = 49 confirmed by script.
+- Fixed: the *Toaster's Handbook* text opened is the 1916 edition, not 1914. Dates and the H2 range were changed.
+- Fixed: the intro and FAQ said everything was fine for children, but several lines give Santa away and one jokes about murder.
+- Cut an unsupported sentence that funny lines "do best in December".
+- The Twain telephone date still rests on twainquotes.com alone; the 1890 newspaper was not seen, and the post says so.
+- No quotation is shared with christmas-quotes-cards. factsUsed stays at 0.

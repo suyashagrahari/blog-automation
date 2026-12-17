@@ -28,3 +28,11 @@ Not readable: adobe (403, or a generic page), wikiquote (429), xavier (404), day
 Primary texts opened: Wikisource (Sun 1897; George V 1932), Project Gutenberg 17135 and 46, Keller *Out of the Dark* (archive.org OCR), Coolidge Review full text, UCSB Presidency Project, NASA. Institutional: IWM, royal.uk, Churchill Society, Vodafone. Quotations from 17135, 46, 18908 and Keller were matched by script.
 
 Dropped because not verified: Sherman's 1864 telegram to Lincoln; publication dates for the Haskins poem.
+
+## Remediation (17 December 2026)
+- Every quotation re-checked at its source. Word counts re-run by script: Coolidge 61, Eisenhower 58, Apollo 8 30, George V 230, Sun 417.
+- The Imperial War Museums page returned 403 on re-check, so the truce entry now cites the Commonwealth War Graves Commission page, which quotes Walkinton in full. The "kickabouts" sentence was cut because that page does not support it.
+- Added Edward Owens, *The Family Firm* (University of London Press, 2019, CC BY-NC-ND), read in full-text PDF. This closes the scholarly-source item.
+- NASA is named but no longer linked, to stay within 6 outbound links.
+- The Haskins attribution is general knowledge: the royal.uk page does not name her in the parts read.
+- Shared with christmas-quotes-cards: Moore's last line and Tiny Tim's line. Kept, because both are entries in a list of famous messages.
