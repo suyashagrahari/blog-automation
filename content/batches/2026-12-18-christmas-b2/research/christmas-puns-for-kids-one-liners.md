@@ -31,3 +31,10 @@ Queries: children homonym comprehension; puns wordplay humour development; lexic
 
 ## Recheck autumn 2027
 Template pages (wax seal, cracker joke, 12 doors).
+
+## Remediation (18 Dec 2026, fresh reviewer)
+- SERP rechecked with one WebSearch (standard, US): Countryfile and Mom Loves Best are results 15-16, not in the first ten. Mental Floss (in the ten) was checked for overlap only. "Pages read in full: 5" stands, but two came from outside the first ten.
+- Punchlines checked against Care.com, Countryfile, Mental Floss, Scary Mommy, Mom Loves Best and Fatherly (corny jokes): no line lifted. Five lines replaced; 48 recounted by script.
+- JABA full text re-read (BioC): 6-13 sessions (mean 9.75), Phil and Gloria (home, older sibling) kept mastery at 2 weeks, Mitch and Hailey (preschool) needed a second phase of 4 and 7 sessions; "I've already heard that one" verified; prompts are leading question, specific question, drawing. Body wording corrected from "a simple rule".
+- Kao et al. re-read at PMC: 435 sentences, no funniness difference between identical and near homophone puns, distinctiveness separates the funniest. Verified.
+- Ultra passage rewritten: written for a partner, not for children.
