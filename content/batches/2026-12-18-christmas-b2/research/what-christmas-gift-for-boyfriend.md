@@ -24,3 +24,6 @@ Read in full. It is a format essay (shared date, privacy, reuse) built on older 
 - Ugeskrift for Læger 2025: full text read in Danish. halloween-b7 boo-basket uses its long-card result, so this post uses only the "hard to find" story result (+3.23). Gifts were not opened, so the gift-card vs syringe result is NOT used: it says nothing about gift cards.
 - Rejected: EconStor papers on deadweight loss (bot wall, not bypassed); UCF copy of AER comment (403); Behav. Sci. 2026 surprise paper (used in three Halloween posts).
 Recheck autumn 2027: parks pass price.
+
+## Remediation
+Reviewed 18 Dec 2026. Ideas rewritten with a thing to check on each; items shared with the sibling posts (boot resoling, margin-notes paperback, shaving soap, photo prints) removed. NPS page and Danish trial re-read: participants confirmed as the authors' friends and family. Baskin 2014 and Dunn 2008: full text tried again (OpenAlex lists no open copy; one WebSearch; CiteSeerX 429; Princeton repository 403), so both stay abstract-only. Wording cut to what the abstracts say. Swap test re-tested and recorded as failed. No Christmas first-party data: query in January 2027.

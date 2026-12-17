@@ -18,3 +18,6 @@ Five life stages with a size limit each; 25 ideas plus a fallback for strangers;
 - PMC10917710, PMC11333549: abstracts (Europe PMC full text 502; Springer returned an empty shell).
 - This FDA fragrances URL, the Census release and both papers appear in no earlier batch (checked by URL search).
 Recheck autumn 2027: Census publishes a new release each November.
+
+## Remediation
+Reviewed 18 Dec 2026. Japanese employment study (PMC11333549) removed after reading the full text: the job-loss result rests on 36 people over four years. Roommates paper read in full: nearly 10% of people aged 20 to 39 lived only with non-relatives in 2019. Census Current Population Survey definitions read: children counts include never-married students in college dorms, now stated in the body (https://www.census.gov/programs-surveys/cps/technical-documentation/subject-definitions.html). Size table moved up as the first section and its picks now match the list. Swap test recorded as failed.

@@ -20,3 +20,6 @@ Credit where due: Crosswalk and American Greetings already suggest rest and time
 - PMC9182255 (PLOS ONE 2022, n = 15,545): buying time and happiness less reliable. Not linked because journals.plos.org is at the batch cap; recorded in limitations.
 Sibling overlap: christmas-gift-ideas-for-mom also cites the BLS release and PMC11761833 (both now at the 2-post cap).
 Recheck autumn 2027: BLS publishes 2026 results in mid-2027.
+
+## Remediation
+Reviewed 18 Dec 2026. Household-labor paper (PMC11761833) and Lok and Dunn 2022 (PMC9182255) read in full via NCBI efetch. Lok and Dunn: small overall link (d = 0.10), significant for women, not within any single income bracket; sample were loan applicants. The body now says so, unlinked because PLOS ONE is at cap. PNAS 2017 still abstract-only (pnas.org 403; PMC withholds full text). The mom post uses the 73% / 64% planning split from PMC11761833, so this post uses the garbage finding instead. Opening price range corrected to match the table ($0 to $720). Boot and knife ideas replaced because siblings had them. Swap test recorded as failed.

@@ -23,3 +23,6 @@ Read in full. It ranks five formats by last start date for readers in India, use
 - Wikipedia Ring size chart: US 6 = 16.51 mm, US 7 = 17.32 mm inner diameter.
 - Rejected: FTC returns and gift-card pages (404); Pollmann & van Beest 2013 (used in halloween-b2 for the same reader).
 Recheck autumn 2027: Citizens Advice cooling-off page.
+
+## Remediation
+Reviewed 18 Dec 2026. Scheibehenne 2011 removed: Journal of Consumer Psychology was an Elsevier title, which BRIEF section 5 bans. Replaced by Lerouge and Warlop 2006 (Journal of Consumer Research), read as the IDEAS abstract and the publisher's EurekAlert release; full text closed (core.ac.uk 403). EDEN nickel paper now read in full via NCBI efetch: women 22.0% (374 of 1,696), men 5.3% (74 of 1,395), replacing odds ratios. Citizens Advice re-read; 14-day sum rechecked (delivered 10 Dec, ends 24 Dec). Eyal 2018 remains abstract-only. Swap test recorded as failed.

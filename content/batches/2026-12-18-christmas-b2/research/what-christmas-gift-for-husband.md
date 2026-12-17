@@ -19,3 +19,6 @@ A four-question sort that ends in one type of gift; 24 ideas in matching groups;
 - Rejected: jcpy.1446 on late gifts (already used for the same point in five posts), PMC13203665 (eight halloween files), Chan and Mogilner (halloween-husband), PMC12042448 (pride, not marriage).
 Calendar check: 25 December 2027 is a Saturday; Thanksgiving is 25 November 2027.
 Recheck autumn 2027: FedEx 2027 schedule; UK readers need Royal Mail dates.
+
+## Remediation
+Reviewed 18 Dec 2026. Flood and Genadek read in full via NCBI efetch: the happiness data come from the 2010 well-being module, not 2003 to 2010 as the draft said. Corrected in body, takeaways and source note (very happy in 62-63% of activities with a spouse, 49-51% without). Gerontology paper still abstract-only (OUP 403). FedEx page re-read. All weekdays computed. metaTitle had no separator: changed. Coffee, grinder, knife, headlamp and team seats removed because the boyfriend post has them. Swap test recorded as failed.
