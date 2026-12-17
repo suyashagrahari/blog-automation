@@ -21,3 +21,4 @@
 - G remediated (47-48). OWNER: recheck Instagram limits before publishing. Couples/kids/Instagram lean partly on abstract-only studies (OpenAlex abstracts). UNICEF replaced by CNIL (baby) and Ireland DPC (kids).
 - I remediated (48/2 each). day-week: expect few clicks (answered in results). letter-template: owner to add a downloadable file. Recheck helplines Nov 2027. CiteSeerX download was blocked by auto mode, not retried.
 - traditions-kids: the four Fiese 2002 points CONFIRMED against saved full text; owner check closed.
+- J: 5 rows 48/2, audit items auto-passed by script -> full re-check in remediation. SERP reading incomplete on grief (4), in-law (1) and nieces (1) -> remediator completes it. Native review owed: Spanish, French. Grief post factsUsed 1: left short on purpose (no usage numbers in a grief post). Helplines: recheck autumn 2027.
