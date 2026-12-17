@@ -35,3 +35,11 @@ Mixed: cards and school. The list comes first, then choosing, then essays. Plan 
 
 ## Owner recheck
 Nothing time-sensitive. One link points to a Wikisource contents page that could be renamed.
+
+## Remediation (18 Dec 2026, fresh reviewer)
+- All 33 quotes re-matched by script to Gutenberg 46 and the Wikisource 1843 stave pages; stave placement checked by position for every one. humbug 9, Bah 2 confirmed.
+- Labels fixed: "Oh, a wonderful pudding!" is the narrator, not the Cratchits; the Ghost sits on a couch above a throne of food.
+- "Every traveller has a home of his own" found: Dickens, speech XIV "Commercial Travellers", London Tavern, 30 Dec 1854 (Speeches: Literary and Social, Gutenberg 824). Cited (6 outbound links).
+- Intro said the two texts differ only in capitals and a hyphen; they also differ in opportunity/opportunities. Fixed.
+- Phone-share platform fact cut (did not help a quote reader); factsUsed now empty, item stays failed.
+- PMC12948462 claim re-checked against the writer's cached full text (live PMC/Europe PMC PDF blocked 403 today). LoC blog and Wiktionary re-fetched.

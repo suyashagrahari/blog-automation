@@ -34,3 +34,10 @@ christmas-activities-home and christmas-activities-adults list activities; this 
 
 ## Recheck autumn 2027
 Template pages; any newer Pew holiday survey.
+
+## Remediation (18 Dec 2026, fresh reviewer)
+- Pew 2013 re-read: 69% / 4% / one-third / 22% confirmed. One WebSearch for a newer poll (18 Dec 2026) found multi-select retail polls (Statista, Minted), a CBS/YouGov Dec 2025 poll with figures only in images, and Pew's 3 Dec 2026 holidays report, which asks nothing about presents and is a batch-1 source (banned). The body now dates the poll plainly and says no newer one was found.
+- Caplow wording corrected to the 2021 paper's text: one gift expected from every family member except the children (1984 US study, read only as quoted).
+- Anthropology entry re-read: the three obligations and the family Christmas sentence are there.
+- /christmas anchor changed from "playable Christmas letter" to "interactive Christmas card that ends in your letter".
+- Thanksgiving 2027 = Thursday 25 November (computed).

@@ -30,3 +30,9 @@ Queries: Christmas letters genre; holiday letter busyness; round robin letters; 
 
 ## Recheck autumn 2027
 Template pages; StoryCorps page; mailing advice ("by about December 10") against the USPS 2027 holiday dates.
+
+## Remediation (18 Dec 2026, fresh reviewer)
+- Real Life at Home is not in the recorded top 10; four of the five pages read were. No body claim depends on "top 5".
+- Verified today: Carroll's second rule (apologies, "a page and a half"), "begin with your friend's last letter", and "put it aside till the next day ... fancy it addressed to yourself" at Gutenberg 38065; StoryCorps lists both questions; JPSP abstract (7 preregistered studies, N = 1,448, warmth and competence); Journal of Vision abstract (fluent x-height 1.4 mm at 40 cm). 9-pt arithmetic rechecked.
+- Differs from b1 christmas-letter-template (5 fill-in templates, privacy list, send-format section): this post is formats with openings, a time table and a layout. Minor topic overlap (hard year, what to leave out) with no shared wording.
+- Template links: /christmas moved into format 4; Ultra now says "written for a husband, wife or partner, not the family list".

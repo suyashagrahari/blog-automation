@@ -31,3 +31,10 @@ Searched OpenAlex, Crossref and Europe PMC: sentimental value gifts, mother-daug
 
 ## Recheck autumn 2027
 BLS ATUS 2026 results (due June 2027); template pages.
+
+## Remediation (18 Dec 2026, fresh reviewer)
+- Removed the BLS time-use figure: christmas-gift-ideas-for-wife makes the identical 2.8 vs 2.1 hours point. PMC11761833 stays (different finding, 73% of planning) but is shared with the wife post, so the swap test is now failed.
+- Removed the skincare "hint" paragraph: halloween-b7 boo-basket-for-husband already uses the Lancaster paper for that identity point. The post now uses the paper only for "failed gifts rarely harm the relationship" (verified in the accepted manuscript).
+- Replaced gift ideas that repeated cluster E or siblings: boots/necklace repair (husband, wife), photo scanning (parents), digital frame (parents), same book twice and next visit (long-distance family), local shop order (long-distance family), lunch on the 27th (parents). Dates checked: 15 Jan, 22 Jan, 5 Feb, 4 Mar 2028 are Saturdays.
+- December 8 mailing date is labelled as our rule of thumb.
+- OWNER: Journal of Consumer Research is still in 5 posts (mom, married, first-bf, gift-bf, gift-gf) unless the G reviewer has removed it from married and first-bf.

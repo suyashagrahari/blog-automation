@@ -30,3 +30,11 @@ Searched OpenAlex and Europe PMC: older adults and possessions, sibling tension 
 
 ## Recheck autumn 2027
 Senior Pass price and online fee; template pages.
+
+## Remediation (18 Dec 2026, fresh reviewer)
+- Sibling split rechecked: 2,500 + 4,000 + 5,500 = 12,000; 360 x 2,500/12,000 = 75, x 4,000/12,000 = 120, x 5,500/12,000 = 165; total 360.
+- "Only page" claim reworded to match this file: of the five pages compared in full, none explains how to choose one gift for two people (The Bump lists "both" products but never how to choose) and none shows a sibling split.
+- USGS FAQ re-read: Senior Lifetime Pass $80, $92.50 online, proof of age and residency uploaded, owner's name printed on the pass, covers passengers in one non-commercial vehicle at per-vehicle sites. Reworded so it no longer echoes the boyfriend post's "one catch" framing.
+- Cambridge quote ("The little things that have been given me, more than the actual big items") verified verbatim (Margaret). "Younger relatives often said no" softened to "some said their children didn't want them" (Kenneth).
+- USENIX: "Most separately installed PM users mentioned that a family member recommended they adopt a PM" verified.
+- Ultra description fixed: it holds up to 12 photos and 12 advent doors, not "12 photos behind 12 doors". Premium anchor no longer the bare name. "A month of fresh bread" swapped out (husband post has a month of loaves).

@@ -33,3 +33,9 @@ Searched Crossref, Europe PMC and OpenAlex: adolescent autonomy and family ritua
 
 ## Recheck autumn 2027
 ESRB ratings page; 15 U.S.C. 1693l-1; template pages still live.
+
+## Remediation (18 Dec 2026, fresh reviewer)
+- Re-read ESRB (Teen 13+, Mature 17+), 15 U.S.C. 1693l-1 (5-year minimum, dormancy fees only after 12 months without activity), Pew 2024 (46%, 72%, n = 1,453) and PMC9819690 full text: all match. The sleep sample is Italian (Bologna); body now says so.
+- "Good basics" (socks/tees) swapped for a phone-free alarm clock: it repeated the boyfriend post's sock idea.
+- Swap test now failed honestly; one look (Crossref/Europe PMC "adolescents gift giving preferences parents") found no open teen gift study.
+- Template links: one each, accurate to template-spec; Ultra framed for a husband, wife or partner.

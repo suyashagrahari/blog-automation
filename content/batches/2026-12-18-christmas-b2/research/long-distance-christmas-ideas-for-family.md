@@ -34,3 +34,10 @@ christmas-long-distance-date-ideas is for couples; this page is for families. ng
 
 ## Recheck autumn 2027
 Royal Mail economy and standard times; HMRC £39 and £135; Silver Line number and age; US customs rules for small gifts (left out on purpose).
+
+## Remediation (18 Dec 2026, fresh reviewer)
+- Call times recomputed for Saturday 25 Dec 2027 (London UTC+0, New York UTC-5, Los Angeles UTC-8, Sydney UTC+11): all five rows and both Sydney lines are correct.
+- Royal Mail USA guide re-read: Economy up to 6 weeks to North America, Standard 6-7 working days. HMRC page re-read (updated 2 Dec 2026): VAT over £39, duty over £135, per-person relief only if wrapped, addressed and declared separately. Silver Line page: 0800 4 70 80 90, 55+, 24/7, run by Age UK.
+- US direction added: Royal Mail's personal-customers USA page says tax and duty do not apply to person-to-person gifts under $100; CBP's Internet Purchases page uses $100 for bona fide gifts (clearance line). CBP "mailing items" page returned 404.
+- Interpersona moved to ojs.interpersonajournal.com (old psychopen URL now shows a login page): link updated to article/view/507 (DOI 10.5964/ijpr.6631). PDF read: 12 participants; Paula's story-and-song quote and the flowers/snow quote verified. Journal now at cap 3 in this batch.
+- Swedish study confirmed abstract-only (not open in Europe PMC); Sources list says so. Shortbread card now labelled ours and untested.
