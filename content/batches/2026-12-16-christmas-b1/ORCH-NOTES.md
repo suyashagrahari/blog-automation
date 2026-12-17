@@ -20,3 +20,4 @@
 - F remediated (48/2 each). Ruling: factsUsed < 3 on quotes-short (1), -funny (0), -kids (2), -letter-board (0) stays flagged by the verifier; no more platform figures honestly fit. Report it, do not pad. quotes-funny: some lines give Santa away (flagged in post). Rhyme study gap p=.081 in results vs "significant" in abstract; post gives averages only.
 - G remediated (47-48). OWNER: recheck Instagram limits before publishing. Couples/kids/Instagram lean partly on abstract-only studies (OpenAlex abstracts). UNICEF replaced by CNIL (baby) and Ireland DPC (kids).
 - I remediated (48/2 each). day-week: expect few clicks (answered in results). letter-template: owner to add a downloadable file. Recheck helplines Nov 2027. CiteSeerX download was blocked by auto mode, not retried.
+- traditions-kids: the four Fiese 2002 points CONFIRMED against saved full text; owner check closed.

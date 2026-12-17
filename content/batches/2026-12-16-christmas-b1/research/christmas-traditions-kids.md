@@ -27,3 +27,5 @@ Fiese et al. 2002 read in full from the APA copy. AAP page read. Moore poem chec
 
 ## Remediation (17 Dec 2026)
 ItemList now lists all 20 traditions. Two-homes wording made kinder. Moore link now opens the poem text. AAP and FTC pages re-read 17 Dec 2026. NOT re-read: the APA PDF of Fiese 2002 returned a bot-check page; only its abstract was confirmed. Check the identity, 80%, 314-family/85% and divorce points by hand.
+
+Orchestrator check, 17 Dec 2026: the identity, nearly-80%, 314-family/85% and divorce points were confirmed against the writer's saved full text of Fiese 2002. No change needed.
