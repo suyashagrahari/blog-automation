@@ -25,7 +25,6 @@ Romantic, funny, short and faith lines; how to write your own; acts to go with w
 - https://news.uga.edu/uga-research-links-gratitude-to-positive-marital-outcomes/ : Telephone survey of 468 married individuals; spousal expression of gratitude was the most consistent significant predictor of marital quality; money stress harmed marriages through demand/withdraw arguments. Page read in full; abstract of the Personal Relationships paper (10.1111/pere.12094) read via OpenAlex.
 - https://news.uga.edu/giving-thanks-can-keep-marriages-going/ : Allen Barton suggests asking "Is there any area in our relationship where you feel unappreciated?" and avoiding that talk at kids' bedtime or in conflict.
 - https://europepmc.org/article/PMC/PMC9551243 : Randomized, N = 916 undergraduates; texting a benefactor gave the biggest boosts in social connectedness and support relative to all other conditions; effects small. Full text read.
-- https://www.pewresearch.org/social-trends/2025/01/16/where-men-and-women-turn-for-emotional-support-and-social-connection/ : 74% of US adults extremely or very likely to turn to spouse or partner for emotional support; men and women equally likely (base excludes those it does not apply to).
 
 Searched without a fitting open paper: husbands unseen household work appreciation, job loss spousal support, holiday shift work couples.
 

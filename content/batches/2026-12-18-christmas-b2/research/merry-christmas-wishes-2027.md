@@ -27,7 +27,7 @@ Kept as planned (Saturday, what the year held, swap method). Changed: the year q
 - NASA eclipse table: 2 Aug 2027 total. Fetched.
 - OPM 2027 table: Friday 24 December. Fetched. GOV.UK checked too (27 and 28 December substitute days) but not cited.
 - Aknin and Sandstrom 2024, Communications Psychology: full text. Study 7, N = 194, 53% v 31%. The warm-up group messaged about three people on average. Study 3 mean message length 42.6 words.
-- Huh 2025, PLOS One: 260 US MTurk participants, 15 invented chats. One sibling (christmas-captions-short) also cites it: at the two-post limit.
+- Huh 2025, PLOS One (emoji replies) was read and then dropped: PLOS ONE is over the three-post cap in this batch.
 
 Searches with no usable result: "personalized text message versus generic message recipient closeness experiment", "holiday greetings social connection well-being messages friends", TITLE:Christmas with greeting/card/message (only retention trials).
 

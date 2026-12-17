@@ -27,7 +27,7 @@ Matches the plan: usable short lines first.
 - https://www.gutenberg.org/ebooks/17135 : Closing line reads "Happy Christmas to all, and to all a good-night." (1912 illustrated edition).
 - https://en.wiktionary.org/wiki/%27tis : Contraction of it + is; literary or archaic, occasionally informal.
 - https://en.wiktionary.org/wiki/Xmas : Attested in this form since 1755; X from Greek letter chi, from Christos.
-- https://europepmc.org/article/PMC/PMC12221085 : 260 US participants (MTurk, about 94% White) read 15 simulated conversations between close friends; messages with emojis were perceived as more responsive than text-only ones. Full text read.
+- https://europepmc.org/article/PMC/PMC12052294 : Six web-based focus groups, 31 adolescents, mean age 16.2; emojis described as humorous or absurd, and emotive use most often sarcastic; meanings depend on context. Full text read. (Replaced a PLOS ONE paper on 18 Dec 2026 because that journal was over its batch cap.)
 - https://europepmc.org/article/PMC/PMC4555861 : 140,000 highly cited papers, 2007 to 2013: journals that publish papers with shorter titles receive more citations per paper; three alternative explanations offered. Full text read.
 
 ## Recheck in autumn 2027
