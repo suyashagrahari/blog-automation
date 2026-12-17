@@ -24,4 +24,4 @@ Intent note: mostly people who want a file to download. We have text only, so th
 - A 1957 rules page from The Iowa Homemaker, with one point we disagree with.
 
 ## Sources
-Iowa Homemaker page read in full. Two open-access gratitude-letter studies read; both are about thank-you letters and the post says so. Rejected: the 2000 study of holiday letters (SAGE, barred by the brief).
+Iowa Homemaker page read in full. One open-access gratitude-letter experiment used (PMC10104980); it is about thank-you letters and the post says so. A second (PMC12937751, Behavioral Sciences) was read and dropped because the journal is at its batch cap. Rejected: the 2000 study of holiday letters (SAGE, barred by the brief).

@@ -20,7 +20,7 @@ Text search: nothing on stopping or outgrowing a tradition ("outgrow" appears on
 - How to start (three Decembers), hand over and retire one, with wording.
 - Christmas across two homes.
 - A research section that covers the work and arguments, not only the benefits.
-- Two origins, both sourced; the pickle and elf origin stories are left out because we did not verify them.
+- One origin, sourced (stockings in Moore's poem); the pickle and elf origin stories are left out because we did not verify them.
 
 ## Sources
-Fiese et al. 2002 read in full from the APA copy. AAP page read. Moore poem checked at Project Gutenberg. Children & Society abstract read through Crossref; publisher page 403. Selman and Dilworth-Bart 2023 (routines review) considered and not used: abstract only, and it is about daily routines.
+Fiese et al. 2002 read in full from the APA copy. AAP page read. Moore poem checked at Project Gutenberg. FTC identity theft page read. A 2026 Children & Society abstract on Swiss Santa letters was dropped because Wiley is at its batch cap. Selman and Dilworth-Bart 2023 (routines review) considered and not used: abstract only, and it is about daily routines.
