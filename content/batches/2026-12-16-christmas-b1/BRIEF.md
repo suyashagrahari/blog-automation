@@ -38,7 +38,8 @@ The best page for the keyword on Google and in AI answers. For every row: find t
 - **Never cite:** Frontiers, SAGE, Taylor & Francis (incl. Routledge, Dove, F1000), Elsevier (incl. ScienceDirect, Cell Press), arXiv, predatory journals (IJSR, IJRASET, IJCRT, IJFMR, IJNRD, JETIR, CCSE…), competitors. Check each paper's publisher.
 - **Caps in this batch:** a URL/paper in ≤2 posts; a domain or a journal in ≤3 (PLOS ONE, Scientific Reports, each MDPI and BMC title count separately). Link papers via europepmc.org, not doi.org. Exempt hosts are in `verify.config.json`.
 - Check `content/batches/*halloween*/blogs` for the paper: do not reuse a source to make the same point.
-- Live cap notes (16 Dec, 21:07): (updated 21:16) FULL domains — gov.uk, usps.com. USPS holiday-dates URL at 2. FULL journals — Scientific Reports, Phil Trans R Soc B, Communications Psychology, J Pers Soc Psychol, BMC Psychology, PLOS ONE. Avoid JMBE (3 uses in two posts). At URL cap 2 — PMC13695652, PMC7148142, the Bath xmas_2016 PDF, OPM federal holidays page, EEOC section 12. doi.org counts as a domain (2 posts): use europepmc.org.
+- Live cap notes (16 Dec, 21:07): (updated 21:16) FULL domains — gov.uk, usps.com, onlinelibrary.wiley.com, pewresearch.org. FULL journals also: Behav Sci (Basel). USPS holiday-dates URL at 2. FULL journals — Scientific Reports, Phil Trans R Soc B, Communications Psychology, J Pers Soc Psychol, BMC Psychology, PLOS ONE. Avoid JMBE (3 uses in two posts). At URL cap 2 — PMC13695652, PMC7148142, the Bath xmas_2016 PDF, OPM federal holidays page, EEOC section 12. doi.org counts as a domain (2 posts): use europepmc.org.
+- If a site refuses a request (400/403/429), use another source. Never pose as a search or social crawler to get in.
 - Outside requests carry a generic client name only: never the project name, an email or any personal detail in a User-Agent, URL or payload.
 
 ## 6. Writing rules

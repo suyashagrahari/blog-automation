@@ -28,3 +28,11 @@ Source-checked wording, work and year; word count per quote; sorting by reader; 
 
 ## Sibling boundary
 Famous, short, funny, kids and letter-board quotes belong to writer F. This row stays on reader and card space.
+
+## Remediation (2026-12-17)
+The four dates that rested on Wikipedia, now checked at printed sources on archive.org:
+- Pickwick Papers, 1837: title page MDCCCXXXVII, Chapman and Hall (posthumouspapers01dickrich). Confirmed.
+- The Sketch-Book, 1819 to 1820: title pages of the New York parts, C. S. Van Winkle (irvingsketchbook). Confirmed, and the Irving line matches.
+- Christmas Bells: 1864 was NOT supported. The poem appears in Our Young Folks, vol. 1 no. 2, February 1865. Post now says "first printed 1865".
+- A Visit from St. Nicholas, 1823: Pelletreau, The Visit of Saint Nicholas, 1897 (visitofsaintnich00moor) gives the Troy Sentinel, December 23, 1823. Confirmed. The link now goes to Moore's own Poems, 1844, instead of a 1912 edition; that text has "good night", so the count is 10.
+All 13 quotations matched at source and all word counts re-run by script. Table redesigned, because it was close to halloween-quotes-for-cards.

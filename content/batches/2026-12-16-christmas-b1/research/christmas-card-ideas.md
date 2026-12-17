@@ -25,3 +25,8 @@ USPS Notice 123, DMM 101, USPS 2026 holiday dates, Royal Mail 1st Class, HAL rec
 
 ## Intent note
 The SERP is visual and craft-led. The PLAN angle (time plus inside wording) was kept and a photo-card group was added. Missing step photos are the main weakness.
+
+## Remediation (2026-12-17)
+Re-opened USPS Notice 123 ($0.82, $1.11, $0.65, $0.49 surcharge), DMM 101 (1.3 ratio, rigidity, uneven thickness, size limits), USPS 2026 dates (First-Class, December 17) and Royal Mail 1st Class (24 x 16.5 x 0.5 cm, GBP 1.80, Large Letter GBP 3.30): all confirmed.
+HAL serves a bot check to our fetcher, so the Psychology & Marketing abstract was confirmed through the Crossref record (mar.22034). Softened "Often, yes" because the studies tested customized gifts, not cards. The 2016 card survey was re-read.
+Recheck all postal prices and the 2027 send-by date in autumn 2027. Step photos are still missing.

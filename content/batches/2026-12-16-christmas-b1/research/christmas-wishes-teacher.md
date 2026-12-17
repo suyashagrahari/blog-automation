@@ -26,3 +26,7 @@ Lines built on a classroom moment; pupils by school stage; parent lines that rep
 
 ## Halloween analog
 `halloween-messages-for-teachers` sorts by sender including colleagues and principals and compares four formats. This post sorts pupils by stage, adds class-card lines and uses different sources.
+
+## Remediation (2026-12-17)
+Gift section rewritten so it cannot be read as general: Massachusetts is in the H2, the lead-in, the table header, the takeaway and the FAQ, with a warning not to use the figures elsewhere. The "$50 gift rule" was removed from the metaDescription and opening. Mass.gov page re-read: cookies, $50, $150, classroom supplies and second-gift rules all confirmed.
+BMC Psychology (157 people, 423 experiences, 28.37%) and ERIC ED496123 (705 replies, 67.55 and 58.69, one school term) confirmed. Removed the apology-page editing-time figure, which had nothing to do with teachers.

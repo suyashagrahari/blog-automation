@@ -14,7 +14,7 @@ Weak pages: all AOL URLs (404 when opened), the Adobe duplicates. No result targ
 | Romper, Christmas morning | 1,224 | 15 numbered H2 | After 2 paragraphs | 15 lines with commentary | Age and links | 2018; film quotes; "terrors" framing |
 
 ## What we add
-- 65 original lines by moment, including nativity, concert, baking, no-snow and teens.
+- 62 original lines by moment, including nativity, concert, baking, no-snow and teens.
 - The age-14 test with five rewrites.
 - What teenagers said in interviews, next to what parents expect.
 - A Santa-secret check for captions.

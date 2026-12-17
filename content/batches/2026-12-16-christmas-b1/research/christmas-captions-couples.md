@@ -14,7 +14,7 @@ Weak pages: the jira.phpfox.com mirror, the Beacons URL (now lands on a blog ind
 | Elite Daily | 778 | 3 H2 | After 3 paragraphs | 25 lines: lyrics, films, pick-up lines | Dating authority | 17 of 25 are quotes |
 
 ## What we add
-- 60 original lines in 10 photo groups, no quotes or lyrics.
+- 57 original lines in 10 photo groups, no quotes or lyrics.
 - One photo worded for three audiences.
 - Three questions to ask a partner before posting.
 - Three studies on posting couple photos, with limits stated.

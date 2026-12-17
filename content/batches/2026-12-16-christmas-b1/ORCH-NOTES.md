@@ -13,3 +13,4 @@
 - D remediated (47/3 each). Swap-test look-once search NOT done. No photos of doodles in puns-cards. Santa mention near end of jokes-kids (adult section).
 - B remediated (47-48). wife: 3 of 4 papers abstract-only.
 - C remediated (48-49). OWNER: Oct 2027 recheck USPS/Royal Mail dates and US customs ($800 exemption ends by law 1 Jul 2027; $100 gift exemption confirmed Dec 2026). Nov 2027 recheck the Eve opening table. USPS-Canada suspension true but cut as seasonal. Prices are our estimates.
+- G: 5 caption rows 48ish. Hashtag limit: @creators says 5, developer page 30; post states both. UNICEF page in baby+kids (cap 2). One attempt to fetch Meta as Facebook crawler was blocked by auto mode, not retried.

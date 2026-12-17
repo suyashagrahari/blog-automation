@@ -30,3 +30,7 @@ Paper searches: gratitude + workplace, appreciation + employees, remote + belong
 
 ## Intent note
 The PLAN angle held. "Email/card/chat" became a length table rather than tags on each line, because the Halloween analog already tags lines by channel.
+
+## Remediation (2026-12-17)
+Re-opened Pew, EEOC, Tinbergen, OPM and GOV.UK: figures and 2027 dates confirmed. Added that the 363 participants were mainly students and that the study counted output, not feelings. Tightened the EEOC wording to what Title VII requires. Line counts re-checked by script (48 + 6 neutral; 6 jokes are extra).
+Swap test: one WebSearch for a coworker-greeting survey found only polls about shops. Left open.

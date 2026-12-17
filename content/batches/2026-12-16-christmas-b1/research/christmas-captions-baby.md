@@ -14,7 +14,7 @@ Weak pages: the Adobe country duplicates, IQ Hashtags (601 words, 10 of 70 capti
 | SwifDoo | 1,649 | 10 H2 by theme | After 1 paragraph | 10 baby lines of 100 | Updated Dec 2025 | Generic, assumes a boy in one line; sells PDF software |
 
 ## What we add
-- 61 original lines from bump to 12 months, plus December births, twins and hospital.
+- 58 original lines from bump to 12 months, plus December births, twins and hospital.
 - A table of five details to leave out, each with a replacement.
 - Four private ways to share, with the weak point of each.
 

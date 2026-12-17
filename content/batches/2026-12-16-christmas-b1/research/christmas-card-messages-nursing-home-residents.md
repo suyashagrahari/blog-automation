@@ -25,3 +25,8 @@ Lines with one concrete detail; a set for residents with dementia; a size table 
 - Journal of Advanced Nursing 2025, PMC12994683 (abstract and text search; cards not tested).
 - Love For Our Elders guidelines (page read).
 - Rejected: "The effect of letter writing on a long-term care resident with loneliness" (Elsevier journal, excluded by the brief). Age UK Notts is in the top 10, so it is not cited.
+
+## Remediation (2026-12-17)
+Dementia section rewritten. The old set told writers to say who they are first, but six of its ten lines did not; all ten now do. "Can feel like a test" had no source, so the advice now rests on the National Institute on Aging don'ts list (page read 17 December 2026). Added: make each card complete on its own, and leave out upsetting news. The study sentence now gives the country and the limits of n = 9, and the essay sentence no longer implies years of reading.
+Labelled all letter heights as our advice, since GOV.UK defines printed large print only. Removed a line that repeated the opening example. GOV.UK, Love For Our Elders, BMC Geriatrics, the JAN review (19 studies, 1,646 people) and the 2022 essay were all re-opened and match.
+A reader with dementia-care experience should check the ten sample lines.
