@@ -25,3 +25,7 @@ hot chocolate, shop windows, market lap, two-room museum, bookshop first lines, 
 - Used: PMC10065445, PMC13742169, PMC7812630 (music finding only), eSafety Commissioner, V&A.
 - Rejected because Halloween posts made the same point: PMC11377434, PMC7958231. PMC8794835 was used in a Valentine post.
 - 403: RAINN, Met Police, Smithsonian, NGA, British Museum.
+
+## Remediation (17 Dec 2026)
+- Re-opened the V&A and eSafety pages and the three papers' abstracts: claims hold.
+- metaDescription said every plan lasts 45-75 minutes; the workshop runs 90-120. Corrected, and the section intro now says nine of the 10.

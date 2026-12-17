@@ -11,3 +11,4 @@
 - F: 5 rows 48/2 (famous 47/3, no peer-reviewed paper). All five trip the verifier's factsUsed >= 3. Letter-board reading-distance column overlaps halloween-sayings-for-signs (ADA). Twain telephone line via twainquotes.com only. Coolidge: "or a season". Churchill / George VI quoted briefly (UK copyright unsettled).
 - A remediated (47-48). halloween-ideas-for-family-of-3 cites PMC9645319: check 700 vs 424 valid questionnaires.
 - D remediated (47/3 each). Swap-test look-once search NOT done. No photos of doodles in puns-cards. Santa mention near end of jokes-kids (adult section).
+- B remediated (47-48). wife: 3 of 4 papers abstract-only.

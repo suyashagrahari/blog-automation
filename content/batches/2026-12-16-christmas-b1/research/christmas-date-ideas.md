@@ -27,3 +27,9 @@ Table stakes covered: lights, skating, baking, gingerbread, tree, film, cocoa, m
 
 ## Source searches
 Europe PMC: couples leisure, self-expansion, Christmas + stress, shared activities daily. Rejected: PMC13203665 (used in 20+ earlier posts), PMC8170361 and PMC13588490 (SAGE), PMC9951155 and PMC6783572 (do not answer a date question).
+
+## Remediation (17 Dec 2026)
+- Re-opened all six linked sources: claims hold (USNO API: full moon 13 Dec 2027 16:09 UT).
+- Corrected section ranges that did not match their entries (at-home cost $0-40, evening out 1-2 hours, free-day section 2 hours upward).
+- "All six guides" softened to "at least five of the six": Apartment Therapy returned 403 on the re-check; film and cocoa wording found in the other five.
+- Raksha Bandhan line removed because the Eve post makes the same point; replaced by average opens per page.

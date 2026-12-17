@@ -12,7 +12,7 @@ SERP: one WebSearch (standard, US index), 16 Dec 2026. Order is not a Google pos
 
 Not readable: Minted 403; Love From Lisa and Taste of Home 404; Twinkl and HowStuffWorks returned no text.
 
-Text search of all five: no activity time in minutes or hours, 0 "raw flour/dough", 0 "alone/solo/by yourself".
+Text search of all five: no time given for any activity, 0 "raw flour/dough", 0 "alone/solo/by yourself".
 
 ## What we add
 - Grouping by what is already in the house, with a time, mess score and who it suits on all 30.

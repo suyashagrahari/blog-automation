@@ -28,3 +28,10 @@ Official cut-offs for five routes, gift limits for three countries, customs word
 
 ## Boundary
 virtual-christmas-gift-for-girlfriend owns same-day digital gifts; this row is posted presents, with the page only as a late rescue. Messages row belongs to writer B.
+
+## Remediation (17 Dec 2026)
+- Canada: USPS newsroom and service-alert pages confirm the suspension from 29 Nov 2026 (CUPW strike). Cut as season-specific; replaced by "check service alerts".
+- US $100 gift exemption: still in force. Confirmed in eCFR 19 CFR 10.152 (1 Dec 2026 version), CBP e-commerce FAQ (modified 6 Nov 2026) and Federal Register 2026-12669 (24 June 2026), which is now the linked source in place of Cornell LII. WebSearch: 1 call.
+- USPS and Royal Mail 2026 dates re-read and correct; all labelled 2026.
+- Gift list moved above the customs rules; care packages and touch bracelets (table stakes) added; H1 and opening made grammatical.
+- Odor study: exposure was below awareness; now stated.

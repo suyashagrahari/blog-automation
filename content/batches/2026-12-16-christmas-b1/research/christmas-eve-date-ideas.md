@@ -28,3 +28,9 @@ bread run, carol broadcast, doorstep round, matinee, last light, candlelit servi
 
 ## PLAN angle
 Kept. The phenomenon (savouring) is supported by PMC12968602; PMC13332415 was rejected because a Halloween post uses it.
+
+## Remediation (17 Dec 2026)
+- Re-opened all six linked sources: claims hold. National Gallery and King's rows now labelled 2026.
+- The 3:30 p.m. "last light" was before sunset in US cities; replaced with computed 2027 sunset times (USNO).
+- Phone-view figure removed (the date-ideas post uses it); replaced by the publish rate.
+- "Late showings are the first to be cut" had no source; softened.

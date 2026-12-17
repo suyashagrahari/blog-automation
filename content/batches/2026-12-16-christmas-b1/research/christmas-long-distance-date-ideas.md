@@ -24,3 +24,8 @@ one menu two tables, synced film, blind ornament, presents on camera, live light
 - Google Workspace network page: 720p up to 1.7 Mbps each way, audio 100 Kbps for individuals.
 - Apple SharePlay guide: own access needed; cross-country limits.
 - Rejected: PMC12021284 (five earlier posts, same point), PMC12196001 (pilot, unclear for readers), PMC13798535 (no effect found on loneliness).
+
+## Remediation (17 Dec 2026)
+- Re-opened the Google and Apple pages and both abstracts: claims hold. Time gaps rechecked for 18 Dec 2027.
+- Table pointed a one-hour route at ideas 8-12 and left out three one-hour dates; the idea ranges now match each entry's stated overlap.
+- The 2023 study measured mimicry of yawns and scratches with a confederate; wording tightened.
