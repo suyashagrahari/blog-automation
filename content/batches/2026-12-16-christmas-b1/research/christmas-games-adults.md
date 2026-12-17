@@ -32,3 +32,9 @@ The SERP mixes small groups and parties. The PLAN angle (small group, by noise) 
 - Proyer et al. 2020: abstract only.
 - Rejected: Proyer 2013 and the 2024 Journal of Play in Adulthood programme study (both used in the Halloween adults post); Frontiers papers on playfulness.
 Searches (Crossref, Europe PMC): adult playfulness intervention; play in adulthood games; board games adults social.
+
+## Remediation (17 Dec 2026)
+- Every game play-tested on paper. Fixed: Inside the Card needed one card per player, not six; One Letter never said answers start with the letter; Don't Say Snow and Carol Sketch had too few cards; bow ribbon was missing from One-Hand Wrap; tie-breaks, two-player clues and time limits added.
+- The post now says its times are our own estimates.
+- NIAAA replaced by PMC4356507 (Zamboanga 2014, Psychology of Addictive Behaviors; abstract and definition section read through the NCBI API). NIAAA was also used in the Halloween adults post for the same point. Rejected: PMC7891880 (Taylor & Francis), PMC10631162 (Elsevier).
+- Walsh 2019: quote rechecked in the PDF saved on 16 Dec; the journal site now shows a bot check to scripts. Proyer 2020 abstract rechecked.

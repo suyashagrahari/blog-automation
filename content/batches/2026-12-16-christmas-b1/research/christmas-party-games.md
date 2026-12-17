@@ -32,3 +32,8 @@ The SERP is broad lists for everyone. The PLAN angle (10 to 40 guests, run sheet
 - Wikisource, The Twelve Days of Christmas (1825): page and edition note read.
 - Rejected: PMC9823252 (company Christmas party survey: a very good fit, but used in a Halloween team post for the same point, and Scientific Reports is at the batch cap); PMC4632513 (singing and bonding, used in Halloween b2); PMC5760525 (used in Halloween b1); PMC8715357 (found no rise in team cohesion; about video games).
 Searches (Europe PMC, Crossref): singing social bonding; synchrony group bonding; conversation group size; party guests; team building games.
+
+## Remediation (17 Dec 2026)
+- Every game play-tested on paper. Fixed: the run sheet overran 10 p.m. (wind down now 9:25, song 9:50); Humming Pairs needed 20 carols for 40 guests; Penguin Post had two chairs for all teams; scissors were missing from the relay; A to Z raised to 15 minutes for marking; a second round rule for Rudolph's Wink.
+- The post now says its timings are our own estimates.
+- Tarr 2015: the comparison group did different moves to the same music, so "out of step" was corrected. Hadley 2020: noise level and noise type both checked; the party link is labelled as our inference.

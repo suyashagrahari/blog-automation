@@ -32,3 +32,8 @@ Intent is party and home play for roughly 3 to 12. The PLAN angle held. The Hall
 - PMC13726147 and PMC13703823: full text retrieved; abstract, results and limits read.
 - Rejected: PMC12268353 and PMC13053425 (used in the Halloween kids post); 16 CFR 1501 (same).
 Searches (Europe PMC, Crossref): self-regulation preschool physical activity; active play inhibitory control; red light green light games.
+
+## Remediation (17 Dec 2026)
+- Every game play-tested on paper. Fixed: the opening named a "sock-and-bucket" race that isn't in the post; team kit for Snowball Shovel; turns and a timer for Laundry Basket Sleigh; who keeps the parcel prize; Word Squeeze scoring.
+- CDC, CPSC, PMC13726147 and PMC13703823 reopened; claims match.
+- Swap test: one WebSearch for official choking advice on party games found only general pages.

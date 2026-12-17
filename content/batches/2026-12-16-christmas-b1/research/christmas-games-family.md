@@ -32,3 +32,8 @@ The SERP is half free ideas, half products. We follow the free-ideas intent. The
 - PMC12790811 (Neely 2026): the abstract says the range of play was greater on video; the overall test in the results was not significant (p = 0.070, 23 families). The post reports the test.
 - Rejected: PMC3778405 (Elsevier), PMC12268353 (used for Halloween), PMC13701259 (broad review, not needed).
 Searches (Europe PMC, Crossref): intergenerational game play; cooperative competitive games children; grandparents grandchildren play.
+
+## Remediation (17 Dec 2026)
+- Every game play-tested on paper. Fixed: Left-Right Story cut from 10 to 5 minutes; bingo had 6 ideas for 9 squares; Fetch It had 4 items for 8 rounds; the charades table promised film titles the cards don't have; Guess the Tree let the youngest know the answer; non-writers in Pass-It-On Pictures.
+- Neely 2026 (PMC12790811) cut: babies on video calls, p = 0.070, no help in choosing games. Replaced by Capdevila and Lazard, The Conversation, 15 June 2022 (12 grandparent and grandchild pairs playing a board game by video), read in full. The Open University copy returned 403.
+- PMC12235071 and PMC8892273 reopened; claims match. Europe PMC search was down (503).
