@@ -6,7 +6,7 @@
     "slug": "christmas-morning-texts-for-your-partner",
     "excerpt": "53 original Christmas morning texts for a partner, sorted by where they wake up and what the clock says. Includes sleepy half-typed ones, four voice-note scripts under 20 seconds, eight notes for the coffee mug and a table of when 8 a.m. is for them.",
     "metaTitle": "Christmas Morning Texts for Your Partner: 53 by Place",
-    "metaDescription": "Christmas morning texts for your partner by where they wake up: beside you, at their parents', on shift or abroad, plus voice notes and coffee-mug notes.",
+    "metaDescription": "Christmas morning texts for your partner: 53 lines by where they wake up, from beside you to another time zone, plus voice-note scripts and mug notes.",
     "keywords": "christmas morning texts for your partner, christmas morning message for boyfriend, christmas morning text for girlfriend, good morning merry christmas text, christmas morning text long distance, christmas voice note, merry christmas good morning my love",
     "canonicalURL": "https://subhsandesh.in/blog/christmas-morning-texts-for-your-partner",
     "ogType": "article",
@@ -130,7 +130,7 @@
             }
           },
           {
-            "@type": "ScholarlyArticle",
+            "@type": "WebPage",
             "name": "NIOSH Training for Nurses on Shift Work and Long Work Hours, Module 6: Create a Good Sleep Environment",
             "url": "https://www.cdc.gov/niosh/work-hour-training-for-nurses/longhours/mod6/03.html",
             "datePublished": "2020-03-31",
@@ -140,7 +140,7 @@
             }
           },
           {
-            "@type": "ScholarlyArticle",
+            "@type": "WebPage",
             "name": "Local Time FAQs",
             "url": "https://www.nist.gov/pml/time-and-frequency-division/local-time-faqs",
             "publisher": {
@@ -194,7 +194,7 @@
     "sources": [
       {
         "url": "https://europepmc.org/article/PMC/PMC11836467",
-        "stat": "217 recruited, 204 analyzed (18 to 70 years, Italy); voice-recorded last dream experience each morning for 15 days; \"rapidly lost if the experience is not immediately reported\" is the authors' background statement.",
+        "stat": "217 recruited, 204 analyzed (18 to 70 years, Italy); voice-recorded last dream experience each morning for 15 days; \"rapidly lost if the experience is not immediately reported\" is the authors' background statement. Full text opened; abstract and the passages cited were read.",
         "publishedDate": "2025-02-18"
       },
       {
@@ -253,7 +253,6 @@
         "excerpt under 300 characters",
         "Exactly one H1; no skipped heading levels",
         "1,500–1,800 words in contentMarkdown excluding FAQs, no padding",
-        "Slug short, hyphenated, lowercase, no stop words",
         "Slug is not already taken in Strapi",
         "3–6 outbound links, all fetched and verified to contain the cited fact",
         "Every outbound fact passes the \"would it stay without the link\" test",
@@ -289,10 +288,14 @@
         {
           "item": "At least one table column uses first-party data",
           "why": "The table is time-zone arithmetic. Structural until open times for Christmas pages exist."
+        },
+        {
+          "item": "Slug short, hyphenated, lowercase, no stop words",
+          "why": "The slug was fixed in PLAN.json and keeps \"for\" and \"your\" because they are part of the keyword. Structural unless the plan changes it before publishing."
         }
       ],
       "honestAssessment": "This is a fuller answer than the one page built for the query, Elite Daily's 15 texts from 2019, and the only one of the five that works for couples in the same bed or on shift. The query is small and Elite Daily is strong, so a first-page place is plausible and not certain."
     },
-    "generatedAt": "2026-12-17T21:21:20.161Z"
+    "generatedAt": "2026-12-17T21:23:36.067Z"
   }
 }

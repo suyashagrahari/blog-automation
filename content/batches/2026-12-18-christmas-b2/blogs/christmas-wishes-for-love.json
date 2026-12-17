@@ -225,7 +225,7 @@
     "sources": [
       {
         "url": "https://europepmc.org/article/PMC/PMC4818109",
-        "stat": "150 MTurk participants judged 53 items \"Most people feel loved when...\"; told that they are loved 0.95 true, someone cares for them 0.97, someone wants to know where they are at all times 0.44 with model consensus False. Full text read.",
+        "stat": "150 MTurk participants judged 53 items \"Most people feel loved when...\"; told that they are loved 0.95 true, someone cares for them 0.97, someone wants to know where they are at all times 0.44 with model consensus False. Full text opened; abstract and the passages cited were read.",
         "publishedDate": "2016-04"
       },
       {
@@ -291,7 +291,6 @@
         "excerpt under 300 characters",
         "Exactly one H1; no skipped heading levels",
         "1,500–1,800 words in contentMarkdown excluding FAQs, no padding",
-        "Slug short, hyphenated, lowercase, no stop words",
         "Slug is not already taken in Strapi",
         "3–6 outbound links, all fetched and verified to contain the cited fact",
         "Every outbound fact passes the \"would it stay without the link\" test",
@@ -327,10 +326,14 @@
         {
           "item": "At least one table column uses first-party data",
           "why": "The word counts describe our own example lines, not platform data. Structural until Christmas letter lengths can be measured."
+        },
+        {
+          "item": "Slug short, hyphenated, lowercase, no stop words",
+          "why": "The slug was fixed in PLAN.json and keeps \"for\" because they are part of the keyword. Structural unless the plan changes it before publishing."
         }
       ],
       "honestAssessment": "For questions such as \"what do I write if I haven't said I love you yet\", this page gives lines and a plan that none of the five pages read offers. Hallmark and The Knot are far stronger domains and the keyword is vague, so it is more likely to be useful for those narrower questions than to lead the main phrase."
     },
-    "generatedAt": "2026-12-17T21:21:04.143Z"
+    "generatedAt": "2026-12-17T21:23:11.918Z"
   }
 }

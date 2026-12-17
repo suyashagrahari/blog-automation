@@ -18,7 +18,7 @@ Sweet and funny lines, short texts, a tip on when to send.
 By place and minute; same-bed texts; shift before/during/after; time-zone table; sleepy texts; voice-note scripts; sticky notes.
 
 ## Sources
-- https://europepmc.org/article/PMC/PMC11836467 : 217 recruited, 204 analyzed (18 to 70 years, Italy); voice-recorded last dream experience each morning for 15 days; "rapidly lost if the experience is not immediately reported" is the authors' background statement.
+- https://europepmc.org/article/PMC/PMC11836467 : 217 recruited, 204 analyzed (18 to 70 years, Italy); voice-recorded last dream experience each morning for 15 days; "rapidly lost if the experience is not immediately reported" is the authors' background statement. Full text opened; abstract and the passages cited were read.
 - https://www.cdc.gov/niosh/work-hour-training-for-nurses/longhours/mod6/03.html : "Prevent phones from disturbing your sleep... Shut off social media and other non-essential alerts."
 - https://www.nist.gov/pml/time-and-frequency-division/local-time-faqs : Eastern Standard Time UTC -5; Pacific Standard Time UTC -8. Other conversions computed with the IANA time zone database for December 25, 2027.
 

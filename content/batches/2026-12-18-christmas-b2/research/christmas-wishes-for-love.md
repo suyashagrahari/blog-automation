@@ -22,7 +22,7 @@ Short, romantic, funny, far-away and long-term lines; writing advice in plain wo
 - Evidence on what makes people feel loved, with sample sizes.
 
 ## Sources
-- https://europepmc.org/article/PMC/PMC4818109 : 150 MTurk participants judged 53 items "Most people feel loved when..."; told that they are loved 0.95 true, someone cares for them 0.97, someone wants to know where they are at all times 0.44 with model consensus False. Full text read.
+- https://europepmc.org/article/PMC/PMC4818109 : 150 MTurk participants judged 53 items "Most people feel loved when..."; told that they are loved 0.95 true, someone cares for them 0.97, someone wants to know where they are at all times 0.44 with model consensus False. Full text opened; abstract and the passages cited were read.
 - https://europepmc.org/article/PMC/PMC12221082 : N = 52 (67% female, 80% White), up to 6 reports a day for 28 days; expressed love followed by more felt love, peaking about three hours later; not the reverse. Full text read.
 - https://en.wiktionary.org/wiki/darling : From Old English deorling, "favourite, darling"; dear + -ling.
 - https://en.wiktionary.org/wiki/sweetheart : From Middle English swete hert, a term of endearment; Romeo and Juliet quotation from the Second Quarto, published 1599.

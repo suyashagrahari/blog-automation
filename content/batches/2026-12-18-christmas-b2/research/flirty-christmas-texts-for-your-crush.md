@@ -18,7 +18,7 @@ Copy-ready one-liners, jokes, a reason why some lines work, good-natured boldnes
 Six rungs by risk; real pretexts; reply table; a one-follow-up rule; consent habits; 2027 dates; clean lines for teens.
 
 ## Sources
-- https://europepmc.org/article/PMC/PMC12128907 : 2,400 Spanish adolescents, 12 to 18; profiles 1 (N = 261) and 2 (N = 907) rated themselves ineffective in procedural skills (initiating relationships, self-disclosure) = 1,168 or 49%; older and more experienced teens rated themselves more skilled. Self-report. Full text read.
+- https://europepmc.org/article/PMC/PMC12128907 : 2,400 Spanish adolescents, 12 to 18; profiles 1 (N = 261) and 2 (N = 907) rated themselves ineffective in procedural skills (initiating relationships, self-disclosure) = 1,168 or 49%; older and more experienced teens rated themselves more skilled. Self-report. Full text opened; abstract and the passages cited were read.
 - https://www.pewresearch.org/internet/2015/10/01/how-teens-interact-with-potential-romantic-partners/ : US teens 13 to 17: 25% unfriended or blocked someone whose flirting made them uncomfortable; 50% showed interest by friending; 46% shared something funny or interesting online.
 - https://www.loveisrespect.org/everyone-deserves-a-healthy-relationship/understand-consent/ : "consent is an ongoing mutual agreement between partners about what they want to experience."
 
