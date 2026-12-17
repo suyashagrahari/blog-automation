@@ -33,3 +33,8 @@ Queries: couple rituals commitment; childfree adults prevalence; involuntary chi
 
 ## Recheck autumn 2027
 RESOLVE page, FDA list, template pages, cost estimates.
+
+## Remediation (18 Dec 2026, fresh reviewer)
+- Re-opened all four sources: HBS summary (70% of 200, 6% chores, agreement finding), PMC9314368 at PMC (methods: Michigan State of the State survey, 1,000 adults + 500 parent oversample, Sept 2021), RESOLVE holidays page, FDA list. All body claims match.
+- Body and key takeaway now say the childfree figure is one state, not the US. "Sunday, January 2" (2028, computed) in US style; Ultra door 12 "opens on Christmas Day" per template-spec.
+- Swap test moved to failed: HBS and FDA could sit in sibling couple/pet posts. One look: findpapers "childless couples rituals holidays" found only banned publishers, an IJERPH paper (journal at cap) and closed book chapters.

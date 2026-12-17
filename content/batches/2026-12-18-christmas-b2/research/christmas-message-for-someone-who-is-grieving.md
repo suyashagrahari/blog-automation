@@ -36,3 +36,12 @@ All three sit in one optional passage at the end, with a warning not to send one
 
 ## Recheck autumn 2027
 Every helpline number and its holiday hours. Suggest a bereavement professional reads the lines before publishing.
+
+## Remediation (18 Dec 2026, fresh reviewer)
+- Read as a bereaved reader. Rewritten: "This is a strange Christmas to be somebody's daughter" (could read as "you are no longer anyone's daughter"); "I don't understand it either" in the suicide group (invites dwelling on why); "I remember Priya for how she lived" (implies a contrast with how she died). 28 messages and 6 offers recounted.
+- Helplines re-checked today at the operators: 988lifeline.org/get-help (people do not have to be suicidal to call; text 24 hours via FAQ); Cruse 0808 808 1677, Christmas Eve and Christmas Day 10am-2pm, 26-27 Dec closed, 28 Dec-1 Jan 10am-2pm; Samaritans UK and Ireland pages, 116 123 "any time, day or night"; 988.ca call or text 9-8-8, 24/7/365; Lifeline Australia 13 11 14.
+- Emergency numbers now checked at official pages: 911.gov ("call 911"); NHS "When to call 999"; HSE Ireland "Phone 112 or 999" (body now says "112 or 999 in Ireland"); 988.ca "call 9-1-1" for Canada; triplezero.gov.au and Lifeline for 000.
+- Cruse "What to say at Christmas" re-read: include the name; some people may not feel sad; "different" rather than "difficult". Note: cruse.org.uk is in the top ten; the post links only Cruse's helpline page, never the ranking advice page.
+- FamilyLife (one of the five read) is not in the recorded top ten.
+- Template passage moved before the help section so the post ends on help; still one optional passage with a warning against sending in the first weeks.
+- Papers re-read: BMC Palliative Care 2026 abstract (75 relatives, higher grief within 12 months); JPSP 2022 abstract; Intensive Care Medicine 2017 abstract (242 relatives, 22 ICUs, HADS-depression 6 vs 3 at 6 months).

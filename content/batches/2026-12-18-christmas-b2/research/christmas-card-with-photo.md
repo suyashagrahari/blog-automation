@@ -35,3 +35,9 @@ Queries: resolution limit of the eye; group photographs; family photos; smiling 
 
 ## Recheck autumn 2027
 Apple support steps; print prices; postal last dates; template photo limits (3, 8, 12).
+
+## Remediation (18 Dec 2026, fresh reviewer)
+- Four of the five pages read (Hallmark, VistaPrint, Postable, Castle Ink) came from the second search, outside the first ten; only Adobe Express was in it. serp.summary and honestAssessment now say so. The body makes no "top 5" claim.
+- Arithmetic recomputed: crop loss 4.8 / 11.1 / 33.3 / 25 / 5.4%; A6 at 300 ppi 1,240 x 1,748 and at 200 ppi 827 x 1,165; 94 ppd = 337 ppi at 16 in, 150 ppi at 36 in; blink chance 9.4%, all-open 61% / 37% / 23%, shots for 99% 5 / 10 / 18; 3 x 5 in at 600 dpi = 1,800 x 3,000. 2027 dates are Saturdays; US clocks change 7 Nov 2027, after 30 Oct.
+- Sources re-read: Nature Communications (18 observers, 94 ppd achromatic foveal), Movement Disorders abstract (150 volunteers, 17 rest, 26 talking), Apple page (Options, turn off Location; published Sep 2026).
+- Ultra link fixed: six photos on the tree and six behind photo doors (template-spec), anchor now "Christmas photo website for your partner".

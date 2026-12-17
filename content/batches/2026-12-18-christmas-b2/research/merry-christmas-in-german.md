@@ -28,3 +28,9 @@ As planned: how to say it, then how to write it.
 
 ## Owed
 Native-speaker review.
+
+## Remediation (18 Dec 2026, fresh reviewer)
+- Re-fetched: DWDS Weihnachten (IPA, 24-26 Dec, plural with attributive adjective, wīhenachten 13th c.), Duden froh (Frohe/frohe), neu (neues/Neues Jahr), Weihnacht (gehoben), Weihnachten ("Weihnachten war sehr kalt"), Rutsch ("wohl zu Rutsch[e] = Reise"), Christtag (bayrisch, österreichisch), Stephanitag, du/Du page. All match the body.
+- Ngram JSON re-pulled: 8.8/56.8/22.8/0.6/2.9 (1900) and 507.1/200.1/88.1/25.2/8.1 (2019); frohe first leads 1948, trails 1975-85 and 1988. Matches.
+- 25 lines recounted by script. Phone-share fact cut (no help to this reader). Premium link moved to the pronunciation section so the three links are not one ad block.
+- Flag for native reviewer: "SHUR-nuh" respelling of schöne relies on a non-rhotic "ur"; "Noch ein Weihnachten mit dir" is colloquial neuter singular; "The template's scenes are in English" is inferred from template-spec copy, owner to confirm.

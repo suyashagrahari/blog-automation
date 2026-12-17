@@ -27,3 +27,10 @@ Dates for the first tree before 1605, and federal shop-hour law (states now set 
 
 ## Owed
 Native German reader.
+
+## Remediation (18 Dec 2026, fresh reviewer)
+- Dates recomputed: Advent 28 Nov, 5/12/19 Dec 2027; 4 Dec Sat; 6 Dec Mon; 24 Dec Fri; 25/26 Sat/Sun; 6 Jan 2028 Thu.
+- Saxony-Anhalt: FeiertG LSA § 2 Nr. 2 "der Tag Heilige Drei Könige (6. Januar)", consolidated text as amended 4 May 2026 (GVBl. LSA S. 178), read in the EKM law collection PDF (kirchenrecht-ekm.de/pdf/9628.pdf). landesrecht.sachsen-anhalt.de needs JavaScript. Not linked (link count at 6).
+- Table fixed: the "south and west" 6 January cell implied a holiday across that region; it is a holiday only in Bavaria and Baden-Württemberg.
+- Re-fetched and matched: Atlas f01a/f01b/r12-f1i, YouGov 2016 (2,057; 91%/2%) and 2024 (2,097; 32/23/21/19%, raclette 30% at 25-34), Rauhes Haus, UNESCO.de, Miles 1912, DWDS Bescherung/Striezel, Striezelmarkt 2026 (592nd, 24 Dec 10-14 Uhr).
+- "An old word" for Striezel changed to "another word" (DWDS gives it as a regional synonym, no age). Phone-share fact cut, replaced by the spec's "opens in a browser" point.

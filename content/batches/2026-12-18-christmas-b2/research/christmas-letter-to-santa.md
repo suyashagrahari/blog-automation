@@ -32,3 +32,10 @@ Queries: letters to Santa content analysis; children's requests; emergent writin
 - Operation Santa 2027 dates and rules; North Pole postmark window and address; Royal Mail deadline and address.
 - Canada Post: deadline and reply promise (pages returned 404 today).
 - Template pages (From Santa letterhead; kids mode).
+
+## Remediation (18 Dec 2026, fresh reviewer)
+- Canada Post removed from body, metaDescription and excerpt: four Canada Post Santa URLs tried today all 404; the USPS postmark page also carries a notice that mail to Canada is suspended by a postal strike. Replaced in the table by Royal Mail's Welsh address (verified on the Royal Mail page).
+- Re-verified at the operators today: Operation Santa 2026 dates (14 Sep letters, 5 Dec postmark), 123 Elf Road, North Pole, 88888, stamp, return address, first and last name, continental US/Hawaii/Puerto Rico only, no guarantee, PII redaction (last names, addresses, school or community names). USPS North Pole postmark: six steps, recommended 23 Nov to 1 Dec. Royal Mail: Wednesday 9 December 2026, XM4 5HQ address, stamp front, name and address back, braille/large print/BSL by email, downloadable reply.
+- ERIC ED370707 re-read: 438 children aged 2 to 12, letters published unedited in a southeastern newspaper before Christmas 1992, University of North Florida authors; Table 1 figures match.
+- CDC 5-year page (updated 15 Dec 2026) lists "Writes some letters in her name".
+- Santa: the reply-lines intro and the template passage reworded ("his helpers at home"); the North Pole postmark link stays labelled as a page for parents.
