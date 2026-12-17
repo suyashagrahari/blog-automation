@@ -24,3 +24,6 @@ Intent note: results lean to party games. Writer H owns games, so this page says
 
 ## Sources
 Searched Europe PMC for volunteering and well-being or loneliness, loneliness at Christmas, solitude. Two open-access studies used, both cross-sectional. Operator pages read for Feeding America, Community Christmas, 988, Samaritans.
+
+## Remediation (17 Dec 2026)
+ItemList now lists all 28 activities. Alone section rewritten in a gentler tone. 988 (call, text, chat, free, 24/7) and Samaritans (116 123, free, day or night) confirmed at the operators' pages 17 Dec 2026. The live count of 307 Community Christmas events was removed: it did not appear in the fetched page and changes daily. Both volunteering papers re-read.

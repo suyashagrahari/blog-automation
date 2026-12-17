@@ -24,3 +24,6 @@ Text search: nothing on stopping or outgrowing a tradition ("outgrow" appears on
 
 ## Sources
 Fiese et al. 2002 read in full from the APA copy. AAP page read. Moore poem checked at Project Gutenberg. FTC identity theft page read. A 2026 Children & Society abstract on Swiss Santa letters was dropped because Wiley is at its batch cap. Selman and Dilworth-Bart 2023 (routines review) considered and not used: abstract only, and it is about daily routines.
+
+## Remediation (17 Dec 2026)
+ItemList now lists all 20 traditions. Two-homes wording made kinder. Moore link now opens the poem text. AAP and FTC pages re-read 17 Dec 2026. NOT re-read: the APA PDF of Fiese 2002 returned a bot-check page; only its abstract was confirmed. Check the identity, 80%, 314-family/85% and divorce points by hand.

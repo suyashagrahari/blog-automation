@@ -24,3 +24,6 @@ Intent note: the SERP is family and kids led. The post keeps that core and adds 
 
 ## Sources
 Searched Europe PMC and Crossref for family rituals and Christmas wellbeing, crafts and wellbeing, Christmas injuries. Editorial PMC9881124 (read in full), review PMC11830576, scoping review PMC13819717, CDC, USFA. CDC and USFA pages read 16 Dec 2026.
+
+## Remediation (17 Dec 2026)
+ItemList now lists all 30 activities in body order. The injuries review (PMC13819717) was cut as an aside that did not help the reader. "Breakfast in the dark" became "Shadow theater" because the traditions post has the same idea. Counts (7/7/8/4/4; 18 score mess 0) checked by script. CDC, USFA and both papers re-read 17 Dec 2026.

@@ -22,3 +22,6 @@ Text search: 0 "bank holiday" or "Boxing Day"; no explanation of the leap year s
 
 ## Verification
 Weekdays 2024 to 2036, the 400-year counts and day counts were computed by script. OPM, Federal Reserve K.8 and GOV.UK dates read on their pages. OPM and GOV.UK are used under the date-reference exception. Batch 2 owns the federal-holiday detail, so this page gives only the moved day.
+
+## Remediation (17 Dec 2026)
+All weekdays 2024-2038, the 400-year counts, day counts and leave spans recomputed by script: no errors. OPM, Federal Reserve K.8 and GOV.UK re-read 17 Dec 2026. Two fixes: the federal New Year day off is now credited to OPM, not the Federal Reserve page (Reserve Banks open that Friday); Hanukkah's first candle on 24 Dec 2027 is before sundown (Hebcal), not at nightfall.
