@@ -29,3 +29,6 @@ Searches: teacher humor classroom students enjoyment; humor instruction learning
 
 ## Intent note
 The SERP has no direct match. School pages and general pun lists fill it, so the PLAN split by direction and subject was kept, with a staff-room set added because Tes ranks with teacher in-jokes.
+
+## Remediation (2026-12-17)
+Replaced or rewrote 13 lines. Dropped the claim that all 52 are original: the holmium joke is an old one and is labeled. Pupil changed to student for US readers. Wenceslas as duke, posthumously called king: checked on Wikipedia (not cited). Cited papers and pages re-opened (full text via Europe PMC or the publisher); sample sizes, figures and dates match the body.

@@ -23,3 +23,5 @@ Skipped: churchleaders (3), ncregister, childrensministry: sermons and op-eds.
 ## Remediation (17 Dec 2026)
 
 Restated Brummelman 2022 (PMC8943146) to say what was measured: movement in a VR task after a miss. The Sun quotation matches Wikisource. The CDC page returned 403 and PMC3655123 returned server errors. The abstract of PMC3655123 matches; the CDC claim and the Chicago-area detail rest on the writer's reading.
+
+Second pass: PMC3655123 full text read through NCBI; 53 children from the greater Chicago area confirmed, correlational. CDC returned 403 again, so the milestone claim now rests on the NIDCD checklist (opened). Swap-test search (one WebSearch): the 1897 Sun editorial, shared with famous-christmas-messages, was replaced by the UT Dallas report on the Santa belief study (opened).

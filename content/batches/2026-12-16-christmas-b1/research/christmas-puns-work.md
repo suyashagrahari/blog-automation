@@ -30,3 +30,6 @@ Searches: humor + workplace, humour + employees, leader humor, offensive joke co
 
 ## Intent note
 The SERP is general pun lists plus one marketing list, so marketing copy got its own ten-line section. The PLAN angle held.
+
+## Remediation (2026-12-17)
+Replaced six weak lines (myrrh x2, RSVPine, AOB, Wences-loss, annual leaves), reworded two and made every subject line say what the email is about. Added that the 163 people were students, not office staff. eCFR page blocks scripts; wording confirmed through the eCFR content API. Cited papers and pages re-opened (full text via Europe PMC or the publisher); sample sizes, figures and dates match the body.

@@ -32,3 +32,10 @@ Angle: kept as planned; the SERP supports it. A 6-month ceiling keeps it apart f
 - MED/7809308 Collins & Miller 1994, Psychological Bulletin: abstract.
 - Rejected: PMC8892041 and PMC13830847 (SAGE), PMC11787505 (Elsevier).
 - Searches: relational uncertainty, self-disclosure reciprocity, relationship initiation, "I love you", dating couples commitment.
+
+
+## Remediation (17 Dec 2026)
+- Table lengths contradicted the lines (25-90 words promised, about 17 given): table now separates texts from cards, and a full six-month card was added.
+- Collins & Miller 1994 removed (abstract-only, general). Arriaga 2006 wording softened: the study measured perceived commitment, not messages.
+- Opening phone figure moved to the page section; five stiff lines rewritten.
+- Abstracts of Arriaga, Ackerman and Baxter re-read on Europe PMC and match the body.

@@ -28,3 +28,10 @@ Angle: kept as planned.
 - MED/34636586 Zhao & Epley 2021, JPSP: abstract.
 - PMC9976881 Eckstein 2023, SCAN: full text. Used in halloween-wishes-for-wife; there for how compliments feel, here for the sender choosing the message.
 - Rejected: Boothby & Bohns 2021 (SAGE); Zhao & Epley on frequent compliments (Taylor & Francis).
+
+
+## Remediation (17 Dec 2026)
+- Two half-card lines were under the 30 words the table promises; extended.
+- 2.5-hour figure reworded: it is the gap between first save and last edit, not time spent editing.
+- Removed the claim that nobody else has had these lines; three lines rewritten; times labelled as estimates.
+- All four abstracts re-read and match the body.

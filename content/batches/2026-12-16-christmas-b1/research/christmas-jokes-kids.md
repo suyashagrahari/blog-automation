@@ -31,3 +31,6 @@ Searches: children humour development jokes; homonyms children; humor children p
 
 ## Intent note
 The SERP is lists for reading aloud. Jokes come first and the study comes after them. The PLAN angle held.
+
+## Remediation (2026-12-17)
+Replaced seven jokes that were too hard or did not work. "43 new" changed to "43 in our own words", because some wordplay is traditional. All studies are of children aged 5 to 8; no college samples. Cited papers and pages re-opened (full text via Europe PMC or the publisher); sample sizes, figures and dates match the body.

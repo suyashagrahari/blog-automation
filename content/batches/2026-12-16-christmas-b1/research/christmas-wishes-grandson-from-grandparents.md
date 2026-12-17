@@ -21,3 +21,5 @@ Skipped: tulsakids (429); Dunelm, Hallmark, Thortful (shops); Age UK (news).
 ## Remediation (17 Dec 2026)
 
 Credited the cursive count to a tracking site, since Education Week reported it and did not count it. Dated the German survey to early 2021. PMC9734620 and PMC13404469 were reopened: figures match.
+
+Second pass: British wording moved to US usage.

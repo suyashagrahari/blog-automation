@@ -30,3 +30,6 @@ Searches: pun processing; verbal visual humor cartoon incongruity; cartoon and h
 
 ## Intent note
 The SERP wants short lines by theme, so the pairs are grouped by what you draw. The PLAN angle held.
+
+## Remediation (2026-12-17)
+Replaced three pairs (sprouting, sleighing in touch, saucepan-demonium) and reworded four (foot in it, trousers, five stars, first Noel). Added that the 1,637 were college students, so only a hint for children. Cited papers and pages re-opened (full text via Europe PMC or the publisher); sample sizes, figures and dates match the body.

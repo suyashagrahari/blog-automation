@@ -21,3 +21,5 @@ Counted: none of the five has a section for hosting, stepfamilies, first Christm
 ## Remediation (17 Dec 2026)
 
 Corrected the ritual study sample from 700 to 424: 700 questionnaires were collected and 424 were valid. Corrected a takeaway that overstated King 2009. PMC2786204 and PMC9645319 were reopened. PMC7423265 full text returned server errors. Its abstract matches the direction of the claims; the sample of 486 rests on the writer's reading.
+
+Second pass: Europe PMC returned 500 again and NCBI serves only the abstract of PMC7423265, so the sample of 486 was removed and the source is marked abstract-read. British wording moved to US usage.

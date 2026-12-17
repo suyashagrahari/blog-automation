@@ -25,3 +25,5 @@ Counted: none of the seven has lines for a friend who doesn't celebrate, a neigh
 ## Remediation (17 Dec 2026)
 
 Added six lines for any friend (43 lines, seven groups) because the post lacked plain short wishes. Softened two claims about the BMJ card trial. Full text of PMC4736918 searched: 4.1, 13.6 and 27.6% match. PMC8669570 and Pew 2017 figures match.
+
+Swap-test search (one WebSearch): replaced Pew 2017 with Pew's 3 December 2026 report, which says how people who don't celebrate spend the day. Page opened, figures checked. British wording moved to US usage.

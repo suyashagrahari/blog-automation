@@ -30,3 +30,11 @@ Angle: kept. Stages were dropped because one competitor and the Halloween analog
 - PMC4779443 Kurtz & Algoe 2015: abstract (full-text API returned nothing). Used in a Halloween costume post for couples costumes; here for joking lines.
 - MED/21319910 Ackerman 2011: abstract (second and last use in this batch by this writer).
 - Not used: MED/37708610 and MED/39929020 (Elsevier), PMC12143106 (phone use, off point).
+
+
+## Remediation (17 Dec 2026)
+- Duke dissertation (Estrada 2010) removed: its abstract says personalization was not related to romantic ratings in Study 1, which undercuts the point it was cited for.
+- Table lengths did not match the lines below them; lengths corrected.
+- Platform figures moved out of the opening and replaced with one line to send now; seven stiff lines rewritten.
+- Ackerman 2011: added that reactions depended on the stage of the relationship.
+- Abstracts of Rice, Kurtz and Ackerman re-read on Europe PMC.

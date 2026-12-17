@@ -28,3 +28,6 @@ Searches: adolescents humor styles; teenagers jokes peers; teasing banter adoles
 
 ## Intent note
 Search engines answer this with kids' lists because little else exists. The PLAN angle held.
+
+## Remediation (2026-12-17)
+Cut the sexual-jokes study (PMC8314544), which got in the way, and its citation. Added six jokes (now 50). Replaced or rewrote four weak lines and the British "revise" joke. Cited papers and pages re-opened (full text via Europe PMC or the publisher); sample sizes, figures and dates match the body.

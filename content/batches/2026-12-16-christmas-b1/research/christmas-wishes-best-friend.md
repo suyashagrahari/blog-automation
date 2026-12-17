@@ -21,3 +21,5 @@ SERP: serp-ddg.mjs, DuckDuckGo us-en (not Google). Rank 5 did not load, so rank 
 ## Remediation (17 Dec 2026)
 
 Reworded two lines that echoed the friends and girlfriend posts, cut an overclaim about silence, moved wording towards US usage. Full texts of PMC11288408 and PMC9985966 and the Emerson text were searched again: figures and both quotations match.
+
+Second pass: British wording moved to US usage.

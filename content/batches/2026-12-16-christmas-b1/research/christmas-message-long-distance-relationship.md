@@ -31,3 +31,10 @@ Angle: kept. "Same evening" became the same-clock group.
 - MED/41235925 Körün & Satıcı 2025: abstract.
 - MED/32915017 Kumar & Epley: abstract.
 - Not used: Holtzman 2021 (SAGE, banned), Tashkeh 2024 (Elsevier, banned), Jiang & Hancock 2013 (closed; abstract only; used in a Halloween post).
+
+
+## Remediation (17 Dec 2026)
+- Time table recomputed with Intl for 24-26 Dec 2027: all four rows correct. London row now offers a scheduled 3 a.m. send, since 7 p.m. New York is midnight there.
+- Friday 24 December 2027 is the observed US federal holiday, so "still at work on Friday" was reworded.
+- The late-arriving greetings claimed to name no day, but one said "today"; fixed. Two lines rewritten.
+- Abstracts of Steinebach, Körün and Kumar re-read and match the body.

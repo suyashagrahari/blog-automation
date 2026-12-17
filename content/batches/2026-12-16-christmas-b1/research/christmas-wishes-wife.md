@@ -29,3 +29,9 @@ Angle: kept. Intent check: the results mix wish lists with "what wives want" art
 - doi 10.1111/jomf.70029 Daminger 2025: abstract; Wiley returned 403.
 - scholarsarchive.byu.edu/facpub/4211 Hawkins 1998: abstract; PDF returned 403.
 - Not used: di Leonardo 1987, Signs (no abstract readable); PMC13537576 (mental load, general).
+
+
+## Remediation (17 Dec 2026)
+- Guessed hours column replaced with "It's done when", which the reader can check.
+- Platform figures moved out of the opening and replaced with a quick wish to write now; two lines rewritten.
+- Abstracts of Botes, Fischer, Daminger and Hawkins re-read and match the body. Full text of Botes could not be reopened on 17 Dec (fetch failed).

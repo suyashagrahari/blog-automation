@@ -33,3 +33,6 @@ Searches: benign violation humor; why puns are funny ratings; laughter; funny or
 
 ## Intent note
 The SERP is mostly kids' puns under an adult-sounding query. The gap is adult subject matter that stays clean. The PLAN angle held.
+
+## Remediation (2026-12-17)
+Replaced two jokes and reworded three; the dessert-table joke broke the page's own no-weight rule. New H1. Duck joke recounted by script: 103 words. Cited papers and pages re-opened (full text via Europe PMC or the publisher); sample sizes, figures and dates match the body.
