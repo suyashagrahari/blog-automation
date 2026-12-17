@@ -107,10 +107,14 @@ export const TEMPLATE_LINKS: { url: string; what: string }[] = [
   // Not yet seeded into the CMS template picker — run scripts/add-template.mjs for it, else relatedTemplates shows an amber "missing" warning.
   { url: `${SITE_ROOT}/happy-diwali`, what: "Interactive Diwali card they play: light a diya at their door, light a row of wish diyas, colour a rangoli, write with a sparkler, light a tray of crackers, open a red-and-gold liffafa and a box of mithai" },
   // Added 2026-12-16. Verified HTTP 200; `what` taken from each page's own description. Still hidden in
-  // /admin/templates (release before publishing posts) and not seeded into the CMS template picker.
+  // /admin/templates (release before publishing posts). Seeded into the CMS template picker 2026-12-18.
   { url: `${SITE_ROOT}/christmas`, what: "Interactive Christmas card they play: crack a North Pole wax seal, light their tree, catch presents full of Nice List reasons and read your letter under the star" },
   { url: `${SITE_ROOT}/christmas-premium`, what: "Christmas ✦ Premium (The Cosy Christmas House): they wipe the frost off a window, flip Snowy Day to Silent Night, open 8 photo baubles, build a snowman and read a candle-lit letter" },
   { url: `${SITE_ROOT}/christmas-ultra`, what: "Christmas ✦ Ultra (Our Christmas Sky): falling snow gathers into a Christmas tree of light hung with up to 12 of your photos, with 12 advent doors, a music box and a letter by reindeer" },
+  // Added 2026-12-18. Verified HTTP 200; `what` taken from each page's own config.ts. Seeded into the CMS picker the same day.
+  { url: `${SITE_ROOT}/happy-new-year`, what: "Happy New Year (Midnight With You): a heart-locket countdown to their own midnight, hearts they send into the sky, five little wishes in a jar, your year in polaroids and a letter with three promises" },
+  { url: `${SITE_ROOT}/happy-new-year-premium`, what: "Happy New Year ✦ Premium (Our 2026, Our 2027): a rose-gold invitation to midnight, their name in the stars, a sparkler heart they trace, your year page by page, lanterns, a toast, your letter and your voice" },
+  { url: `${SITE_ROOT}/happy-new-year-ultra`, what: "Happy New Year ✦ Ultra (Midnight, Together): for someone far away — two heart lockets for two cities, hearts sent across the miles, their name in the sky at midnight, 2027 bingo and letters that open later" },
   { url: `${SITE_ROOT}/legal-notice`, what: "Legal Notice — a mock formal notice served on your person; they must accept or contest every demand, with seven days to comply" },
   // ── Valentine Week (7–14 Feb). Added 2026-12-02. All 16 verified HTTP 200 and
   // present in the CMS template picker (category "Valentine"); `what` is taken
