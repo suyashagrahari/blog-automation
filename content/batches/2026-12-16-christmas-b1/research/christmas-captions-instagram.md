@@ -27,3 +27,7 @@ Meta developer reference (read), @creators Threads post (read), JPES 2021 (abstr
 
 ## Intent note
 The SERP wants lists by mood. The list keeps short, food, tree and funny lines inside a format-first order, so the PLAN angle held.
+
+## Remediation (2026-12-17)
+- 13 captions that could sit under any photo were rewritten with a Christmas detail; count still 60 in 10 groups; Story lines still five words or fewer.
+- Meta reference, @creators post and both abstracts reopened: limits (2,200 characters, 20 carousel items, 1,000-character alt text, 30 hashtags there vs 5 on Threads) confirmed.

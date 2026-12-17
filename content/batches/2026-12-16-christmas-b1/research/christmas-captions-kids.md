@@ -27,3 +27,8 @@ UNICEF (full), Pew 2020 (section read), Children & Society 2025 (abstract via Op
 
 ## Intent note
 The SERP is general, with kids as a subsection. The PLAN angle by moment held; age guidance was cut to four lines because the Halloween kids post already has an ask-first table.
+
+## Remediation (2026-12-17)
+- 13 captions rewritten with a Christmas detail; count still 62 in 12 groups. Advice cut back so the list leads and the text does not lecture.
+- UNICEF (shared with the baby post) replaced by the Irish Data Protection Commission page of 21 November 2025, read in full, so the swap test now passes. Search tried once: official guidance on asking a child before sharing photos.
+- Teenager study: added the finding that most Jewish participants preferred to be consulted; "no control" softened to "limited control", for some.

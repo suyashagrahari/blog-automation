@@ -27,3 +27,7 @@ eSafety Commissioner (read), US National Archives (read), Memory, Mind & Media 2
 
 ## Intent note
 Family is a subsection on every ranking page, so a dedicated page is the gap. The PLAN angle held.
+
+## Remediation (2026-12-17)
+- 16 captions rewritten with a Christmas detail; count still 55 in 10 groups.
+- All three sources reopened and confirmed. The "post on December 28" tip was replaced with a clearer one; a password sentence that matched a Halloween post was reworded.

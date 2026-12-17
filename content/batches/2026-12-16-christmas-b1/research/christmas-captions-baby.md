@@ -26,3 +26,8 @@ FTC child identity theft page, UNICEF Parenting page, Italian Journal of Pediatr
 
 ## Intent note
 The SERP is about "first Christmas" in Instagram posts. The PLAN angle by months held, and situation groups were added because hospital and December births are missing everywhere.
+
+## Remediation (2026-12-17)
+- 12 captions that suited any month or any holiday were rewritten around the tree, stocking, Santa or cookies; count still 58 in 11 groups.
+- UNICEF (shared with the kids post) replaced by the CNIL page of 28 November 2025, read in full, which names bath photos. Search tried once: official guidance on newborn announcements / bath photos / birth dates.
+- Privacy text shortened; the unsupported "one of the days parents post most" was cut.
