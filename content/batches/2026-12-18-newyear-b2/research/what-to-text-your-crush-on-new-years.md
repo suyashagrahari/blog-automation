@@ -48,3 +48,9 @@ None used; gate failed (structural).
 
 ## Brief claims checked
 Dates correct (Friday 31 Dec 2027; Saturday 1 Jan 2028; Sunday 2 Jan 2028). No false claims found.
+
+## Remediation (Phase 8 reviewer, 19 Dec 2026)
+- Both analogs (Christmas b2 crush, NY b1 special someone) advise "one follow-up after two days of silence, then stop"; ours did too. Replaced with a different, dated suggestion: no follow-up; New Year's Day 2028 is a Saturday, so wait for Monday 3 January 2028 (computed) and say hi in person. Labelled our suggestion.
+- Rewrote lines near the analogs (coffee in January, "see more of you next year", "from my couch"-style line, first-day plan question); dropped the "haha" reply-reading sentence (both analogs have reply tables). H2 "4 Rules That Keep It Kind" renamed (Christmas b2 has "habits that keep it kind").
+- CDC page re-read 19 Dec 2026 (dated 14 Jan 2025; online/technology; stalking definition; sexual violence includes sharing sexual images or sexting without consent): photo rule now cites it. TECHsex survey fielded Sep 2015-Jul 2016 (was "2016"); "fake profiles" now "catfishing", as the paper says. Breadcrumbing study (626 adults 18-40, Spain 2019; ghosting n.s.) confirmed.
+- Added 5 New Year wishes for a crush you barely know (secondary keyword).

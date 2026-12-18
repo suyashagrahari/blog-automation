@@ -46,3 +46,9 @@ None used; gate failed (structural).
 
 ## Brief claims checked
 Dates correct (computed). No false claims found.
+
+## Remediation (Phase 8 reviewer, 19 Dec 2026)
+- H1 and the main H2 renamed: "by what she carried" was near-identical to the live Christmas b1 wife post's H1/H2; now "the work nobody saw" / "by the year she had".
+- Research points: the Sex Roles review (now full text read, not abstract only) was used for the same point as Christmas b1 (women do more planning, it is stressful); the post now uses its career-cost finding instead. Wayne et al.: country of the online samples is not stated in the text, so "US" removed. Evans et al. (18 WA women, "searching for signs of success", direct thanks from family) confirmed. Three research H2s merged into two.
+- Lines close to Christmas b1 / b2 rewritten (caring-for-dad line, "not carrying it alone", a duplicated "before I knew they existed").
+- Added 5 midnight one-liners (all under 12 words, counted by script).

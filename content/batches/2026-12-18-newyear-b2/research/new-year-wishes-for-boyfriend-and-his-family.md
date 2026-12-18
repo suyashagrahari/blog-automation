@@ -51,3 +51,10 @@ All three linked once each from template-spec.md: /happy-new-year (Family choice
 
 ## Brief claims checked
 - NYE 2027 = Friday 31 Dec 2027; 1 Jan 2028 = Saturday: correct (computed).
+
+## Remediation (Phase 8 reviewer, 19 Dec 2026)
+- Papers re-read in full via NCBI: Wong et al. 812 LGBQ+ respondents (authors "argue" parental acceptance explains much of the variation: now worded as their conclusion); Aflatooni & Daneshpour 89 spouses, beta = 0.66 confirmed; the family-visits point is a suggestion for therapists, now worded so. HKO table re-fetched: 2028/1/26 = 1st Lunar Month, Wednesday, year of the Monkey.
+- Table length column was false against the lines (close-family lines are 23-28 words, not 30-50; "family message almost always shorter than his" was untrue): ranges recounted by script (15-25 / 15-30 / 20-30 / 10-20) and the claim removed; one line trimmed to 24 words.
+- Searcher value: single-relative lines 6 -> 9 (his dad formal, his brother, the family group chat) and one Lunar New Year line added; two research sections merged into one.
+- Swap-test: looked once (findpapers "partner's parents approval romantic relationship"): nothing allowed and more specific. Stays structural.
+- ngram fixed vs NY b1 best-friend / goals-for-kids and b2 when-is-new-year-2028 template/date wording.

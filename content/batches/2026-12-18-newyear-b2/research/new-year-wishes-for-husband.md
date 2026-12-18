@@ -46,3 +46,9 @@ None used; gate failed (structural).
 
 ## Brief claims checked
 Dates correct (computed). No false claims found.
+
+## Remediation (Phase 8 reviewer, 19 Dec 2026)
+- Papers re-read via NCBI: fathers study (12 UK fathers, "treated as visitors", sub-category "being present but invisible") and FIFO (34 workers, 25 men; 26 partners; two-way appreciation gap) confirmed. Caregiver source is a conference abstract (223 spousal caregivers, NSOC 2015/2017, perceived gratitude b = -0.32 on anxiety); FAQ that generalised it to all husbands rewritten with the population stated.
+- Lines too close to Christmas b2 husband / Christmas b1 wife rewritten: job applications, waiting room, "nothing happened" year, fortieth, "same ... same you", 3 a.m. feeds "so I could sleep", the packed-lunches formula example (now the dog walk; blockquote recounted at 30 words).
+- Added 6 short lines (text, card, toast) for the short/funny sub-intent the competitors cover; cut the formula steps list, timing and research to hold 1,800 words.
+- ngram fixed vs b2 mom-and-dad, NY b1 best-friend and boyfriend (template and night-shift wording).

@@ -46,3 +46,8 @@ None used; gate failed (structural).
 
 ## Brief claims checked
 NYE Friday 31 Dec 2027 and first Sundays of 2028 computed. No false claims found.
+
+## Remediation (Phase 8 reviewer, 19 Dec 2026)
+- First-Sunday check-in dates recomputed by script: 2 Jan, 6 Feb, 5 Mar, 2 Apr, 7 May, 4 Jun, 2 Jul, 6 Aug, 3 Sep, 1 Oct, 5 Nov, 3 Dec 2028 (all correct). Table said "out of 52" Sunday resets: 2028 has 53 Sundays; fixed.
+- Zurich trial misread: "the 55-day phase" was the whole trial (control + intervention phases); planning prompts raised only self-reported activity. Reworded; "Swiss couples" changed to "University of Zurich trial" (recruited online). PLOS ONE fairness figures (79%, 53.2%, ~25%, 15.9%; 65% men, different-gender) and Marriage Checkup (63 couples, between-group n.s.) confirmed in full text.
+- Resolutions 20 -> 30 (health and sleep; family and friends), ItemList updated to 6 groups; "pick three in total" ties the list to the 1+1+1 rule.
