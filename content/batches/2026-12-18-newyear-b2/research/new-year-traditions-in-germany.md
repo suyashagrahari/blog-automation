@@ -57,3 +57,9 @@ None. Gate failed, structural.
 
 ## Recheck autumn 2027
 § 22 text, city no-fireworks zones, NDR 2027 schedule, 2028 Neujahrskonzert conductor.
+
+## Remediation (Phase 8, 19 Dec 2026)
+- Re-opened SprengV §§22–23 (text unchanged; 29/30/31 Dec 2027 = Wed/Thu/Fri, no Sunday, so no 28 Dec start), Warentest, NDR schedule (16 airings + 04:10), Wiener Philharmoniker (1939/1941; 150 countries is on the concert page, 90 on the history page), PubMed abstract of the eye-injury study, DWDS entries.
+- Lead threshold: Warentest's 0.05% is REACH Annex XVII entry 63 (jewellery). Pouring metal falls under entry 30 (Repr. 1A substances in mixtures sold to the public), per the LUBW lead datasheet (reach.baden-wuerttemberg.de, Mar 2022, plain text). The Welt 0.3% matches the generic CLP limit but no legal text was opened, so no percentage is printed. OWNER: confirm against EUR-Lex before autumn 2027.
+- Dinner for One: removed the unverified "8 March 1963 live" date and the false "every Silvester since 1963"; origin now from NDR only.
+- Template descriptions corrected to template-spec (wish jar up to 5, "Wait for midnight" is an option, lanterns 5–9).

@@ -48,3 +48,8 @@ None. Gate failed, structural.
 
 ## Recheck autumn 2027
 Plunge registration and date, pickle-drop time, Mummers date (Saturday 1 Jan 2028), Wishing Wall cutoff.
+
+## Remediation (Phase 8, 19 Dec 2026)
+- Re-opened all six sources. Fixed: Mummers "canceled only twice" is as of the 2016 essay (pandemic years not covered); blackface ban dated 1963 per the essay; Polar Bear Club page says weekly winter swims are members-only (no "Sundays November–April"); Mt Olive page text gives no founding year, so "1926" removed from the table; Wishing Wall dates (1–29 Dec, closed 25th) added.
+- Vicksburg: no source refutes it directly; the post now says the encyclopedia never mentions it and the recipe predates the 1863 siege by 16 years, while the New Year association is undated (unsupported, not disproved).
+- Overlap with NY b1 good-luck: removed the peas/greens money symbolism and the soak-the-peas timing (b1 makes both points).

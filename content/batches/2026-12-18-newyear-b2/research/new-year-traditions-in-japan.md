@@ -63,3 +63,8 @@ Japanese glosses (御身拭式, 年越しそば, 除夜の鐘, 初詣, おせち
 
 ## Recheck autumn 2027
 Chion-in 2027 times; Meiji Jingu 2028 hours; Shibuya ordinance and countdown status.
+
+## Remediation (Phase 8, 19 Dec 2026)
+- Re-opened Chion-in (31 Dec 2026, from 10:20 p.m.), Shibuya notice (daily 18:00–05:00 street-drinking ban near Shibuya Station; countdown cancelled), Meiji Jingu (overnight opening, 22:00–03:00 peak, no cars on sanganichi), both MAFF pages, J Epidemiol full text (782/611/502; 73.0% 75+; 56.9% home). Japan Post page could not be re-opened (404 / certificate error): nengajō line kept as the writer read it on 18 Dec; OWNER recheck.
+- Cluster: the countries sibling dropped its Chion-in/108-bells section, so this post alone uses Chion-in and the "bells at midnight" correction. Soba timing ("finish before the year turns") cut because NY b1's good-luck post makes that point.
+- Tokyo midnight = 10 a.m. ET recomputed (zoneinfo).

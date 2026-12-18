@@ -69,3 +69,9 @@ Scottish Government 2028 holiday table once published; Chion-in 2027 start time;
 
 ## Note added after the Germany row (18 Dec 2026)
 The Bleigießen remarks on Dictionary.com and AFAR in the table above were rechecked against the saved page text: Dictionary.com says a "less poisonous metal" is used in modern times but does not mention the ban; AFAR describes lead or tin with no mention of the restriction. Stiftung Warentest (test.de) confirms that sales of lead and leaded-tin pouring sets have been banned since 2018 (see research/new-year-traditions-in-germany.md).
+
+## Remediation (Phase 8, 19 Dec 2026)
+- Japan section (Chion-in, 108 bells, gong claim) duplicated the Japan sibling's source and point: replaced by Sydney, checked at the City of Sydney's official NYE site (sydneynewyearseve.com/fireworks and /about, read 19 Dec): 8:45 pm Welcome to Country, 9 pm Calling Country fireworks, midnight show. Sydney is UTC+11 (DST) on 31 Dec 2027 → 8 a.m. ET; its 9 p.m. = Kiritimati midnight (both 10:00 UTC). Table caption corrected (one place now on DST).
+- Removed the Ecuador/Danish-plates "left out" note (NY b1's good-luck post makes the same point) and the Queen/King aside. New claim checked: "Nowruz always 21 March" (UN page: equinox day, usually 20 or 21; 2028 = 20 Mar, USNO 02:17 UTC, re-queried).
+- Re-verified: Kongehuset, UN Nowruz, mygov.scot (2027 table; 2028 = Mon 3 / Tue 4 Jan computed), HKO 2028 table (26 Jan), UNESCO Nauryz ("over 130,000", fixed from "about") and Songkran, PMC13184768. All midnights recomputed with Python zoneinfo.
+- Intro reworded so it no longer echoes Christmas b2 around-the-world's "fewer countries because checked" line.

@@ -57,3 +57,8 @@ None (facts.md has no New Year data). Gate failed, structural.
 
 ## Recheck autumn 2027
 EO 28 still in force; PNP prohibited list; city ordinances (e.g. Davao total ban, not verified here, so not printed); DA price guide; DOH 2026–27 injury counts.
+
+## Remediation (Phase 8, 19 Dec 2026)
+- Re-opened DA 2020 fruit statement (12 incl. pinya, quote verbatim), DA 16 Dec 2026 price-guide note, RA 7183 (§2 lists, §3 super lolo, §11 fines), EO 28 (§§1–3), WPSAR full text via NCBI.
+- Fixed: table cited RA 7183 for torotot (the Act lists pyrotechnics, not toy horns); the 188→291→"doubled" figures are earlier cited reports, not the same 30 Metro Manila hospitals, so they are now kept apart from the 322; "12 = months" labelled folk explanation; DOH surveillance window dated to 2023–24 only.
+- Midnight Manila = 11 a.m. ET / 8 a.m. PT recomputed with Python zoneinfo.
