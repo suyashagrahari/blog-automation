@@ -66,3 +66,9 @@ None used. No facts.md line measures New Year texts; facts gate recorded failed 
 
 ## Re-check (autumn 2027)
 Apple Show Previews wording; template features vs template-spec.md.
+
+## Remediation (Phase 8, 19 Dec 2026)
+- Mizrahi (PMC13870875) swapped out: sibling gf letter uses it for the same "feeling understood" point. Replaced by Chang, Dwyer & Algoe, Emotion 22(8):1739-1754, PMC9637232 (APA author manuscript; two daily-diary datasets, individual N = 160 + 256, dating to married; day-level thanking given or received forecast daily relationship satisfaction). Full text read via E-utilities; one prior use (Chocolate b2), none in banned waves; retraction search 0. Supports the Thank job.
+- "Only two messages reached 60 words" was false against the table above (swifdoo 70, ghstudents 67/62/65): now "the longest message ran 70 words".
+- Thank (and "Name it") labels were used but not listed as jobs: list is now six jobs. Two Land lines were over the stated 12-word cap (14, 13): cut to 11 and 9. Paragraph counts re-run: 103/88/96/85/89/93 (headings corrected).
+- PNAS (PMC3361411) abstract only, paraphrased, no quotation.

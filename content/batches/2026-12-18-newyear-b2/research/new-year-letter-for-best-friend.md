@@ -66,3 +66,8 @@ None used. No facts.md line measures friendship or letters; facts gate recorded 
 
 ## Re-check (autumn 2027)
 Pew pages still live; template features vs template-spec.
+
+## Remediation (Phase 8, 19 Dec 2026)
+- Letters lengthened to 305/307/308 words without greeting/sign-off (were 297/301/301). Far-away letter's lake became a waterfall (bf letter has a lake walk). Word budgets moved out of the bold list labels so the part list no longer mirrors the bf letter's design.
+- Premium description fixed: "8 photos ... each month of 2027 gets a photo slot" was wrong on two counts (up to 8 photos; no year in template copy). Now "up to 8 photos ... flip desk calendar, a line for each month".
+- Pew pages re-read (61%/23%, n=5,057; 54% vs 38% friend support, n=6,204). Unsupported lines reworded: "friends rarely get this kind of letter", "friends often carry more than anyone sees", "rough patches feel more final than they are", FAQ "most friends get a text". Roy et al. re-read (1-4% of alters change a year; 17-21 higher).

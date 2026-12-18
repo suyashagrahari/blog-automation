@@ -67,3 +67,8 @@ None used. No facts.md line measures letters or couples at New Year; facts gate 
 
 ## Re-check (autumn 2027)
 Outlook help page wording; template features vs template-spec.md.
+
+## Remediation (Phase 8, 19 Dec 2026)
+- Outlook schedule-send paragraph cut: same page and same point as sibling new-year-letter-for-boyfriend. Replaced by Otto, Laurenceau, Siegel, Belcher, Algoe & Haidt 2015, J Fam Psychol 29(1):69-79, PMC5407905 (APA author manuscript; 99 US couples coping with early-stage breast cancer, 7-10 day diaries; capitalization days -> higher sharer intimacy; PPR -> more intimacy, less negative affect). Full text read via E-utilities; 0 prior uses in content/batches; PubMed retraction search 0.
+- Mizrahi (PMC13870875) now cited only here; gf-paragraph swapped it out. Hori re-checked (10 pairs of Japanese employees; negative mood fell, POMS AH etc.).
+- Letters 1-2 lengthened to 305/307 words without greeting/sign-off (were 297/295); letter 3 trimmed to 336. Give-it table: "Send it inside a page" row (mirrored bf letter's delivery table) became a 2028-planner row (Mon 3 Jan 2028 computed); "Watch out for" column (shared with gf-paragraph table) renamed. Grandmother call changed to mom (gf-paragraph uses a grandmother).

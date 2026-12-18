@@ -72,3 +72,9 @@ facts.md current block (2026-09-24) only. One line used: "38.5% of creators pass
 
 ## Re-check (autumn 2027)
 Template features against template-spec; that the three papers remain unretracted.
+
+## Remediation (Phase 8, 19 Dec 2026)
+- Letters counted by script without greeting/sign-off: were 294-297, now 307/307/307. Body 1,799.
+- Cluster overlap removed: bookshelf/screw scene (echoed bf-paragraph and gf-paragraph) became a haircut; "my grandmother" call became an aunt; "does five jobs" wording (gf-paragraph uses "jobs") became "five parts"; delivery-table "coat pocket" cell changed; template and Sources H2s renamed so no H2 mirrors the gf letter.
+- Sources re-read via NCBI E-utilities: Gu et al. (452 in 258 couples, mostly White Midwest students) OK; Scott et al. KindnessByPost is an exchange between strangers, now said in the body; Outlook page re-checked (online note, IMAP/POP). Competitor claim now "longest entry 82 words" (table above).
+- Ultra: "another state" (could be same time zone) changed to "another time zone"; "three extra letters" to "up to three". Fact 38.5% kept: it measures exactly the password sentence.

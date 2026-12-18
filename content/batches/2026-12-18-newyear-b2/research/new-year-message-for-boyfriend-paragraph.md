@@ -62,3 +62,8 @@ None used. No facts.md line measures New Year texts; facts gate recorded failed 
 
 ## Re-check (autumn 2027)
 Pew page live; template features vs template-spec.md.
+
+## Remediation (Phase 8, 19 Dec 2026)
+- Restructured: the four reading styles (says little, sentimental, funny, stressed) were the same categories as Christmas b2 christmas-message-for-boyfriend-long-paragraph. Now five New Year's Eve situations: on shift, at his family's, asleep early, hosting, heading home from yours; each paragraph (116/118/108/113/105 words by script) has a send time and a two-line version. All paragraphs, H2s, table, FAQs, takeaways, ItemList and meta rewritten; Frame/Evidence/Verdict and deflection replies kept. Fan-out sub-queries still covered (length, what to praise, midnight vs morning, new relationship, deflection, time zone) plus shift/family/asleep/host situations.
+- van Schie et al. sample is 46 WOMEN (methods), not "adults": corrected and the no-men/no-couples limit stated. Reichenberger re-read (Wallace & Alden: patients worried others would expect more). Pew line now says only what Pew shows (women text close friends more often) and labels the rest our inference.
+- No shared 8-grams; no source shared with the Christmas analog.
