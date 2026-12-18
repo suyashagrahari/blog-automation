@@ -9,3 +9,5 @@
 - Cluster I reviewer launched.
 - C: 5 rows done. Sci Rep swapped out of captions-short (Cohn 2019 CRPI). Pew dropped from boys (Ofcom). ofcom.org.uk + ojs.aaai.org at cap 3. Instagram Help 400 on every request: hashtag cap unverified (post says 5 or fewer, dated, recheck autumn 2027). quotes-short has 8 outbound links (per-quote links, structural).
 - I remediated (48/2 each). Fixed: resolution-ideas "most had set the same resolution" was WRONG (24.0% same); Norcross abstract-only; quarter-end Sunday dates; 66-day habit credit. Coleman diary date 1762 (Wiktionary) vs 1765 (book order): OWNER may check archive.org page image p. 99.
+- B remediated (48/2). Fixed: couples captions "shared more positive moments" was WRONG (paper: fewer positive words among older couples; now Psych & Aging 2026, abstract-only); best-friend PLOS wording ("only about half mutual"); Gen Z "main character" 2021. Browning/Lamb replaced by Burns/Bradstreet in quotes-with-you. OWNER: Instagram caption limit for ordinary posts unverified (Help Center loads no text), recheck autumn 2027.
+- Samaritans contact URL banned (Christmas) in H's at-home post: H told to swap. gov.uk at domain cap 3.
