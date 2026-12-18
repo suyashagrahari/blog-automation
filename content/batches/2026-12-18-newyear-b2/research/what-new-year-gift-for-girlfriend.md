@@ -41,3 +41,12 @@ christmas-b2/what-christmas-gift-for-girlfriend: a two-week clue list, 30 gifts 
 
 ## First-party data
 None used (structural). The old post's first-party facts are platform-wide, not New Year-specific.
+
+## Remediation (Phase 8 reviewer, 19 Dec 2026)
+- Live post re-read at its URL 19 Dec 2026. No shared H2, ideas list, table design or source. Shared points were (a) "don't make her gift a resolution she didn't ask for" (the live post argues it with two IJERPH studies) and (b) "same room, give an object, not a page". (a) is removed from our mistakes list (replaced by "handing over the goal without your part"); the gym FAQ stays because people ask it. (b) stays as one sentence, since every page section about our templates must name a wrong-choice case.
+- Sources re-read: Rosta-Filep et al. 2023 full text (148 Hungarian couples, complete mediation); Mu and Givi 2025 and Givi and Galak 2021 as Crossref abstracts (body kept within them; "almost any gift" softened). Unsupported "most couples" claims relabelled as our view; order-by and photo-book dates labelled suggestions.
+
+### Owner decision, restated plainly (supersedes the list above where they differ)
+1. Publish this post at /blog/what-new-year-gift-for-girlfriend. Do NOT 301 anything at publish time.
+2. Retitle the live post toward its real intent, e.g. "Digital New Year Gift for Girlfriend: 5 Pages Ranked by the Year Ahead", keeping its URL. Add a cross-link between the two by editing the posts in Strapi (batch posts may not carry /blog/ links in the body, so this is a manual owner step).
+3. Eight weeks after publishing, check GSC for the query "new year gift for girlfriend". If the live URL gets under 10 impressions a week while this one is gaining, 301 the live URL here and move its prediction-capsule section across, but re-check every first-party figure against the current facts.md first (its 50.2% / 6.9 h / 42.8% figures may be the archived vintage) and drop its Heliyon (Elsevier) citation, which this batch may not cite. If the live URL is the one ranking, keep both with the retitle.

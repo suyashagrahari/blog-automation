@@ -40,3 +40,9 @@ A list of product ideas across interests and budgets; personalised items; experi
 
 ## First-party data
 None used. Gate failed (structural).
+
+## Remediation (Phase 8 reviewer, 19 Dec 2026)
+- Both Wiley papers re-read as Crossref abstracts: "Across five studies" (mar.21790) and earmarking of cash gifts (mar.21605). The body now marks the jump from cash to gift cards as our reading. onlinelibrary.wiley.com stays at 2 posts (this one and what-new-year-gift-for-girlfriend).
+- gov.uk bank-holidays.json re-read: Mon 3 Jan 2028 in all three jurisdictions, plus Tue 4 Jan in Scotland. OPM 2028 schedule unchanged.
+- Order-by dates now labelled our suggestions in the opening, the idea list and the UK/US targets list (2027 carrier deadlines are not published yet; recheck autumn 2027). Budget mismatches fixed (a year of a puzzle app and one month of streaming did not fit their bands). One awkward gift line rewritten.
+- OA gate: two findpapers queries, no usable open-access paper (Frontiers banned, PLOS ONE full); still structural.

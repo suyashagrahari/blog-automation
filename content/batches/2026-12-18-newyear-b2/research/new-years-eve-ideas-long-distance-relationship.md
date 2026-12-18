@@ -40,3 +40,9 @@ Video date, cook together, watch something together, games, gift/parcel to open 
 
 ## First-party data
 None used. Gate failed (structural).
+
+## Remediation (Phase 8 reviewer, 19 Dec 2026)
+- Balzarini et al. 2025 (Behavioral Sciences, MDPI) re-read in NCBI full text: methods' final samples are 93 couples / 186 participants (Study 1) and 142 couples / 287 participants (Study 2); the abstract's N = 183 and N = 141. The presence-boredom-quality finding is Study 1 only, so the body now cites Study 1 with 93 couples and gives the abstract's N as a caveat (it previously credited both experiments).
+- All five time-gap pairs, the NY/London hour plan, Sat 12 / Mon 14 Feb, Presidents' Day Mon 21 Feb, Tue 29 Feb and Easter Sun 16 Apr 2028 recomputed by script: correct.
+- Times Square page re-read: "Both free live webcasts begin at 6:00pm on December 31" (2026 event); body now says so and asks for a recheck. USPS Pub 52 422.21 re-read: correct.
+- Searcher value: 12 call ideas raised to 16 (two-city menu, show your sky at each midnight, online chess/co-op game, voice memo for next NYE); parcel heading labelled EST. Duplicate London-midnight FAQ/takeaway with the message sibling removed (sibling FAQ now New York-Delhi).

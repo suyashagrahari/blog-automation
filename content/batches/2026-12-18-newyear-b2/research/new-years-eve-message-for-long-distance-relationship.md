@@ -5,7 +5,7 @@ Secondary: new year wishes for long distance relationship. Slug fixed by PLAN.
 ## SERP (WebSearch standard, US index, 1 call, 18 Dec 2026)
 Matches serps.md N5 (15 Dec 2026, 8 weak). Result order is not a Google position. Of 17 results: 5 scraped-spam mirrors (medicloud, zabbix, calpoly ×2, lutonhoo), 4 returned HTTP 403 to our fetch (smartsmssolutions, airtalkwireless, inquirer opinion, indiatvnews), 1 Indonesian list (detik, body did not parse), 1 off-intent Valentine's page (elitedaily).
 
-## Pages read in full: 4
+## Pages read in full: 5 (fifth added in remediation, see below)
 | Page | Length / date | Structure | Direct answer | Formats | Why it ranks | What it misses |
 |---|---|---|---|---|---|---|
 | lovetoknow.com (LDR tips NYE) | ~1,270 words incl. chrome; 2020, modified Feb 2025 | 9 H2 activity ideas | None; intro then ideas | Photos, no table, no FAQ | Exact-topic title, old URL, brand authority | Has no messages at all; no time zones; product plug (heartbeat device) |
@@ -43,3 +43,9 @@ All three, once each, with anchors unique in the batch at time of writing: "midn
 
 ## First-party data
 None used (BRIEF §3, §9). Gate recorded failed (structural).
+
+## Remediation (Phase 8 reviewer, 19 Dec 2026)
+- Fifth page: re-tried smartsmssolutions and airtalkwireless (still 403); one WebSearch for the secondary "new year wishes for long distance relationship" (results mostly spam mirrors, marriage.com, smartsms, easterseals listing redirect, dead realventures host, 404 scoopwhoop); detik.com parsed on the second attempt and was read in full: 35 Indonesian/English LDR wishes in four lists, 31 Dec 2025, no timing, no time zones, no reason-apart sorting. Pages read in full: 5.
+- All five city pairs and the weekdays (Fri 31 Dec 2027, Sun 13 Feb 2028, Mon 14 Feb 2028, 43 days) recomputed by script with Intl/IANA: all correct.
+- Re-verified all three papers in NCBI efetch full text: <10% aged 18-79 in LAT, practical reasons; 31 NG couples, interviewed three months after, "hours, and sometimes days"; 442 (215 LDR) Iran cross-sectional convenience sample.
+- Lines moved ahead of the table (lines first); LAT sentence now says LAT is not all long-distance and gives 2004-2010 data years; awkward lines rewritten; scheduling FAQ no longer claims a press-and-hold gesture.

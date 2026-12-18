@@ -42,3 +42,8 @@ Midnight kiss/toast, reflecting on the year, resolutions/goals together, a speci
 
 ## First-party data
 None used. Gate failed (structural).
+
+## Remediation (Phase 8 reviewer, 19 Dec 2026)
+- Overlap found and removed: the prediction envelope (list item, its own H2, table row, FAQ) repeated New Year b1 fun-date-ideas-for-new-years-eve (H3 "The predictions envelope", same point-per-guess scoring, same FAQ); the best-and-worst list echoed Christmas b2 christmas-traditions-for-couples-without-kids ("best and worst hour"). Replaced with the three-word year and a recorded yearly interview (new H2, six questions, table row, FAQ). No other shared idea, H2 or source with the three b1 couples posts or the Christmas b2 analog (checked by script).
+- Burns text re-read at Wikisource (1887 ed.): "And here's a hand" is the fourth verse; "we twa" is in the two verses before it (the draft wrongly said "the next lines"). 1788 confirmed on Wikisource's Auld Lang Syne (Burns) page. Only this post in b2 uses Auld Lang Syne.
+- mass.gov re-read (1992, 380 people, all 50 states). 1 Apr and 1 Jul 2028 Saturdays, 1 Oct 2028 Sunday: recomputed.
