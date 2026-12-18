@@ -1,0 +1,317 @@
+{
+  "kind": "blog-automation/batch-blog",
+  "version": 1,
+  "article": {
+    "title": "Is New Year's Eve a Holiday? Not Federally, With 4 Exceptions",
+    "excerpt": "New Year's Eve is not a US federal holiday, except in years like 2027 when January 1 is a Saturday and the holiday moves to Friday, December 31. Wisconsin, Latvia and the Philippines give the day off by law.",
+    "metaTitle": "Is New Year's Eve a Holiday? The 2027 Exception, Explained",
+    "metaDescription": "Is New Year's Eve a holiday? Not federally, except in years like 2027, when January 1 is a Saturday. Wisconsin, Latvia and the Philippines give December 31 off.",
+    "keywords": "is new year's eve a holiday, is new year's eve a federal holiday, december 31 2027 holiday, new year's eve bank holiday, new year's eve public holiday",
+    "tags": [
+      "new year's eve",
+      "holidays",
+      "federal holidays",
+      "public holidays",
+      "2027"
+    ],
+    "keyTakeaways": [
+      "December 31 is not one of the 11 US federal holidays; it becomes the observed New Year's Day only when January 1 is a Saturday.",
+      "By our count from 2015 to 2045 that happens in 2021, 2027, 2032 and 2038, so Friday, December 31, 2027 is a federal day off.",
+      "Wisconsin's statute s. 230.35(4)(a) lists December 31 as a paid holiday for state employees every year.",
+      "Latvia's holiday law makes 31 December a public holiday, and the Philippines declared 31 December 2027 a special (non-working) day.",
+      "For New Year's Eve 2026, USPS said Post Offices close by noon while regular mail is delivered."
+    ],
+    "faqs": [
+      {
+        "question": "Is New Year's Eve a federal holiday?",
+        "answer": "No. Federal law names New Year's Day, not the day before it, among the 11 holidays for federal staff. December 31 only becomes a federal day off in years when January 1 falls on a Saturday, such as 2027."
+      },
+      {
+        "question": "Is December 31, 2027 a federal holiday?",
+        "answer": "Yes, for most federal employees. January 1, 2028 is a Saturday, so OPM's 2028 schedule lists Friday, December 31 as the New Year's Day holiday."
+      },
+      {
+        "question": "When is New Year's Eve next a federal holiday after 2027?",
+        "answer": "In 2032, then 2038, by our count. Those are the years before January 1 falls on a Saturday; the one before 2027 was 2021."
+      },
+      {
+        "question": "Which US states give New Year's Eve off?",
+        "answer": "Wisconsin lists December 31 as a paid holiday for state employees in statute s. 230.35(4)(a). Other states set state-employee calendars by policy year to year, and none of these rules bind private employers."
+      },
+      {
+        "question": "Do I get paid extra for working New Year's Eve?",
+        "answer": "Only if your contract or employer policy says so. US law does not make December 31 a paid holiday for private workers, so premium pay on the 31st is an employer choice."
+      },
+      {
+        "question": "Is the post office open on New Year's Eve?",
+        "answer": "For New Year's Eve 2026, USPS said all Post Offices would close by noon and regular mail would still be delivered. It publishes each year's hours in December, so check its holiday schedule page for 2027."
+      },
+      {
+        "question": "Are banks open on New Year's Eve?",
+        "answer": "In most years, yes, because the Federal Reserve counts New Year's Day but not New Year's Eve as a holiday. Branch hours are each bank's own decision, and many close early."
+      },
+      {
+        "question": "Is New Year's Eve a bank holiday in the UK?",
+        "answer": "No. December 31 appears in none of GOV.UK's three bank holiday lists. Scotland's extra New Year day is 2 January, which moves to Tuesday, January 4 in 2028."
+      },
+      {
+        "question": "In which countries is New Year's Eve a public holiday?",
+        "answer": "Latvia lists 31 December as a public holiday in law, and the Philippines declared 31 December 2027 a special (non-working) day. Many other countries treat it as a normal working day, so check the official list where you are."
+      },
+      {
+        "question": "Is New Year's Eve a holiday in Canada or Ireland?",
+        "answer": "No. Canada's ten general holidays for federally regulated workplaces and Ireland's ten public holidays both begin with New Year's Day and do not include December 31."
+      }
+    ],
+    "coverImageQuery": "office calendar december 31 closed early",
+    "coverImagePrompt": "A desk calendar showing Friday, December 31 with a small handwritten note 'closed?' beside it, next to a laptop and a cup of chai in late-afternoon light, a window behind showing early evening and a few distant fireworks. Warm, realistic, clean negative space at the top for a title, 16:9. No text except a small subtle \"subhsandesh.in\" watermark bottom-right.",
+    "structuredData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "@id": "https://subhsandesh.in/blog/is-new-years-eve-a-holiday#post",
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "New Year's Eve",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/New_Year%27s_Eve",
+              "https://www.wikidata.org/wiki/Q11269"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Public holiday",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Public_holiday",
+              "https://www.wikidata.org/wiki/Q1197685"
+            ]
+          }
+        ],
+        "mentions": [
+          {
+            "@type": "Thing",
+            "name": "Federal holidays in the United States",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Federal_holidays_in_the_United_States",
+              "https://www.wikidata.org/wiki/Q5440532"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Wisconsin",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Wisconsin",
+              "https://www.wikidata.org/wiki/Q1537"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Latvia",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Latvia",
+              "https://www.wikidata.org/wiki/Q211"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Philippines",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Philippines",
+              "https://www.wikidata.org/wiki/Q928"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "United States Postal Service",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/United_States_Postal_Service",
+              "https://www.wikidata.org/wiki/Q668687"
+            ]
+          }
+        ],
+        "citation": [
+          {
+            "@type": "CreativeWork",
+            "name": "Federal Holidays",
+            "url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+            "publisher": {
+              "@type": "Organization",
+              "name": "US Office of Personnel Management"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Wisconsin Statutes 230.35(4)",
+            "url": "https://docs.legis.wisconsin.gov/statutes/statutes/230/II/35/4",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Wisconsin State Legislature"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "On Public Holidays, Commemoration Days, and Celebration Days",
+            "url": "https://likumi.lv/ta/en/en/id/72608",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Likumi.lv (Latvijas Vēstnesis)"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Proclamation No. 1427, s. 2026",
+            "url": "https://lawphil.net/executive/proc/proc2026/proc_1427_2026.html",
+            "datePublished": "2026-09-08",
+            "publisher": {
+              "@type": "Organization",
+              "name": "The Lawphil Project, Arellano Law Foundation"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Post Office Locations & Hours: USPS Holiday Service Schedule",
+            "url": "https://www.usps.com/holiday/holiday-schedule.htm",
+            "publisher": {
+              "@type": "Organization",
+              "name": "United States Postal Service"
+            }
+          }
+        ]
+      }
+    ],
+    "slug": "is-new-years-eve-a-holiday",
+    "contentMarkdown": "# Is New Year's Eve a Holiday? Not Federally, With 4 Exceptions\n\nIs New Year's Eve a holiday? In the US, not in an ordinary year: December 31 is absent from the 11 holidays federal law sets for its own staff, so federal offices and banks stay open. The exception is a year when January 1 falls on a Saturday, because the federal New Year's Day then moves back onto December 31.\n\nThat happens on **Friday, December 31, 2027**, the next time since 2021, and after that not until 2032. A few places also give December 31 its own day off: Wisconsin's state workforce, Latvia, and the Philippines. Below is who is off, what stays open, and how often the US date lines up.\n\n## New Year's Eve in the US: an ordinary workday in most years\n\nFederal law lists New Year's Day, not the day before it. The [OPM holiday schedule](https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/) shows the effect year by year: the 2027 tab lists New Year's Day on Friday, January 1, so Thursday, December 31, 2026 is a normal federal workday.\n\nNo private company has to follow that federal calendar. Whether you get the 31st off, a half day, or a normal shift is set by your employer's holiday policy or your contract, so read that first.\n\n## Why December 31, 2027 is different: 4 years between 2015 and 2045\n\nWhen a federal holiday lands on a Saturday, most federal employees get the Friday before. That is why OPM's 2028 tab puts New Year's Day on the last Friday of 2027, so in 2027 New Year's Eve and the observed New Year's Day are the same date.\n\nWe ran the calendar from 2015 to 2045 to see how often that happens. December 31 is the federal New Year holiday only in **2021, 2027, 2032 and 2038**, the years before a Saturday January 1. In every other year it is an ordinary federal workday, so anyone who remembers \"having New Year's Eve off\" in 2021 was seeing the same rule.\n\n## Where December 31 is a day off: 5 cases compared\n\nThe pattern abroad varies more than most pages suggest. This table sets out five cases we checked at the official text on December 18, 2026.\n\n| Who | Is December 31 a holiday? | How often | Where it is written |\n|---|---|---|---|\n| US federal employees | Only as the observed New Year's Day | 2021, 2027, 2032, 2038 (our count to 2045) | 5 U.S.C. 6103(b); OPM schedule |\n| Wisconsin state employees | Yes, a paid state holiday | Every year | Wis. Stat. s. 230.35(4)(a)9 |\n| Latvia | Yes, a public holiday | Every year | Law on Public Holidays, Commemoration Days, and Celebration Days |\n| Philippines | Special (non-working) day | Declared each year; yes for 2027 | Proclamation No. 1427 (2026) |\n| United Kingdom | No; ordinary working day | Every year | GOV.UK bank holiday lists |\n\n## Wisconsin writes December 31 into state law\n\n[Wisconsin's civil service statute, s. 230.35(4)](https://docs.legis.wisconsin.gov/statutes/statutes/230/II/35/4), lists the paid holidays for state employees, and item 9 is simply \"December 31.\" The same list includes December 24 and December 25.\n\nThat covers people who work for the state of Wisconsin, not every employer in the state. A private company in Milwaukee can still open as normal on the 31st.\n\n## Latvia and the Philippines give the whole country a day off\n\nLatvia's [Law on Public Holidays, Commemoration Days, and Celebration Days](https://likumi.lv/ta/en/en/id/72608) lists \"31 December - New Year's Eve\" among the country's public holidays, beside 24, 25 and 26 December. In Latvia the year therefore closes with a public holiday as a matter of law.\n\nThe Philippines sets its list by proclamation each year. [Proclamation No. 1427](https://lawphil.net/executive/proc/proc2026/proc_1427_2026.html), signed on September 8, 2026, names \"Last Day of the Year - 31 December (Friday)\" as a special (non-working) day for 2027, with Rizal Day on December 30 a regular holiday.\n\n## The UK, Ireland and Scotland: work on the 31st, rest on the 2nd\n\nIn the UK, New Year's Eve is not a bank holiday in any of the three GOV.UK lists. Scotland's extra day comes after midnight instead: the list carries \"2nd January\" as a bank holiday, which in 2028 moves to Tuesday, January 4 because January 2 is a Sunday.\n\nIreland's ten public holidays start with New Year's Day and include no December 31 either. In both countries, any early finish on the 31st is the employer's choice, not the law's.\n\n## Banks, the mail and stores on December 31\n\nThe US Postal Service publishes its year-end hours each December. For New Year's Eve 2026, its [holiday schedule page](https://www.usps.com/holiday/holiday-schedule.htm) says all Post Offices \"will be closed by noon\" while regular mail is still delivered; check the same page in December 2027 for that year's hours.\n\nMost banks key their closing days to the Federal Reserve's list, which counts New Year's Day but not New Year's Eve as a holiday, so the 31st is a banking day in most years. Stores and restaurants have no rule at all: each chain sets its own hours, and many advertise them only in the last week of December.\n\n## The reverse case: when January 1 is a Sunday\n\nThe rule also runs the other way. If January 1 is a Sunday, federal staff get Monday, January 2 instead, and New Year's Eve stays a normal Saturday.\n\nOur calendar run puts Sunday New Year's Days in 2017, 2023, 2034, 2040 and 2045. OPM's 2023 table shows it: the holiday that year sat on Monday, January 2, so in those years the question \"is New Year's Eve a holiday\" does not even arise for weekday workers.\n\n## How to check your own December 31: 4 places to look\n\nBecause no single law covers everyone, the answer for you sits in one of four documents. We list them in the order that usually settles it fastest.\n\n1. **Your contract or employee handbook.** Private employers set holiday lists here, including any half day on December 31.\n2. **A union or collective agreement.** Many agreements name December 31 or give a floating day you can place on it.\n3. **Your state's HR calendar,** if you work for a state or city. Wisconsin's list comes from statute; other states publish theirs each year.\n4. **OPM's holiday tables,** if you are a federal employee. For 2027 the line to look for is Friday, December 31 in the 2028 table.\n\nIf none of these names the 31st, it is a working day for you. Any time off then comes out of vacation or personal leave.\n\n## If you work New Year's Eve, or celebrate alone\n\nPlenty of people are on shift on December 31: nurses, transit crews, hospitality staff, people abroad on a different calendar. Our suggestion is to move your own celebration to whenever the rota allows, whether that is a 7 a.m. breakfast on January 1 or the evening of the 2nd, once the shift is over.\n\nThe same goes for anyone who does not drink or is grieving this time of year. A quiet hour at midnight with one message to one person counts as marking the new year.\n\n## Sending one New Year's Eve message that waits for 00:00\n\nIf you will be working when the clock turns, a message that opens on its own does the waiting for you. Write it during your break; the SubhSandesh template **Happy New Year — Midnight With You** keeps it shut as a [New Year card locked until 12 a.m. in the recipient's city](https://subhsandesh.in/happy-new-year); at that moment the heart locket opens onto your little wishes, your photos (three at most) and the letter you wrote.\n\n**Happy New Year ✦ Premium** fits the person who shared most of your year. Think of it as a [year-recap New Year page you can raise a toast on](https://subhsandesh.in/happy-new-year-premium): the toast comes with a drink option (chai, coffee, mocktail, champagne or a popper), your voice note plays, and between five and nine of your plans rise as lanterns. A third option, **Happy New Year ✦ Ultra — Midnight, Together**, was made as the [New Year surprise for someone whose midnight is hours from yours](https://subhsandesh.in/happy-new-year-ultra), showing both countdowns, which helps when your shift ends before or after their midnight.\n\n## When a card page is the wrong choice\n\nThese pages are built for one person, so a staff notice about December 31 hours, or a message to a group chat of 15, is better as plain text. If the person is next to you at midnight, the Ultra page's two clocks add nothing.\n\nAnd if what they need is a physical card on the mantelpiece, no link will replace it. Post it early: our suggestion is the first week of December, since the mail slows over the holidays.\n\n## Sources, read December 18, 2026\n\n- Office of Personnel Management: holiday tables for 2026, 2027 and 2028.\n- Wisconsin Statutes s. 230.35(4)(a), docs.legis.wisconsin.gov.\n- Latvia, Law on Public Holidays, Commemoration Days, and Celebration Days (English consolidation, likumi.lv).\n- Philippines, Proclamation No. 1427 (September 8, 2026), via lawphil.net.\n- USPS, Post Office Locations and Hours, holiday service schedule.\n- GOV.UK bank holiday lists and Ireland's Workplace Relations Commission list (named, not linked).\n",
+    "canonicalURL": "https://subhsandesh.in/blog/is-new-years-eve-a-holiday",
+    "ogType": "article",
+    "readingTime": 7
+  },
+  "batchMeta": {
+    "keyword": "is new year's eve a holiday",
+    "angle": "Wins by being the only post that counts, by script, the years December 31 becomes the US federal holiday (2021, 2027, 2032, 2038) and checks four other cases at the legal text itself: Wisconsin's statute, Latvia's holiday law, the Philippines' 2027 proclamation and the UK lists.",
+    "categorySlug": "festive-beats",
+    "templateUrls": [
+      "https://subhsandesh.in/happy-new-year",
+      "https://subhsandesh.in/happy-new-year-premium",
+      "https://subhsandesh.in/happy-new-year-ultra"
+    ],
+    "factsUsed": [],
+    "sources": [
+      {
+        "url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+        "stat": "11 holidays per year; 2027 tab: Friday, January 01 New Year's Day; 2028 tab: Friday, December 31 New Year's Day; Saturday holiday -> preceding Friday (5 U.S.C. 6103(b))"
+      },
+      {
+        "url": "https://docs.legis.wisconsin.gov/statutes/statutes/230/II/35/4",
+        "stat": "s. 230.35(4)(a) state employee holidays include 7. December 24, 8. December 25, 9. December 31"
+      },
+      {
+        "url": "https://likumi.lv/ta/en/en/id/72608",
+        "stat": "Public holidays include '24 December, 25 December, 26 December - Christmas' and '31 December - New Year's Eve' (English consolidation by the State Language Centre, amendments to 27 February 2025)"
+      },
+      {
+        "url": "https://lawphil.net/executive/proc/proc2026/proc_1427_2026.html",
+        "stat": "Proclamation No. 1427, 8 September 2026: Special (Non-Working) Days 2027 include 'Last Day of the Year - 31 December (Friday)'; Rizal Day 30 December (Thursday) a regular holiday",
+        "publishedDate": "2026-09-08"
+      },
+      {
+        "url": "https://www.usps.com/holiday/holiday-schedule.htm",
+        "stat": "Thursday, December 31 (New Year's Eve) [2026]: Post Office hours may vary; 'All offices will be closed by noon'; regular mail will be delivered"
+      }
+    ],
+    "serp": {
+      "tool": "One WebSearch (standard, US index) on 18 Dec 2026 for the exact keyword (a second search located the Philippine 2027 proclamation; source search, not SERP); order as returned, not Google positions",
+      "date": "2026-12-18",
+      "top10": [
+        "timeanddate.com/holidays/us/new-year-eve",
+        "nbcchicago.com (27 Dec 2024)",
+        "distractify.com",
+        "ca.sports.yahoo.com (USA Today 2021 reprint)",
+        "timeanddate.com/holidays/canada/new-year-eve",
+        "timeanddate.com/holidays/common/new-year-eve",
+        "romper.com (2018)",
+        "timeanddate.com/holidays/venezuela/new-years-eve",
+        "timeanddate.com/holidays/common/new-year-day",
+        "timeanddate.com/holidays/us/new-year-day"
+      ],
+      "summary": "Pages read in full: 5 (nbcchicago ~350 words; distractify ~700; yahoo/USA Today ~400; romper ~450; officeholidays ~600). timeanddate returned 403 (it holds 7 of the top 10 slots). All five say NYE is not a federal holiday; only distractify and yahoo explain the Saturday rule, and yahoo is about 2021; romper cites timeanddate for Kentucky, Michigan, Wisconsin without the law; none names the next years the rule applies, none quotes a statute, none covers the Philippines or Latvia at the official text. Stale: romper 2018, yahoo 2021, nbc 2024."
+    },
+    "auditReport": {
+      "passed": [
+        "The post contains at least one claim none of the top 5 pages make",
+        "The angle statement is honestly answerable: \"wins by being the only post that ___\"",
+        "No section closely mirrors a competitor page's structure or framing",
+        "Direct answer in the first 150 words, before any context-setting",
+        "Every H2 section answerable standalone in 2–3 sentences",
+        "Paragraphs 2–3 sentences throughout",
+        "At least one specific number, date, price or named source per H2 section",
+        "One comparison table with real values, 3–5 rows",
+        "FAQ with 8–12 naturally phrased questions",
+        "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
+        "H2s map to the fan-out sub-queries identified in Phase 2",
+        "Target keyword in H1, metaTitle, slug, and first 100 words",
+        "metaTitle 50–60 characters, exact keyword in the first five words (hard cap 70)",
+        "metaTitle differs from the H1, uses one separator, and carries a differentiator no competitor could claim",
+        "No banned booster in metaTitle (Best, Top, Ultimate, Complete Guide, Everything You Need to Know)",
+        "No year-stamp on an evergreen title; no brand suffix; one keyword only",
+        "metaDescription 150–160 characters (hard cap 170)",
+        "metaDescription leads with the answer, carries the keyword near the start and at least one number, and has no CTA cliché",
+        "excerpt under 300 characters",
+        "Exactly one H1; no skipped heading levels",
+        "1,500–1,800 words in contentMarkdown excluding FAQs, no padding",
+        "Slug is not already taken in Strapi",
+        "3–6 outbound links, all fetched and verified to contain the cited fact",
+        "Every outbound fact passes the \"would it stay without the link\" test",
+        "Zero competitor links",
+        "Wikipedia links: 0–2, entities only",
+        "2–4 internal links with descriptive anchor text, placed after value is established",
+        "Every internal link is a real URL from TEMPLATE_LINKS",
+        "At least 2 sources pass the **subject test** — about siblings / ritual / distance / the language / the platform behaviour, not merely about India or the internet",
+        "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
+        "At most 1 generic context statistic (PIB / TRAI / Census / MEA)",
+        "No source URL appears in more than 2 posts in this batch; no domain in more than 3. **One exception: the date/festival reference** (e.g. a panchang for the festival date and muhurat). Every post in a festival batch may verify the same date — that is a fact-check, not a citation, and it has no cap. It only earns a place in `citation` where the post actually states the time; a post that merely mentions the date keeps it out of `sources` and `citation` entirely.",
+        "Any paywalled citation records that only the abstract was read",
+        "No figure, chart, table or substantial passage reproduced from a source",
+        "Sources list with publication dates, omitted where the source publishes none",
+        "At least one section naming a downside, limit, or case where SubhSandesh loses",
+        "keyTakeaways present, 3–5 bullets, each standalone with a number where possible",
+        "structuredData contains no type the renderer already builds, except an @id-matched enrichment block on <canonicalURL>#post",
+        "The enrichment block carries citation mirroring batchMeta.sources one-to-one, plus about and mentions",
+        "Every sameAs in about/mentions verified against the Wikipedia API with its Wikidata QID paired",
+        "An ItemList is present if the body ranks or numbers things, mirroring the H3s in the same order",
+        "No AggregateRating, Review or HowTo anywhere in structuredData",
+        "article.faqs drives the FAQPage the renderer builds, and matches it exactly",
+        "categorySlug matches a real Strapi category slug",
+        "templateUrls all exist in TEMPLATE_LINKS",
+        "Batch JSON validates against references/article-json-schema.md"
+      ],
+      "failed": [
+        {
+          "item": "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
+          "why": "Structural: no facts.md line measures holiday law and there is no New Year usage data yet; closes after a database query in January 2027 once New Year pages exist (BRIEF 3 and 9)."
+        },
+        {
+          "item": "At least one table column uses first-party data",
+          "why": "Structural: the table compares legal texts; no platform figure measures them (BRIEF 3)."
+        },
+        {
+          "item": "At least 1 of those is peer-reviewed or scholarly, and open-access",
+          "why": "Structural: a law-and-practice row sourced to statutes, a proclamation and official schedules (BRIEF 5 allows official references). No paper on New Year's Eve holiday status was found in the session's findpapers searches on holiday observance."
+        },
+        {
+          "item": "Slug short, hyphenated, lowercase, no stop words",
+          "why": "Structural: the PLAN slug mirrors the question keyword and keeps 'is' and 'a'; left as assigned for the exact match."
+        }
+      ],
+      "honestAssessment": "An answer engine has a reason to cite this over the five pages read: it is the only one that names the years December 31 becomes the federal holiday (counted by script), and that checks Wisconsin, Latvia, the Philippines and the UK at the legal text rather than repeating a calendar site. timeanddate holds most of the SERP and has far more authority, so the post may sit below it for months even where it is more precise."
+    },
+    "structuralLimitations": [
+      "timeanddate (7 of the top 10) returned 403; its claims about Kentucky, Michigan and other states were not verified and are not repeated.",
+      "Japan's December 31 bank closure (Banking Act enforcement order) could not be opened (japaneselawtranslation.go.jp 403) and is left out.",
+      "USPS hours quoted are for New Year's Eve 2026; USPS publishes 2027 hours in December 2027.",
+      "GOV.UK lists (banned URL this batch) and Ireland's WRC list are named, not linked.",
+      "Autumn 2027 recheck: OPM 2028 tab; USPS 2027 schedule; Philippine proclamation for 2028 (for NYE 2028); Wisconsin statute; Latvian law."
+    ],
+    "generatedAt": "2026-12-18T15:20:25.858Z"
+  }
+}
