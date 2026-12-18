@@ -42,3 +42,8 @@ All three linked once with distinct anchors; Ultra framed for a supporter abroad
 - US and UK DST rules unchanged (watch Sunshine Protection Act-type bills, UK reviews); re-run dates with tz current in Oct 2027.
 - NASA eclipse page still live; Election Day statute unchanged.
 - Re-run SERP: list pages likely re-dated to 2028.
+
+## Remediation (Phase 8, 19 Dec 2026)
+- Removed the Frontiers in Psychology 2026 study (banned publisher). findpapers "fresh start effect temporal landmarks" / "temporal landmarks goal pursuit" / "fresh start effect health behaviour Monday new year". Rejected IJBNPA cycling study PMC12180263 (same fresh-start point already made in Halloween, Promise Day and bouquet posts). Chosen: Njuguna et al., AIDS 2024, PMC11239091 (RCT, n=9,143, CC BY, full text via NCBI efetch): small, non-significant gains from holiday-timed texts; framed vs unframed no difference. Diwali b1 cites it for a different point.
+- Rewrote the leap-day and Election Day ideas to avoid repeating writer D's lines (inspirational-2028 "postponing" leap-day line; messages-2028 voter registration). Template paragraph rewritten from template-spec (wish jar up to five; lanterns 5-9; Ultra two clocks, bingo, for someone far away).
+- metaTitle was 49 chars (audit had it passed): now 57. 53 Saturdays/Sundays confirmed by script; all weekdays, DST dates (US Mar 12/Nov 5, UK Mar 26/Oct 29), eclipse 05m09.9s (NASA re-opened), Election Day Nov 7 rechecked. legislation.gov.uk returned HTTP 202 on 19 Dec; 18 Dec read stands. Recheck autumn 2027.

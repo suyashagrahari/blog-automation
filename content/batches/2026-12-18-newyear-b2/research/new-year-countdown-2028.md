@@ -40,3 +40,7 @@ All three linked once: basic (waits for their 00:00), Premium (heart opens at mi
 - Times Square webcast times for NYE 2027; TV schedules (ABC/NBC/Fox/CNN) once announced.
 - Sydney 9 p.m. and midnight fireworks for NYE 2027.
 - NSW DST dates for 2027–28 season (expected start Sun 3 Oct 2027).
+
+## Remediation (Phase 8, 19 Dec 2026)
+- Recomputed with tz 2026f (Python zoneinfo, all named zones): 37 distinct offsets at local midnight plus Baker/Howland (UTC-12) = 38 lines, 11 fractional. The draft omitted Yangon (+6:30) and Eucla (+8:45) and placed Vancouver at UTC-8; tz NEWS 2026b+ records British Columbia on permanent -07 and Alberta on permanent -06, so Vancouver moved to the Denver line and Calgary/Edmonton to Chicago's. 36 -> 38 in H1 body, H2, metaDescription, excerpt, takeaways.
+- Re-opened: NSW daylight saving, PMC11919531 via NCBI (Hudson 1895, 30 degrees), Sydney NYE (9pm and midnight), Times Square webcast (6pm-12:15am; ASL link "posted in December 2026"). timessquarenyc.org at cap 3 (not over). Recheck all in autumn 2027 with the then-current tz release.

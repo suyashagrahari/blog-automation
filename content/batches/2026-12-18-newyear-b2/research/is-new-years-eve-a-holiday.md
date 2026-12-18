@@ -42,3 +42,7 @@ One section on a message that waits for midnight when you are on shift: Midnight
 
 ## Autumn 2027 recheck
 OPM 2028 tab; USPS December 2027 schedule; Philippine proclamation for 2028; Wisconsin statute; Latvian law.
+
+## Remediation (Phase 8, 19 Dec 2026)
+- Recomputed: Dec 31 is the federal New Year holiday in 2021, 2027, 2032, 2038 (2015-2045; also 2004, 2010, 2049, 2055, 2060); Sunday Jan 1 in 2017, 2023, 2034, 2040, 2045. OPM 2023 tab (Mon Jan 02 *), 2027 and 2028 tabs, likumi.lv (31 December - New Year's Eve), lawphil Proc. 1427 (8 Sep 2026; Last Day of the Year 31 Dec Friday, special non-working), USPS 2026 ("All offices will be closed by noon", hours vary, regular mail delivered), WRC, Canada.ca (10 general holidays) re-opened.
+- docs.legis.wisconsin.gov failed DNS resolution on 19 Dec (Wayback 429): OWNER confirm s. 230.35(4)(a)9 before publishing. Removed "most pages suggest"; fixed H2 that implied Ireland rests on 2 Jan. Recheck all in autumn 2027.

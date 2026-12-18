@@ -48,3 +48,6 @@ Three links in one section about relatives whose holiday falls on a different da
 
 ## Autumn 2027 recheck
 OPM 2028; NYSE; Fed K.8; GOV.UK data; WRC 2028 list; Canada.ca; NSW 2028 list; Employment NZ 2028 dates; Victoria/Queensland etc. if added.
+
+## Remediation (Phase 8, 19 Dec 2026)
+- Re-opened and confirmed: OPM 2028 tab and footnote; NYSE 2028 footnote ("no New Year's Day holiday is observed"); Fed K.8 (Saturday: Reserve Banks open preceding Friday, Board closed) named, not linked; GOV.UK bank-holidays.json (27, 28 Dec 2027 and 3 Jan 2028 in all three lists; 4 Jan 2028 "2nd January" Scotland) named, not linked; nidirect; WRC (ten holidays, four benefits, 25/26 Dec 2027 unmoved); Canada.ca (before or after); NSW rule (old industrialrelations URL now redirects to nsw.gov.au/about-nsw/public-holidays, link updated; lists 2026-2027 only); Employment NZ rule (no 2028 list yet). Leave-plan arithmetic recomputed. Recheck all in autumn 2027.

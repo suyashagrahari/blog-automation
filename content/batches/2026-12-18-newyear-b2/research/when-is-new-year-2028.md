@@ -55,3 +55,7 @@ All three linked once in the time-zone section, tied to when the greeting lands:
 
 ## Autumn 2027 recheck list
 OPM 2028 tab; HKO 2028 table; Korea's announced 2028 holidays (Seollal 27 Jan computed); USNO seasons and phases; Hebcal; Drik Panchang (Gudi Padwa, Vaisakhi, Diwali); Umm al-Qura / national announcements for 1 Muharram 1450; Enkutatash.
+
+## Remediation (Phase 8, 19 Dec 2026)
+- Re-opened: OPM 2028 tab (Fri Dec 31 *), HKO T2028e (26 Jan = 1st lunar month, Monkey), USNO seasons (Mar 20 02:17) and moon phases (Jan 26 15:12 UT), Hebcal (5789 from sundown Wed 20 Sep to Fri 22 Sep), Drik Panchang (Gudi Padwa Mon 27 Mar, Shaka 1950; Vaisakhi Thu 13 Apr; Lakshmi Puja Tue 17 Oct, Govardhan Wed 18 Oct). ICU calendars: Umm al-Qura 1 Muharram 1450 = Thu 25 May; Ethiopic Meskerem 1 = Mon 11 Sep 2028 (12 Sep 2027); dangi = Thu 27 Jan; Persian 1 Farvardin 1407 = Mon 20 Mar. Tehran 05:47, Seoul 00:12 recomputed (tz 2026f).
+- legislation.gov.uk (Calendar Act) returned HTTP 202 to our client; 18 Dec read stands. Removed unsupported "most searched"; added Niue as last inhabited midnight alongside American Samoa. Recheck all in autumn 2027.
