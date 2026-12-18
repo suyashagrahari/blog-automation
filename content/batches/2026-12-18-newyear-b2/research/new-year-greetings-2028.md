@@ -43,3 +43,7 @@ Mixed list intent with a business slice. Kept the PLAN angle (written and formal
 
 ## First-party data
 None. Facts gate failed (structural).
+
+
+## Remediation (Phase 8, 19 Dec 2026)
+GPO Style Manual PDF re-read (rule 12.9 'June 29, 1985 (not June 29th, 1985)', military '15 April 1951'; rule 8.11 'class of '08 (2008)'); W3C NOTE-datetime YYYY-MM-DD; Kim 2016 PMC4848876 (210 emails, 4 faculty, 3 evaluators, r = 0.668/0.653/0.646) confirmed. Fri 7 Jan 2028 confirmed. Fixed: post assumed Monday 3 Jan return everywhere; UK substitute bank holiday is Mon 3 Jan (Scotland also Tue 4) per GOV.UK bank-holidays.json (fact-check only: URL banned), so intro, FAQ, takeaway, UK email date (now 4 January) and two Jan 3 lines corrected. Facts gate and first-party table column stay failed (structural, unchanged why). verify-batch, capcheck, jcheck and ngram clean.

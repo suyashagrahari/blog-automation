@@ -51,3 +51,7 @@ Word counts (script, slash removed): Mother Goose 10; Psalm 11; Hyperion 18; Jul
 
 ## First-party data
 None. Facts gate failed (structural).
+
+
+## Remediation (Phase 8, 19 Dec 2026)
+All five classics re-checked word for word (Gutenberg plain text 10607, 5436, 1522, 1322; Wikisource API for A Psalm of Life). Context confirmed: Hyperion inscription on a funeral tablet in a chapel wall (Flemming weeping); JC 4.3; Whitman Book VII section 1; word counts 10/11/18/18/15. Zimbatu PMC12059124: n=1,113, 73,244 events, more past than future temporal landmarks: confirmed. 365-page origin not traced (DuckDuckGo HTML returned 202; QI not reached): post only reports what competitors print. Fixed: 'Saturday start, leap-year finish' (wrong); 8 lines that duplicated wishes/inspirational motifs (366 chances, 53 Saturdays, leap-day birthday, phone call, Tuesday); FAQ caption claim 'under 8 words'; toast FAQ renamed (verifier FAQ~heading flag). Facts gate and first-party table column stay failed (structural, unchanged why). verify-batch, capcheck, jcheck and ngram clean.

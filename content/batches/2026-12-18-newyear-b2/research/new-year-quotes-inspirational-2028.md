@@ -40,3 +40,7 @@ Script counts across the five: primary-text links 0; leap year / 366 / February 
 
 ## First-party data
 None. Facts gate failed (structural).
+
+
+## Remediation (Phase 8, 19 Dec 2026)
+All six quotes re-checked word for word (Wikisource API Letter 1, Gummere Loeb vol. 1 1917; Gutenberg 2680 Book IV XIV, 33156 Night First, 2274 ch. I The Daily Miracle). BLS Table 11A rechecked (last modified June 25, 2026; 5.16/0.34/0.58/2.61/0.27/0.35/0.62; 35-44 = 3.89 lowest, 75+ = 7.39); x366 arithmetic verified. Masuda PMC8336732 wording confirmed. Seneca misattribution ('new beginning' line) stays out of the body: no primary check possible. Fixed: Bennett paraphrase said leap day 'breaks' his rule (it does not: no one gets more or less than you); leap-day line group duplicated quotes-2028's Feb 29 captions, now leap-day challenges; 8,784-hours and no-guilt lines moved out (wishes owns them); goal line that mirrored resolutions-2028's leap-day review replaced. Facts gate and first-party table column stay failed (structural, unchanged why). verify-batch, capcheck, jcheck and ngram clean.

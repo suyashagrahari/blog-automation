@@ -52,3 +52,7 @@ None used. No New Year usage data exists; no facts.md line measures wishes. Fact
 
 ## Audit notes
 Failed (structural): first-party facts; first-party table column. 3 outbound links. Template descriptions taken from template-spec.md only; no year in any template description; Ultra presented as the long-distance page and called pointless in the same room.
+
+
+## Remediation (Phase 8, 19 Dec 2026)
+Every 2028 weekday/count recomputed (Python): Sat 1 Jan, Mon 3 Jan, Tue 29 Feb (day 60), Fri 14 Jul, Sun 30 Jul, Tue 15 Aug, Sun 27 Aug, Sun 31 Dec (day 366); 53 Sat/53 Sun; 8,784 h. USNO, LA28 page (Olympics Jul 14-30, Paralympics Aug 15-27) and Baiocchi PMC12069656 (Lepidus three-year error, 9/8 BCE decree) re-read. Fixed: 'first workday Mon 3 Jan' was US-only (UK substitute bank holiday Mon 3 Jan, Scotland also Tue 4, per GOV.UK JSON, fact-check only, banned URL); leap-day birthday line + FAQ moved out (messages-2028 owns it, FAQ now far-away wish); lines too close to quotes-2028/inspirational rewritten; Ultra description had a year and implied direction (now 'their midnight and yours'); colleague line no longer names Jan 3. Facts gate and first-party table column stay failed (structural, unchanged why). verify-batch, capcheck, jcheck and ngram clean.

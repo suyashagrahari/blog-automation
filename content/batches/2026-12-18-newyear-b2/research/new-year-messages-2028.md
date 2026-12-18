@@ -40,3 +40,7 @@ Script counts across the five: graduation 1 passing mention; retirement on 2 pag
 
 ## First-party data
 None. Facts gate failed (structural).
+
+
+## Remediation (Phase 8, 19 Dec 2026)
+Rechecked: 3 USC 21 wording at GovInfo; Election Day Tue 7 Nov 2028 and Tue 5 Nov 2024 computed; first-vote range 6 Nov 2006 - 7 Nov 2010; SSA table '1960 and later 67' plus Jan 1 note; USA.gov 'almost every state' pre-registration; 59 days to Feb 29. PNAS: Alter abstract (six studies; 29/39/49; exercise, affairs, suicide) and Kühne letter title only. Fixed: added the authors' reply (PMC4371988, title read) so the dispute is reported fairly; H2 no longer claims the message 'hits harder'. Six outbound links now. Facts gate and first-party table column stay failed (structural, unchanged why). verify-batch, capcheck, jcheck and ngram clean.
