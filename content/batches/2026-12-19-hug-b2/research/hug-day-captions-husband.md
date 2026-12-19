@@ -34,3 +34,9 @@ findpapers queries: "married couples social media relationship display satisfact
 
 ## First-party (facts.md)
 - 48.3% phone opens; 38.5% password share. No Hug Day data exists; no third fact genuinely fits a caption page.
+
+## Remediation (Phase 8, 19 Dec 2026)
+- Outbound links 2 -> 3: added JMIR Pediatrics and Parenting scoping review PMC10918551 (27 articles, children 0-8, digital identity, digital kidnapping), full text read via NCBI efetch; used before only in a Halloween kids-captions post.
+- PMC6406987 (Facebook-conflict scale) made the same point as live Hug b1 hug-day-captions (Rahaman 2015 Facebook fights): reframed to its partner-intrusion dimension only.
+- Stage table rebuilt (tone / keep-off-a-public-post) because the whose-yes design echoed Chocolate b2 captions-husband and Hug b2 captions-boyfriend. Caption word counts re-counted by script (8-14).
+- Searches tried for married-couple display papers (NCBI PMC, Crossref): #Couplegoals, couple-photo Conversation piece, PMC12193689, Pew 2014 all already used in Valentine-week/Promise batches.

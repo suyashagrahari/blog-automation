@@ -28,3 +28,9 @@ Europe PMC: teasing AND couples/romantic/friends; "shared laughter"/"laughing to
 
 ## First-party
 48.3% phone line only (in first 150 words).
+
+## Remediation (Phase 8, 19 Dec 2026)
+- Journal of Eating Disorders meta-analysis (PMC13787016) removed: subject-test fail (weight talk in young people).
+- Added Biology Letters 2020 review "Just kidding: the evolutionary roots of playful teasing" (PMC7532725, Royal Society, CC BY; unused in any batch) and Developmental Psychology 2022 sibling-humour study (PMC9494906, APA Open Access, n=110). Full texts read via NCBI efetch. Outbound links now 3; subject test passes.
+- H1 changed: "Quotes Funny Enough to Send" mirrored Teddy b1 teddy-day-quotes-funny's H1.
+- Lines re-counted by script (8-12 words); no body or consent jokes.

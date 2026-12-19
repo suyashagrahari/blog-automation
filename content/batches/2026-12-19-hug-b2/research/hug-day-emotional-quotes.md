@@ -31,3 +31,7 @@ Europe PMC queries: (hug OR hugging OR embrace) AND (stress OR cortisol OR negat
 
 ## First-party
 38.5% password line only (privacy of hard-moment messages). No other line fits.
+
+## Remediation (Phase 8, 19 Dec 2026)
+- Tele-MANAS details re-checked on the official site (bundle text): 14416 / 1-800 891 4416, toll-free, 24x7, 20 languages, counsellor then referral. Body matches.
+- Helpline H2 renamed; Premium/Ultra descriptions reworded to remove 8-word runs shared with Hug b1/b2. Line counts re-checked (28 = 4 x 7).

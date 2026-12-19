@@ -30,3 +30,9 @@ Read H2s/sources of b1 hug-day-quotes, hug-day-quotes-wife, hug-day-quotes-tamil
 
 ## First-party
 48.3% phone opens (intro); 38.5% password (closing section). No third relevant line.
+
+## Remediation (Phase 8, 19 Dec 2026)
+- Scientific Reports PMC13043692 re-read: tightened to the positive-pair recall finding; the earlier "one unexpected word" hint is not what the study tested and was removed.
+- Added Wiktionary "one-liner" (senses: short joke of a single sentence; sound bite), unused in any batch. Outbound links now 3.
+- Rejected as already used for the same point: Hamlet "soul of wit", Pascal Provincial Letters, PMC10725771 (Chocolate b3 quotes-short), ACL memorable quotes, Gligoric Twitter-limit papers.
+- Direct text set is 4-9 words (was printed 4-10); card line sharing a run with b1 best-quotes replaced; trim section now works one 19-word example down to 6 words.
