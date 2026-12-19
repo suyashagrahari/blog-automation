@@ -14,3 +14,5 @@ OWNER follow-up: the 9 secondary keywords (wishes for wife/husband/boyfriend/lov
 for wife in hindi, wishes in english, LDR wishes) should be worked into the live Hug b1 pages in Strapi.
 
 ## Writers / reviewers
+- Wave 1 launched 2026-12-19: writers A, B, C.
+- A done: types-of-hugs, types-of-hugs-bed, toddlers, quotes-kids, quotes-daughter. facts <3 on all (honest). PLOS ONE hit 4 posts → writer B told to drop it from one virtual-hug post. PMC13797008 at URL cap. REVIEW: toddlers has only 2 outbound links; "Infant Mental Health Journal 2027" date — check volume/early-view date; bed post table values are assessments.
