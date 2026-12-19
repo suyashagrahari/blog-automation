@@ -31,3 +31,9 @@ None relevant (miss-you city-pair lines measure a romantic template). factsUsed 
 
 ## Overlap
 b1 hug-day-quotes / -wife / -tamil: romantic or wife-specific; Kiss b1 kiss-day-quotes-daughter uses 5 stages and an 18-year study — our stages, H2s, table design and sources differ. 32 lines, averages computed by script. ngram: 0.
+
+
+## Remediation (Phase 8, 2026-12-19)
+- Park & Dworkin 2026 now read in full text (NCBI efetch, Wiley CC BY): teens 12-17 living with parents; fathers under-studied. Section says it is a hint, not evidence, for daughters away.
+- Table rebuilt: old stage/format/avg-words table echoed the kids table and Kiss b1 daughter; new table = city, her clock at 7 pm IST, her 9 am in IST (zoneinfo), paired line.
+- Teen emoji line replaced (echoed kids); H2s renamed away from Kiss b1 daughter designs. Cabuliwallah translator claim removed (Gutenberg: "several hands"); 1916 confirmed via archive.org catalogue. Words 1646 -> 1643. ngram 0.

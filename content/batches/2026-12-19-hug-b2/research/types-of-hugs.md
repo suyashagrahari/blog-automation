@@ -34,3 +34,9 @@ No Hug Day data. Used: miss-you hug taps (1,434 across 138 of 214) and phone-ope
 
 ## Overlap check
 No b1 post on hug types; b1 hug-day-quotes-wife has a 5-hug season table (bear/back/twirl/pat-pat/LDR) — our table groups by closeness level with taxonomy shares, different design. Date given in one line. ngram.mjs: 0 shared 8-grams.
+
+
+## Remediation (Phase 8, 2026-12-19)
+- Length H2 rebuilt (b1 hug-day-quotes has "How long does a hug last?"); limits H2 renamed (Kiss b1 echo).
+- Cut the phone-open fact as forced; miss-you taps kept and labelled as another template. factsUsed 1.
+- Zheng 2024 and Dueren 2026 re-verified in full text; Table 1 shares recomputed (51.1/40.5/8.4; 55.4/44.6). "six adult volunteers" -> "six volunteers" (adult status not stated for the demo group). Words 1795 -> 1798. ngram 0.

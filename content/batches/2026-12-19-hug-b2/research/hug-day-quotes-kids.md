@@ -31,3 +31,9 @@ None relevant; factsUsed empty.
 
 ## Overlap
 b1 hug-day-quotes (kinds of hug, romantic), hug-day-quotes-wife (seasons of marriage), hug-day-quotes-tamil — none for children; no lines or H2s reused. Line counts and averages computed by script (27 lines; 8.1 / 11.2 / 11.0 words). ngram: 0.
+
+
+## Remediation (Phase 8, 2026-12-19)
+- Opie dated by online date (24 Nov 2026). H3s made unique (age band + speaker) and ItemList now mirrors the 6 H3s -> ItemList item passes.
+- Swap test moved to failed: the Opie review also sits in sibling toddlers. Replacement Chereches 2026 (J Gerontol B) rejected — Valentine b3 used it for the same love-and-pride point.
+- Lines changed to avoid sibling echoes (gate hug, "However grown-up you get"); averages unchanged (recomputed). "go and hug uncle" paragraph reframed (toddlers owns it). Genç sessions 15-20 min (was ~20). Couple-page H2 and limits H2 renamed (Kiss b1 kids uses "Where these lines stop"). Words 1522 -> 1555. ngram 0.

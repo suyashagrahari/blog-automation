@@ -33,3 +33,10 @@ No Hug Day / sleep data. Used phone-open share (48.3%) and miss-you reunion-date
 
 ## Overlap
 No b1 post on bed hugs; sibling types-of-hugs covers standing hugs. ngram: 0.
+
+
+## Remediation (Phase 8, 2026-12-19)
+- Table labelled as our assessment in H2 and headers; H2 no longer says "9 holds" over a 5-row table.
+- Cut the miss-you reunion-date fact (forced: other template, nothing about bed); factsUsed now 1.
+- Removed implied custom coupon text and "five styles in all" (template-spec lists examples, not a count).
+- "Ranking pages often read it as distance" -> one measured page (Dec 2026). Papers re-verified: Roberts 2022 full text (pmc.ncbi), Lin & Chiao 2025 full text. Words 1570 -> 1590. ngram 0.

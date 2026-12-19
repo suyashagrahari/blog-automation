@@ -29,3 +29,10 @@ None relevant; factsUsed empty (gate fails honestly).
 
 ## Overlap
 No b1 post on children's activities. b1 hug-day-ideas is couple ideas by budget. ngram: 0.
+
+
+## Remediation (Phase 8, 2026-12-19)
+- Opie et al. dated correctly: epub 24 Nov 2026, Infant Ment Health J 48(1) January 2027 (e70123); body/citation now say "published online November 2026". The "toddlers protest in words" line was about attachment protest, not refusing a hug — replaced with the review's own intrusiveness definition.
+- Third outbound link added: Kinjalk et al. 2024, J Indian Assoc Pediatr Surg (Medknow), PMC11192268 — full text read via NCBI efetch: 37 of 99 children aged 1-3; complicated cases most common at 1-3; shirt buttons 3. Teddy b2 used it for a different point.
+- CPSC reframed to the craft exemptions (paper, crayons, finger paint, balloons; clothing buttons exempt) — Teddy b1 used the cylinder/throat point. Table row added (finger paint).
+- Café coupon text no longer implied customisable; couple-page closer and limits H2 rewritten to avoid sibling/Kiss b1 echoes. Words 1617 -> 1776. ngram 0.
