@@ -28,3 +28,8 @@ Overlap check: Kiss b1 kiss-day-shayari-english (Roman shers + English couplets 
 2. Wiktionary "rhyme scheme": pattern of end rhymes in a stanza (lettering shorthand stated as common usage, not from Wiktionary).
 3. Wiktionary "Hinglish": blend of Hindi and English.
 - findpapers queries (4) listed in structuralLimitations; CAWL 2023 rejected (used by Kiss b1 for the same point).
+
+## Remediation (Phase 8, 19 Dec 2026)
+- Verified: LREC 2012 PDF (seven lyrics websites; 21,519 Devanagari vs 51,686 Roman; 3.3 vs 9 million words; spelling-variation quote; मान → man/maan).
+- Overlap fixes: vowel-key spelling table replaced (same purpose as Kiss b1 kiss-day-shayari-english consonant table) by a rhyme-scheme table of the post's own 10 lines; Wiktionary "Hinglish" link dropped (Promise b1 used it to define Hinglish); radif lesson removed (Chocolate b2 English shayari owns it); 48.3% phone line cut (owned by hindi-2-line) → factsUsed [].
+- Added Gray, Elegy (1751), Gutenberg 15409, read in pg15409.txt: ABAB opening (Day/Lea/Way/me). Sher 3 gloss fixed to "You speak neither...".

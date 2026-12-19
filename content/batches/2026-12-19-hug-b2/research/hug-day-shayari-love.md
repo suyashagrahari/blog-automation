@@ -37,3 +37,8 @@ Weak count: 9 of 10.
 
 ## Scansion log (our own, by the handbook's rules)
 Pattern hazaj - = = = ×4. Each line split into four feet and checked; words with a nasal after a short vowel (ठंडी) avoided; tiri/miri used for a short first beat; तू/तुम kept consistent within each sher. No native or ustad review (owed).
+
+## Remediation (Phase 8, 19 Dec 2026)
+- Verified: handbook ch.1 (two letters long / one short; do-chashmi he and nun-ghunna not counted; long ≈ twice as long), ch.2 flexible-word list (kih, nah always short — "ki" in the post corrected to kii), ch.4 suppressed-o (;xvaahish = =), ch.6 #26 - = = = ×4 = hazaj musamman saalim, intro (1987 print, Wisconsin–Madison; online 2003). Pritchett index_219: metre G2, composed 1853 — link swapped from 219_01 to the index; scansion now attributed as ours and matched to G2.
+- Reviewer re-scanned all 18 original lines: each 16 syllables in - = = = feet. Rhyme loose in shers 3 and 4 (noted in body/limitations). Native review still owed.
+- Cut: 48.3% phone line (point owned by sibling hug-day-shayari-hindi-2-line) → factsUsed []; unsupported "most shayari online ignore metre" → replaced with the measured top-5 finding; third limit (grief/non-hugger) echoed b1 hug-day-shayari's closing H2. H2s renamed (limits H2 echoed Kiss b1 kiss-day-shayari; "4 checks before" shape too). Premium description fixed to spec order (coupons, then yes on the song).

@@ -28,3 +28,7 @@ Gap: no dosti Hug Day shayari; no farewell set; no sourced friendship verses; no
 3. hi.wikisource — Rahim-Kavitavali, ed. Surendranath Tiwari, Naval Kishore Press, Lucknow, 1926 (PD in India per Wikisource): doha 26 (बिपति कसौटी), doha 131 (रहिमन सोई मीत है, भीर परे ठहराइ). Valentine b1 used this page for doha 188 (love), a different point.
 4. Platts p.1103 mīt: "A friend; lover".
 - findpapers "friendship Urdu Hindi poetry dosti": only paywalled book chapters; no OA peer-reviewed paper → structural for this quote row.
+
+## Remediation (Phase 8, 19 Dec 2026)
+- Verified: ur.wikisource raw text (PD-old), verse 5 word for word; Pritchett index_020 (ghazal 20, composed after 1847, G6) added for work/date; Rahim-Kavitavali title page (ed. सुरेन्द्रनाथ तिवारी, नवलकिशोर-प्रेस, लखनऊ, 1926) and dohas ॥२६॥ and ॥१३१॥ word for word; Platts nāṣeḥ p.1115 and mīt p.1103.
+- Table rebuilt (send-as / best-moment columns echoed hindi-2-line and Kiss b1 wife); sher-6 gender note corrected (आ जाता → आ जाती, not the phone's जाता). Template H2/section now says plainly the pages are built for couples; café line no longer implies custom coupon text. Limits section restructured.
