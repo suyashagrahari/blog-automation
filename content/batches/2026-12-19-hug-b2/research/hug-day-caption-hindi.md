@@ -35,3 +35,8 @@ findpapers queries: "Hindi English code-mixing social media"; "Hinglish code-swi
 
 ## Overlap
 Shares 4 top-10 URLs with sibling hug-day-images-hindi (helloswanky, thequint 2020, tring, navbharatlive) — sharpened to captions and script choice. b1 hug-day-captions-instagram owns Instagram format limits; here one sentence only.
+
+
+## Remediation
+
+Remediation (Phase 8, 19 Dec 2026, reviewer D): EACL 2026 PDF re-read (14 raters after exclusions, ages 25-50 + one 61, English-medium, central/northern India; 32-person form survey; 'hug' not tested). Meta IG User Media caption parameter re-read: 2,200 chars, 30 hashtags, 20 @ tags for API posts; body now says API. McGregor आलिंगन link swapped for स्पर्श (b1 hug-day-shayari used McGregor आलिंगन for the register point); line changed. Canteen-bill line (echoed sibling bf-hindi bill joke / images canteen line) and 1,200 km line (echoed images-hindi kilometre line) rewritten; script counts recomputed (longest 56; 14 of 15 shorter). Native review still owed.

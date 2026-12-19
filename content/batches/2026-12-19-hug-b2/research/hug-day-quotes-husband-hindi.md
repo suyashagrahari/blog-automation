@@ -28,3 +28,8 @@ findpapers: "wives avoid uttering husband's name India"; "terms of address betwe
 
 ## Line counts (Devanagari words)
 First year 15/14/16 (आप); new parents 10/11/11 (आप ×1, तुम ×1, none ×1); ten years 14/9/10 (आप ×2, none ×1); apart 14/13/14 (आप ×2, तुम ×1). No sender-gendered verbs.
+
+
+## Remediation
+
+Remediation (Phase 8, 19 Dec 2026, reviewer D): Cut both /missyou-gf figures as forced (hug taps do not bear on a husband quote; voice-note point kept only in sibling gf-hindi). Removed the पति/बालम/साथी/हमसफ़र word table and the Wiktionary हमसफ़र link: Kiss b1 kiss-day-wishes-wife-hindi runs the same spouse-word table design with the same link. Replaced by an address-form table on Etherington §360 (re-read in djvu text). McGregor बालम kept as a gloss; McGregor जमा added (deposit). First-year line 1 rewritten (echoed b1 wishes-wife-hindi 'ब्याह के बाद यह पहला हग डे'). Timing H2 rebuilt; competitor's wrong date no longer printed. McGregor spells गरमाहट; the line keeps the common variant गर्माहट. Native review still owed.

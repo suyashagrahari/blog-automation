@@ -33,3 +33,8 @@ First Hug Day 12/13/14 → 13.0 (2 of 3 ask/wait); steady 12/14/13 → 13.0 (0);
 
 ## Overlap
 Kiss b1 kiss-day-wishes-girlfriend-hindi (parallel) is stage-based with तू/तुम/आप grades; this post uses a different source and the sender-gender and playful-आप points, not grades.
+
+
+## Remediation
+
+Remediation (Phase 8, 19 Dec 2026, reviewer D): Cut the /missyou-gf hug-tap fact as forced (also duplicated in husband-hindi); kept the voice-note share only in the long-distance section, labelled as a separate template. Cut the Etherington आप footnote claim (OCR of the footnoted word is garbled; pronoun-choice point is owned by Kiss b1 kiss-day-wishes-girlfriend-hindi). Etherington gender-agreement quote re-read in the djvu text. Stage H3s renamed (b1 hug-day-shayari-girlfriend used near-identical stage H3s); stage/pronoun table (Kiss b1 design) replaced by a gender-agreement table. 'Half a hug' LDR line replaced (husband-hindi has a half-hug line). McGregor आदत, शरारत, मौसम and Wiktionary पर्ची, नाराज़गी re-checked. Native review still owed.

@@ -29,3 +29,8 @@ findpapers: "same-sex friendship touch India men holding hands"; "cross-cultural
 
 ## Line counts (Devanagari words)
 जिगरी 12/9/11 → 10.7; roast 9/11/9 → 9.7; सहेली 12/15/16 → 14.3; लँगोटिया 9/10/15 → 11.3.
+
+
+## Remediation
+
+Remediation (Phase 8, 19 Dec 2026, reviewer D): PNAS PMC13684243 re-read (Europe PMC abstract; full text via NCBI E-utilities): targets were 'a friend' (not 'closest friend'); associations 'varied only modestly'; 7% between-society variance; WTR x tightness was NOT significant for greeting (P = 0.069), so the tightness clause was cut. H3s renamed and the address-word table replaced (Kiss b1 kiss-day-quotes-best-friend-hindi groups by जिगरी/सहेली with an address-word table). FAQ no longer cites McGregor सहेली (Kiss b1's point). School-bench line rewritten (echoed Kiss b1 'स्कूल की बेंच से…'). Template section now says the pages are built for couples. Wiktionary गलबाँही (etymology and both senses) and McGregor भाई re-checked. Native review still owed.

@@ -38,3 +38,8 @@ macOS, Kohinoor Devanagari 64 pt. Core Text (shaped) vs Pillow BASIC layout (no 
 
 ## Limits
 No named app tested; no native-speaker review; SERP from a US index.
+
+
+## Remediation
+
+Remediation (Phase 8, 19 Dec 2026, reviewer D): Re-ran the rendering test with the writer's scripts (Kohinoor Devanagari 64 pt; Core Text vs Pillow 11.3 BASIC, raqm absent): identical results; body now labels it first-hand with method and says no named app was tested. Unicode R15 re-read (§12.1.2). McGregor बाँह, अपनापन, फीका, लिपटना (gloss corrected to stick/cling/wrap), दुलार re-checked; Wiktionary झप्पी re-checked. Cut the आलिंगन-formality point (b1 hug-day-shayari owns it) and the "Roman line underneath" advice (Kiss b1 kiss-day-images-hindi). Spouse line 2 rewritten (echoed b1 wishes-wife-hindi "सब बाद में, पहले एक…"); counts recomputed: 12 joins, 8 short-i. H3s carry per-set counts. Premium description re-aligned to template-spec. Native review still owed.
