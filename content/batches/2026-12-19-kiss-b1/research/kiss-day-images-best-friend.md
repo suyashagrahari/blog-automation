@@ -29,3 +29,8 @@ readability, 9 captions by friendship type, 3 private-chat situations, consent, 
 
 ## Overlap
 Hug b2 hug-day-images-best-friend and kiss-day-quotes-best-friend-hindi read; no shared idea, table design or source. ngram: 0.
+
+## Remediation (Phase 8, 2026-12-19)
+- Added Kralj Novak et al. 2015 "Sentiment of Emojis" (PLOS ONE, via Europe PMC; full text read via NCBI) and the Emoji Sentiment Ranking data page (kt.ijs.si): 😘 3,648 tweets, 75.4% positive, +0.701; 💏 185 tweets, 18.1% negative, +0.388. Caveat in body: European tweets 2013–2015, tweet mood not emoji meaning. PLOS ONE now at 3 posts (allowed).
+- First Monday fix: the "only meant for one friend" quote is from a 2013 focus group, not the 230-student survey.
+- Template section now says the three designs are built for couples. Cut forced 11.1 views fact (factsUsed 1, structural).

@@ -33,3 +33,8 @@ status sizing (labelled unverified); 10 original lines; family/office group rule
 ## Overlap
 Hug b2 hug-day-images-whatsapp (routes table, 5 MB/4,096 px, View Once, 4-step sticker) read; this post shares no source,
 H2 design or table design. ngram: 0.
+
+## Remediation (Phase 8, 2026-12-19)
+- Pragmalingüística link moved from doi.org (cap) to revistas.uca.es article page; re-read the abstract there (Spanish "Resumen": corpus 44,362 words, 273 stickers, 10 sequences; "hipótesis de partida"). Body now says only the abstract was read.
+- WhatsApp sticker blog quote re-verified (25 Oct 2018). Unicode emoji-test.txt version 18.0 verified.
+- Child-consent line reworded (was near-identical across the cluster). factsUsed stays 2 (no WhatsApp data; a third would be forced).

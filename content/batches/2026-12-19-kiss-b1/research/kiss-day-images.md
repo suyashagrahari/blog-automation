@@ -39,3 +39,9 @@ size, date, couple-photo consent, faces-free options, AI images.
 ## Overlap
 Hug b1 hug-day-images (5 routes/licence table, self-timer 6 steps, alt text) and Hug b2 images posts read for structure; no
 shared H2 design (this post: 6 designs + comparison by time/materials/audience/licence; Met art; sizes). ngram: 0.
+
+## Remediation (Phase 8, 2026-12-19)
+- Cut Jankowiak 2015 (168 cultures; kiss-day-2027 owns it; abstract-only; doi.org at cap) and the unlinked Kändler mention (wife owns it).
+- Met licence now sourced to the Met's Open Access README on GitHub (CC0 icon); metmuseum.org policy pages hit a bot checkpoint (429). Unsourced "rights differ by country" line cut.
+- Cut the forced 11.1 views fact (factsUsed 2, structural). Renamed the sizes H2 and Met H2 (echoed Hug b1 hug-day-images).
+- OA re-search (findpapers: couple photos/relationship visibility; partner photo consent privacy; Crossref JCMC, Media and Communication): only banned or 403 (OUP, ACM, KCL) candidates. OA item stays structural.

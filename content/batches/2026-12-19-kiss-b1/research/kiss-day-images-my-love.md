@@ -31,3 +31,9 @@ Own-photo ideas (4) + a public-domain art option for private partners; 12 origin
 
 ## Overlap
 Hug b2 hug-day-images-love (5 tests, 4-places table, faceless images) read: no shared H2 design or table (this table: 4 photo ideas by faces / distance / effort / mood). ngram: 0.
+
+## Remediation (Phase 8, 2026-12-19)
+- Saint-Aubin Met record (shared with kiss-day-images) replaced by Fragonard, The Love Letter (Met 436322, isPublicDomain true, checked via API).
+- Lines regrouped by audience (private / close friends / public) instead of mood (mood grouping echoed Hug b2 husband). Table's last column now maps to those audiences.
+- First Monday: sample restated (230 Danish 12–17-year-olds) and limited to "private sharing is common"; no couples claim.
+- Cut forced 90.9% fact (factsUsed 2, structural). Such et al. 2017 (CHI photo privacy conflicts) tried: ACM + KCL 403, not cited.

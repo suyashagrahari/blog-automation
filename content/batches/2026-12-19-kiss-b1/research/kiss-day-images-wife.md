@@ -31,3 +31,8 @@ lines; family-group privacy; consent incl. children; album-scan checks; correct 
 
 ## Overlap
 Hug b2 hug-day-images-husband (stage table + per-stage H2s) read; this post groups by photo source and shares no idea, H2 or table design. ngram: 0.
+
+## Remediation (Phase 8, 2026-12-19)
+- Chadda & Deb 2013 (Indian family systems review; weak for the subject) replaced by Jelić, Kamenov & Huić 2014, Društvena istraživanja (Hrčak, open access, full PDF read): 302 Croatian married couples, 1 month–57 years married (M 17.87); affection reported about a couple of times a week; older/longer-married spouses perceived less affection; parenthood lowered it; affection buffered antagonism; cross-sectional; not about kisses or images (stated in body). Found via findpapers "affectionate behavior marital satisfaction kissing spouses".
+- Cut forced facts (2.5-hour apology-dashboard edit gap; 90.9% published) — factsUsed 1, structural.
+- Consent H2 renamed (mirrored Hug b1 quotes-wife "Asking still counts in year 20").
