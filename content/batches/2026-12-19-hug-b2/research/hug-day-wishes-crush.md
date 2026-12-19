@@ -24,3 +24,7 @@ None relevant; factsUsed empty (structural).
 
 ## Overlap
 Read b1 wishes, happy-hug-day-wishes, wishes-name H2s; Valentine b2 crush (by acquaintance level + format table) and New Year b2 crush (moment grid, under-18 rules) H2s. This post uses a reply-gated ladder and a different safety H2. ngram 0.
+
+
+## Remediation (Phase 8, 19 Dec 2026)
+PIB 6 Feb 2024 "Cases of Cyber Frauds" re-read (portal for all cyber crimes, special focus on women and children; 1930 for help lodging online cyber complaints). Minihan 2023 re-read (357, 11-30, mean 19.40, 63% female, AU/UK/US). s.78 sentence aligned with the statute (follows and keeps contacting despite clear disinterest), "for adults" dropped. "Free hugs" line and the "sung yes" Premium description fixed. ngram 0.

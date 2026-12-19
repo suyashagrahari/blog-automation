@@ -23,3 +23,7 @@ None relevant; factsUsed empty (structural).
 
 ## Overlap
 Read b1 quotes-best-friend, quotes-best-friend-girl, best-quotes headings; siblings images-best-friend, quotes-best-friend-hindi, shayari-best-friend exist. Different groups (bro / girl-to-boy / rough week / far / since school) and emoji table. Avoided virtual-hug-and-kiss's 🤗 renaming explanation (name appears only in the table/FAQ). ngram 0.
+
+
+## Remediation (Phase 8, 19 Dec 2026)
+Cut the 🤗 renamed/grin point (Hug b1 best-wishes, b2 virtual-hug-and-kiss make it). Replaced the "say friend" and "group chat" platonic rules (Kiss b1 best-friend markers; sibling ex-girlfriend) with daylight timing and include-his-partner. Lines echoing Kiss b1 best-friend (emergency contact, class 6, money owed) rewritten. Emoji 18.0 (2026-04-30) and 13.0 (2020-01-21) files and Bonell 2022 (29 boys/men + 1 non-binary, 16-73, Macedon Ranges) re-verified. Built-for-couples note kept.

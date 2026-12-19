@@ -29,3 +29,7 @@ Computed with Python zoneinfo (system tz = BC −7, AB −6, MB −5, matching I
 
 ## Overlap
 Avoided b1 LDR wishes (stand-ins), LDR quotes (by wait length), LDR messages (5-message schedule, London/Dubai/NY/SF/Sydney table), Kiss b1 LDR boyfriend (reason headings + London/Toronto/Dubai/Riyadh table), Hug b2 LDR Hindi (Doha/Berlin/Chicago/Auckland). ngram: 0 shared 8-grams.
+
+
+## Remediation (Phase 8, 19 Dec 2026)
+Re-read IANA NEWS (2026b BC legal 9 Mar, 2026c Alberta 18 Jun, 2026e Manitoba 31 Oct; all modelled 1 Nov 2026) and recomputed every time with Python zoneinfo on system tzdata 2026f. Table rebuilt (2026 to 2027 gap, his 7:00 am and 10:30 pm in IST) because the old his-8am/call-slot columns matched Hug b1 messages-LDR; H2/metaTitle moved off Kiss b1 "by why he is away"; rotation lines and the "after a fight, call" limit rewritten (Kiss b1 LDR echoes). 88-word and 28.0% reunion facts cut (same points in Kiss b1 LDR posts and Hug b1 LDR quotes); first-party item now failed. Mette 2019 re-read via NCBI: 14 women, 12 partners on 14/14, Jan-Mar 2017. Template copy aligned to spec (cosy cafe, no "five" styles). ngram 0.

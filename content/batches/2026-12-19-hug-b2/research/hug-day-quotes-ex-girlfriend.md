@@ -25,3 +25,7 @@ None relevant; factsUsed empty (structural).
 
 ## Overlap
 Read b1 quotes-girlfriend, quotes, wishes-girlfriend H2s/tables. Avoided Propose "propose ex girlfriend again". ngram 0.
+
+
+## Remediation (Phase 8, 19 Dec 2026)
+BNS s.78 re-read in the Entire Act view (indiankanoon.org/doc/149679501/; the section URL shows only the heading). Body now quotes s.78(1)(i) verbatim (follows AND repeatedly contacts despite a clear indication of disinterest), gives the penalty as written, notes the provisos, drops the unverified 1 July 2024 date and the alarmist line. Tagore Stray Birds no. 6 and Kallova 2025 (104 Slovak adults, 60.4% women, mean 25.24; PsychOpen) re-verified. metaDescription 162 to 151.

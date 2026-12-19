@@ -29,3 +29,7 @@ Queries: wedding planning stress; engaged/premarital couples stress; transition 
 
 ## Overlap
 Read b1 messages, messages-wife, messages-love; Chocolate b3 and Promise b2 fiance posts. Different design (days-to-wedding table, muhurat anchor, support-style section). ngram 0.
+
+
+## Remediation (Phase 8, 19 Dec 2026)
+Riemann 2024 (PMC11017956) removed: Crossref lists the publisher as Elsevier BV (banned). Raj 2026 (PMC13041412) rejected: already in Valentine b5 and Rose b2. Extra queries (Crossref + Europe PMC OA): engaged couples (title/abstract), wedding stress/planning, soon-to-be married, marriage preparation, premarital stress/anxiety, bride stress, engagement AND wedding qualitative, wedding expenditure India, engagement period relationship quality; nothing usable, so the OA scholarly item is failed and the three message styles are labelled our suggestion. Drik Panchang re-read: prohibited solar month is 16 Mar to 13 Apr 2027 (draft said 16-21 Mar and 3-10 Apr); 11/14/15/27 Feb, 25 Apr, 23 May confirmed. Added Wiktionary fiance usage note. Café description: "cash in" and "five hug styles" removed.
