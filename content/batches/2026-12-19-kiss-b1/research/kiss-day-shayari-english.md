@@ -30,3 +30,8 @@ Gaps closed: Roman shers vs English couplets as two labelled sets; original, fam
 
 ## First-party
 One line used: 48.4% of views on a touch device (bears on line length). No Kiss Day data exists.
+
+
+## Remediation
+
+Remediation (Phase 8, 19 Dec 2026): restructured from '5 Roman shers + 5 couplets' (same design as Hug b2 hug-day-shayari-english) into 5 kiss pairs; nuqta spelling table (Rose b1 rose-day-quotes-in-hindi made the same q/z point with CAWL 2023) replaced by a pair comparison table; CAWL now used only for its tentative 35.0/61.1% Urdu-share estimate; Dakshina full PDF read and used for sam/san and Urdu-vowel findings (not the spellings-per-word point used by Valentine b2 Marathi). Added Platts ijāzat. Cut 48.4% fact (sibling duplicate). No secondaries in PLAN. 0 8-grams.

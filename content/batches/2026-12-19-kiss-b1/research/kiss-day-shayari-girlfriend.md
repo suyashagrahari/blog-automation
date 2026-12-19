@@ -31,3 +31,8 @@ Gaps closed: lines matched to five kissing-comfort stages so none assumes a kiss
 
 ## First-party
 One line: 38.5% password-protect (privacy of a sher page). Password availability on Kiss Day templates is unverified, so advice is conditional.
+
+
+## Remediation
+
+Remediation (Phase 8, 19 Dec 2026): Hasrat Mohani couplets re-fetched and match word for word; pā-bosī gloss corrected (Platts ṭhukrānā 'to kick … to spurn'; he thought she was asleep), link added. Stage table pronoun column removed (E's wishes-girlfriend-hindi owns pronouns); privacy/password H2 replaced by a consent section (Hug b1 gf made the who-sees-it/password point); 38.5% fact cut. 'Same city' limit replaced. No secondaries in PLAN. 0 8-grams.

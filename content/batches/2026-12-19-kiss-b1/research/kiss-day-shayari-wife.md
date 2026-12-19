@@ -30,3 +30,8 @@ One line: miss-you 13.6% voice-note share (29 of 214), disclosed as a different 
 
 ## Overlap check
 Sibling kiss-day-quotes-wife (C): five everyday kisses, English lines, Burns, Kort 2014. Hug b1 hug-day-quotes-wife: seasons of marriage, three older-couple studies. This post: kiss → blessing table, Hindi-Urdu shers, Nazir. ngram: only Platts title runs (proper name).
+
+
+## Remediation
+
+Remediation (Phase 8, 19 Dec 2026): Nazir couplets re-fetched and match word for word; Platts khair/sukūn/shab-ba-khair verified (sukūn quote corrected). Commentary fixed (लाज़िम = required; दीजे courteous). बोझ/chore shers and 'do the dishes' limit rewritten (Hug b2 wife-hindi and kiss wishes-wife-hindi own that point); sleeping-forehead-kiss reworded; 13.6% voice-note fact cut (used for same point by 3 siblings). No secondaries in PLAN. 0 8-grams.

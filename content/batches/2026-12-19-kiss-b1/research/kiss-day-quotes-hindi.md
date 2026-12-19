@@ -31,3 +31,8 @@ Gaps closed: dictionary-checked register of five kiss words; recipient × word m
 
 ## First-party
 One line: Raksha Bandhan 2026 lead time (n = 89), disclosed in body as a different festival and small sample.
+
+
+## Remediation
+
+Remediation (Phase 8, 19 Dec 2026): McGregor/Wiktionary entries re-fetched and match. Raksha Bandhan lead-time fact cut as forced (timing owned by kiss-day-2027). H2 renamed away from Hug b1's verb-table heading; 'pastel' removed from Premium description. Secondaries 'kiss day wishes in hindi' and 'kiss day msg in hindi' still answered by the 3-messages H2 and two FAQs. 0 8-grams.

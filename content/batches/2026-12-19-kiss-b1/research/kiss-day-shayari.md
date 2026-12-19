@@ -42,3 +42,8 @@ Angle: grouped by the kiss described; Ghalib's four bosa couplets show the kiss 
 
 ## First-party
 facts.md has no Kiss Day data. One line used: 48.3% phone-open share (bears on short forms for a status).
+
+
+## Remediation
+
+Remediation (Phase 8, 19 Dec 2026): Ghalib couplets re-fetched (Wikisource ?action=raw) and match word for word; Platts muzāyaqa verified. Cut the 4th couplet ('us lab se… jur'at-e-rindāna'; Platts rindāna = 'dissolute, lewd … rakish'), not family-safe. Cut McGregor doha link (same 13+11 point in Promise b1/Teddy b2/Valentine b1). Renamed limits H2 (near-copy of Hug b2 love); fight point moved to the gf sibling. Secondary 'kiss day best shayari' still answered by the 'Which is the best…' H2 and FAQ. 0 8-grams.
