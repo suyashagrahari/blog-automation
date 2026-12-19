@@ -1,0 +1,356 @@
+{
+  "kind": "blog-automation/batch-blog",
+  "version": 1,
+  "article": {
+    "title": "Kiss Day Wishes for Long Distance Relationship, by Time Gap",
+    "slug": "kiss-day-wishes-long-distance-relationship",
+    "excerpt": "Fifteen original Kiss Day wishes grouped by how many hours apart you live, with the hours of Saturday 13 February 2027 you actually share with Dubai, London, New York, Vancouver and Sydney, a next-meeting line and a 1623 Shakespeare quote.",
+    "metaTitle": "Kiss Day Wishes for Long Distance Relationship: 5 Time Gaps",
+    "metaDescription": "Kiss day wishes for long distance relationship partners, by time gap: 15 original lines, hours of 13 Feb 2027 shared with 5 cities, a next-meeting line.",
+    "keywords": "kiss day wishes for long distance relationship, kiss day quotes for long distance relationship, long distance kiss day messages, kiss day 2027 time zones, kiss day wishes abroad",
+    "canonicalURL": "https://subhsandesh.in/blog/kiss-day-wishes-long-distance-relationship",
+    "ogType": "article",
+    "tags": [
+      "kiss day",
+      "long distance relationship",
+      "valentine week",
+      "wishes",
+      "time zones"
+    ],
+    "keyTakeaways": [
+      "Kiss Day 2027 is Saturday 13 February; with a partner in New York you share 13.5 hours of that date and only 4.5 waking hours (6:30–11 pm IST).",
+      "Sydney's Kiss Day starts at 6:30 pm IST on Friday 12 February, so a wish for Australia has to go the evening before.",
+      "Under IANA tz release 2026f, Vancouver stays on UTC−7 all year, so the February gap from India is 12.5 hours, not 13.5.",
+      "Only 28.0% of SubhSandesh miss-you senders set a reunion date (60 of 214, a two-month sample), so a line naming the next meeting stands out.",
+      "In a 2017 study of 588 long-distance partners, texting was used most but only video calls were linked to relationship satisfaction."
+    ],
+    "faqs": [
+      {
+        "question": "What is a good Kiss Day wish for a long distance relationship?",
+        "answer": "A short original line about a detail no one else would get, timed to reach them in their morning. Add when you will next meet, even if it is only a month or a condition such as 'when the visa comes through'."
+      },
+      {
+        "question": "What time should I send a Kiss Day wish if my partner is in the US?",
+        "answer": "Send it on the night of Saturday 13 February in India so it is waiting when they wake. New York is 10.5 hours behind IST in February 2027, so their 8 am is 6:30 pm IST, and your shared waking window runs until about 11 pm IST."
+      },
+      {
+        "question": "When does Kiss Day start in Australia for someone in India?",
+        "answer": "Sydney and Melbourne keep summer time (UTC+11) in February, putting them 5.5 hours in front of IST. Kiss Day reaches Sydney at 6:30 pm IST on Friday 12 February 2027 and is over there by the same time on Saturday."
+      },
+      {
+        "question": "Is Vancouver 12.5 or 13.5 hours behind India in February 2027?",
+        "answer": "12.5 hours. IANA tz database release 2026f keeps British Columbia on UTC−7 all year after 1 November 2026, so the old 13.5-hour winter gap no longer applies; check that both phones show the same offset."
+      },
+      {
+        "question": "What is a nice Kiss Day quote for a long distance relationship?",
+        "answer": "For an original line, try 'We don't share a time zone. We share a countdown.' For a classic, Imogen in Shakespeare's Cymbeline (1623) wishes she had set hours, 'at the sixth hour of morn, at noon, at midnight', for her husband to think of her, and a parting kiss she never gave."
+      },
+      {
+        "question": "How do I send a kiss when we live in different countries?",
+        "answer": "Send the wish by text, then book a video call inside the hours you are both awake. In a 2017 study of 588 long-distance partners, texting was the most used channel but only video calling was linked to relationship satisfaction."
+      },
+      {
+        "question": "Should I mention when we will meet next in a Kiss Day wish?",
+        "answer": "Yes, if you can do it honestly. Name a date, a month or the condition you are waiting on, plus the first small thing you will do together; avoid promising a day you cannot keep."
+      },
+      {
+        "question": "Is Kiss Day the same as International Kissing Day?",
+        "answer": "No. Kiss Day is 13 February, the seventh day of Valentine Week, which falls on a Saturday in 2027. International Kissing Day is a separate occasion on 6 July."
+      },
+      {
+        "question": "Can a SubhSandesh Kiss Day page replace a kiss?",
+        "answer": "No. A page is a stand-in that waits on their phone until their morning; it cannot stand in for the kiss itself, and a phone call beats it during a fight or on a heavy work day."
+      },
+      {
+        "question": "What if my partner is working a night shift on 13 February?",
+        "answer": "Send one short line timed for their break or the end of their shift, and save the call or the page for a quieter day. The point of the wish is that it arrives when they can enjoy it."
+      }
+    ],
+    "coverImageQuery": "couple video call two time zones",
+    "coverImagePrompt": "A warm illustration of a split screen: on the left a young Indian woman in a Delhi flat at night with fairy lights, on the right a young man in a bright London kitchen at morning, both blowing a kiss toward a phone screen. Two small wall clocks show different times. Pastel pink and soft blue palette, family-safe, clean space at the top for a title. No text except a small subtle \"subhsandesh.in\" watermark bottom-right.",
+    "contentMarkdown": "# Kiss Day Wishes for Long Distance Relationship, by Time Gap\n\nThe kiss day wishes for long distance relationship partners that land best reach them in their own morning of Saturday 13 February 2027, and they say when you will next meet. That second part is rarer than you would think: just 60 of 214 SubhSandesh miss-you pages, 28.0%, had a reunion date in their countdown when we checked on 25 September 2026.\n\nThe same pages show that people keep it short, with a median letter of 88 words. That template has only existed since 28 July 2026, which makes this two months of data, and none of it describes Kiss Day. Below are the hours of 13 February you really share with five cities, 15 original wishes sorted by time gap, a next-meeting line and a 1623 quote that fits the distance.\n\n## How many hours of 13 February 2027 do you share? 5 cities compared\n\nA wish timed to their clock needs two numbers: how much of Saturday 13 February counts as Kiss Day for both of you, and when you are both awake. We worked out each row with Python's zoneinfo module on IANA time zone data release 2026f, taking \"awake\" to mean 8 am to 11 pm in each city.\n\n| Partner's city | Gap from IST | Hours of 13 Feb that are Kiss Day for both | Both awake, in IST |\n|---|---|---|---|\n| Dubai | 1.5 h behind | 22.5 | 9:30 am–11 pm |\n| London | 5.5 h behind | 18.5 | 1:30 pm–11 pm |\n| New York or Toronto | 10.5 h behind | 13.5 | 6:30 pm–11 pm |\n| Vancouver | 12.5 h behind | 11.5 | 8:30 pm–11 pm |\n| Sydney | 5.5 h ahead | 18.5 | 8 am–5:30 pm |\n\nThe further west your partner lives, the smaller and later your shared window, down to two and a half waking hours with Vancouver. Sydney runs the other way, with Kiss Day arriving there at 6:30 pm IST the evening before, Friday 12 February.\n\nVancouver needs a note. The [IANA tz database's North America file](https://data.iana.org/time-zones/tzdb/northamerica) keeps British Columbia on UTC−7 all year after 1 November 2026, and Alberta on UTC−6, so the old 13.5-hour winter gap is gone; compare both phones' clocks a week before in case one still shows the previous offset.\n\n## Kiss Day wishes for long distance relationship, sorted by time gap (15 lines)\n\nEvery line below is original and family-safe. Pick your group, then swap in one real detail, such as their street or their flatmate's name.\n\n### 1. Same time zone, different city (Delhi and Bengaluru, Pune and Kolkata)\n\nNo clock maths here, so send it with the first chai. The harder job is sounding unlike every other message in their group chats.\n\n- \"Same sunrise, two cities, one person I'd rather be kissing hello. Happy Kiss Day.\"\n- \"Our train ticket is still sitting in my drafts. Treat this kiss as the advance booking.\"\n- \"A forehead kiss sent by text, to be collected in person on the next weekend we can steal.\"\n\n### 2. A short gap: the Gulf and Singapore (1.5 to 2.5 hours)\n\nDubai wakes an hour and a half after India and Singapore two and a half hours before it. A message at 9:30 am IST suits both.\n\n- \"Happy Kiss Day from an hour and a half ahead. I'll keep yours warm till your clock catches up.\"\n- \"Contract ends, flight lands, kiss happens. Until then, Happy Kiss Day on WhatsApp.\"\n- \"I'd swap every brunch photo you send for one real kiss at Arrivals.\"\n\n### 3. The UK and Europe (4.5 to 5.5 hours behind)\n\nLondon's Kiss Day morning begins at 1:30 pm IST, so lunch in India is breakfast there. Students abroad are often free on a Saturday, so this is the easiest gap for a long call.\n\n- \"Good morning. It's already afternoon here, so I've missed you five and a half hours longer.\"\n- \"Your breakfast, my lunch, our kiss. Happy Kiss Day across one very long flight.\"\n- \"London keeps the rain, I keep the wait. Come home soon; the kiss won't need an umbrella.\"\n\n### 4. The US and Canada (10.5 to 13.5 hours behind)\n\nYour evening is their morning, and your shared waking hours shrink to between 1.5 and 4.5. Send the wish at night in India so it waits on their lock screen, then call inside the window from the table.\n\n- \"I'm going to sleep on Kiss Day and you're only starting yours. Take my kiss, I've carried it all day.\"\n- \"Half a world, one Saturday. You wake up, I say goodnight, and the kiss travels both ways.\"\n- \"My Kiss Day ends around your lunchtime. Spend the leftover kisses wisely.\"\n\n### 5. Australia and New Zealand (5.5 to 7.5 hours ahead)\n\nSydney's Kiss Day starts at 6:30 pm IST on Friday 12 February, so the first wish has to go the evening before. Auckland starts even earlier, at 4:30 pm IST that Friday.\n\n- \"You get Kiss Day first, so you get kissed first. Sent Friday evening, valid all Saturday.\"\n- \"From the country that's always running behind you: Happy Kiss Day, I'm catching up.\"\n- \"Saturday reached you before it reached me. Hold on to my kiss until I get there in person.\"\n\n## Text the wish, call for the kiss: what 588 long-distance partners reported\n\nA 2017 study in Interpersona surveyed 588 people in long-distance relationships, most of whom seem to have come through Reddit's long-distance community; 61% lived in the US and the mean age was 22.65. Text messaging was the channel they used most, yet in [Hampton, Rawlings, Treger and Sprecher's paper](https://ojs.interpersonajournal.com/index.php/ojs/article/view/284) the only channel linked to relationship satisfaction was video calling on Skype.\n\nThe data are correlational, self-reported and name no Indian subgroup, so they cannot promise a video call will make you happier. They do suggest a split for 13 February: let the text carry the wish, and use the shared window for a call where a kiss can be blown and caught.\n\n## The next-meeting line: why only 28.0% of senders add a date\n\nThe miss-you figure in the opening, 60 of 214 senders, hints that most long-distance messages leave the next meeting unsaid. A next-meeting line fixes that with three parts: the date or your best guess, the place, and the first small thing you'll do there.\n\n- \"Kiss number one is booked for 22 March, Gate B arrivals, before we even find the car.\"\n- \"No date yet, but the plan stands: Diwali at your parents' place, and a kiss before the first sweet.\"\n- \"When the visa comes through, our first stop is that bench by the lake. Keep it free for me.\"\n\n## Kiss Day quotes for long distance relationship: Imogen's set hours, from 1623\n\nThe best old line for a time-zone couple is in Shakespeare's Cymbeline, first printed in the 1623 First Folio. Imogen, whose husband has just been sent away, regrets that she had no time to fix set hours for thinking of each other, or to give him a parting kiss.\n\n> \"...or have charg'd him, / At the sixth hour of morn, at noon, at midnight, / T' encounter me with orisons, for then / I am in heaven for him; or ere I could / Give him that parting kiss which I had set / Betwixt two charming words, comes in my father\"\n\nThe passage is Act I, Scene 4 in the [Project Gutenberg edition of Shakespeare's complete works](https://www.gutenberg.org/ebooks/100); \"orisons\" means prayers. Her fix is the table's: agree the hours you'll both think of each other, and keep the kiss for when you meet.\n\nFor a quote card, two original lines that need no attribution:\n\n- \"Distance is only the time it takes for the next kiss to arrive.\"\n- \"We don't share a time zone. We share a countdown.\"\n\n## Ask before the reunion kiss, on 13 February 2027 or later\n\nThe 2027 Kiss Day is on Saturday the 13th of February, one day before Valentine's; the 6 July International Kissing Day is unrelated. A kiss saved for months is still one your partner can decline at the gate, from jet lag, a cold or parents two steps behind, so ask with a look or a word and take a hug as a full answer. Norms around affection in public differ between airports, cities and families, so pick the quieter moment.\n\n## 3 SubhSandesh Kiss Day pages to send across the time gap\n\nA web page is not a kiss. What it can do is wait on your partner's phone until their morning, and roughly half of SubhSandesh page views, 48.3% at our September 2026 count, already happen on a phone screen.\n\n- [Kiss Day — Sealed With a Kiss](https://subhsandesh.in/happy-kiss-day), the shortest of the three, has a kiss jar they keep topping up till it brims, one letter from you behind a lipstick seal, and scratch coupons that can double as IOUs for your next visit.\n- [Kiss Day ✦ Premium — Mwah Booth](https://subhsandesh.in/happy-kiss-day-premium) has the most to do: your photo gets kissed until its heart meter is full, they browse a forehead-cheek-nose-hand menu, style four of your pictures as a booth strip, play a short catch-the-flying-kiss game, hear you speak and reply to \"Kiss me?\" (say yes and your chosen song hits its chorus).\n- [Kiss Day ✦ Ultra — Where I'd Kiss You](https://subhsandesh.in/happy-kiss-day-ultra) is the slowest: tap by tap they work out where on a drawn portrait you'd place each kiss, the forehead saved for last, with your field notes beside each spot and a Kiss Map to keep.\n\nIf a password option is offered, use it for anything private. Miss-you senders already lean that way: 43.5% locked their page, against 38.5% across the platform.\n\n## Where a Kiss Day wish across the miles falls short: 3 cases\n\nIn the middle of a fight, a cute kiss line reads as dodging the argument, so call first and send the wish once things are calm. On a duty day, a nurse on a 12-hour Saturday shift may want one line, not a page with games.\n\nWhen nobody knows about you two yet, or family can read their notifications, a lipstick-sealed page is the wrong vehicle, and a plain \"thinking of you\" is safer. In all three cases SubhSandesh loses to a phone call, and that is fine.\n\n## Sources\n\n- Hampton, Rawlings, Treger and Sprecher, Interpersona 11(2), online 23 February 2018 (CC BY 3.0).\n- IANA Time Zone Database, release 2026f, 27 October 2026.\n- Shakespeare, Cymbeline (1623), Project Gutenberg #100.\n- SubhSandesh figures, measured 24–25 September 2026.\n",
+    "readingTime": 8,
+    "structuredData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "@id": "https://subhsandesh.in/blog/kiss-day-wishes-long-distance-relationship#post",
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Long-distance relationship",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Long-distance_relationship",
+              "https://www.wikidata.org/wiki/Q1406917"
+            ]
+          }
+        ],
+        "mentions": [
+          {
+            "@type": "Thing",
+            "name": "Kiss",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Kiss",
+              "https://www.wikidata.org/wiki/Q7307"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Tz database",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Tz_database",
+              "https://www.wikidata.org/wiki/Q187176"
+            ]
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Cymbeline",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Cymbeline",
+              "https://www.wikidata.org/wiki/Q730212"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Valentine's Day",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Valentine%27s_Day",
+              "https://www.wikidata.org/wiki/Q37587"
+            ]
+          }
+        ],
+        "citation": [
+          {
+            "@type": "CreativeWork",
+            "name": "Channels of Computer-Mediated Communication and Satisfaction in Long-Distance Relationships (Interpersona 11(2))",
+            "url": "https://ojs.interpersonajournal.com/index.php/ojs/article/view/284",
+            "datePublished": "2018-02-23",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Interpersona / PsychOpen"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "IANA Time Zone Database, northamerica file (release 2026f)",
+            "url": "https://data.iana.org/time-zones/tzdb/northamerica",
+            "datePublished": "2026-10-27",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Internet Assigned Numbers Authority"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "The Complete Works of William Shakespeare (Project Gutenberg #100): Cymbeline, Act I, Scene 4",
+            "url": "https://www.gutenberg.org/ebooks/100",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Project Gutenberg"
+            }
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "name": "Kiss Day wishes for long distance relationship, sorted by time gap (15 lines)",
+        "itemListOrder": "https://schema.org/ItemListUnordered",
+        "numberOfItems": 5,
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Same time zone, different city (Delhi and Bengaluru, Pune and Kolkata)",
+            "description": "3 lines; no time gap, send at breakfast"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "A short gap: the Gulf and Singapore (1.5 to 2.5 hours)",
+            "description": "3 lines; send around 9:30 am IST"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "The UK and Europe (4.5 to 5.5 hours behind)",
+            "description": "3 lines; London's morning starts 1:30 pm IST"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "The US and Canada (10.5 to 13.5 hours behind)",
+            "description": "3 lines; send at night IST, call 6:30–11 pm IST for New York"
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "name": "Australia and New Zealand (5.5 to 7.5 hours ahead)",
+            "description": "3 lines; send on the evening of Friday 12 February"
+          }
+        ]
+      }
+    ]
+  },
+  "batchMeta": {
+    "keyword": "kiss day wishes for long distance relationship",
+    "anchorKeyword": "kiss day wishes for long distance relationship",
+    "angle": "Wins by being the only kiss day wishes for long distance relationship page that sorts 15 original wishes by the time gap, gives the hours of 13 Feb 2027 each couple actually shares (Python zoneinfo, IANA tz 2026f, incl. Vancouver's new UTC−7), adds a next-meeting line backed by SubhSandesh's 28.0% reunion-date figure, and answers the LDR-quotes secondary with a verified 1623 Cymbeline passage.",
+    "categorySlug": "valentines-day",
+    "templateUrls": [
+      "https://subhsandesh.in/happy-kiss-day",
+      "https://subhsandesh.in/happy-kiss-day-premium",
+      "https://subhsandesh.in/happy-kiss-day-ultra"
+    ],
+    "factsUsed": [
+      "28.0% of miss-you senders set a reunion date for the countdown (60 of 214) — measured 2026-09-25",
+      "Median miss-you letter length: 88 words; the longest is 1,024 words, n=214 — measured 2026-09-25",
+      "48.3% of shared pages are opened on a phone (27,725 of 57,456 views) — measured 2026-09-24",
+      "43.5% of miss-you senders password-protect the page before sharing it (93 of 214) — against 38.5% across the whole platform, making it the most private segment measured — measured 2026-09-25"
+    ],
+    "sources": [
+      {
+        "url": "https://ojs.interpersonajournal.com/index.php/ojs/article/view/284",
+        "stat": "Hampton, Rawlings, Treger & Sprecher: 588 people in LDRs (183 men, 405 women, mean age 22.65, 61% US, most recruited via Reddit r/LongDistance); text messaging most used (M 6.92); only Skype use correlated with relationship satisfaction; Skype and picture messaging correlated with communication satisfaction. Full text (PDF, CC BY 3.0) read 19 Dec 2026.",
+        "publishedDate": "2018-02-23"
+      },
+      {
+        "url": "https://data.iana.org/time-zones/tzdb/northamerica",
+        "stat": "Zone America/Vancouver: PDT until 2026 Nov 1 2:00, then MST (UTC−7) with no further rule; Zone America/Edmonton: MDT until 2026 Nov 1, then UTC−6. Time reference used to compute the 13 Feb 2027 table with Python zoneinfo (system tzdata 2026f).",
+        "publishedDate": "2026-10-27"
+      },
+      {
+        "url": "https://www.gutenberg.org/ebooks/100",
+        "stat": "Public-domain primary text read 19 Dec 2026: Imogen's lines 'or have charg'd him, / At the sixth hour of morn, at noon, at midnight, / T' encounter me with orisons ... or ere I could / Give him that parting kiss which I had set / Betwixt two charming words, comes in my father'. Cymbeline first printed in the 1623 First Folio."
+      }
+    ],
+    "secondariesCovered": [
+      "kiss day quotes for long distance relationship — H2 'Kiss Day quotes for long distance relationship: Imogen's set hours, from 1623' (verified Cymbeline passage plus 3 original quote-card lines) and FAQ 'What is a nice Kiss Day quote for a long distance relationship?'"
+    ],
+    "serp": {
+      "measuredOn": "2026-12-19",
+      "query": "kiss day wishes for long distance relationship",
+      "method": "serp-ddg.mjs (in-en) failed (connect timeout to html.duckduckgo.com). Fallback: 1 WebSearch ('kiss day wishes for long distance relationship India', US index — India SERP may differ) on 19 Dec 2026. Read in full via scripted fetch: thehansindia (#1), news24online (#2), indiatvnews 2026 (#3), republicworld (#7), boldsky (#13), igp (#6, competitor, read for gaps only). adobe express (#4) skipped: off-intent miss-you builder page.",
+      "searchesUsed": 1,
+      "top10": [
+        "https://www.thehansindia.com/life-style/happy-kiss-day-2025-best-wishes-and-messages-to-share-with-your-loved-one-945199",
+        "https://news24online.com/lifestyle/kiss-day-2025-long-distance-love-heres-how-to-send-a-virtual-kiss-from-afar/471868/",
+        "https://www.indiatvnews.com/lifestyle/events/kiss-day-2026-happy-kiss-day-wishes-for-girlfriend-boyfriend-wife-husband-in-english-and-hindi-2026-02-13-1030029",
+        "https://www.adobe.com/in/express/discover/messages/miss-you",
+        "https://www.indiatvnews.com/lifestyle/news/happy-kiss-day-2025-wishes-messages-images-whatsapp-and-facebook-status-to-share-with-your-lover-2025-02-13-975997",
+        "https://www.igp.com/blog/?p=6290",
+        "https://www.republicworld.com/lifestyle/festivals/happy-kiss-day-2026-february-13-wishes-messages-quotes-images-to-send-your-lover",
+        "https://newsable.asianetnews.com/gallery/lifestyle/happy-kiss-day-2026-50-romantic-wishes-quotes-images-to-share-with-your-partner-atznsew",
+        "https://newsable.asianetnews.com/gallery/lifestyle/happy-kiss-day-2022-check-out-these-quotes-messages-wishes-and-whatsapp-facebook-greetings-drb-r76xtn",
+        "https://www.newsx.com/offbeat/happy-kiss-day-2026-check-out-top-wishes-quotes-messages-images-whatsapp-status-to-wish-your-special-someone-165987/"
+      ],
+      "weakCountInTop10": "8 of 10 weak (observed 19 Dec 2026): all 10 are dated 2022–2026 or undated; only hansindia (7 of 31 lines) and republicworld (dek only) carry long-distance wishes; none gives time zones, the 2027 date, a next-meeting line or a consent note; hansindia prints the kissing-burns-calories joke; igp calls Kiss Day an official UK-origin day; adobe is an off-intent builder page.",
+      "pages": [
+        {
+          "url": "https://www.thehansindia.com/life-style/happy-kiss-day-2025-best-wishes-and-messages-to-share-with-your-loved-one-945199",
+          "mainPoints": "31 numbered Kiss Day 2025 wishes; lines 15–21 are a 'Long-Distance Relationships' subsection; funny lines after.",
+          "form": "~1,400 words incl. news chrome; numbered list, no H2s in body; answer is the list.",
+          "whyRanks": "News authority; exact 'long-distance' subsection label; February freshness.",
+          "lags": "Dated 2025; 7 generic LDR lines with no time-zone or meeting detail; 'kissing burns calories' line; no consent, no 2027 date."
+        },
+        {
+          "url": "https://news24online.com/lifestyle/kiss-day-2025-long-distance-love-heres-how-to-send-a-virtual-kiss-from-afar/471868/",
+          "mainPoints": "Defines a 'virtual kiss' (text, emoji, video call); describes a Chinese 3D silicone kissing gadget 'according to various news reports'.",
+          "form": "~600 words of body, 3 H2s, explainer tone, no wishes.",
+          "whyRanks": "Exact 'long-distance' + Kiss Day title; topical novelty.",
+          "lags": "Gadget claims unsourced; no wishes to send; no timing, research or consent; dated 2025."
+        },
+        {
+          "url": "https://www.indiatvnews.com/lifestyle/events/kiss-day-2026-happy-kiss-day-wishes-for-girlfriend-boyfriend-wife-husband-in-english-and-hindi-2026-02-13-1030029",
+          "mainPoints": "Kiss Day 2026 wishes split by girlfriend/wife, boyfriend/husband, Hindi, images.",
+          "form": "~1,500 words; bulleted lists under H2s; warm, polished copy.",
+          "whyRanks": "Domain authority and freshness.",
+          "lags": "No long-distance section at all; 2026-dated; no consent; no time-zone help."
+        },
+        {
+          "url": "https://www.republicworld.com/lifestyle/festivals/happy-kiss-day-2026-february-13-wishes-messages-quotes-images-to-send-your-lover",
+          "mainPoints": "Dek promises wishes for long-distance couples; lists wishes, messages and attributed quotes.",
+          "form": "~800 words; 3 H2 lists; image captions mixed in.",
+          "whyRanks": "'long-distance relationship' in dek; news authority.",
+          "lags": "Lines are not long-distance-specific; two Rose Day lines left in the Kiss Day list; credits 'a kiss is a secret told to the mouth' to Ingrid Bergman without a source; no timing."
+        },
+        {
+          "url": "https://www.boldsky.com/insync/happy-kiss-day-2026-100-romantic-wishes-messages-status-and-posts-for-facebook-whatsapp-instagram-x-167661.html",
+          "mainPoints": "100+ Kiss Day 2026 wishes, statuses and quotes across 10 H2s.",
+          "form": "~2,400 words; long bulleted lists.",
+          "whyRanks": "Volume ('100+') and platform terms.",
+          "lags": "One line on distance; calorie jokes; 2026-dated; no structure by situation, no sources."
+        }
+      ]
+    },
+    "structuralLimitations": [
+      "SERP: serp-ddg.mjs failed (connect timeout); one WebSearch (US index) on 19 Dec 2026, so the India SERP may differ.",
+      "No Kiss Day or long-distance-specific usage data exists in facts.md; used the miss-you segment (n = 214, template live since 28 July 2026, two months, not a Kiss Day page) and stated that in the body.",
+      "Comparison table compares cities by computed time windows; no SubhSandesh figure measures those rows, so it has no first-party column (structural).",
+      "Hampton et al. 2017 is a correlational, self-report online sample (61% US, mostly Reddit); no Indian long-distance study in an allowed open-access venue was found for this point. Queries tried: 'long-distance relationship maintenance', 'long distance dating relationship communication', 'geographically separated couples reunion', 'long-distance romantic relationships time zones', 'mediated intimacy long-distance couples', 'time zone differences couples communication', 'kiss transmission device long distance' (Kissenger papers are ACM/Springer and returned 403 or abstract-less pages).",
+      "Time windows assume 8 am to 11 pm waking hours in both cities; computed with Python zoneinfo on macOS system tzdata 2026f and checked against the IANA northamerica file.",
+      "Brief claim checked: 'British Columbia is UTC−7 and Alberta UTC−6 all year under tz 2026f' — confirmed in the northamerica file (changes take effect after 1 Nov 2026)."
+    ],
+    "auditReport": {
+      "passed": [
+        "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
+        "The post contains at least one claim none of the top 5 pages make",
+        "The angle statement is honestly answerable: \"wins by being the only post that ___\"",
+        "No section closely mirrors a competitor page's structure or framing",
+        "Direct answer in the first 150 words, before any context-setting",
+        "Every H2 section answerable standalone in 2–3 sentences",
+        "Paragraphs 2–3 sentences throughout",
+        "At least one specific number, date, price or named source per H2 section",
+        "One comparison table with real values, 3–5 rows",
+        "FAQ with 8–12 naturally phrased questions",
+        "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
+        "H2s map to the fan-out sub-queries identified in Phase 2",
+        "Target keyword in H1, metaTitle, slug, and first 100 words",
+        "metaTitle 50–60 characters, exact keyword in the first five words (hard cap 70)",
+        "metaTitle differs from the H1, uses one separator, and carries a differentiator no competitor could claim",
+        "No banned booster in metaTitle (Best, Top, Ultimate, Complete Guide, Everything You Need to Know)",
+        "No year-stamp on an evergreen title; no brand suffix; one keyword only",
+        "metaDescription 150–160 characters (hard cap 170)",
+        "metaDescription leads with the answer, carries the keyword near the start and at least one number, and has no CTA cliché",
+        "excerpt under 300 characters",
+        "Exactly one H1; no skipped heading levels",
+        "1,500–1,800 words in contentMarkdown excluding FAQs, no padding",
+        "Slug short, hyphenated, lowercase, no stop words",
+        "Slug is not already taken in Strapi",
+        "3–6 outbound links, all fetched and verified to contain the cited fact",
+        "Every outbound fact passes the \"would it stay without the link\" test",
+        "Zero competitor links",
+        "Wikipedia links: 0–2, entities only",
+        "2–4 internal links with descriptive anchor text, placed after value is established",
+        "Every internal link is a real URL from TEMPLATE_LINKS",
+        "At least 2 sources pass the **subject test** — about siblings / ritual / distance / the language / the platform behaviour, not merely about India or the internet",
+        "At least 1 of those is peer-reviewed or scholarly, and open-access",
+        "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
+        "At most 1 generic context statistic (PIB / TRAI / Census / MEA)",
+        "No source URL appears in more than 2 posts in this batch; no domain in more than 3. **One exception: the date/festival reference** (e.g. a panchang for the festival date and muhurat). Every post in a festival batch may verify the same date — that is a fact-check, not a citation, and it has no cap. It only earns a place in `citation` where the post actually states the time; a post that merely mentions the date keeps it out of `sources` and `citation` entirely.",
+        "Any paywalled citation records that only the abstract was read",
+        "No figure, chart, table or substantial passage reproduced from a source",
+        "Sources list with publication dates, omitted where the source publishes none",
+        "At least one section naming a downside, limit, or case where SubhSandesh loses",
+        "keyTakeaways present, 3–5 bullets, each standalone with a number where possible",
+        "structuredData contains no type the renderer already builds, except an @id-matched enrichment block on <canonicalURL>#post",
+        "The enrichment block carries citation mirroring batchMeta.sources one-to-one, plus about and mentions",
+        "Every sameAs in about/mentions verified against the Wikipedia API with its Wikidata QID paired",
+        "An ItemList is present if the body ranks or numbers things, mirroring the H3s in the same order",
+        "No AggregateRating, Review or HowTo anywhere in structuredData",
+        "article.faqs drives the FAQPage the renderer builds, and matches it exactly",
+        "categorySlug matches a real Strapi category slug",
+        "templateUrls all exist in TEMPLATE_LINKS",
+        "Batch JSON validates against references/article-json-schema.md"
+      ],
+      "failed": [
+        {
+          "item": "At least one table column uses first-party data",
+          "why": "Structural: the table compares partner cities by computed shared hours; SubhSandesh holds no per-city Kiss Day data, and a platform-wide figure beside those rows would not measure them. Closes if Kiss Day pages log recipient time zones (re-query after 13 Feb 2027)."
+        }
+      ],
+      "honestAssessment": "It is the only page we saw for this query that tells a long-distance couple how many hours of 13 February 2027 they actually share, city by city, with the Vancouver UTC−7 change computed correctly, and it adds a next-meeting line backed by a first-party reunion-date figure. News sites that republish every February carry far more authority, and the research behind the video-call advice is a mostly US online sample."
+    },
+    "generatedAt": "2026-12-19T10:57:13.000Z"
+  }
+}
