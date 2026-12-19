@@ -13,3 +13,4 @@ Templates verified live 2026-12-19 (HTTP 200): /happy-kiss-day, -premium, -ultra
 ## Writers / reviewers
 - Wave 1 launched 2026-12-19: writers A, B, C.
 - C done: gf, bf, wife, messages-her, daughter. Each 1 failure (1P table column). nhs.uk FULL. Brief's "80 million bacteria" myth: Kort 2014 does report it (mean, 21 couples, probiotic yoghurt tracer) — wife post says so. Each post cites 3–4 facts.md lines: REVIEW must check none is forced.
+- B done: quotes (head), english, short, love, emotional. Each 1P-table fail; english also no OA paper (queries recorded). Finding: "secret told to the mouth" (credited to Ingrid Bergman) is Cyrano Act 3. REVIEW: Wlodarski used for SAME point in quotes-love and quotes-girlfriend → reframe one; Hunt poem in quotes-love and first-kiss; emotional-quotes made the support line generic to avoid reusing Tele-MANAS — WRONG call, helplines are exempt: add the verified number; check facts not forced.
