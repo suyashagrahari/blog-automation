@@ -35,3 +35,9 @@ Fan-out: short quote for wife; meaning of अर्धांगिनी; can I 
 
 ## Overlap
 Hug b1 hug-day-wishes-wife-hindi (श्रीमती जी, बेगम, इजाज़त, मर्ज़ी; new vs long marriage in तुम/आप sets) read for structure: different address words, different stages (4), different design (address table). Kiss b1 kiss-day-quotes-wife (English, 5 everyday kisses) — the small-children idea was rewritten to avoid echoing its "one slow kiss later" line. n-gram check: 0.
+
+
+## Remediation (Phase 8, cluster E reviewer, 19 Dec 2026)
+- Re-checked: पत्नी (McGregor p. 597 'wife'), सुनना (सुनिए 'excuse me!'), अर्धांगिनी ('better half, wife'), जीवनसाथी ('spouse', gender by referent), हमसफ़र (m., 'fellow traveller', from Persian). All match.
+- Fact cut as forced: the 2.5-hour median edit gap is an apology-dashboard sample and was later restated as 'on SubhSandesh pages'; it does not tell a husband when to reread a Kiss Day wish. factsUsed now 1 (48.3% phone opens).
+- Table design rebuilt; H2 'पत्नी, अर्धांगिनी…: 5 ways to address her' renamed (pattern matched Hug b1 wife-hindi's word-list H2); template H2 renamed; tum/aap FAQ swapped for जीवनसाथी; 'Can I add my Hindi wish to a page' FAQ (duplicate of girlfriend-hindi) swapped for 'which page suits a long marriage'.

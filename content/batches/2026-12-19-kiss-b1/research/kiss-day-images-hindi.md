@@ -37,3 +37,10 @@ Gaps: actual Devanagari text; short overlay-length lines; family-safe image idea
 
 ## Overlap
 Hug b1 hug-day-images / hug-day-quotes-images (self-timer steps, PD art, Apple sizes) and Hug b2 hug-day-images-hindi (rendered-twice words, eye-tracking study, 4 phone checks) read for structure; this post uses a W3C rules table and relationship-tagged image ideas instead. Kiss b1 kiss-day-images (F, English) has 6 designs and Met art; no overlap in lines. n-gram: 0.
+
+
+## Remediation (Phase 8, cluster E reviewer, 19 Dec 2026)
+- Cut: W3C ILREQ letter-spacing point and the Noto OFL licence point (same sources, same points as Rose b2 rose-day-images-with-name-and-photo / rose-day-images-for-girlfriend). FAQ naming Noto + SIL licence rewritten.
+- Added: deva-gap #96 (fonts at the same nominal size differ in physical size; head-line scripts should align on the joining line), re-read 19 Dec 2026 with #90 and #117; McGregor मात्रा (sense 4 'an intra-syllabic vowel symbol', p. 804) and अनगिनत ('uncounted; innumerable', p. 29) now linked; फेरा sense 3 re-read.
+- Compared with Hug b2 hug-day-images-hindi (Core Text rendering, code-point table, conjunct/ि counts): no shared line, table or H2 design. Table H2 renamed away from Hug b1 hug-day-quotes-images' 'Five layout decisions' pattern.
+- Extra findpapers queries tried (OA item stays structural): 'Devanagari typeface legibility', 'Hindi reading matra vowel diacritic eye movements', 'akshara reading Devanagari visual complexity', 'Devanagari font reading speed'.

@@ -37,3 +37,10 @@ Fan-out: which pronoun for girlfriend; is तू rude; meaning of meri jaan; Dev
 
 ## Overlap
 Hug b1 twins (hug-day-wishes-hindi uses formal/casual per recipient; hug-day-wishes-wife-hindi uses वाली/बेगम words) read for structure only: no shared H2s, dictionary entries (they used आदरणीय, दीदी, भाभी, बेगम, इजाज़त, मर्ज़ी, गला) or lines. Sibling kiss-day-quotes-girlfriend (English, kisses by type) — different design.
+
+
+## Remediation (Phase 8, cluster E reviewer, 19 Dec 2026)
+- Re-checked at DSAL/Wiktionary: आप (2. hon. you), तुम (reduced hon. grade, p. 457), तू (zero hon. grade, also pej., p. 459), जान (5. sweetheart, darling), सनम/صنم (Platts p. 746), तुम usage note. All match.
+- Table rebuilt: was stage-keyed, close in design to D's kiss-day-shayari-girlfriend stage table and Hug b2's girlfriend-hindi stage sets; now pronoun-keyed (grade, verb, wishes using it 3/7/2, when it backfires). H2/H3s re-led by pronoun; consent and template H2s renamed; Roman/Devanagari FAQ reworded (7-gram overlap with Hug b2 girlfriend-hindi).
+- Facts: 48.4% touch share (phone test) and 38.5% password share (privacy of a one-reader line) judged genuine, kept. No forced third fact.
+- ngram 0 after fixing one H2 run shared with valentine-b1.

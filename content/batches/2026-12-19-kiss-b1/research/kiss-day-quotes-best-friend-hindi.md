@@ -37,3 +37,9 @@ Fan-out: is it weird to wish a friend; does yaar mean lover; jigri meaning; lang
 
 ## Overlap
 Writer H owns the English best-friend post and the cross-cultural cheek-kiss explanation; this post does not explain greeting kisses abroad. Hug b1 best-friend twins (hug moments, touch studies) read for structure only. n-gram: 0.
+
+
+## Remediation (Phase 8, cluster E reviewer, 19 Dec 2026)
+- Re-checked: यार, दोस्त, जिगरी (3 senses), लँगोटिया (— यार 'a childhood friend; close friend', p. 876), सहेली ('a woman's female friend', p. 999) at McGregor; Unicode emoji-test.txt names and versions. All match.
+- Fact cut as forced: 96.3% 'romantic and everyday' share (mixes everyday pages with romance; says nothing about friends). Kept love-gf's 29.7% view share, reworded as evidence that the platform and its Kiss Day pages are made for couples.
+- Table design (Word/Roman/McGregor/Who/On Kiss Day) matched the Nepali and wife tables and Hug b1's Hindi word tables; rebuilt as a misreading check. H2s renamed: word H2 now a question; consent, template ('built for couples' H2 was near-identical to Hug b1 quotes-best-friend) and closing ('2 times to skip…', same frame as girlfriend-hindi) sections retitled.

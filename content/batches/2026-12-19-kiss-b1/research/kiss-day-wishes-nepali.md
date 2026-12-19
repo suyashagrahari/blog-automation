@@ -37,3 +37,10 @@ First draft cited Chalise (2026), "Nepali Pronouns: System and Etymology", Nepal
 
 ## Overlap
 Hug b1 twins (hug-day-wishes, happy-hug-day-wishes, hug-day-wishes-name) structure only. Prior Nepali posts (love-gf-3, miss-you-30, valentine-b2 ×2, valentine-b4, rose-b1, chocolate-b2, chocolate-b3) checked: none uses म्वाइँ; no shared H2 design. n-gram: 0.
+
+
+## Remediation (Phase 8, cluster E reviewer, 19 Dec 2026)
+- Re-checked: Turner म्वाइँ (p. 521, example 'tyas le swāsni ko m˚ khāyo'), गालो (p. 141); Wiktionary मुटु ('heart'), सानो ('small', cognate Hindi नन्हा); McGregor चूमना, गाल, दिल, छोटा. Dropped प्यारो/सानु (not used in any line) and the false 'गालामा (Turner)' gloss.
+- Fact cut as forced: 11.1 average views per page presented as evidence that a message is reread. factsUsed now 1.
+- Table rebuilt as Hindi vs Nepali (design distinct from wife/best-friend and from Hug b2 Nepali's relationship/pronoun table); FAQ 'तिमी or तपाईं' (Chocolate b3 / Hug b2 territory) replaced by 'is the Nepali word for kiss the same as the Hindi one'; native-review FAQ reworded (7-gram match with Hug b2 Nepali).
+- Kathmandu UTC+5:45 vs India UTC+5:30: midnight 13 Feb in Nepal = 23:45 Fri 12 Feb in India (unchanged, correct).
