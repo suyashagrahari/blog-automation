@@ -25,13 +25,16 @@ Wins by being the only page that shows, with a first-hand two-renderer test of 5
 
 ## Phase 3 — sources (all fetched)
 1. Unicode Standard 18.0 ch. 12 §12.1.2 (unicode.org, 16 Sep 2026): reordering of dependent vowels; R15 — ि always at the extreme left of the orthographic syllable.
-2. Romero-Ortells, Perea, Gutierrez-Sigut, Duñabeitia, Vision 10(2):36, 22 Jun 2026 (MDPI, OA; full text read on mdpi.com, linked via Europe PMC PMC13307662): 30 native Hindi speakers, 21–37, English-medium schooling, Essex UK; eye tracking on instructional videos; gaze split evenly face/subtitles with English subtitles; more dwell on faces with Hindi subtitles (24.4–30.7% on subtitles); comprehension equal; authors' alternatives: practice with English text, or Devanagari non-linear layout crowding.
+2. (Dropped) Romero-Ortells et al., Vision 2026 (PMC13307662) — already used by Teddy b2 teddy-day-shayari-image and Navratri b3 for the same Hindi-text-on-image point.
 3. McGregor (dsal): बाँह (upper arm; support, protection, p. 719); अपनापन (kinship, affinity, intimacy, p. 41). Also checked, not linked: आलिंगन (p. 94), सुकून, दुलार (p. 505), लिपटना (p. 895), उधार (p. 125), फीका (p. 684, "weak, watery (as tea)"), पक्का, थकान, अधूरा; Wiktionary झप्पी (f., hug) and बहाना (excuse).
 Dropped: Singh & Rao 2014 (PMC4028913) — already used by Promise b2 promise-day-images-marathi for the same layout point.
 findpapers queries: "Devanagari font legibility reading"; "Devanagari akshara visual complexity reading"; "Hindi script rendering Unicode"; "Devanagari conjunct ligature typeface design"; "Hindi akshara complexity reading accuracy"; "vowel diacritic position reading Devanagari errors"; "Devanagari text recognition smartphone font"; Europe PMC TITLE_ABS Devanagari/Hindi script OA.
 
 ## First-hand test (19 Dec 2026)
 macOS, Kohinoor Devanagari 64 pt. Core Text (shaped) vs Pillow BASIC layout (no raqm, unshaped). Words: दिल 3 cp/3 glyphs; किसी 4/4; प्रिय 5/3; झप्पी 5/3; स्पर्श 6/3. Unshaped: ि after consonant (दिल, किसी, प्रिय), visible halants (प्रिय, झप्पी, स्पर्श ×2), no reph (स्पर्श). Images in scratchpad: hug-day-images-hindi-basic.png, hug-day-images-hindi-coretext.png.
+
+## Per-line count (19 Dec 2026)
+12 lines: 14 viramas (conjunct joins), 8 short-i signs; only 2 lines have neither (आज कोई बहाना…, पापा…). Most joins: दोस्ती पक्की… (4).
 
 ## Limits
 No named app tested; no native-speaker review; SERP from a US index.
