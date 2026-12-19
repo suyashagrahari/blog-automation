@@ -1,0 +1,13 @@
+# ORCH-NOTES — 2026-12-19-kiss-b1
+
+## Row selection (2026-12-19)
+Source: valentine-week PLAN.json kiss-B1 (ranks 1–50) has only 32 distinct pages; 18 rows are secondary keywords,
+folded into their page's `secondaries`. Filled with 18 new-page rows from kiss-B2/B3.
+Dropped as cannibalising a sibling: kiss-day-2027-date and is-today-happy-kiss-day (= when-is-kiss-day-2027),
+how-many-types-of-kisses-are-there (= types-of-kisses-list), kiss-day-quotes-with-images, kiss-day-images-for-my-love-in-hindi,
+kiss-day-shayari-in-hindi(-text) (= kiss-day-shayari), shayari-in-hindi-for-wife (= shayari-wife), wishes-shayari,
+happy-kiss-day-2027-wishes-quotes, quotes-for-love-in-hindi, happy-kiss-day-in-hindi/-marathi, kiss-day-motivational-quotes
+(off-intent), simple-quotes (= short).
+Templates verified live 2026-12-19 (HTTP 200): /happy-kiss-day, -premium, -ultra.
+
+## Writers / reviewers
