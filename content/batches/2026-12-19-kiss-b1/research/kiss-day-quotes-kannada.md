@@ -31,3 +31,7 @@ Only page with Kannada lines; built on ಮುತ್ತು (kiss AND pearl — 6 
 
 ## Overlap
 Teddy b1 Kannada owns "ಮುದ್ದು means a kiss first" — not repeated. Hug b1 Kannada (ಅಪ್ಪು/ತಬ್ಬು/ತೆಕ್ಕೆ/ಆಲಿಂಗನ, jogi proverb, ನೀನು/ನೀವು H2) — none reused. Valentine b1/b2 Kannada (ಪ್ರೇಮಿ, ಒಡೆಯ, ಯಜಮಾನ, ಇನಿ) — none reused. No time-zone section (Bengali/Gujarati siblings have one).
+
+## Remediation (Phase 8, cluster J, 19 Dec 2026)
+- Re-fetched Kittel ಮುತ್ತು (6 headwords, pp.1341–1342), ಚುಮ್ಬನ, ಹಣೆ, ಕೆನ್ನೆ, ಕದಪು, ಬೆರಳು, ಪುಟ್ಟ, ಶುಭ, ಆಶಯ: every page and gloss matches.
+- Cut the forced 2.5-hour apology-dashboard fact (factsUsed now 1); "ಮುತ್ತು ಕೊಡು can only be a kiss" softened to what Kittel lists; pronoun note/FAQ cut (hug-b1 Kannada owns it); quote 3 gloss made literal; Premium/Ultra rewritten from template-spec. Native review still owed.

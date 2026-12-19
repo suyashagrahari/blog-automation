@@ -29,3 +29,7 @@ findpapers: "Telugu terms of endearment", "Telugu kinship address terms", "Annam
 
 ## Overlap
 Hug b2 Telugu (కౌగిలి/అక్కు/ఎద/చెలి/నేస్తం, Gwynn, Basavaraju Appa Rao 1934), Teddy b1 (బుజ్జ/బొమ్మ/మెత్త/హత్తు/ప్రాణము), Chocolate b1 (చక్కెర/తియ్య/తీపి), Rose b2 (గులాబి/మీరు/రోజ), Promise b2 (మాట) — none reused. ముద్దు appears elsewhere only as a day-name in valentine-b3.
+
+## Remediation (Phase 8, cluster J, 19 Dec 2026)
+- Re-fetched Brown ముద్దు p.1010, చుంబనము p.425, బుగ్గ p.894, నుదురు p.673 and కారు p.275 ("to flow, run, trickle", now cited for ముద్దుగారే); Annamacharya reku 0299-06 pallavi matches word for word (15th-c. composer, PD).
+- Cut the forced 11.1-views fact; pronoun note/FAQ cut; sibling-identical H2 renamed; Premium/Ultra rewritten from template-spec. Native review still owed.

@@ -29,3 +29,7 @@ findpapers: "Tamil kinship affection terms", "Pillaitamil genre", "Tamil love po
 
 ## Overlap
 Hug b1 Tamil (கட்டிப்பிடி/அணைப்பு/தழுவு/முயக்கு; Kurals 1108/1238/1239; நண்பா/தோழி; National Hugging Day mix-up) — none reused. No other Tamil post uses முத்தம், உச்சி, அனுமதி, கன்னம், பிள்ளைத்தமிழ். No time-zone section.
+
+## Remediation (Phase 8, cluster J, 19 Dec 2026)
+- Re-fetched Tamil Lexicon முத்தம் (7 headwords; Perumal Thirumozhi 7.5 example), முத்தப்பருவம், உச்சிமோத்தல், அனுமதி, கன்னம், செல்லம், பிள்ளைத்தமிழ், நெற்றி: all match.
+- Cut the forced 11.1-views fact; intro no longer generalises "in classical poetry"; location table (same design as the Malayalam sibling) rebuilt as an "asking" table; sibling/hug-b1-matching H2 renamed; pronoun note/FAQ cut; Premium/Ultra rewritten from template-spec. Native review still owed.

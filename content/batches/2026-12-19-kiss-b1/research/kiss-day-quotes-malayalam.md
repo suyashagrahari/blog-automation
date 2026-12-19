@@ -30,3 +30,8 @@ The crown kiss (നിറുക): Gundert's 1872 entry cites the Adhyatma Ramaya
 
 ## Overlap
 Hug b2 Malayalam owns the ഉമ്മ mother/kiss split, മുത്ത് pearl endearment, Luke 15:20 and Gulf-parents study — none reused as points or URLs. Valentine b2 (Asan, Ulloor, Changampuzha), Chocolate b3 (Asan, മധുരം), Valentine b1 (ചക്കര, മീൻ) — none reused. The verse "വർഷങ്ങൾ കഴിഞ്ഞിട്ടും" was rewritten after ngram flagged a Valentine b2 match.
+
+## Remediation (Phase 8, cluster J, 19 Dec 2026)
+- Re-fetched Gundert ചുംബനം p.373 (CG earring line), മുത്തം p.833 ("T. M." = shared with Tamil), നിറുക p.560 (AR phrase "ചുംബിച്ചു, മുകര്‍ന്നു"); Ezhuthachan Yuddha Kandam 4321–4322 match word for word. Gundert's AR wording differs from 4321–22, so the body no longer says it is "the line he points to".
+- Ant verse: ml.wikisource page names no edition/manuscript; Kalidasa credit now "traditional and unverified" in body, FAQ and sources.
+- Gulf/Dubai group rebuilt (hug-b2 Malayalam owns the Kerala–Gulf framing); "1971 script reform" (unsourced) cut; Premium/Ultra descriptions rewritten from template-spec only; നീ/നിങ്ങൾ FAQ cut; sibling-identical H2s renamed. Wiktionary ഉമ്മ/കവിൾ/കമ്മൽ/മാനിക്കുക/ഉറുമ്പ് re-checked. Native review still owed.

@@ -40,3 +40,7 @@ DSAL Deshpande Gujarati dictionary: query endpoint broken (returns Newari), and 
 
 ## Overlap checks
 Hug b1 hug-day-shayari / -girlfriend (word tables by Hindustani hug words, Ghalib, Hasrat) — none reused. Kiss b1 kiss-day-shayari (Ghalib bosa table, by-kiss grouping) — this post groups by Gujarati form. Writer I's kiss-day-quotes-gujarati owns the kiss-word dictionary points and clock times — not repeated.
+
+## Remediation (Phase 8, cluster J, 19 Dec 2026)
+- Re-fetched Gujarati Lexicon શાયરી, મુક્તક, ગઝલ, કડી, શેર; Kalapi "બે કળી" (29-6-1897) and Balashankar "ગુજારે જે શિરે તારે" match word for word (both poets d. before 1900, PD in India).
+- Modi 2009 re-read: period split is Divetia's as quoted by Modi; he says only that ghazal etc. "were gaining prominence and shape" in 1885–1915 — H2/KT reworded. Balashankar line 1 ends on an adverb, so "-જે command" → "-જે sound". Child muktak changed from કપાળે બચી to માથે ચૂમી to stay clear of kiss-day-quotes-gujarati's બચી pun. Premium/Ultra rewritten from template-spec. Native review still owed.
