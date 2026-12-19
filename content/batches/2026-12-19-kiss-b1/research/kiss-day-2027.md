@@ -44,3 +44,8 @@ Week 2027: Sun 7 Rose … Sat 13 Kiss, Sun 14 Valentine's. 19 Dec 2026 → 13 Fe
 
 ## Overlap
 Hug b1 twin `hug-day-2027` read for structure only (year-comparison table, hour-by-hour H3s); this post uses a three-observance table and a four-step Saturday plan. ngram.mjs: 0 shared 8-grams after two rewrite passes.
+
+
+## Remediation (Phase 8, 2026-12-19)
+
+Removed NHS cold-sore line/link (swap-test fail; nhs.uk at cap) and Lameira 2024 (PMC11624293 was in 3 posts; types-of-kisses-list owns the Roman-kiss point). Added USNO day-of-week check (2027-02-13 = Saturday, re-fetched). Jankowiak abstract re-read via Crossref; not in Europe PMC, Wiley 403, so doi.org link kept (domain at 3, not over). All dates recomputed in Python zoneinfo (tz 2026f). Cold-sore FAQ replaced with 'Why is Kiss Day on 13 February?'. Flag for kiss-day-images reviewer: same Jankowiak point; this post owns it. Secondaries: happy kiss day 2027 / happy kiss day (lines H2 + FAQ), kiss day (H1, 'What Kiss Day is' H2).

@@ -25,3 +25,8 @@ findpapers: "functions of kissing romantic relationships mate assessment", "firs
 
 ## Overlap
 Hug b1 twins (hug-day-quotes, -wife, -tamil) read for structure: they sort by hug kind/season with H3s and a timing table; this post uses stage H2s and a quote-verification table. ngram: 0.
+
+
+## Remediation (Phase 8, 2026-12-19)
+
+Leigh Hunt QID fixed Q542601→Q655213. Cut the apology-page edit-gap fact (did not bear on a first Kiss Day); password and phone lines kept, labelled platform-wide → factsUsed 2 (structural). Watkins 2019 full text read via NCBI (3,109 adults online, 13 countries; 84.4 vs 81.0 on 0–100, small) and body corrected. Hapgood Les Misérables (#135) has 'A kiss, and that was all.' — table row corrected and linked. Hunt 'Rondeau' (Wikisource render) and Yeats 'Ephemera' (#38877) verified word for word; Margolin 1990 abstract re-read. Downside H2 renamed (was near-identical to kiss-day-2027's).

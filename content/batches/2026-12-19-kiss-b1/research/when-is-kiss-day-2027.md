@@ -36,3 +36,8 @@ Kiss Day: 2026 Fri, 2027 Sat, 2028 Sun, 2029 Tue, 2030 Wed, 2031 Thu. 19 Dec 202
 
 ## Overlap
 Hug twin when-is-hug-day-2027 (week table, countdown, Raksha lead-time table, anticipation research) read for structure only; this post's table is time zones and its research is follow-through, not anticipation. SERP shares 2 URLs with kiss-day-2027 (nationaltoday, awarenessdays IKD). ngram: 0.
+
+
+## Remediation (Phase 8, 2026-12-19)
+
+IANA NEWS re-read: Alberta's permanent UTC−6 shipped in release 2026c (8 Jul 2026), not 2026f as the draft and brief implied; fixed. USNO re-fetched (2027 Sat, 2028 Sun, 2029 Tue). Every table cell, day count and future weekday recomputed in Python zoneinfo (tz 2026f). Haas 2026 full text re-read (102 Swiss psychology undergraduates, 1,823 intentions, ~10–14% forgetting). Replaced the 'every country' H2 and the holiday/IKD FAQs (owned by kiss-day-2027) with a SERP-mix-up section and time-zone FAQs. Subject test still structural: extra findpapers queries 'time difference transnational families video calls', 'geographically separated couples time zones communication', 'Valentine's Day celebration India' — only fits (PMC13529335, PMC12648802) were already used by Teddy b1 / Hug b1 for the same point.

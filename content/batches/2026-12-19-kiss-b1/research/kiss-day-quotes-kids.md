@@ -23,3 +23,8 @@ findpapers: "parental physical affection child wellbeing", "body safety educatio
 
 ## Overlap
 Hug b1 twins (hug-day-quotes/-wife/-tamil) read for structure only; this post's table is an age guide, not a timing/length table. ngram: 0.
+
+
+## Remediation (Phase 8, 2026-12-19)
+
+WHO HSV fact sheet (30 May 2025) and Bethell 2019 re-read (n = 6,188 Wisconsin adults; 72% lower odds). Swap test now recorded failed: the WHO sheet is generic and also in kiss-day-wishes-long-distance-boyfriend; findpapers 'neonatal herpes simplex postnatal transmission kissing', 'children consent affection relatives body autonomy', 'body safety education young children parents' found no allowed baby- or autonomy-specific OA source. Reworded a 'shared screen' line that over-read the touch-device fact and an FAQ claiming Kiss Day 'began' as a couples' day. पप्पी kept here (removed from types-of-kisses-list). Body-autonomy note and 'built for couples' line confirmed.

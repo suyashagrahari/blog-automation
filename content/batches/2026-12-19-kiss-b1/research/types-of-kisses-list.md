@@ -32,3 +32,8 @@ findpapers: "cheek kissing greeting culture", "social greeting kiss handshake cu
 
 ## Overlap
 No Hug b1 twin. Distinct from kiss-day-2027 (Lameira used there for 4,500-year rules/grooming). ngram: 0 after four passes.
+
+
+## Remediation (Phase 8, 2026-12-19)
+
+Lameira 2024 re-read (NCBI PMC XML): osculum/basium/savium wording checked; savium now 'desire between romantic partners'. Tomalin review PDF read: 'one kiss or two, or three or four and which cheek to kiss first in France' confirmed. Unicode emoji-test (v18.0, 2026-04-30) versions confirmed. पप्पी moved to kiss-day-quotes-kids (its angle owns it); now चुम्मा (Wiktionary, 'चुम्मा देना' = to kiss) plus चुंबन cognates. Removed unsourced 'the kiss Kiss Day is named for'. factsUsed stays 2 (structural; verify-batch flags it). Flag for kiss-day-quotes reviewer: it repeats Lameira's Roman-words point (URL now in 2 posts: this + quotes).
