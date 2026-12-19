@@ -23,7 +23,7 @@ Phase 8 (remediation) is run later by the orchestrator. **Do not spawn agents.**
   sub-intent so you do not compete with a live b1 post.
 - **Caps are per batch** (other batches' usage does not count toward caps) — but the cross-batch rule applies:
   a source used in a Promise b1/b2 / Teddy b1/b2 / Chocolate b1–b3 / Rose / Valentine post must not be used to make the SAME point again.
-  Live cap notes (orchestrator appends as domains/journals fill): FULL (3) — PLOS ONE (types-of-hugs, images-love, one virtual-hug post). URL at cap 2 — PMC13797008 (attachment review). Packheiser 2024 (touch meta-analysis) and
+  Live cap notes (orchestrator appends as domains/journals fill): PLOS ONE at 2 (one slot left; check jcheck). URL at cap 2 — PMC13797008 (attachment review). Packheiser 2024 (touch meta-analysis) and
   Suvilehto 2015/2019 were used heavily in Hug b1 — use them only for a point b1 did not make. Run `capcheck.mjs` and `jcheck.mjs`
   before finishing — siblings write in parallel.
   Journals the Valentine-week and Promise b1 batches leaned on hardest (prefer others): PLOS ONE, Scientific Reports,
