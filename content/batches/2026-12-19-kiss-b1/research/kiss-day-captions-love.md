@@ -33,3 +33,8 @@ Faceless 23–51; forehead 25–46; selfie 28–36; throwback 25–45; candid 30
 
 ## Angle
 Only Kiss Day love-caption page seen that matches lines to the photo type, counts them, and covers tag/location/consent with two OA relationship studies. ngram.mjs = 0.
+
+
+## Remediation (Phase 8, 2026-12-19)
+
+Cut Quiroz & Mickelson 2021 (Promise b2 and Hug b2 same point). Billedo 2020 reframed to the long-distance stability finding (Rose b1 used it for the general support point). Added NCSC social-media guidance (fetched 19 Dec 2026) for the location step. Forced facts (love-gf 29.7%, 90.9% publish) cut; factsUsed 1. Table rebuilt (job/example/length/emoji) because the faces/tag/characters design matched Hug b2 captions-boyfriend. Tried doi 10.15359/ra.1-29.14 (couple images on Facebook/Instagram): host timed out. Secondaries: none in PLAN.

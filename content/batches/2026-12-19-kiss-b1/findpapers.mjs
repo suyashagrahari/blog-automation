@@ -7,7 +7,7 @@
 // Indexing is not peer review — judge the venue yourself.
 const q = process.argv.slice(2).join(" ");
 if (!q) { console.error('usage: node findpapers.mjs "query"'); process.exit(1); }
-const UA = { "User-Agent": "SubhSandesh-research/1.0 (mailto:research@subhsandesh.in)", Accept: "application/json" };
+const UA = { "User-Agent": "paper-lookup-script/1.0", Accept: "application/json" };
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 try {

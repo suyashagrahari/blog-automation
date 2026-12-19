@@ -35,3 +35,8 @@ Wins by being the only Kiss Day editing page we saw that says, from each tool's 
 
 ## Overlap checks
 Read H2s of kiss-day-images, -my-love, -hindi (this batch), hug-b2 hug-day-images-name, rose-b1 rose-day-wishes-with-name-edit, rose-b2 rose-day-wishes-with-photo, valentine-b5 valentine-card-online-privacy. No shared H2 designs; ngram.mjs = 0.
+
+
+## Remediation (Phase 8, 2026-12-19)
+
+Re-verified Photopea Learn (intro, Open and Save, Text), Apple Markup, Gemini Privacy Hub. Removed Apple '7 tools' (not on page). Cut Meta Content Publishing carousel point (Hug b1 same point), 5x7 template-site observation (Hug b2), and the unreadable-size-page bullet (kiss-day-images). Gemini 3-year retention dropped (Hug b2 virtual-hug-ai); 18-month default and reviewer warning kept. H2s renamed away from kiss-day-images designs. Secondaries: none in PLAN.

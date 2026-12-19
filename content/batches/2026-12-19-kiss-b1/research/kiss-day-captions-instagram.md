@@ -31,3 +31,8 @@ Europe PMC REST queries: Instagram stories/close friends audience self-presentat
 
 ## Angle
 Only Kiss Day Instagram-caption page seen that checks the limits at source and states the 5-vs-30 hashtag conflict, with alt-text and audience guidance and original captions. ngram.mjs = 0.
+
+
+## Remediation (Phase 8, 2026-12-19)
+
+Re-verified Meta IG User Media reference (2200/30/20, alt text 1000 image-only, collaborators 3; no revision date visible, so '28 Sep 2026' removed), @creators Threads 5-hashtag post, iPAUM (Vol 20(1) 2026; July/Aug 2020 Prolific; direct messaging negatively linked, moderated by strangers followed). Phone-share fact cut as forced. Jaan lines and Platts link cut (images-name-edit owns jaan). Hashtag/alt-text/closing H2s renamed (Hug b1 overlap). Secondaries: none in PLAN.

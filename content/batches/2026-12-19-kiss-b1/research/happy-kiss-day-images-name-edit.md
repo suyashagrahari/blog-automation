@@ -31,3 +31,8 @@ Wins by being the only result for the keyword that shows how to put a name on th
 
 ## Overlap
 No H2 design shared with Hug b2 hug-day-images-name ("3 checks", "Placing the name", "Copy it, don't guess it", "Public posts: first name") — this post uses a methods table, a font-coverage section, a name-choice section and a 5-move proofreading list. ngram.mjs = 0.
+
+
+## Remediation (Phase 8, 2026-12-19)
+
+Re-verified Sci Rep (PMC10587100 full text via NCBI E-utilities: 29 Spanish students; adidas/ADIDAS case note), Photopea Open and Save, Platts jaan. SERP H2 reframed around gallery errors (Hug b2 hug-day-images-name leads with the same 'no name tool' point). 11.1-views fact moved to template section (forced in opening); first-150 facts item now failed. Ultra 'no photo' wording removed; an 'owed' kiss line replaced. Owns the jaan gloss in this cluster. Secondaries: none in PLAN.

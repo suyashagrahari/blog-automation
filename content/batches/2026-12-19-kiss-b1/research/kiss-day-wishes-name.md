@@ -33,3 +33,8 @@ None assigned.
 
 ## Angle
 Only Kiss Day name-wish page seen that sorts original lines by kiss type, teaches the acrostic from a sourced PD example, and times checks with first-party lead-time data. ngram.mjs = 0.
+
+
+## Remediation (Phase 8, 2026-12-19)
+
+First-party table item moved to failed (Raksha Bandhan analogue column beside Kiss Day rows; disclosure kept in body). Cochrane abstract re-read via Europe PMC REST: 670 postal / 88 electronic trials, OR 1.15, 1.24, 3.26 confirmed; claims stay inside the abstract. Poe c.1829 manuscript and Apple blank-shortcut tip re-verified. Lock-screen check and shared-phone/early-relationship cases replaced (Hug b1 hug-day-wishes-name overlap). Secondaries: none in PLAN.
