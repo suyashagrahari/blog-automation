@@ -24,3 +24,8 @@ Scholarly search (Europe PMC): 'female friendship(s)', 'women's friendships', 's
 
 ## Secondaries
 kiss day wishes for best friend girl → H2 "Kiss Day wishes for best friend girl: 2 longer notes" + FAQs.
+
+
+## Remediation (Phase 8, 19 Dec 2026)
+
+Anne of Avonlea lines re-verified on Gutenberg #47. Opening H2 renamed (mirrored Hug b1 'old novels' H2); table Tone column replaced with 'what she needs from you'. Lines sharing ideas with the best-friend sibling (momos, forehead kiss 'friend kind', 'Kiss Day is for couples' long note, regretted haircuts) rewritten. All lines platonic and family-safe; built-for-couples note stands. Secondary 'kiss day wishes for best friend girl' answered by H2 + FAQ. Facts 0 and no OA study remain structural. Words 1542 → 1571.

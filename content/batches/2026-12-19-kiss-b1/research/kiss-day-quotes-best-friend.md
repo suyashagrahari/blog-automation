@@ -23,3 +23,8 @@ Europe PMC queries: "greeting kiss", "cheek kiss"/"cheek kissing", "social kissi
 
 ## Secondaries
 All three covered in H2 "Kiss Day wishes and messages for best friend, and for a friends' group" + FAQs.
+
+
+## Remediation (Phase 8, 19 Dec 2026)
+
+Cut the forced apology-dashboard fact and its /apology-dashboard link (only the 3 Kiss Day templates may be linked); factsUsed now empty (structural). Chapelain 2015 re-read in full: 'more than 96.5%' → 'at least 96.5%' (Aix 96.55%), 5,472 = cheek-kissing sequences, Montpellier 71.06% three kisses, and the paper's point restated (which cheek comes first follows local custom). Table rebuilt as a script count of which kiss the post's 30 lines use (old design mirrored Hug b1 bf-girl '4 options' table). Long message no longer shares the 'Kiss Day is for couples' opener with the girl post. Secondaries all answered (H2 + FAQs). Words 1797 → 1797.

@@ -25,3 +25,8 @@ Design differs from Chocolate b2 boyfriend captions (soft/hard/long-term levels 
 Skipped as same-point reuse: Wiktionary soft/hard launch (Hug b1, Chocolate b2), Lucchesi & Lobinger JDSR (Chocolate b2), Wiley hbe2 couples (Chocolate b2), cyberpsychology.eu 12427 (Rose b1 bf captions). Banned: Frontiers PMC4341541, Heliyon PMC6895594 (Elsevier), JSPR/Social Media + Society (SAGE).
 Queries: Europe PMC title/abstract "relationship visibility", "relationship disclosure" + social media, "romantic relationship" + Instagram + posting, "dyadic display", "relationship status" + Facebook, "couple photos"/"couple selfies", "partner posts" + jealousy, "online self-presentation" + "romantic partner"; Crossref soft launch relationship social media, relationship announcement Instagram couples, couples privacy boundaries social media.
 Instagram help/blog pages returned 400/404 to scripts — no Instagram limits are stated in the post.
+
+
+## Remediation (Phase 8, 19 Dec 2026)
+
+Removed the Acta Psychologia 2025 soft-launch abstract (pelnus.ac.id) and its claims (Hug b1 reviewer ruled it non-credible). Body now states no verifiable soft-launch study exists. Added Miller et al., How the World Changed Social Media (UCL Press 2016, archive.org oapen-20.500.12657-32834; pp. 108, 116) and more Venkatraman pages (122, 201), full texts read. Rejected as already used by Hug b1/b2: Wiktionary 'soft launch', Eur J Psychol PMC4873051, Instagram Close Friends announcement; Pew 2020 returned 403. Cut the forced 48.3% phone fact and an unmeasured Instagram comparison (facts now 2 → structural fail). Rebuilt the audience table (mirrored Hug b2 captions-boyfriend) and renamed 3 H2s; fixed 'Shiram' → 'Shriram'. Words 1563 → 1691.

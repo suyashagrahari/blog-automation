@@ -38,3 +38,8 @@ Queries tried (findpapers): long-distance relationship maintenance; long distanc
 
 ## Computed time table (Python zoneinfo, 8 am–11 pm awake)
 Dubai −1.5 h: 22.5 h shared, 9:30–23:00 IST · London −5.5: 18.5 h, 13:30–23:00 · New York/Toronto −10.5: 13.5 h, 18:30–23:00 · Calgary −11.5: 3.5 h overlap · Vancouver −12.5: 11.5 h, 20:30–23:00 · San Francisco −13.5: 1.5 h overlap · Sydney +5.5: 18.5 h, 08:00–17:30; Sydney's 13 Feb starts Fri 12 Feb 18:30 IST; Auckland +7.5 starts Fri 16:30 IST; Singapore +2.5 (8 am there = 5:30 IST).
+
+
+## Remediation (Phase 8, 19 Dec 2026)
+
+All time pairs re-computed with Python zoneinfo (system tzdata 2026f): table, H3 gaps, Sydney/Auckland Friday starts, 1.5–4.5 shared waking hours all correct. Canada note now says BC stays UTC−7 (did not fall back 1 Nov 2026), Alberta UTC−6, Manitoba UTC−5 (northamerica file read). Table rebuilt (gap column → each city's Kiss Day span in IST) to avoid mirroring Hug b2 LDR-Hindi. Hampton 2018 'sole predictor' re-verified in the PDF. Secondary 'kiss day quotes for long distance relationship' answered by H2 + FAQ. One-sentence lead-in merged. Ultra not described as long-distance. Words 1794 → 1796.

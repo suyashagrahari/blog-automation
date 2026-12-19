@@ -26,3 +26,8 @@ findpapers queries: fly-in fly-out workers partners relationship; seafarers part
 
 ## Time checks (Python zoneinfo, tzdata 2026f)
 His 8 am on 13 Feb 2027 = IST: Bengaluru 08:00, London 13:30, Toronto 18:30, Dubai 09:30, Riyadh/Doha 10:30, Vancouver 20:30.
+
+
+## Remediation (Phase 8, 19 Dec 2026)
+
+Krapf, Mulder & Wagner 2021 re-read (PMC efetch): 983 INDIVIDUALS (not couples) moving from living apart to coresiding, mean age 27.4, German pairfam; 'long distance' = 1+ hour apart, 25.4% of sample. H2 '983 German couples' corrected; sample and definition stated; kept for the narrow who-moves point (Hug b2 skipped it to avoid overlap). Send-time table replaced with reason → obstacle → format (old one mirrored Hug b2's 'text to land at his 8 am' table); remaining times re-computed with zoneinfo 2026f. Median-88-words fact (sibling's point) swapped for the 47-city-pairs line; mid-argument limit (also in sibling) replaced. H2/H3s moved away from Hug b2 wording. Words 1717 → 1796.
