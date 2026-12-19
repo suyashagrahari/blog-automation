@@ -1,0 +1,277 @@
+{
+  "kind": "blog-automation/batch-blog",
+  "version": 1,
+  "article": {
+    "title": "New Year Card With Photo: One Picture or a Year in Tiles, With the Pixel Maths",
+    "slug": "new-year-card-with-photo",
+    "excerpt": "A New Year card with photo is either one strong picture or a grid of the year. Tile sizes and pixel needs for four layouts on a 5 × 7 card, group-photo rules from 1869, fixes for dark midnight shots and 10 short captions.",
+    "metaTitle": "New Year Card With Photo: Grid Sizes, Faces and Captions",
+    "metaDescription": "New Year card with photo: one picture or a year-in-tiles grid. Pixel needs for 4 layouts on a 5 × 7 card, why faces fail first, 10 captions under 8 words.",
+    "keywords": "new year card with photo, new year photo card, year in review photo card, new year photo collage card, photo new year card ideas, new year card with pictures",
+    "canonicalURL": "https://subhsandesh.in/blog/new-year-card-with-photo",
+    "ogType": "article",
+    "tags": [
+      "new year",
+      "photo cards",
+      "photography",
+      "cards"
+    ],
+    "keyTakeaways": [
+      "On a 5 × 7 card, a 12-tile month grid needs only about 425 × 459 pixels per tile for a crisp print, so almost any phone photo is big enough.",
+      "In a small tile, five people side by side get faces about 2.4 mm across; use one or two people per small tile and save group shots for the front.",
+      "An 1869 photography manual still gives the best group advice: mass people together, vary head heights, and give them one thing to look at.",
+      "In a 2020 study of 1,005 raters, faces were rated more attractive in a group photo than alone, so put the camera-shy person in the group.",
+      "Before mailing, check party photos for guests who did not agree, drinks, tickets with barcodes and screens showing messages."
+    ],
+    "faqs": [
+      {
+        "question": "What size photo do I need for a New Year photo card?",
+        "answer": "For a grid on a 5 × 7 card, far less than you might think: about 656 × 956 pixels per tile in a 2 × 2 layout and about 425 × 459 in a 12-tile month grid, at 300 pixels per inch. A normal 12-megapixel phone photo is 3,024 × 4,032 pixels."
+      },
+      {
+        "question": "Should I use one photo or a collage for a New Year card?",
+        "answer": "Use one photo for a single big moment, such as a wedding, a baby or a move. Use a 2 × 2 grid for the four seasons, and a 12-tile grid only if you have twelve pictures you genuinely like."
+      },
+      {
+        "question": "Can I use a photo someone sent me in a chat app?",
+        "answer": "For a small grid tile, usually yes: even a 1,200 × 1,600 copy gives over 500 pixels per inch in a 2 × 2 tile. For a single photo across the whole front, ask the sender for the original file."
+      },
+      {
+        "question": "How many people can fit in one collage tile?",
+        "answer": "One or two in a small tile, from the shoulders up. In a 1.42-inch tile, five people side by side leave each face about 2.4 mm across by our arithmetic, which is too small to read an expression."
+      },
+      {
+        "question": "How do I take a good family photo for a New Year card?",
+        "answer": "Stand people close with no gaps, vary head heights by sitting some and standing others, and give everyone one thing to look at, such as a sparkler or a clock. Keep the group to three or four if every face must be a good portrait."
+      },
+      {
+        "question": "Why do my New Year's Eve photos look dark and blurry?",
+        "answer": "Midnight brings low light and moving people. Use a photo from earlier in the evening, turn on every light and switch off the flash, rest the phone on something for sparkler shots, and brighten shadows slightly before printing."
+      },
+      {
+        "question": "What should I not show on a photo card?",
+        "answer": "Check party photos for guests who have not agreed to be on your card, drinks if the card goes to a teacher or boss, tickets or wristbands with names and barcodes, and screens showing messages. Crop or blur them before printing."
+      },
+      {
+        "question": "What do I write on the front of a New Year photo card?",
+        "answer": "Something under eight words, such as \"The year in pictures, the best bits\" or \"Twelve months, one very full camera roll\". Put names and the year inside in small type."
+      },
+      {
+        "question": "Is a photo card or a digital New Year page better?",
+        "answer": "A printed card is better for a fridge, a mantel or a grandparent who will not open links. A digital page holds more photos with captions and suits people who live on their phones or live far away."
+      },
+      {
+        "question": "Can a New Year photo card say 366 days?",
+        "answer": "Yes, for 2028. It is a leap year, with 29 February falling on a Tuesday, so the year has 366 days."
+      }
+    ],
+    "coverImageQuery": "new year photo card collage on table",
+    "coverImagePrompt": "A printed 5x7 New Year photo card with a grid of small family snapshots lying on a wooden table beside scattered loose prints, a pen and an envelope, soft daylight. Warm, photorealistic, shallow depth of field, clean negative space at the top for a title, 16:9. No readable text except a small subtle \"subhsandesh.in\" watermark bottom-right.",
+    "readingTime": 8,
+    "structuredData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "@id": "https://subhsandesh.in/blog/new-year-card-with-photo#post",
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Greeting card",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Greeting_card",
+              "https://www.wikidata.org/wiki/Q915196"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Photograph",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Photograph",
+              "https://www.wikidata.org/wiki/Q125191"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Collage",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Collage",
+              "https://www.wikidata.org/wiki/Q170593"
+            ]
+          }
+        ],
+        "mentions": [
+          {
+            "@type": "Person",
+            "name": "Henry Peach Robinson",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Henry_Peach_Robinson",
+              "https://www.wikidata.org/wiki/Q574144"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Image resolution",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Image_resolution",
+              "https://www.wikidata.org/wiki/Q210521"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "New Year's Eve",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/New_Year%27s_Eve",
+              "https://www.wikidata.org/wiki/Q11269"
+            ]
+          }
+        ],
+        "citation": [
+          {
+            "@type": "Book",
+            "name": "Pictorial Effect in Photography (Henry Peach Robinson, 1869)",
+            "url": "https://archive.org/details/pictorialeffecti00robi",
+            "datePublished": "1869",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Piper & Carter (Internet Archive scan)"
+            }
+          },
+          {
+            "@type": "ScholarlyArticle",
+            "name": "Are Individuals Perceived as More Attractive within a Group? A Confirmative Study of Group Attractiveness Effect and the Cheerleader Effect in China",
+            "url": "https://europepmc.org/article/PMC/PMC7551192",
+            "datePublished": "2020-09-17",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Healthcare (MDPI)"
+            }
+          }
+        ]
+      }
+    ],
+    "contentMarkdown": "# New Year Card With Photo: One Picture or a Year in Tiles, With the Pixel Maths\n\nA New Year card with photo works best as either one strong picture from the year or a grid of small ones, one per month or season. For a grid, resolution is rarely the problem: on a 5 × 7 inch card a 12-tile month grid needs only about 425 × 459 pixels per tile for a crisp print, which almost any phone photo clears. The real risk is faces shrinking to a few millimeters, so pick close-ups for small tiles and keep group shots for the big front.\n\nBelow we compare one photo with a year-in-review grid and work out tile sizes for four layouts. Then come composing the main shot, rescuing dark pictures from Friday 31 December 2027, checks for party photos, and short captions.\n\n## 1 photo or 12: which New Year photo card layout to choose\n\nStart from what you have, not from the design you like. A New Year card looks back over a whole year, so the choice is one picture that sums it up or several that tell it in order.\n\n- **One photo** suits a single moment everyone will recognize: a wedding, a new baby, a move, a trip. It also suits people who took few pictures.\n- **Four photos (2 × 2)** suit one per season, which forces you to pick and keeps each picture large enough for small groups.\n- **Six or nine photos** suit a busy year, but each tile is too small for more than two faces.\n- **Twelve photos (3 × 4)** tell the year month by month. They need twelve pictures you actually like, which is harder than it sounds in a quiet year.\n\nOur rule of thumb: if you cannot fill a slot with a picture you would frame, drop to the next layout down. An empty-feeling March tile looks like filler.\n\n## Pixels per tile on a 5 × 7 card: 4 collage layouts computed\n\nWe worked these figures for a portrait 5 × 7 inch card with a quarter-inch margin and an eighth-inch gap between tiles, at 300 pixels per inch (our working figure for a crisp print, not an industry rule). The face column assumes three people standing shoulder to shoulder across the tile, with each face about a third as wide as the shoulders (our approximation).\n\n| Layout | Tile size (inches) | Pixels for a crisp tile (300 ppi) | Face width, 3 people across | People per tile (ours) |\n|---|---|---|---|---|\n| 2 × 2, four seasons | 2.19 × 3.19 | 656 × 956 | About 6 mm | Up to 4 |\n| 2 × 3, six moments | 2.19 × 2.08 | 656 × 625 | About 6 mm | 3 |\n| 3 × 3, nine moments | 1.42 × 2.08 | 425 × 625 | About 4 mm | 2 |\n| 3 × 4, one per month | 1.42 × 1.53 | 425 × 459 | About 4 mm | 1 or 2 |\n\nA 12-megapixel phone photo is 3,024 × 4,032 pixels, several times any of these tiles. Even a 1,200 × 1,600 copy saved from a chat gives over 500 pixels per inch in a 2 × 2 tile, though it would be thin across the whole front.\n\nCrop matters as much as pixels. A tall 3:4 phone photo loses about 9% to fit a 2 × 2 or 3 × 3 tile and 19% for the month grid, but 29% in the near-square 2 × 3 tile (21% if you shoot sideways), so check the crop preview for cut-off heads before you order.\n\n## Faces 2.4 mm wide: why small tiles need close-ups\n\nPixels are not what fails in a grid; faces are. In a 1.42-inch tile, five people standing side by side get about 7 mm of width each, which by the same approximation leaves each face about 2.4 mm across. Nobody can read an expression at that size.\n\nSo sort the year's pictures by tile size before you sort them by month. Put one or two people per small tile, ideally from the shoulders up, and save the wide group shot for the 2 × 2 layout or the single front photo. Pets, food and place-name signs survive small tiles; distant faces do not.\n\n## Composing the front photo: 3 rules from an 1869 photography manual\n\n[Henry Peach Robinson](https://en.wikipedia.org/wiki/Henry_Peach_Robinson)'s *Pictorial Effect in Photography* (1869) was written for glass-plate studios, and its advice on groups still fits a phone ([Internet Archive](https://archive.org/details/pictorialeffecti00robi)). He wanted figures \"massed together, and not scattered over the picture\", so the group is felt as a whole before anyone studies each face.\n\n1. **Close the gaps.** Leave no daylight between people; a spread-out row reads as a card of separate portraits.\n2. **Vary the head heights.** Robinson called a row of standing figures all the same height \"eminently monotonous\"; sit some people, stand others, and put a child on a lap.\n3. **Give them one thing to look at or do.** He asked for \"some bond of union\" between the people. On New Year's Eve that can be a sparkler, a clock or a toast, which also explains the photo without a caption.\n\nRobinson also thought more than three or four figures was too many if every person had to be a good portrait. For a big family, that is an argument for the grid: one tile per household.\n\n## Group shots flatter people: what a 2020 study of 1,005 raters found\n\nIf someone in the family hates being photographed, a group picture may be kinder than a solo one. In a 2020 study, 1,005 participants in China, university students and office workers, rated a face as more attractive in a group photo than when the same face was shown alone. That repeats the \"cheerleader effect\" first described by Walker and Vul ([Peng et al., Healthcare, 2020](https://europepmc.org/article/PMC/PMC7551192)).\n\nThe effect was small, and the raters were judging strangers from test photos, not relatives on a card. Still, it supports a practical habit: put the camera-shy person in the middle of the front group rather than in a tile of their own.\n\n## Midnight photos: 4 fixes for dark New Year's Eve pictures\n\nPictures from midnight itself are often the weakest of the night: dim light, moving people and a flash that flattens faces. The four fixes below are our suggestions, not tested rules.\n\n- **Use the 11 p.m. photo, not the 12:00 one.** People are calmer and lamps are still on.\n- **Turn on every lamp before the countdown.** Rooms often get dimmed for midnight, just when you need light.\n- **Bounce a second phone's flashlight off the ceiling.** It spreads softer light over the group than a flash pointed straight at faces.\n- **Let sparklers blur.** Light trails read as celebration on a card, while a face lit only by a sparkler usually comes out orange and grainy.\n\nIf nothing from the night works, use a daylight photo taken on Saturday 1 January 2028 itself, or one from earlier in the year. Nobody expects the card to show midnight.\n\n## Before 50 cards go out: 4 checks for New Year's Eve party photos\n\nA party photo carries more than your family. These four checks are our suggestions before it goes up on other people's fridges.\n\n1. **Guests who are not on your card list.** Ask anyone from outside the family before their face goes to 50 homes, or crop them out.\n2. **A glass in every hand.** Fine for friends; for a teacher, a boss or a child's classmates, pick a frame with mugs or crop at the shoulders.\n3. **Tickets and wristbands.** A boarding pass, festival wristband or concert ticket held up for the camera can show a name and a barcode; crop or blur it.\n4. **Screens in the background.** A TV or laptop showing messages or an address is easy to miss on a phone and obvious in print.\n\n## 10 photo card captions under 8 words\n\nAll ten captions below are ours. Each is under eight words, so it fits a strip under the photo.\n\n- Twelve months, one very full camera roll.\n- The year in pictures, the best bits.\n- Same faces, more candles on the cake.\n- Our year, mostly blurry, entirely loved.\n- From our kitchen table to yours.\n- New house, same noise. Happy New Year.\n- Here's to more moments like these.\n- One year, four seasons, zero tidy rooms.\n- Still smiling after all twelve months.\n- 2028: one day longer, same us.\n\nThat last line works only for 2028, which is a leap year with a Tuesday 29 February. Inside the card, add names and the year in small type so the picture still makes sense when someone finds it in a drawer.\n\n## More photos than a card holds: 3 SubhSandesh pages\n\nA printed card caps you at a few tiles. SubhSandesh's three New Year pages are private links, each holding a different number of photos, and none needs an app or an account to open.\n\n**Happy New Year — Midnight With You** holds up to three photos as polaroids, each with a title and a line about what happened. This [New Year card with your best three photos and a midnight countdown](https://subhsandesh.in/happy-new-year) suits someone who would rather see three good pictures than twelve small ones.\n\nThe **Happy New Year ✦ Premium** page turns up to eight photos into a flip desk calendar, each month carrying a single line, a printed grid's job with room for words. Try this [year-in-photos New Year page on a flip calendar](https://subhsandesh.in/happy-new-year-premium) when your year needs captions.\n\n**Happy New Year ✦ Ultra — Midnight, Together** gives twelve months with up to twelve photos, one per month, plus two countdowns for someone in another time zone. Use this [twelve-month photo page for family abroad](https://subhsandesh.in/happy-new-year-ultra) for relatives far away; for someone you live with, its second clock adds nothing.\n\nA link is the wrong choice when the card is meant for a fridge or a mantel, or for a grandparent who will not open links. Print for them, and keep the page for people who live on their phones.\n\n## Sources\n\n- Robinson, H. P. (1869). Pictorial Effect in Photography: Being Hints on Composition and Chiaroscuro for Photographers. London: Piper & Carter. Internet Archive scan.\n- Peng, C., Mao, Y., Pagliaro, S., Roberts, S. and Livi, S. (2020). Are Individuals Perceived as More Attractive within a Group? A Confirmative Study of Group Attractiveness Effect and the Cheerleader Effect in China. Healthcare, 8(3): 344. Published 17 September 2020.\n"
+  },
+  "batchMeta": {
+    "keyword": "new year card with photo",
+    "angle": "Wins by being the only page among the five read that helps someone build a New Year photo card rather than buy one: a one-photo vs year-in-tiles decision, pixel and crop figures computed for four grid layouts on a 5 × 7 card, the face-size limit of small tiles, group composition from Robinson's 1869 manual, the group-photo attractiveness finding, midnight-photo fixes and privacy crops.",
+    "categorySlug": "festive-beats",
+    "templateUrls": [
+      "https://subhsandesh.in/happy-new-year",
+      "https://subhsandesh.in/happy-new-year-premium",
+      "https://subhsandesh.in/happy-new-year-ultra"
+    ],
+    "factsUsed": [],
+    "sources": [
+      {
+        "url": "https://archive.org/details/pictorialeffecti00robi",
+        "stat": "Primary text (public domain), chapter 'Portraiture: Groups: Proportion': figures 'should be massed together, and not scattered over the picture'; 'There should be some bond of union between those who compose the group'; two figures of exactly the same height make little pictorial effect, so vary the lines; 'More than three or four figures should never be attempted in one negative, if it is necessary that every person should be a good portrait.' Read in the Internet Archive full-text file on 19 Dec 2026.",
+        "publishedDate": "1869"
+      },
+      {
+        "url": "https://europepmc.org/article/PMC/PMC7551192",
+        "stat": "Peng, Mao, Pagliaro, Roberts and Livi, Healthcare 8(3):344 (CC BY). 1,005 Chinese participants rated photo stimuli; a group was rated more attractive than the average of its members (GA effect) and an individual was rated more attractive in a group than in isolation (cheerleader effect, first reported by Walker and Vul in the US); effect sizes small (partial eta squared around 0.02 in several comparisons). Full text read via NCBI PMC on 19 Dec 2026.",
+        "publishedDate": "2020-09-17"
+      }
+    ],
+    "absorbs": [
+      "new year photo card",
+      "year in review photo card",
+      "new year photo collage card"
+    ],
+    "serp": {
+      "method": "WebSearch (US index, standard), 1 search on 19 Dec 2026 for \"new year card with photo\". No matching SERP in serps.md. Result order is not a Google position. The SERP is transactional (printer and card-shop product pages); this post targets the how-to subset of the query.",
+      "top10": [
+        "partyideas.punchbowl.com/p/photo-new-years-cards",
+        "minted.com product whimsy (403)",
+        "photobox.co.uk personalised-cards/new-year",
+        "photobox.co.uk shop/cards/new-year-cards (same page)",
+        "shutterfly.com/ideas/tag/new-years-card (404)",
+        "photobox.co.uk personalised-cards/new-year (duplicate)",
+        "hallmark.com Fresh Starts flat photo card (product)",
+        "minted.com year-photos (product)",
+        "minted.com elated (product)",
+        "zazzle.com product"
+      ],
+      "top5Read": [
+        "partyideas.punchbowl.com (about 420 words)",
+        "photobox.co.uk new-year-cards (shop page with about 600 words of copy)",
+        "hallmark.com product page (about 830 words incl. details)",
+        "shutterfly.com/a/cute-new-year-card (about 1,240 words with FAQ; read in place of shutterfly tag page, 404)",
+        "paperlesspost.com/cards/category/new-year-cards (about 680 words; read in place of minted, 403)"
+      ],
+      "pagesReadInFull": 5,
+      "whyTheyRank": "Commercial intent: product and category pages from large card printers with strong domains (Shutterfly, Hallmark, Minted, Photobox, Zazzle, Paperless Post).",
+      "gap": "Of the five pages read on 19 Dec 2026, none gives any guidance on resolution, cropping, collage layout, face size, composition, low-light photos or privacy; the only advice is Shutterfly's FAQ ('candid smiles, bright lighting') and Photobox's 'show off a great year'. None cites a source.",
+      "weakInTop10": 4
+    },
+    "structuralLimitations": [
+      "No first-party figure measures photo cards or photo uploads for New Year pages; factsUsed is empty by design (BRIEF §9).",
+      "All pixel, crop and face-width figures are our own arithmetic for a 5 × 7 portrait card with 0.25 in margins and 0.125 in gaps; 300 ppi is a working figure and the face width assumes a face about a third of shoulder width, both labelled as ours.",
+      "The SERP is transactional; an informational guide may not rank for buyers. Peng et al. measured ratings of strangers' photos (small effect), not reactions to family cards."
+    ],
+    "auditReport": {
+      "passed": [
+        "The post contains at least one claim none of the top 5 pages make",
+        "The angle statement is honestly answerable: \"wins by being the only post that ___\"",
+        "No section closely mirrors a competitor page's structure or framing",
+        "Direct answer in the first 150 words, before any context-setting",
+        "Every H2 section answerable standalone in 2–3 sentences",
+        "Paragraphs 2–3 sentences throughout",
+        "At least one specific number, date, price or named source per H2 section",
+        "One comparison table with real values, 3–5 rows",
+        "FAQ with 8–12 naturally phrased questions",
+        "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
+        "H2s map to the fan-out sub-queries identified in Phase 2",
+        "Target keyword in H1, metaTitle, slug, and first 100 words",
+        "metaTitle 50–60 characters, exact keyword in the first five words (hard cap 70)",
+        "metaTitle differs from the H1, uses one separator, and carries a differentiator no competitor could claim",
+        "No banned booster in metaTitle (Best, Top, Ultimate, Complete Guide, Everything You Need to Know)",
+        "No year-stamp on an evergreen title; no brand suffix; one keyword only",
+        "metaDescription 150–160 characters (hard cap 170)",
+        "metaDescription leads with the answer, carries the keyword near the start and at least one number, and has no CTA cliché",
+        "excerpt under 300 characters",
+        "Exactly one H1; no skipped heading levels",
+        "1,500–1,800 words in contentMarkdown excluding FAQs, no padding",
+        "Slug short, hyphenated, lowercase, no stop words",
+        "Slug is not already taken in Strapi",
+        "3–6 outbound links, all fetched and verified to contain the cited fact",
+        "Every outbound fact passes the \"would it stay without the link\" test",
+        "Zero competitor links",
+        "Wikipedia links: 0–2, entities only",
+        "2–4 internal links with descriptive anchor text, placed after value is established",
+        "Every internal link is a real URL from TEMPLATE_LINKS",
+        "At least 2 sources pass the **subject test** — about siblings / ritual / distance / the language / the platform behaviour, not merely about India or the internet",
+        "At least 1 of those is peer-reviewed or scholarly, and open-access",
+        "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
+        "At most 1 generic context statistic (PIB / TRAI / Census / MEA)",
+        "No source URL appears in more than 2 posts in this batch; no domain in more than 3. **One exception: the date/festival reference** (e.g. a panchang for the festival date and muhurat). Every post in a festival batch may verify the same date — that is a fact-check, not a citation, and it has no cap. It only earns a place in `citation` where the post actually states the time; a post that merely mentions the date keeps it out of `sources` and `citation` entirely.",
+        "Any paywalled citation records that only the abstract was read",
+        "No figure, chart, table or substantial passage reproduced from a source",
+        "Sources list with publication dates, omitted where the source publishes none",
+        "At least one section naming a downside, limit, or case where SubhSandesh loses",
+        "keyTakeaways present, 3–5 bullets, each standalone with a number where possible",
+        "structuredData contains no type the renderer already builds, except an @id-matched enrichment block on <canonicalURL>#post",
+        "The enrichment block carries citation mirroring batchMeta.sources one-to-one, plus about and mentions",
+        "Every sameAs in about/mentions verified against the Wikipedia API with its Wikidata QID paired",
+        "An ItemList is present if the body ranks or numbers things, mirroring the H3s in the same order",
+        "No AggregateRating, Review or HowTo anywhere in structuredData",
+        "article.faqs drives the FAQPage the renderer builds, and matches it exactly",
+        "categorySlug matches a real Strapi category slug",
+        "templateUrls all exist in TEMPLATE_LINKS",
+        "Batch JSON validates against references/article-json-schema.md"
+      ],
+      "failed": [
+        {
+          "item": "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
+          "why": "No facts.md line measures photo cards or New Year photo uploads; none was forced in (BRIEF §9). Structural: no New Year usage data exists yet; closes after a database query in January 2027 on photos per New Year page by tier."
+        },
+        {
+          "item": "At least one table column uses first-party data",
+          "why": "The table is computed print geometry; no platform figure measures printed cards. Structural: closes in January 2027 if photos-per-page counts for New Year pages can be added as a column."
+        }
+      ],
+      "honestAssessment": "Useful for someone designing a printed New Year photo card: computed tile pixels and crop loss for four grids on a 5 × 7 card, a face-width column that shows why small tiles need close-ups, Robinson's 1869 group advice and a small Chinese replication of the cheerleader effect. Remediation rebuilt the table and the midnight and privacy advice so they no longer echo Christmas b2's photo card. The SERP is transactional (card brands), so it will rank, if at all, for the how-to slice and slowly."
+    },
+    "generatedAt": "2026-12-18T22:11:55.847Z"
+  }
+}
