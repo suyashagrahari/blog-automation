@@ -33,3 +33,7 @@ Not reused: GitHub WhatsApp stickers README and Sci Rep compression study (promi
 
 ## Overlap
 b1 hug-day-images / hug-day-quotes-images read; promise-b1 promise-day-images-whatsapp, rose-b1 rose-day-whatsapp-status headings checked. ngram.mjs: 0.
+
+## Remediation (Phase 8, 2026-12-19)
+- Banks 2022 read in full (ORA PDF): 2017 Jamnagar fieldwork, middle-class men in their 60s-70s and families; memes "perceived by both senders and recipients to be highly authentic". Post now says so and labels the "own photo for a partner" view as ours.
+- Personal-app limits stay unverified; business-API figures labelled; View Once file limit changed to "not stated". Status and closing sections rebuilt (matched Kiss b1 kiss-day-images-whatsapp); FAQ questions shared with b1/Kiss renamed.

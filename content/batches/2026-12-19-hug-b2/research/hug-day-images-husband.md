@@ -30,3 +30,6 @@ Dropped: Jiang et al. 2021 (PMC8053415) — used for the same gratitude point in
 
 ## Overlap
 Read b1 hug-day-quotes-husband, hug-day-images, hug-day-quotes-images; valentine-b3 valentines-day-images-for-husband headings (wedding-photo copyright point avoided). Voice-note idea replaced (b1 hug-day-ideas has it). ngram.mjs: 0.
+
+## Remediation (Phase 8, 2026-12-19)
+- Voice-note fact (13.6%) cut as forced; 47 city-pairs fact used for the apart-for-work stage (3 facts remain). Stage table and "12 lines, 4 per stage" matched Kiss b1 kiss-day-images-wife: table rebuilt around moments of a working Friday, lines regrouped by tone. Ultra description re-paraphrased; FAQ shared with images-love renamed.

@@ -31,3 +31,7 @@ Type/colour rules are labelled our own rules of thumb (WCAG/Apple sources alread
 
 ## Overlap
 Read b1 hug-day-images, hug-day-quotes-love, hug-day-quotes-images; rose-b2 rose-day-images-for-girlfriend headings. ngram.mjs: 0.
+
+## Remediation (Phase 8, 2026-12-19)
+- Chemical Senses (Kiraz 2026, MED/43123690) removed: live Hug b1 hug-day-wishes-long-distance-relationship made the same partner-photo point with it. Replacement searches (Crossref, Europe PMC): couple/dyadic photo display papers all SAGE/Elsevier/Frontiers; Quiroz & Mickelson 2021 and CHI 2017 photo-privacy already used in Promise b2/Kiss b1/Chocolate b1-b2. Added Byron 2025 (AoIR SPIR, OA, full PDF read; 36 LGBTQ+ Australians aged 16-25, not couples) to the Close Friends section.
+- Colour rules rebuilt (one-font / arm's-length / soft-shadow tips matched Kiss b1 kiss-day-images-my-love); chai-hands faceless idea swapped for two jackets (also in kiss my-love); love-gf views fact cut as forced, 48.3% phone fact used in the type section; template lines re-paraphrased from template-spec; b1-owned "image is no substitute for the hug" point removed.

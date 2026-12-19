@@ -29,3 +29,7 @@ Avoided: own-name ERP papers already used (PMC9980885, PMC8946540, PMC13021704 i
 
 ## Overlap
 Read b1 hug-day-wishes-name, hug-day-images, hug-day-quotes-images; rose-b2 rose-day-images-with-name-and-photo headings. No 4-slot pattern, no "skip the name" H2, no spelling-variant H2. ngram.mjs: 0. No native speaker reviewed the Devanagari example.
+
+## Remediation (Phase 8, 2026-12-19)
+- Labusch 2024 and Sawada 2019 read in full via NCBI E-utilities; samples now stated (2 x 50 Spanish adults; 24 Japanese adults); handwriting claim labelled ours (partner handwriting not tested).
+- 90.9% share fact cut as forced; edit-gap fact corrected (apology-dashboard sample, not all templates); 48.4% touch fact added. Spelling, public-name and matra-zoom sections rebuilt (same points as Kiss b1 happy-kiss-day-images-name-edit); route table columns now about where the name ends up.

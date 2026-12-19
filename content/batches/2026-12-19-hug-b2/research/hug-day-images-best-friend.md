@@ -38,3 +38,7 @@ Not readable: faq.whatsapp.com (script-rendered), Instagram help → sizes label
 
 ## Overlap check
 Read b1 hug-day-wishes-best-friend, hug-day-quotes-best-friend, hug-day-messages-best-friend, hug-day-images, hug-day-quotes-images; rose-b2 rose-day-images-for-best-friend; promise-b1 promise-day-images-friends. No shared ideas (no group-photo crop, hoodie, chit, ID-card), sources or H2 designs. ngram.mjs: 0 shared 8-grams.
+
+## Remediation (Phase 8, 2026-12-19)
+- 11.1 views-per-page fact cut as forced (and misread as "reopened"); 1 fact remains. Cleveland claim re-checked against clevelandart.org/open-access (images of public-domain works from more than half the collection, CC0, citation appreciated not required, updated every January) and API record 145241 (CC0).
+- Table rebuilt (time/materials/best-for/catch matched Kiss b1 kiss-day-images); sizes section (echoed b1 hug-day-images and Kiss "could not confirm" design) replaced by two-photo layouts labelled ours; Ultra line now from template-spec; closing case owned by b1 replaced.
