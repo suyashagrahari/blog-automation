@@ -11,3 +11,5 @@ happy-kiss-day-2027-wishes-quotes, quotes-for-love-in-hindi, happy-kiss-day-in-h
 Templates verified live 2026-12-19 (HTTP 200): /happy-kiss-day, -premium, -ultra.
 
 ## Writers / reviewers
+- Wave 1 launched 2026-12-19: writers A, B, C.
+- C done: gf, bf, wife, messages-her, daughter. Each 1 failure (1P table column). nhs.uk FULL. Brief's "80 million bacteria" myth: Kort 2014 does report it (mean, 21 couples, probiotic yoghurt tracer) — wife post says so. Each post cites 3–4 facts.md lines: REVIEW must check none is forced.

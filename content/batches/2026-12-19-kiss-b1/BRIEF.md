@@ -24,7 +24,7 @@ Phase 8 (remediation) is run later by the orchestrator. **Do not spawn agents.**
 - **Rows were cut from the plan on purpose** (secondary keywords and near-duplicates). Stay on YOUR row's sub-intent.
 - **Caps are per batch** (other batches' usage does not count toward caps) — but the cross-batch rule applies:
   a source used in a Promise b1/b2 / Teddy b1/b2 / Chocolate b1–b3 / Rose / Valentine post must not be used to make the SAME point again.
-  Live cap notes (orchestrator appends as domains/journals fill): none yet. Touch papers Hug b1 leaned on (Packheiser 2024, Suvilehto
+  Live cap notes (orchestrator appends as domains/journals fill): FULL (3) — nhs.uk. URL at cap 2 — the NHS cold-sores page. Touch papers Hug b1 leaned on (Packheiser 2024, Suvilehto
   2015/2019) are for hugs — Kiss rows should find kissing-specific research. Run `capcheck.mjs` and `jcheck.mjs`
   before finishing — siblings write in parallel.
   Journals the Valentine-week and Promise b1 batches leaned on hardest (prefer others): PLOS ONE, Scientific Reports,
