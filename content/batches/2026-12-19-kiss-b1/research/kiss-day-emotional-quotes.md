@@ -27,3 +27,10 @@ Miss-you: 28.0% reunion date, 13.6% voice note, median letter 88 words (n = 214,
 
 ## Overlap
 Hug b1 twins read for structure only; ngram.mjs → 0.
+
+
+## Remediation (Phase 8, 19 Dec 2026)
+- Added Tele-MANAS 14416 / 1-800 891 4416 (24x7), read from the official site's JS bundle (telemanas.mohfw.gov.in, 19 Dec 2026); helplines are exempt from the reuse rule.
+- Replaced Burns 'Ae Fond Kiss' (kiss-day-quotes-girlfriend builds an H2 on it) with Drayton, Idea sonnet 61 (Gutenberg 15448; first in the 1619 edition per the editor), unused in earlier batches. Tennyson 'Dear as remembered kisses after death' verified at Gutenberg 791.
+- Hopf et al. 2026 re-checked in full text (n = 253, range 19–79, recruited across Germany, Apr–Jul 2021); team now described as Zurich and Heidelberg.
+- Removed the unsupported 'a voice helps' inference from the 13.6% fact. Table redesigned (word-count column duplicated the head page's design). Consent H2 renamed (near-identical to the short post's). Words 1,585 -> 1,700. ngram 0.

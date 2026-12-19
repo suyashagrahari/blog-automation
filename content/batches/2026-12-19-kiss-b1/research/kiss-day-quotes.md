@@ -39,3 +39,10 @@ Rejected: Shelley "Love's Philosophy" (same lines already quoted in valentine-b5
 
 ## Overlap
 Hug b1 twins (hug-day-quotes, -wife, -tamil) read for structure: no shared H2s or table design (theirs: hug type/length; ours: format/word count). ngram.mjs → 0.
+
+
+## Remediation (Phase 8, 19 Dec 2026)
+- Cut Lameira 2024 (PMC11624293): kiss-day-2027 owns the 4,500-year/grooming point, types-of-kisses-list the Roman words; URL was over cap. Replaced with Nyrop, The Kiss and its History (1901, Gutenberg 51856, ch. II: Catullus/du Bellay counting kisses), fetched and read.
+- Secondaries: four labelled happy Kiss Day wishes added under the formats H2 (kiss day wishes / happy kiss day wishes); messages H2 and 'best quotes' opening kept.
+- Re-verified word for word at Gutenberg (19 Dec 2026): R&J 1.5 'You kiss by the book'; Faustus 1604 quarto 'Sweet Helen, make me immortal with a kiss'; Keats 'And there I shut her wild, wild eyes / With kisses four' (intro: written early 1819).
+- Facts kept (phone share reframed to the formats point, 2.5 h edit gap, password share). Words 1,798 -> 1,797. ngram 0.

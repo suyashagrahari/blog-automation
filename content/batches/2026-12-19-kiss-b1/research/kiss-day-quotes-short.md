@@ -26,3 +26,9 @@ Search terms tried in Europe PMC: texting AND romantic/couples (only SAGE JSPR h
 
 ## Overlap
 No line shared with kiss-day-quotes (head); Hug b1 twins read for structure only. ngram.mjs → 0.
+
+
+## Remediation (Phase 8, 19 Dec 2026)
+- Rewrote 4 lines that near-duplicated the head/english posts; all still 9 words or fewer (script-counted).
+- Gesselman et al. 2019 re-checked in full text (n = 5,327, 18–94; 37.6/29.1/28.2%; 'faster and easier' motive); wording now says 'emoji or emoticons' as the paper does.
+- Raksha 86.1% line re-worded to match facts.md ('within 24 hours of' the festival) and labelled an analogue. Template H2 renamed (was near-identical to head/love). Words 1,553 -> 1,569. ngram 0.

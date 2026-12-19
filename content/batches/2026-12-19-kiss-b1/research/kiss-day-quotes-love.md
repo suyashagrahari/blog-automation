@@ -29,3 +29,10 @@ Rejected: Floyd et al. 2009 (Western Journal of Communication — Taylor & Franc
 
 ## Overlap
 Hug b1 hug-day-quotes-love used "4 kinds of love" + touch studies; this post uses stages (new/steady/married), a study-summary table (not a touch-type table) and different PD texts. ngram.mjs → 0.
+
+
+## Remediation (Phase 8, 19 Dec 2026)
+- Cut Wlodarski & Dunbar 2013: kiss-day-quotes-girlfriend makes the same point with it. Searched findpapers/NCBI for an allowed OA paper on affection and relationship satisfaction; every fit was already used for the same point (PMC9583184 hug-b1 wife; PMC11904024, PMC13072604, PMC12193689 in many Valentine-week posts; 'Attached at the Lips' in quotes-boyfriend) or banned (T&F/SAGE/Elsevier). Replaced with Nyrop 1901 (Gutenberg 51856, ch. V kiss of respect: vassal's hand kiss; ceremonial hand kiss at some courts), framed as background.
+- Cut Leigh Hunt 'Rondeau' (first-kiss-day-quotes keeps it; Wikisource URL at cap). Added Herrick 'To Electra', Hesperides no. 663 (1648), verified at Gutenberg 22421.
+- Rebuilt the table (was the Wlodarski sample) as a count of which kiss each of our lines names. Fixed 'Kiss Day often falls on a weekend' (only 2027 is a Saturday). Rewrote 4 lines near-duplicating the head page / girlfriend post.
+- Facts: love-gf creation + view shares now make one checked point (14.5 vs 11.1 views per page, views not readers); password line reframed to family privacy. Words 1,579 -> 1,606. ngram 0.
