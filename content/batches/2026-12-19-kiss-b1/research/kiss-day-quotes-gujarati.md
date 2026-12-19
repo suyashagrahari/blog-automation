@@ -64,3 +64,8 @@ Sources:
 - First-party data: facts.md has no Kiss Day or Gujarati data; 2 platform-wide lines (touch-device share, publish rate) bear on writing and sending a short line. A third would be forced.
 - The table compares dictionary labels and tone; no SubhSandesh figure measures them, so no first-party column.
 - Cross-batch: teddy-b2 Gujarati used Wiktionary વહાલું, બાથ, ભેટ, પોચું, જાન; chocolate-b3 used Kalapi, Narsinh Mehta, Dayaram on Gujarati Wikisource. None reused. Kept distinct from sibling kiss-day-shayari-gujarati (writer J, not on disk at writing): no couplets or poetry here.
+
+## Remediation (Phase 8, 2026-12-19)
+- gujaratilexicon re-checked: ચુંબન n., ચૂમી f., ચૂમવું v.t., બચી f. "girl; daughter", બચી(૨) f. "kiss"; બકી — GL and Bhagwadgomandal sense 1 = Putana, Sarth sense 1 = બગલી, sense 3 = kiss (બાળભાષા), sense 4 = girl (in endearment). "First sense in both" was wrong; fixed.
+- Cut: UK/US clock section (Hug b2 hug-day-quotes-gujarati makes it), both platform facts (same small-screen/publish points as siblings), "nobody else has printed" claim, દોસ્ત address (Hug b2 lexicon point: દોસ્ત = sweetheart). Table rebuilt as a register ladder (H2 no longer mirrors Hug b2 "Which word for which person?").
+- Quotes that echoed siblings replaced (ask/yes, after-years forehead, message-carries-kiss, child refusal, friend wishes). Secondary "kiss day wishes gujarati" still answered by H2 + FAQs.

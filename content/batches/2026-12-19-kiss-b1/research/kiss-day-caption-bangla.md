@@ -64,3 +64,8 @@ Sources:
 - Cross-batch: hug-b2/hug-day-caption-bengali (written in parallel) uses Biswas sound words (তুলতুল, ফিসফিস, শিরশির) and a mood/length table; this post uses different entries (লাজুক, দুষ্টু, পাগল, আদুরে) and its table compares script formats for one caption instead, to avoid a shared table design.
 - Kept distinct from sibling kiss-day-quotes-bengali (long lines by relationship; চুমু/চুম্বন/গাল/কপাল; Tagore): this post uses different dictionary entries, counted short captions by mood, and the Banglish corpus.
 - Instagram/WhatsApp caption limits and hashtag rules were not stated (help pages unverified; BRIEF).
+
+## Remediation (Phase 8, 2026-12-19)
+- Chanda, Das & Mazumdar 2016 (CALCS, ACL Anthology W16-5810, pp. 80–89) re-read in the PDF: Facebook chat corpus 518 words, Bengali 261 (50.39%), English 257 (49.61%); participants college students, school friends, middle-aged family friends, West Bengal; "kom" vs "kama", "valo" vs "bhalo" confirmed. Post no longer implies Bangladesh coverage or a script-choice finding.
+- Biswas re-checked (লাজুক 926, দুষ্টু 510 "(in endearment)", পাগল 636, আদুরে 112). "Naughty" mood relabelled "mischievous".
+- Code-unit table dropped (Hug b2 caption-bengali makes the code-point length point); table rebuilt as format/readership. Caption 18 replaced (echoed Marathi). 48.4% touch fact cut (same small-screen point as siblings). Template and consent H2s renamed away from Hug b2 "for one reader only" / "Before you post" designs.

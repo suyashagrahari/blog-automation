@@ -64,3 +64,8 @@ Sources:
 - First-party data: facts.md has no Kiss Day or Odia data; 2 platform-wide lines (publish rate; median edit gap, sampled on the apology dashboard and labelled so) bear on drafting a line. A third would be forced.
 - The table compares lexicon senses; no SubhSandesh figure measures them, so there is no first-party column.
 - Cross-batch: chocolate-b2/b3 Odia posts used Praharaj ମିଠା, ସୁଆଦ, ଛେନା, ଖଜା, ରସାବଳୀ and Odia Wikisource poems; propose-30c used the Ljubljana pronoun paper. None reused.
+
+## Remediation (Phase 8, 2026-12-19)
+- Praharaj re-checked at DSAL: ଚୁମ୍ବନ p. 2700 (sense 2 "touch", Bichitra Ramayana example), ଚୁମା p. 2699 (regional, Sambalpur, cf. Hindi), କପାଳ p. 1309 (9 senses), ଲଲାଟ p. 7312, ଗେଲ p. 2292, ଗପ p. 2130.
+- ଧନ point cut: Hug b2 hug-day-quotes-odia makes the same "wealth → beloved one, sense 6, p. 3949" point. Replaced by ଗପ (story / chitchat). Word table rebuilt around second senses (5 rows).
+- Forced fact cut (2.5-hour edit gap sampled on apology pages). Quotes that echoed siblings replaced (ask/yes, after-years forehead, housework, phone-on, forehead-when-we-meet, bedtime, flying-kiss-at-tea-stall).

@@ -64,3 +64,8 @@ Sources:
 - First-party data: facts.md has no Kiss Day or Marathi data; 2 platform-wide lines (views per page, password share) bear on how a quote is read and shared. A third would be forced.
 - The table compares dictionary phrases; no SubhSandesh figure measures them, so no first-party column.
 - Cross-batch: hug-b1 Marathi posts used मिठी, कव, आलिंगन, कडकडून, भेट, उरी; hug-b2 (parallel) used अहो/अहोजाहो, अरे, नवरा, ओढ, जवळीक, ऊब, वेल्हाळ, बायको; earlier Marathi posts used Molesworth for वचन/भाक and many others. None of मुका, चुंबन, पापी, गाल appears in any earlier post's sources. Quote 6 uses अहो as an ordinary word with no dictionary claim.
+
+## Remediation (Phase 8, 2026-12-19)
+- Re-checked: Molesworth मुका p. 654 (two headwords), चुंबन p. 289 ("v दे in suffering another to kiss one's self"), गाल p. 234 (गाल फुगविणें "to pout or sulk"); Vaze मुका p. 459, गाल p. 146; Wiktionary पापी (Marathi f. "kiss", informal, derived term पापी घेणे; Hindi "sinner") — the "पापी घेणे 'to kiss'" gloss was not on the page, fixed.
+- Facts: 11.1 views and 38.5% password cut (Hug b1 hug-day-quotes-marathi uses 38.5% for the same family-group point; Bengali uses 11.1). Added miss-you city-pair line (Mumbai-London) in the abroad-timing section, labelled as miss-you data. Times re-verified with Python zoneinfo.
+- Table rebuilt (who acts / register); child, friend and wish lines that echoed siblings replaced; status wish answers the "kiss day wishes in marathi" secondary.

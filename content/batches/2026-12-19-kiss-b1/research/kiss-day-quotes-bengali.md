@@ -64,3 +64,8 @@ Sources:
 - The comparison table compares recipients, pronouns and dictionary pages; no SubhSandesh figure measures them, so there is no first-party column.
 - Cross-batch: hug-b1/hug-day-quotes-bengali used Tagore Gitabitan Prem 149 and Shesher Kobita, and teddy-b1 used Biswas আদর and সোনা; none of those is reused. Tagore's চুম্বন has not been cited in any earlier batch (checked against all Bengali posts' sources).
 - Year note: the Wikisource transcription is of the 1955 Sanchayita printing; the sonnet's original collection and year were not verified on a fetched page, so the post does not state them.
+
+## Remediation (Phase 8, 2026-12-19)
+- Tagore চুম্বন: both couplets re-fetched from bn.wikisource (Page:সঞ্চয়িতা…pdf/৫০, printed p. ৪৮, কড়ি ও কোমল section); lines 1–2 and 9–10 match letter for letter. Reprint list on pdf p. 2 ends ১৩৬২ আশ্বিন (= 1955). Tagore d. 1941 → PD in India. Couplets family-safe; later lines (দেহের সীমায়, বাসরশয়ন) sensual — not quoted, post says so. Gloss of থরে থরে made literal ("layer on layer").
+- Biswas re-checked: চুমা/চুমু/চুমো p. 366, চুম্বন p. 367, গাল 1/2 pp. 308–309, কপাল p. 201 (কপাল পোড়া also "(of women) to be widowed" → forehead lines kept literal; fate point left to the Odia post).
+- Cut: Dhaka/London timing (caption-bangla owns it), conjunct warning (Hug b1 Bengali made it). Replaced quotes that echoed siblings (after-years forehead, tea, saving-the-kiss, emoji-friend). 11.1 views reworded (no "fifth look").
