@@ -25,15 +25,16 @@ Weak: 10/10 (all past-year or off-occasion; none friend-specific; none on reuse 
 Table stakes: images + short lines + WhatsApp/status mention. Gaps: friend-specific ideas, making your own, licence-safe source, sizes, consent, platonic tone.
 
 ## Phase 2 — angle
-Wins by being the only best-friend Hug Day images page with seven make-it-yourself, friend-specific images, a verified CC0 museum source and an affection study, and saying plainly the couples templates rarely fit a friend.
-Fan-out → H2s: what ranks; tone (memory vs speech); 7 ideas; meme vs card table; platonic lines; sizes; licence-safe art; consent/tagging; templates; when to skip.
+Wins by being the only best-friend Hug Day images page with seven make-it-yourself, friend-specific images, a verified CC0 museum source and a study on how people rate photos of friends hugging, and saying plainly the couples templates rarely fit a friend.
+Fan-out → H2s: what ranks; how touch photos are read (90-person study); 7 ideas; meme vs card table; platonic lines; sizes; licence-safe art; consent/tagging; templates; when to skip.
 
 ## Phase 3 — sources (all fetched)
-1. Meier et al. 2024, Affective Science (Springer, CC BY), PMC11904024 — full text via Europe PMC XML. N = 314: 49 married couples (Chicago, 21–65) + 108 friend dyads (15–26); affection higher in pleasant vs conflict conversation; similar across marital/friendship; affection ↔ satisfaction for friends in both conversations.
+1. Zoabi, Abado, Shamay-Tsoory & Peled-Avron 2025, Social Cognitive and Affective Neuroscience 20:nsaf064 (OUP, CC BY), PMC13223738 — full text via Europe PMC XML. University of Haifa; 90 participants (pre-COVID group 18–39, peri-COVID group 18–42) rated images of touch between same-sex friends (hug, handshake, shoulder tap, handholding); peri-pandemic group rated social-touch images less pleasant.
 2. Cleveland Museum of Art open access API record 145241 — Friends of Krishna, folio 163, Mewar 1725–50, CC0.
 3. clevelandart.org/open-access — CC0 designation; more than half of collection; updated every January; citation appreciated.
-Searches tried: Europe PMC title queries for friend photo sharing / friendship affection / memes friendship; PMC6115014 (tie strength & photo tags) read but not used (about access-control UI, weak fit).
-Not readable: faq.whatsapp.com (script-rendered), Instagram help → sizes labelled as our working settings.
+Dropped: Meier et al. 2024 (Affective Science, PMC11904024) — chocolate-b1 chocolate-day-gift-best-friend already used it for the same friendship-affection point. PMC6115014 (tie strength & photo tags) read, weak fit. PMC7946224 rejected (sexual-touch practice, off-topic).
+Searches: Europe PMC title/abstract queries for friend photo sharing, friendship affection/touch, memes, same-sex friends touch; filtered against every PMC id cited in content/batches (1,875 ids).
+Not readable: faq.whatsapp.com (script-rendered), Instagram help → sizes labelled our working settings.
 
 ## Overlap check
 Read b1 hug-day-wishes-best-friend, hug-day-quotes-best-friend, hug-day-messages-best-friend, hug-day-images, hug-day-quotes-images; rose-b2 rose-day-images-for-best-friend; promise-b1 promise-day-images-friends. No shared ideas (no group-photo crop, hoodie, chit, ID-card), sources or H2 designs. ngram.mjs: 0 shared 8-grams.

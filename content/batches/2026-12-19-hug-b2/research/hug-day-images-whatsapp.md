@@ -25,7 +25,8 @@ Only page that separates chat, status, sticker and View Once and prints only lim
 
 ## Phase 3 — sources (fetched)
 1. WhatsApp Business Platform Media doc (developers.facebook.com, updated 30 Oct 2026; read via ctx_fetch_and_index): JPEG/PNG/static WebP ≤ 5 MB; 8-bit RGB/RGBA; >4,096 px edge rejected; static WebP image transcoded to JPEG; stickers WebP 100 KB static / 500 KB animated. Business API, not personal app — disclosed.
-2. Yu & Chen 2020, Healthcare (MDPI, CC BY), PMC7711465, full text: 316 Taiwanese students; Stories use (not news feed) predicted positive affect; stories gone in 24 h and read first.
+2. Banks 2022, 'Good morning! Memes and the visual economy of images in contemporary India', Journal of the Anthropological Society of Oxford Online 14(1):47–62 — ORA record (peer reviewed); ABSTRACT ONLY (anthro.ox.ac.uk PDF/DOCX 404). Studies Indians' use of mobile phones for sociality via the 'good morning' meme sent in its millions each morning.
+   Dropped: Yu & Chen 2020 (PMC7711465) — rose-b1 rose-day-status-quotes used it for the same stories point.
 3. Meta Newsroom, 3 Aug 2021, View Once photos and videos: disappear from chat after opened; one-time icon; shows "opened"; E2E encrypted. Does not mention screenshots.
 Unreadable: faq.whatsapp.com (several IDs) and blog.whatsapp.com — script-rendered / 400. Status duration, privacy options, HD/compression → unverified in body.
 Not reused: GitHub WhatsApp stickers README and Sci Rep compression study (promise-b1 made those points); faq status pages (rose-b1).
