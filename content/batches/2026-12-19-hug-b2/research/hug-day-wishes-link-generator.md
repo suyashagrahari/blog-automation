@@ -33,3 +33,9 @@ findpapers queries: "web push notification malicious advertising measurement", "
 
 ## Angle
 Wins by being the only post that explains generator designs and the six requests a safe one never makes, with measured push-ad abuse and a study-backed address check.
+
+## Remediation (Phase 8, 19 Dec 2026)
+- Chrome help re-read: per-site blocking is via the site > More > Site controls > Permissions, not Site settings > Notifications (all sites); body and FAQ corrected.
+- IMC 2020 abstract re-verified via Semantic Scholar/OpenAlex (21,541 WPNs, 5,143 ads, 51% malicious). Abstract-only reading is recorded, so that checklist item moved to passed.
+- Mossano 2023 full text re-read: 200 German Clickworker participants, email screenshots; body now says so.
+- Compared with live cute-virtual-hug-text-link-generator-css-animation and send-a-virtual-hug-online: no shared table, H2 or lines.

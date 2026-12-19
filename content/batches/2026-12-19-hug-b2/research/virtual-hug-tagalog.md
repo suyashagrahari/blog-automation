@@ -25,3 +25,8 @@ findpapers queries recorded in structuralLimitations. Time zones computed with P
 
 ## Native review
 Owed. No native Tagalog speaker reviewed the 12 lines.
+
+## Remediation (Phase 8, 19 Dec 2026)
+- Every word in the 12 lines re-checked on Wiktionary (all present); yakap/yapos re-checked on Diksiyonaryo.ph; payakap absent from both. naman nuance ("mild reproach") added.
+- Time zones re-computed with Python zoneinfo. Garabiles 2019 re-read in full via NCBI.
+- Consent line rewritten so it does not mirror virtual-hug-malay. Native review still owed.

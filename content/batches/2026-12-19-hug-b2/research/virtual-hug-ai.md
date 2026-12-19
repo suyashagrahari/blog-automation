@@ -34,3 +34,9 @@ Searches tried (findpapers): "mediated social touch", "haptic hug device remote"
 
 ## Angle
 Wins by being the only post that splits "virtual hug AI" into three meanings, gives prompts with the edit each needs, checks the AI makers' own photo-training rules, and reads the actual hug-device study.
+
+## Remediation (Phase 8, 19 Dec 2026)
+- Gemini Privacy Hub and OpenAI help page re-read; body now quotes only what they say (History-on training incl. photos; reviewed chats up to 3 years; Gemini temp chats "not used to train ... with help from human reviewers"; OpenAI opt-out and temporary chats). 18-month auto-delete dropped (kiss-b1 already uses it).
+- "Never ask for" list + FAQ cut (link-generator owns it); replaced by a Gemini retention FAQ.
+- Prompts relabelled as never run as a test; "usually get" claims softened.
+- Facts swapped to avoid cluster repeats: 38.5% password and 13.6% voice note out; 86.4% memories and 92.1% open-when in. Hugvie PLOS ONE paper re-verified (n=24, ~10 min call, small sample, used once).

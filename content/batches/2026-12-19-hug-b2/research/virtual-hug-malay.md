@@ -17,3 +17,9 @@ Time zones (Python zoneinfo): IST 00:00 12 Feb 2027 = 02:30 Kuala Lumpur/Singapo
 
 ## Native review
 Owed. "Hari Pelukan" is a literal rendering, labelled in body. Modesty norms given as advice, not as sourced claims.
+
+## Remediation (Phase 8, 19 Dec 2026)
+- All Kamus Dewan senses re-read on PRPM (peluk, maya, dakap, rangkul, erat, cium, sayang, awak, kamu and every line word); KBBI maya/cium/virtual/peluk re-read on kbbi.web.id.
+- De-twinned from virtual-hug-tagalog: new table design (second-sense column), relationship bullets turned into prose, new consent line, changed "from far away" line and closing tip, timing H2 renamed, voice-note fact replaced by miss-you views (11.3/page).
+- FAQ "How do you say 'I miss you, virtual hug'" (0.60 vs heading) reworded to "Which Malay line pairs missing someone with a hug?".
+- findpapers retry (4 queries) found no allowed OA paper; OA item stays structural. Native review still owed.

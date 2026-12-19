@@ -27,3 +27,10 @@ Overlap avoided: b1 virtual-hug-meaning (🫂 Unicode 13.0 March 2020 date, kaom
 4. Zhukova & Herring 2024, Language@Internet 22:74–108 (CC BY-NC), full PDF read: 273 eligible respondents Feb–Mar 2023; younger generations read smile/thumbs-up as more passive-aggressive; kiss emoji not tested.
 5. JMIR Formative Research 2025, PMC12052294 (abstract): 6 focus groups, 31 adolescents (mean age 16.2); emoji meanings flexible and context-dependent; often absurd/sarcastic; differ from adult use. (Replaced Dube et al. 2024 PLOS ONE PMC11623465 on 19 Dec 2026 after PLOS ONE reached the 3-post journal cap.)
 findpapers queries: "emoji use romantic partners text messaging relationship satisfaction", "emoji interpretation differences senders receivers", "kiss emoji flirting interpretation", "emoji intimacy close relationships". Rejected: PMC12221085 (Rose b1 used), Telematics & Informatics (Elsevier, banned), Merriam-Webster/Cambridge/Collins (403).
+
+## Remediation (Phase 8, 19 Dec 2026)
+- emoji-test.txt v18.0 (dated 2026-04-30) re-fetched: all six names and versions match.
+- Cut for cross-batch/b1 overlap: 1,434 hug-tap fact (b1 virtual-hug-meaning H2), Zhukova & Herring (Promise b1 reply, same point), Unicode emoji FAQ vendor-image point (Rose b1, same point). Hug-tap fact replaced by the 88-word miss-you letter median; factsUsed now 2 (structural, not forced).
+- JMIR Formative Research teen study (PMC12052294) read in full via NCBI efetch; section rebuilt on it.
+- Wiktionary xoxo: "88" is listed as a synonym; the "amateur radio" gloss is not in the entry and was removed.
+- 🫂/🤗 entries rewritten around their role in a hug-and-kiss pair (b1 owns their meaning notes).
