@@ -36,3 +36,8 @@ Gaps closed: Hug Day + wife + Marathi lines; Roman + gloss; dictionary-checked a
 
 ## Angle
 Wins by being the only post with Marathi Hug Day lines for a wife sorted by her actual Friday, with every address word dictionary-checked (incl. the वेल्हाळ warning) and consent built in.
+
+
+## Remediation (Phase 8, 19 Dec 2026)
+
+Re-checked at DSAL/Wiktionary: Molesworth वेल्हाळ p.772, माहेरवाट p.651, रुसवा p.698; Vaze जवळ p.204, बायको p.418, रुसवा p.478; Wiktionary बायको, माहेर. Vaze's बायको वेल्हाळ gloss was truncated: it reads 'dotingly fond of one's wife or of women' — body, FAQ and line 9 fixed ('फक्त माझ्या बायकोसाठी'). Cut dictionary points already made elsewhere (Molesworth बायको/प्रिया/सखी: Chocolate b2, Valentine b2; संसार: Hug b1 quotes-marathi; मिठी: b1). Rewrote lines 1, 4, 12 (echoed b1 'hug at the door' and cluster F tea/ऊब charolis). Kalokhe 2019 re-read (PMC XML): counsellor quote, 100+100 surveys, 21 KIIs, 3 FGDs confirmed; takeaway now attributes the festival point to one counsellor. Subject test still partly met — searches recorded in structuralLimitations; pilot PMC7884213 not closer. Basic Hug Day page no longer said to have a letter. ngram 0. Native review still owed.

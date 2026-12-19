@@ -25,3 +25,8 @@ Gaps closed: Nepali wishes (Devanagari + Roman + gloss), अँगालो/क�
 
 ## Overlap
 Prior Nepali posts used माया, तिमि, तँ, हजुर्, नियाँस्रो, पियारो, बाचा, गुलाफ्, मिठो; Kiss b1 uses म्वाइँ, सानु, गालो, प्यारो, मुटु. None reused. ngram: 0.
+
+
+## Remediation (Phase 8, 19 Dec 2026)
+
+Re-checked: Turner अँगालो p.1, काख् p.84, मित् p.508, ढोक्/ढोग p.268. Sigdel 2025 re-read (PMC XML): 255 wives, 77.6% monthly remittance, Messenger 43.5% / Imo 42.8% / WhatsApp 3.9%. Its 23.5% depression figure was already used by Valentine b4 surprise-for-husband-working-away, so the section was reframed to the remittance and messaging-app table. Fixed a broken template sentence and 'cash in' wording; renamed H2s echoing Telugu and cluster F. ngram 0. Native review still owed.

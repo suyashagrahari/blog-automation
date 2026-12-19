@@ -27,3 +27,8 @@ Gaps closed: Malayalam Hug Day lines + Manglish + gloss; ആലിംഗനം v
 
 ## Overlap
 Prior Malayalam posts' entries (ചക്കര, ഇഷ്ടം, സ്നേഹം, മധു, ശർക്കര, പ്രണയം, കൂട്ടുകാരി, പഞ്ചാര, പ്രവാസി) not reused. ngram: 0.
+
+
+## Remediation (Phase 8, 19 Dec 2026)
+
+Re-checked: Gundert ആലിംഗനം p.91, മുത്തു p.834, ഉമ്മ pp.137–138, ചങ്കു p.340, അളിയന്‍ p.68; Wiktionary കെട്ടിപ്പിടിക്കുക; Luke 15:20 verbatim on ml.wikisource (1910 text; quoted as excerpt). Corrected two dictionary claims (ചങ്ക് has a V1 'heart' gloss; അളിയൻ already an address term in 1872). Health Expectations 2025 re-read: 20 older adults 65+ and 8 providers, 3 districts, quoted phrase completed. Renamed H3/H2/closing that echoed Kiss b1 Malayalam and the Marathi study H2. ngram 0. Native review still owed.

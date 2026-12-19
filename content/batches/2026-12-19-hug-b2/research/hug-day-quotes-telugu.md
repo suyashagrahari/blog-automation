@@ -25,3 +25,8 @@ Table stakes: grouped copyable lines, short WhatsApp lines, FAQ. Gaps closed: Te
 
 ## Overlap
 b1 hug-day-quotes-tamil uses 6 relationship H3s ("Two நீ lines for a partner" … "Asking before a first hug"); this post groups by the Telugu word instead. Earlier Telugu posts used Brown హత్తు, మెత్త, బుజ్జ, బొమ్మ, తీపి, గులాబి, మాట and Gwynn బంగారం/ప్రాణం — not reused. ngram: 0.
+
+
+## Remediation (Phase 8, 19 Dec 2026)
+
+Re-checked: Brown కౌగిలి p.331, అక్కు p.20, ఎద p.187, చెలి p.431, నేస్తము p.684; Gwynn కౌగిలించు p.146, ఎద p.88, చెలి p.194, నేస్తం p.306; Appa Rao couplet verbatim on te.wikisource scan p.64 (PD-India; author d.1933). Cut forced /missyou-gf hug-tap fact (kept in Nepali post). Renamed H3/H2 that echoed Kiss b1 and the Nepali post; consent section now uses Gwynn's చెలి 'girl friend' sense instead of the elders-greeting point (Nepali owns it). OA paper retry (NCBI PMC, Crossref) found nothing allowed. ngram 0. Native review still owed.

@@ -26,3 +26,8 @@ Gaps closed: Gurmukhi lines + Roman + gloss; ਜੱਫੀ/japphi vs jhappi; jaad
 
 ## Overlap
 b1 hug-day-quotes-tamil uses relationship H3s; this post's H3s are Gurmukhi-led (ਮਾਹੀ ਲਈ, ਯਾਰ ਤੇ ਸੱਜਣ, ਵੀਰ ਤੇ ਭੈਣ, ਬੀਬੀ ਤੇ ਬਾਪੂ, ਪਰਦੇਸ, ਪੁੱਛ ਕੇ). ngram: 0.
+
+
+## Remediation (Phase 8, 19 Dec 2026)
+
+Re-checked: Maya Singh ਜੱਫੀ p.481, ਕਲਾਵਾ p.538, ਗਲ p.357, ਜਾਦੂ p.464, ਸੱਜਣ p.991, ਯਾਰ p.1221; Wiktionary झप्पी; Chatrik stanza 3 verbatim on pa.wikisource scan p.72 (author d.1954, PD India since 2015); Munna Bhai article facts (Hirani; HT 'jaadu ki jhappi' ref). No film dialogue quoted. Cut forced /missyou-gf voice-note fact; dropped the 'embracing, clenching' gloss Teddy b1 used; renamed H2s echoing Teddy b1; elders-greeting paragraph replaced. OA retry (NCBI PMC) found nothing allowed. ngram 0. Native review still owed.
