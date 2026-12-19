@@ -33,3 +33,8 @@ Overlap check: b1 hug-day-quotes-bengali used কোলাকুলি, জা�
 - Valentine Week dates: Rose Day Sun 7 Feb 2027 … Hug Day Fri 12 Feb 2027 (sixth day), per BRIEF §1 calendar, weekday checked.
 
 Native-speaker review: owed. Template Bengali rendering: untested.
+
+
+## Remediation
+
+Phase 8 reviewer (cluster H), 19 Dec 2026. Re-read every Biswas entry on DSAL (ধরা p. 533 incl. ধরা-ছোঁয়ার বাইরে; রাখা p. 908 'to fulfil'; আঁকড়া p. 96; টানা p. 422; rarer words শক্ত, জমানো, অজুহাত, ঝগড়া, ভিড়, অপেক্ষা: ঝগড়া/ভিড় resolve only with precomposed ড়). Both Tagore lines matched word for word on bn.wikisource (হৃদয় আকাশ, Kori o Komol 1886, p. 202; ভালো করে বলে যাও dated শান্তিনিকেতন ৭ জ্যৈষ্ঠ ১২৯৭; speaker is a woman, now said). PD in India: Copyright Act 1957 s.22 (60 years from 1 Jan after death year; copyright.gov.in consolidated PDF) -> Tagore PD since 2002. Cut the apology-dashboard edit-gap fact (forced). Table rebuilt (rows = situations) because its word|Roman|sense|use|lines design matched Hug b1 hug-day-quotes-bengali and Kiss b1 tables; SERP H2 renamed to differ from siblings. No line, H2 or dictionary point shared with Hug b1 Bengali quotes or Kiss b1 Bengali/Bangla posts (checked; ngram 0). Native review still owed.

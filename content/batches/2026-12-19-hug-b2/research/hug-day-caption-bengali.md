@@ -34,3 +34,8 @@ Overlap: Valentine b2 valentines-day-captions-in-bengali (visible blocks vs code
 - Lengths: computed with Node (NFC code points; Intl.Segmenter graphemes) on the exact strings. Bengali shorter than Roman in 13/15; longest 43 code points.
 
 Native-speaker review owed. Template rendering of Bengali untested.
+
+
+## Remediation
+
+Phase 8 reviewer (cluster H), 19 Dec 2026. Biswas abbreviation key (DSAL front-matter PDF, scanned p. 15) read: 'ind.' = indecent; 'vul.' = vulgar. হাগা (p. 1051) is marked ind., so the warning now says 'indecent' and explains হাগ as the verb's bare stem (our grammatical note); the draft's 'হাগের is one vowel away' line was imprecise and replaced. No earlier Valentine-week post makes this warning (Hug b1 Bengali even prints হাগ ডে). Sound-word glosses re-read (তুলতুল p. 464, ফিসফিস p. 707, গুনগুন p. 314, শিরশির p. 947, টলমল p. 420, আলিঙ্গন p. 128). Dingemanse 2018 quotes verified in full text (glossa-journal.org via fetch_and_index). Meta IG User Media figures are API rules; the 'Updated 28 Sep 2026' date was not visible on re-fetch and was removed. All 15 counts re-run (NFC code points, Roman, Intl.Segmenter graphemes): match. Password-share fact cut (forced). Table rebuilt as a counting-method table (old design echoed b1 Bengali quotes and sibling caption-hindi). H2s echoing Kiss b1 caption-bangla / sibling caption-hindi renamed. Native review still owed.

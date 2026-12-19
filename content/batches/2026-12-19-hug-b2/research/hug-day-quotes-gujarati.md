@@ -32,3 +32,8 @@ Overlap: Teddy b2 teddy-day-quotes-gujarati (વહાલું, બાથ, ભ�
 - findpapers: "Gujarati terms of endearment address forms" (Crossref 429; Europe PMC 0 OA hits). No OA peer-reviewed paper used.
 
 Native-speaker review owed. Template rendering untested.
+
+
+## Remediation
+
+Phase 8 reviewer (cluster H), 19 Dec 2026. All Gujaratilexicon glosses re-read (વળગવું incl. 'quarrel, wrangle'; જિગર; લાડકી; દોસ્ત 'sweetheart; lover'; આલિંગન; હેત; હૈયું; ખોળો; હૂંફ 'warmth; assistance; shelter'). Ganga ch. 23 (બીજી વિપત્તિ) quote matched word for word; Wikisource text is the 1928 fourth edition (preface: first book edition 1888 after serialisation in Arya Gnanvardhak); quote now ends with an ellipsis because the source sentence continues; the transcription's 'કિશેાર' is normalised to કિશોર. Mashruwala Aranyakanda line matched word for word; title page સંવત ૧૯૭૯; d. 1952 -> PD in India from 1 Jan 2013 (s.22). Send times recomputed with Python zoneinfo for 20:00 IST Fri 12 Feb 2027 (London 14:30, Dubai 18:30, Nairobi 17:30, Toronto/New York 09:30); cities changed from London/New Jersey, which Kiss b1 Gujarati already used for a clock point. Password fact cut (forced). Table rebuilt as double-sense words (old design matched Kiss b1 Gujarati/Odia); H2/H3s echoing Kiss b1 and the Odia sibling renamed; 'five kinds in all' Passport wording removed (template-spec gives examples, not a count). Native review still owed.

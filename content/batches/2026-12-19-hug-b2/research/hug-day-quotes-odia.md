@@ -30,3 +30,8 @@ Overlap: Chocolate b2/b3 Odia posts used Praharaj food words and Odia Wikisource
 - findpapers: "Odia kinship address terms"; "Odia language endearment address forms" (Sahoo 2013 ALA — used twice before for pronouns; PDF unparsable); "Oriya kinship terminology Odisha". No OA peer-reviewed paper on Odia endearments.
 
 Native-speaker review owed. Template rendering of Odia untested.
+
+
+## Remediation
+
+Phase 8 reviewer (cluster H), 19 Dec 2026. Every Praharaj entry re-read on DSAL. Kiss b1 kiss-day-quotes-odia already used Praharaj ଧନ sense 6 'the beloved one' for the same purpose, so that dictionary point, its link and the 'words for treasure' framing were cut (ମୋ ଧନ stays inside two original lines only). Praharaj lists ହଗ itself as a headword (p. 8902, 'passing of stool; defecation'), so the warning now cites it, with the ହଗିବା (p. 8904) note on polite speech. Added ଆଲିଙ୍ଗନ (p. 820). Note: Praharaj also lists nursery euphemism senses for ସୁନା (5) and ଧନ; the lines use ସୁନା only in the senses Praharaj illustrates with ସୁନାପୁଅ/ସୁନାଝିଅ. Senapati passage matched word for word; chapter 16 of 29 confirmed from the Wikisource contents; PD in India (d. 1918; s.22 60-year rule). Edit-gap fact cut (forced). Table rebuilt around who moves in each hug phrase (old design matched Kiss b1 Odia); ପକାଇବା/ଧରିବା contrast labelled our reading. H2/H3s renamed away from the Gujarati sibling. Native review still owed.

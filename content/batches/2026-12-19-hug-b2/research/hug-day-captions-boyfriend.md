@@ -30,3 +30,8 @@ Gaps: no captions sorted by relationship stage; no lengths; nothing on tagging, 
 - Instagram Help Center hashtag page: HTTP 400 / script-only — not read.
 - findpapers / Europe PMC / Crossref queries and why candidates were rejected: listed in batchMeta.structuralLimitations (Elsevier/SAGE/Frontiers banned; PLOS ONE at cap; cyberpsychology.eu 4325 and 12441 and PMC12445260 already used repeatedly; Trepte 2020 not OA; DPDP Act PDF unparsable).
 - Caption lengths counted in Node on the exact strings: 19–64 characters.
+
+
+## Remediation
+
+Phase 8 reviewer (cluster H), 19 Dec 2026. Murumaa & Siibak 2012 re-read in full (firstmonday inline HTML): N=15 Estonian students aged 16-20, 39 sketches, six user types, one ideal audience; 'nightmare reader' is their summary of earlier work, so claims stay within the study and are labelled. Meta IG User Media page re-read: 2,200 characters / 30 hashtags / 20 @ tags, mention notifications, collaborators (up to 3; feed images, reels, carousels; not stories), user_tags on stories since 9 July 2025 — all stated as API publishing rules; 'Updated 28 Sep 2026' not visible on re-fetch, removed; unsourced claim that a collab 'puts the photo on his profile' cut. Hug b1 captions-instagram/captions-girlfriend made these Meta points already, so they are reframed to a stage choice. Stage table replaced (it echoed sibling captions-husband and b1 captions-love); four captions echoing b1/Kiss b1 lines rewritten; 'Ask him first' (= b1 'Ask her first') and 'When to skip' H2s renamed. Phone-open fact cut (forced); password fact kept with a site-wide, pages-not-posts caveat. Send times: none printed (no zone claims to recompute).
