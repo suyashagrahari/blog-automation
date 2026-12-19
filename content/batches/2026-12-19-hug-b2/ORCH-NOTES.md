@@ -16,3 +16,4 @@ for wife in hindi, wishes in english, LDR wishes) should be worked into the live
 ## Writers / reviewers
 - Wave 1 launched 2026-12-19: writers A, B, C.
 - A done: types-of-hugs, types-of-hugs-bed, toddlers, quotes-kids, quotes-daughter. facts <3 on all (honest). PLOS ONE hit 4 posts → writer B told to drop it from one virtual-hug post. PMC13797008 at URL cap. REVIEW: toddlers has only 2 outbound links; "Infant Mental Health Journal 2027" date — check volume/early-view date; bed post table values are assessments.
+- B done: virtual-hug-ai, link-generator, hug-and-kiss, tagalog, malay. PLOS ONE back to 3 (hug-and-kiss → JMIR Formative 2025). support.google.com 2/3. PLAN angle's "payakap" not a dictionary headword → labelled chat usage. Malay: Malaysia "pelukan maya" vs Indonesia "pelukan virtual". OWNER: live Hug b1 heads 🤗 "Hugging face"; Unicode now names it "smiling face with open hands" (fix in Strapi). Native review: Tagalog, Malay.

@@ -25,5 +25,5 @@ Overlap avoided: b1 virtual-hug-meaning (🫂 Unicode 13.0 March 2020 date, kaom
 2. unicode.org/faq/emoji_dingbats.html: Consortium has no control over vendor images.
 3. en.wiktionary.org/wiki/xoxo (read via MediaWiki API; direct page 429): X kiss, O hug, O more recent by analogy, origin theories speculative, alt forms, "88".
 4. Zhukova & Herring 2024, Language@Internet 22:74–108 (CC BY-NC), full PDF read: 273 eligible respondents Feb–Mar 2023; younger generations read smile/thumbs-up as more passive-aggressive; kiss emoji not tested.
-5. Dube et al. 2024 PLOS ONE PMC11623465 (abstract): 320 MTurk adults; women more emoji with friends/family; avoidant attachment → fewer emoji with friends and partners.
+5. JMIR Formative Research 2025, PMC12052294 (abstract): 6 focus groups, 31 adolescents (mean age 16.2); emoji meanings flexible and context-dependent; often absurd/sarcastic; differ from adult use. (Replaced Dube et al. 2024 PLOS ONE PMC11623465 on 19 Dec 2026 after PLOS ONE reached the 3-post journal cap.)
 findpapers queries: "emoji use romantic partners text messaging relationship satisfaction", "emoji interpretation differences senders receivers", "kiss emoji flirting interpretation", "emoji intimacy close relationships". Rejected: PMC12221085 (Rose b1 used), Telematics & Informatics (Elsevier, banned), Merriam-Webster/Cambridge/Collins (403).
