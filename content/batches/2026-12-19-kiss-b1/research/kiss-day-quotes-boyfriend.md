@@ -50,3 +50,9 @@ Hug b1 boyfriend sorts by kind of non-hugger; Promise boyfriend by cheese level;
 - Both studies are US self-report samples from one partner; no Indian study of kissing motives in an allowed venue was found.
 - The comparison table pairs testing lines with telling lines and counts words; no SubhSandesh figure measures those lines, so there is no first-party column (structural).
 - No partner panel tested the 20 lines; they are original writing.
+
+## Remediation (Phase 8, cluster C, 19 Dec 2026)
+- Facts: cut touch-device share (over-read as "probably"; device point owned by messages-her) and apology-dashboard count (unrelated plug). Kept the 38.5% password share for the ask-before-posting point. factsUsed = 1; first-party item moved to failed (structural).
+- JRR 2017 kept to its abstract (men endorsed goal-attainment/insecurity motives more). Interpersona 2019 re-read: factor named as the authors label it (sexual/relational) and the attachment-style moderation added.
+- Overlap: the testing→telling swap table repeated Promise b1/b2 and Hug b1 bad-line/better-line designs — rebuilt as a 5-group table. "xoxo = hugs and kisses" cut (Hug b2 virtual-hug-and-kiss makes it); kept the 1763 date and White's "many a xxxxxxx"; mwah claim removed (not in the cited entry).
+- Templates paraphrased to template-spec only. ngram 0.

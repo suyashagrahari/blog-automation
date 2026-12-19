@@ -49,3 +49,9 @@ No Hug b1 daughter post; Hug b1 quotes/wife twins sort by hug type / marriage se
 - The comparison table maps ages to kisses, places and counted line lengths; no SubhSandesh figure measures those ages, so it has no first-party column (structural).
 - Girl Scouts page shows no publication date, so none is given.
 - Templates: all three Kiss Day pages are linked as the owner requires, but the post advises against sending them to a child because they are built for couples.
+
+## Remediation (Phase 8, cluster C, 19 Dec 2026)
+- Facts: all three cut as forced (96.3% romantic+everyday page mix ≠ "built for couples"; phone share over-read; 5,199 count never in the body). factsUsed = 0; first-party item moved to failed (structural). Built-for-couples note now rests on template-spec.md.
+- Girl Scouts paraphrase corrected (no "stays polite" in the page); NHS hand-washing line added from the same page; MIDUS sample (89.7% white, abuse also measured) stated.
+- Parent-to-child only: lines re-read, no romance wording. Body-autonomy and built-for-couples notes kept; Premium described from template-spec only (no "Kiss me?" question).
+- Overlap: Hug b2 hug-day-quotes-daughter (parallel) avoided PMC12869133 and uses a time-zone table; no shared design. ngram 0.

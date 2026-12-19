@@ -51,3 +51,9 @@ Hug b1 wife = seasons of marriage + hug-types table; Teddy wife = thank-you by s
 - The comparison table checks four kissing claims against the primary paper; no SubhSandesh figure measures those claims, so it has no first-party column (structural).
 - 3 outbound sources: one primary kissing study, the public-domain song and a dictionary entry for its Scots words; no third research source exists in an allowed open venue.
 - No partner panel tested the 20 lines; they are original writing.
+
+## Remediation (Phase 8, cluster C, 19 Dec 2026)
+- Kort 2014 re-read (PMC full text): 21 couples (17–45, Artis Zoo, 26 Jul 2012, not all married, incl. two same-sex couples); 80 million = average per 10-s intimate kiss estimated from marker bacteria after one partner drank 50 ml probiotic yoghurt drink; nine kisses/day is "at least" from a linear fit. Body, table, FAQ and takeaways corrected to match.
+- Facts: cut views-per-page, total views, completion rate (forced). Kept the 2.5 h apology-dashboard edit gap (disclosed) for "start Friday"; removed from messages-her so the point appears once. factsUsed = 1; first-party item moved to failed.
+- Family-safety/consent: removed a kiss on a sleeping wife and the "one slow one after bedtime" line.
+- Overlap: H2s renamed to avoid the gf/bf "wishes and messages: N notes" pattern; Burns H2 reworded; limits H2 renamed. Templates paraphrased to template-spec only. ngram 0.

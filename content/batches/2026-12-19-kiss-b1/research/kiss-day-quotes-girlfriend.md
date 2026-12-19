@@ -52,3 +52,9 @@ Hug b1 girlfriend twins sort by stage/day-she's-having; Promise/Teddy girlfriend
 - Research: the one kissing study is a 2013 self-report online survey of mostly white Western adults (n = 902); no Indian kissing study in an allowed, open-access venue was found.
 - No partner panel or native speaker tested the 20 lines; they are original writing.
 - Kiss Day 2027 = Saturday 13 February verified by Python date computation; brief's calendar confirmed.
+
+## Remediation (Phase 8, cluster C, 19 Dec 2026)
+- Facts: cut the 48.3% phone share (over-read as "most likely on her phone"; device point owned by messages-her). Kept the two love-gf lines. factsUsed = 2, first-party item moved to failed (structural).
+- Wlodarski & Dunbar 2013 re-read (PMC full text): claims kept inside the paper; added sample make-up (78.7% white, 3.1% South Asian). Cluster B reframes quotes-love; this post keeps the first-kiss/attraction and long-term-importance point.
+- Overlap: rebuilt the "4 situations compared" table (Hug b1 girlfriend design) as kiss-group rows; Burns folded into the far-away wishes (emotional-quotes uses different "Ae Fond Kiss" lines for loss); consent H2 renamed; wishes-note range corrected to 41–47 words.
+- Templates: Premium/Ultra descriptions cut back to template-spec features (no heart meter, four-photo strip, voice or password claims) and paraphrased per post. ngram 0.

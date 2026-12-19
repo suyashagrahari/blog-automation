@@ -49,3 +49,8 @@ Hug b1 messages posts = letter-length notes from one hug / comfort by signal / m
 - The comparison table converts send slots across time zones and counts message lengths; no SubhSandesh figure measures those slots, so it has no first-party column (structural).
 - Voice-note durations are estimates at an easy speaking pace, not measured recordings.
 - PLAN row has no secondaries.
+
+## Remediation (Phase 8, cluster C, 19 Dec 2026)
+- Studies: both re-read (PMC full text). Neither is about couples (65 mother–teen dyads; 266 adults aged 65–90); the H2 and first sentence now say so. No closer allowed OA couples study: couple-texting work found by the writer is PLOS ONE (already used for this point in Valentine-week batches) or SAGE (banned). FAQ on calling now cites only what study 2 found.
+- Facts: kept phone share; dropped the touch-device duplicate and the 2.5 h edit gap (now in quotes-wife); added miss-you voice-note share (13.6%) and median letter length (88 words) with the n = 214 / two-month disclosure. factsUsed = 3.
+- Overlap: slot × four-city time-zone table (Hug b1 LDR / Hug b2 LDR-boyfriend design) rebuilt as slot × channel/length/emoji; London/New York times kept in one sentence, recomputed with Python zoneinfo (midnight IST = Fri 18:30 London, Fri 13:30 New York). Premium no longer claims a recorded voice. No secondaries on the row. ngram 0.
