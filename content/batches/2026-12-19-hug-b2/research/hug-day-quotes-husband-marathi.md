@@ -31,3 +31,8 @@ Angle: 12 original lines by marriage stage, each labelled by address form, with 
 
 ## Lines
 12 original lines, wife's voice, 5 stages (3/2/2/2/3); ngram.mjs = 0. Native review owed.
+
+
+## Remediation
+
+Phase 8 reviewer (cluster F, 2026-12-19): अहो-जाहो H2 and अहोजाहो row cut (Chocolate b1 husband-marathi made the same point with the same verb example); table rebuilt around what shifted between Vaze 1911 and Berntsen 1982-83 (re-fetched); new consent H2 on line 12; editable-coupon claim removed; H2s renamed away from b1 Marathi posts. Native review owed.

@@ -36,3 +36,8 @@ Angle: wins by being the only page with 12 genuinely rhyming two-line hug shers 
 
 ## Lines
 12 original shers, written for this post; ngram.mjs = 0 shared 8-grams. Not scanned for metre; native review owed.
+
+
+## Remediation
+
+Phase 8 reviewer (cluster F, 2026-12-19): first H2 rebuilt (qāfiya "to follow", radif "placed after the rhyme" and maqta were Promise b1 / Rose b1 / Chocolate b1 points) on Platts' pillion-rider sense and qāfiya tang honā; maqta link dropped; Ghalib matla re-checked at ur.wikisource raw text; table's "best moment" column (Kiss b1 wife echo) replaced; OA item recorded structural with DOAJ/Crossref queries. Native review owed.

@@ -33,3 +33,8 @@ Angle: 10 original charolis following the line-2/line-4 rhyme rule, grouped by f
 
 ## Lines
 10 original charolis, 5 groups × 2; ngram.mjs = 0. Native review owed.
+
+
+## Remediation
+
+Phase 8 reviewer (cluster F, 2026-12-19): dictionary table (layout of live b1 quotes-marathi) turned into a list, all entries re-fetched; new rhyme/spoken-form table; 4 of 10 charolis found to rhyme on a final syllable only, now stated; H1 '5 Words' -> '4 Words'; H2s renamed away from b1/G wording; OA item recorded structural with queries. Native review owed.

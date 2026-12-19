@@ -31,3 +31,8 @@ Angle: only page sorting 12 shers by the specific load she carried, grounded in 
 
 ## Lines
 12 original two-line shers, 6 groups × 2; ngram.mjs = 0. Native review owed.
+
+
+## Remediation
+
+Phase 8 reviewer (cluster F, 2026-12-19): TUS 2024 (used for the same point by Valentine b4/b5, Rose b2, Diwali b1) and Demographic Research 36(16) (Promise b1) cut; replaced with Platts dād, Hali's PD couplet on चुप की दाद (ur.wikisource, PD-old; context stated) and Butola 2024 (PMC11450896, read in full); 38.5% password and 2.5-hour apology-dashboard facts cut as forced/repeated; table rebuilt as rhyme/loanword/address comparison; editable-coupon claim removed. Native review owed.

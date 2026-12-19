@@ -270,7 +270,8 @@
       "Research: no peer-reviewed open-access paper on the sher form was found. findpapers.mjs \"ghazal couplet form Urdu poetry\" returned book chapters (OUP, Routledge = Taylor & Francis, banned), an IJARSCT predatory-list title and a SAGE (banned) psychiatry note on Ghalib. The scholarly sources are Platts' dictionary (1884, scholarly reference, cap-exempt dsal.uchicago.edu) and Ghalib's public-domain ghazal text on Urdu Wikisource. Writer E's sibling hug-day-shayari-love covers metre (beher, Pritchett); this post covers rhyme and radif only and links no Pritchett page.",
       "First-party data: only the phone (48.3%) and touch-device (48.4%) lines bear on a two-line format; no Hug Day or shayari usage data exists. factsUsed has 2 entries; no third was forced.",
       "Lines are original and checked for rhyme and radif by the writer only; not scanned for metre; no native speaker or poet review (owed).",
-      "Ghalib's matla is quoted from Urdu Wikisource (no edition date on the page); the Devanagari and Roman transliteration are ours."
+      "Ghalib's matla is quoted from Urdu Wikisource (no edition date on the page); the Devanagari and Roman transliteration are ours.",
+      "Remediation: the first H2 repeated dictionary points made by Promise b1 promise-day-shayari (Platts qāfiya \"to follow\"), Rose b1 rose-day-shayari and Chocolate b1 chocolate-day-shayari (radif \"placed after the rhyme\", maqta = pen name). Rebuilt on Platts' radīf first sense (\"one who rides behind another (on the same horse)\") and the idiom qāfiya tang honā; the maqta link was dropped. Ghalib's matla re-checked word for word at ur.wikisource (action=raw); later qafiyas माजरा, मुद्दआ, ख़ुदा, अदा, वफ़ा confirmed. Table column \"best moment on 12 Feb\" (echo of Kiss b1 kiss-day-shayari-wife) replaced with a counted longest-line column; \"pick the radif first\" advice (Rose b1) replaced."
     ],
     "auditReport": {
       "passed": [
@@ -304,7 +305,6 @@
         "2–4 internal links with descriptive anchor text, placed after value is established",
         "Every internal link is a real URL from TEMPLATE_LINKS",
         "At least 2 sources pass the **subject test** — about siblings / ritual / distance / the language / the platform behaviour, not merely about India or the internet",
-        "At least 1 of those is peer-reviewed or scholarly, and open-access",
         "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
         "At most 1 generic context statistic (PIB / TRAI / Census / MEA)",
         "No source URL appears in more than 2 posts in this batch; no domain in more than 3. **One exception: the date/festival reference** (e.g. a panchang for the festival date and muhurat). Every post in a festival batch may verify the same date — that is a fact-check, not a citation, and it has no cap. It only earns a place in `citation` where the post actually states the time; a post that merely mentions the date keeps it out of `sources` and `citation` entirely.",
@@ -330,10 +330,14 @@
         },
         {
           "item": "At least one table column uses first-party data",
-          "why": "Structural: the table measures this page's own shers (rhyme, radif, word counts); no facts.md line measures moods or couplets, and a platform-wide column beside them would not measure the rows."
+          "why": "Structural: the table measures this page's own shers (rhyme endings, radif, word counts, longest line, counted by script); no facts.md line measures moods or couplets, and a platform-wide column beside them would not measure the rows."
+        },
+        {
+          "item": "At least 1 of those is peer-reviewed or scholarly, and open-access",
+          "why": "Structural for a quote row: the subject sources are Platts (1884, open on DSAL) and Ghalib's public-domain ghazal on Urdu Wikisource, which the brief accepts as primary sources, but no allowed open-access peer-reviewed study of the sher's rhyme and refrain exists that we could find. Writer: findpapers \"ghazal couplet form Urdu poetry\" (OUP/Routledge chapters, a predatory title, a SAGE note). Remediation queries (2026-12-19, generic client): DOAJ \"ghazal radif qafiya\" (0), \"Urdu ghazal rhyme\" (1, a metre-verification model, metre is sibling hug-day-shayari-love's angle), \"Marathi poetry\" (4, none on the charoli), \"Marathi kinship terms\" (0), \"Marathi address terms\" (0), \"Marathi honorific\" (0), \"address forms spouses India\" (1, off-topic); Crossref \"Marathi honorific pronouns address terms husband wife\" and \"Marathi pronouns of address politeness tu tumhi\" (only Sahoo 2013 on Odia, already rejected by Hug b1 and used by Rose b2 for the same point; De Gruyter chapter not OA). Closes if an open-access paper on Urdu/Hindi rhyme (qafiya/radif) appears."
         }
       ],
-      "honestAssessment": "It is the only page among those read that offers genuinely rhyming two-line hug shers with the qafiya marked, Roman text and glosses, and explains the couplet form from a dictionary and a public-domain Ghalib text. Against high-authority news lists and a 500-line shop blog, its edge is accuracy and craft, not authority; lines still await native review."
+      "honestAssessment": "It is still the only 2-line Hug Day shayari page read that writes 12 genuinely rhyming shers with the qafiya marked and the radif shown, and its form section now uses dictionary images (the pillion rider, qāfiya tang) that earlier shayari posts had not, with Ghalib's matla checked at its source. Its limits are real: no peer-reviewed source, two platform-wide facts, shers unscanned for metre and unreviewed by a native speaker; it will not outrank high-authority list pages on volume."
     },
     "generatedAt": "2026-12-19T10:24:23.000Z"
   }

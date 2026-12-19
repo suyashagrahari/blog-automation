@@ -297,9 +297,10 @@
     },
     "structuralLimitations": [
       "SERP: one WebSearch on a US index (19 Dec 2026); serp-ddg timed out earlier this session. Shares 6 top-10 URLs with sibling hug-day-shayari-hindi-2-line (both SERPs are generic Hug Day lists); sharpened to the wife's year by load carried.",
-      "Research: Demographic Research 2017 is Swedish couples (2009 data), not Indian; used only for the fairness paradox, labelled as Swedish. The TUS 2024 PIB release is the one generic context statistic; Promise b1 promise-day-gift-ideas-husband used the same release for men's employment minutes, this post uses the unpaid domestic and caregiving rows (different point). findpapers queries: gratitude household labor couples appreciation; perceived appreciation division of housework wives; invisible labor mental load women recognition; unpaid domestic work women India time use; spousal gratitude marital satisfaction; expressed gratitude partner housework fairness; feeling appreciated by spouse wellbeing. Frontiers, PLOS ONE (at cap) and SAGE hits excluded.",
-      "First-party data: the 48.3% phone, 38.5% password and 2.5-hour edit-gap lines are platform-wide (the edit gap is sampled on /apology-dashboard and labelled so); there is no Hug Day or wife-specific data. Template password support is not stated in template-spec.md, so the body cites the platform password share without promising the Hug Day pages have one.",
-      "Lines are original; no native speaker or poet review (owed). Borrowed English words (पीटीएम, चेकअप, डेडलाइन) are deliberate WhatsApp register."
+      "Research (remediation): the TUS 2024 PIB release (81.5%/27.1%, 289/88 minutes) was already used for the same wife-load point by Valentine b4 valentine-surprise-for-wife, Valentine b5 valentine-message-for-wife, Rose b2 rose-day-ideas-for-wife and Diwali b1; Demographic Research 36(16) (fairness paradox) by Promise b1 promise-day-gift-ideas-husband. Both cut, with the \"take one task over\" advice (Rose b2). Replaced with Platts dād (\"dād denā ... to give due praise (to)\", p. 499), Hali's 12-line poem on Urdu Wikisource (closing couplet on चुप की दाद; author page 1837-1914; PD-old; context stated: the poem is about women denied learning), and Butola and Butola 2024, Indian J Palliat Care (PMC11450896, cc by-nc-sa, full text read via NCBI): 13 armed-forces caregiving families, mostly rural; framed as narrow. Europe PMC queries: gratitude AND housework (0); expressed gratitude AND spouse (5: SAGE titles excluded); wives AND India AND unpaid/caregiving (5).",
+      "Table rebuilt from TUS figures to a comparison of the shers (rhyme pairs, loanwords, तुम/तू). Coupon line removed: template-spec does not say coupon text is editable.",
+      "First-party data: only 48.3% phone views; 38.5% and 2.5-hour lines cut (see audit).",
+      "Lines are original; Hali's Devanagari transliteration is ours; no native speaker or poet review (owed). ur.wikisource.org is now at its 3-post domain cap."
     ],
     "auditReport": {
       "passed": [
@@ -350,19 +351,19 @@
         "categorySlug matches a real Strapi category slug",
         "templateUrls all exist in TEMPLATE_LINKS",
         "Batch JSON validates against references/article-json-schema.md",
-        "At least 3 first-party facts appear, and at least 2 are in the first 150 words"
+        "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch"
       ],
       "failed": [
         {
           "item": "At least one table column uses first-party data",
-          "why": "Structural: the table carries Time Use Survey 2024 values; no facts.md line measures household work or wives, and a platform-wide column beside these rows would not measure them."
+          "why": "Structural: the table compares this page's shers (rhyme pairs, English loanwords, form of address) by script; no facts.md line measures verse or wives, and a platform-wide column beside these rows would not measure them."
         },
         {
-          "item": "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
-          "why": "The TUS 2024 release could sit in sibling hug-day-quotes-husband-marathi or a husband post; here it carries the unpaid-domestic rows that match the wife-load angle, but the swap risk is real. Platts bojh/sahara and the fairness study are specific to this angle."
+          "item": "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
+          "why": "Structural: one facts.md line genuinely fits (48.3% phone views, first 150 words). Remediation cut the 38.5% password line (forced here, and sibling hug-day-quotes-husband-marathi uses it for the family-group point) and the 2.5-hour apology-dashboard edit gap (forced, and Promise b1 promise-day-shayari makes the same \"take time over the wording\" point with it). Closes when Hug Day or wife-specific usage data exists."
         }
       ],
-      "honestAssessment": "It is the only page among those read that writes Hug Day shayari for a wife around specific work she did, with Roman text and glosses, and backs the framing with India's Time Use Survey and a peer-reviewed fairness study rather than generic praise. Its edge is specificity and honesty (pair the sher with a task); it cannot overcome the news and shop domains' authority, and the lines await native review."
+      "honestAssessment": "It is the only Hug Day wife shayari page read that sorts 12 original shers by the specific load she carried, and it now frames the thank-you with Platts (bojh, sahārā, dād) and a credited public-domain Hali couplet, plus a small 2024 Indian study on unthanked care, instead of survey figures four earlier wife posts had used. It has one first-party fact, a table of its own shers rather than data, and unreviewed Hindi; it wins on specificity, not authority."
     },
     "generatedAt": "2026-12-19T10:30:52.000Z"
   }

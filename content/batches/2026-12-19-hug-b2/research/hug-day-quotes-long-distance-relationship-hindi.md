@@ -38,3 +38,8 @@ Auckland NZDT UTC+13 (+7:30): IST Thu 16:30–Fri 16:30; their 21:00 = IST Fri 1
 
 ## Lines
 12 original Hindi lines (3 × 4); ngram.mjs = 0. Native review owed.
+
+
+## Remediation
+
+Phase 8 reviewer (cluster F, 2026-12-19): cut /missyou-gf hug-tap (same point as live b1 meaning/ideas/girlfriend posts) and 28.0% reunion-date (b1 LDR quotes owns it); replaced Interpersona 606 (Chocolate b1 made the same point) with Cao et al., CSCW 2010 (microsoft.com author PDF, read in full); all time rows recomputed with Python zoneinfo (tzdata 2026f); table rebuilt (end of their Hug Day + overlapping free hours) and H3s renamed away from Kiss b1 LDR wishes; metaTitle shortened to 57 chars (differentiator item now failed, structural). Native review owed.
