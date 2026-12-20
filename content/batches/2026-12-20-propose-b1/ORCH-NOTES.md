@@ -57,3 +57,7 @@ OWNER follow-up: the 117 improve-existing rows are improvements to live propose 
 - Review b1 C done: all 5 had 2 outbound links but recorded 3–6 as passed → 3rd links added (gift-ideas still 2, failed). Brinig is an author reprint; reframed. FINAL CHECK: recount outbound links on all 100 posts.
 - Review b1 H done: proposal-2027 retitled 'marriage or love proposal'; 1.35× labelled extrapolation; Marathi पुढचा gloss fixed; word counts ≤1,800; forced facts cut.
 - Review b1 E done: richtmann.org (MCSER) removed → Hunter 2011 dissertation (abstract); simple-her 3 links; best scores labelled editors' ratings; overlapping ideas rebuilt.
+- Review b1 G done: WhatsApp blog 25 Nov 2026 confirmed; tables copying live rose/kiss/hug images posts rebuilt; forced facts cut; best-friend subject test stays failed.
+- Review b1 F done: Leary (T&F) → Tartakovsky 2025 (Behav Sci, abstract); GIRM verified; left knee = custom, no documented origin; 3rd links added (Pew ch.2 at cap 2; AAP tummy time; Lurie 2025).
+- Review b1 J done: forced facts cut (all 0, incl. RB line in kaise-kare); Hindi/Bangla tables rebuilt vs Hug b2; bestie Unicode → Oxford 'platonic'.
+- Review b1 I done (ALL 100 REVIEWED): student essay + Marcotte replaced (Papp 2012, The Conversation); UKM link failed twice (recorded). Final: verify-batch only factsUsed<3; capcheck/jcheck clean; ngram 0 except PD quotes and dictionary titles; PLAN/batch.json synced; REPORT.md written.
