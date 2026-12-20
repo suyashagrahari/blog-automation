@@ -49,3 +49,11 @@ OWNER follow-up: the 117 improve-existing rows are improvements to live propose 
 - Review b2 J done: all forced facts cut (0 each); Platts सगाई (promise-b2) → Emily Post 1922; Reneflot verified; Sen 1937 PD (d.1939).
 - b1 J done (ALL 100 WRITTEN): bestie, captions-hindi, captions-bangla, jaan-i-love-you (Steingass, not Platts), wishes-kaise-kare.
 - 5-hour usage limit hit mid-review: reviewers b2 G, b2 I, b1 A, b1 B stopped; resumed via SendMessage after reset.
+- Review b2 I done: shayari-boyfriend retargeted to 'propose day shayari for boyfriend'; Orientalistica confirmed peer-reviewed; best-friend 3rd link (Das 1917 Ramcharitmanas); forced facts cut.
+- Review b2 G done: OA papers added to all 5 (Wilson & Kiecolt-Glaser 2022, Collabra 2020, Sinha 2022, Junghare 1975, Smirnitskaya 2022 Rhema); quotes verified; forced facts cut.
+- Review b1 B done: SSRN (Elsevier-owned) removed; Tiehen 2022 OA added to handmade; POSH Act wikisource replaces Wikipedia; par-kya-gift-de differentiated; forced facts cut. wiley onlinelibrary domain FULL in b1.
+- Review b1 A done: gift-men → Shiri & Ekici 2017 (J Marketing Behavior, full text); MU thesis labelled; Sex Roles labelled status study; 9 converging H2s renamed; order-by dates scripted.
+- Review b1 D done: Billedo reframed (video-call point used before); boyfriend → Kyeong 2019; wife → Chadda & Deb 2013 (Indian J Psychiatry); Sci Rep FULL in b1; shared ideas rewritten.
+- Review b1 C done: all 5 had 2 outbound links but recorded 3–6 as passed → 3rd links added (gift-ideas still 2, failed). Brinig is an author reprint; reframed. FINAL CHECK: recount outbound links on all 100 posts.
+- Review b1 H done: proposal-2027 retitled 'marriage or love proposal'; 1.35× labelled extrapolation; Marathi पुढचा gloss fixed; word counts ≤1,800; forced facts cut.
+- Review b1 E done: richtmann.org (MCSER) removed → Hunter 2011 dissertation (abstract); simple-her 3 links; best scores labelled editors' ratings; overlapping ideas rebuilt.
