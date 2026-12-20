@@ -25,7 +25,7 @@ Phase 8 (remediation) is run later by the orchestrator. **Do not spawn agents.**
 - **Caps are per batch** (other batches' usage does not count toward caps) — but the cross-batch rule applies:
   a source used in an earlier Propose / Hug / Kiss / Promise / Teddy / Chocolate / Rose / Valentine post must not be used
   to make the SAME point again. The sister batch (2026-12-21-kiss-b2, 2026-12-21-teddy-b3) is written in parallel — check its `blogs/` too.
-  Live cap notes (orchestrator appends as domains/journals fill): none yet. Run `capcheck.mjs` and `jcheck.mjs`
+  Live cap notes (orchestrator appends as domains/journals fill): Meta IG User Media reference URL FULL (2); Over-used across Valentine-week posts (do not cite for gratitude/affection points): Pala & Güler 2026 BMC Psychology PMC13072604; Bengaluru singlehood paper PMC12183412. Also read same-language posts from OTHER Valentine days (valentine-b*, hug, propose) — existing-<day>-slugs.txt lists only this day. none yet. Run `capcheck.mjs` and `jcheck.mjs`
   before finishing — siblings write in parallel.
   Journals the Valentine-week batches leaned on hardest (prefer others): PLOS ONE, Scientific Reports, PNAS, Foods,
   Behavioral Sciences, BMC Psychology, IJERPH, BMC Public Health, J Exp Psychol Gen, JPSP. Wiley journals and

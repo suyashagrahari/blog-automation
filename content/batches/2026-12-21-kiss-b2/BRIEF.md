@@ -27,7 +27,7 @@ Phase 8 (remediation) is run later by the orchestrator. **Do not spawn agents.**
 - **Caps are per batch** (other batches' usage does not count toward caps) — but the cross-batch rule applies:
   a source used in an earlier Propose / Hug / Kiss / Promise / Teddy / Chocolate / Rose / Valentine post must not be used
   to make the SAME point again. The sister batch (2026-12-21-rose-b3, 2026-12-21-teddy-b3) is written in parallel — check its `blogs/` too.
-  Live cap notes (orchestrator appends as domains/journals fill): PMC3016097 Hertenstein & Keltner 2011 FULL (2); Gutenberg #27827 Kama Sutra FULL (2); cdc.gov FULL (3); PLOS ONE FULL (3); nhs.uk, who.int, pib.gov.in, en.wikipedia, doi.org at 2 (one slot); NHS cold-sores URL and WHO HSV URL FULL (2) — use another official health source (e.g. medlineplus.gov, a state health service); Jankowiak 2015 (46% of 168 cultures) already used by live kiss-day-2027 for the same point — do not reuse. Run `capcheck.mjs` and `jcheck.mjs`
+  Live cap notes (orchestrator appends as domains/journals fill): Over-used across Valentine-week posts (do not cite for gratitude/affection points): Pala & Güler 2026 BMC Psychology PMC13072604; Bengaluru singlehood paper PMC12183412. Also read same-language posts from OTHER Valentine days (valentine-b*, hug, propose) — existing-<day>-slugs.txt lists only this day. PMC3016097 Hertenstein & Keltner 2011 FULL (2); Gutenberg #27827 Kama Sutra FULL (2); cdc.gov FULL (3); PLOS ONE FULL (3); nhs.uk, who.int, pib.gov.in, en.wikipedia, doi.org at 2 (one slot); NHS cold-sores URL and WHO HSV URL FULL (2) — use another official health source (e.g. medlineplus.gov, a state health service); Jankowiak 2015 (46% of 168 cultures) already used by live kiss-day-2027 for the same point — do not reuse. Run `capcheck.mjs` and `jcheck.mjs`
   before finishing — siblings write in parallel.
   Journals the Valentine-week batches leaned on hardest (prefer others): PLOS ONE, Scientific Reports, PNAS, Foods,
   Behavioral Sciences, BMC Psychology, IJERPH, BMC Public Health, J Exp Psychol Gen, JPSP. Wiley journals and
@@ -120,10 +120,9 @@ and the source says Y, use Y and record "brief said X, source says Y" in `struct
   - **Kiss Day — Sealed With a Kiss** (Normal) — https://subhsandesh.in/happy-kiss-day — they fill a kiss jar until it
     overflows, open a lipstick-sealed letter and scratch kiss coupons; cute and family-safe.
   - **Kiss Day ✦ Premium — Mwah Booth** — https://subhsandesh.in/happy-kiss-day-premium — a cute kissing booth: they kiss
-    your photo to fill a heart meter, flip a kiss menu (forehead, cheek, nose, hand), decorate a photo-booth strip of
-    four of your photos, catch flying kisses in a short game, open a letter sealed with a kiss, hear your voice and
-    answer "Kiss me?" — yes lands on your song's chorus as lipstick prints gather into a heart; the strip can be saved
-    as a story-sized picture.
+    your photo, flip a kiss menu, decorate a photo strip of you two, catch flying kisses and say yes when a heart of
+    lipstick prints fills the screen on your song's chorus. (Orchestrator 2026-12-21: nothing beyond template-spec — no voice,
+    letter, heart meter, "four photos" or story-size claims.)
   - **Kiss Day ✦ Ultra — Where I'd Kiss You** — https://subhsandesh.in/happy-kiss-day-ultra — sweet and family-safe: they
     find where you'd kiss them on an illustrated portrait (cheek, nose, hand, then the forehead), read your field notes
     and keep the Kiss Map. Do NOT call it a long-distance template; describe only these features.
