@@ -27,7 +27,7 @@ Phase 8 (remediation) is run later by the orchestrator. **Do not spawn agents.**
 - **Caps are per batch** (other batches' usage does not count toward caps) — but the cross-batch rule applies:
   a source used in an earlier Propose / Hug / Kiss / Promise / Teddy / Chocolate / Rose / Valentine post must not be used
   to make the SAME point again. The sister batch (2026-12-21-rose-b3, 2026-12-21-teddy-b3) is written in parallel — check its `blogs/` too.
-  Live cap notes (orchestrator appends as domains/journals fill): none yet. Run `capcheck.mjs` and `jcheck.mjs`
+  Live cap notes (orchestrator appends as domains/journals fill): PMC3016097 Hertenstein & Keltner 2011 FULL (2); Gutenberg #27827 Kama Sutra FULL (2); cdc.gov FULL (3); PLOS ONE FULL (3); nhs.uk, who.int, pib.gov.in, en.wikipedia, doi.org at 2 (one slot); NHS cold-sores URL and WHO HSV URL FULL (2) — use another official health source (e.g. medlineplus.gov, a state health service); Jankowiak 2015 (46% of 168 cultures) already used by live kiss-day-2027 for the same point — do not reuse. Run `capcheck.mjs` and `jcheck.mjs`
   before finishing — siblings write in parallel.
   Journals the Valentine-week batches leaned on hardest (prefer others): PLOS ONE, Scientific Reports, PNAS, Foods,
   Behavioral Sciences, BMC Psychology, IJERPH, BMC Public Health, J Exp Psychol Gen, JPSP. Wiley journals and

@@ -12,3 +12,10 @@ Build: `build-plan.py` (writes PLAN.json, batch.json, BRIEF.md, scaffold copies 
 Each batch dir has `existing-<day>-slugs.txt` (all earlier slugs for that day, disk or LIVE only).
 
 ## Writers / reviewers
+- Wave 1 launched 2026-12-21: kiss-b2 writers A–F (6 concurrent). Queue: kiss G–J, then rose A–J, then teddy A–J; reviewers per cluster after.
+- kiss A done: how-many, pictures, meaning, hindi, tier-list. PMC3016097 + Gutenberg 27827 at URL cap 2. 5 types rows share 6+ top-10 URLs (recorded). hindi: no OA paper (structural). serp-ddg returned nothing; 1 WebSearch per row.
+- kiss C done: lips, how-to, chocolate, valentine-week, ka-reply. nhs.uk + cdc.gov FULL (3). REVIEW: chocolate uses 2 Raksha Bandhan facts (check forced) + Wikipedia for facts + doi.org Wiley abstract-only; valentine-week doi.org Wiley; slug stop-word fails structural.
+- kiss F done: crush, him, mother, baby-boy, LDR-gf. REVIEW: LDR-gf uses 3 facts (check not forced); EJIHPE MDPI Lisbon older men (relevance?).
+- kiss E done: wishes-link, card-ideas, greeting-card, ai-photo-editing, wish-kaise-kare. card-ideas/greeting-card 9 FAQs (OK ≥8). Swap test failed on all 5 (generic research) — REVIEW. India Post: 24 Speed Post 6 metros book by Fri 12 Feb; 48 Speed Post by Thu 11 Feb. OA papers on-subject largely used up by earlier Valentine posts.
+- kiss B done: bible, writing, wedding, give-boyfriend, girlfriend. PLOS ONE FULL (3). REVIEW: writing reuses Gilbert White 1763 letter (valentine-b5 valentines-day-words, same point) — ruling needed; girlfriend uses 2 facts (check forced).
+- kiss D done: images-gf, good-morning, good-night, radha-krishna, ai-image-prompt. cdc.gov at 3 (cap). good-morning uses 3 facts + USNO sunrise (swap test failed) — REVIEW forced facts. BRIEF §2 Kiss Premium text has features beyond template-spec (voice/letter/strip) — template-spec wins; reviewers check.
