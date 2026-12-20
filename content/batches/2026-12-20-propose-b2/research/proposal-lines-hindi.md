@@ -45,3 +45,11 @@ Keyword: proposal lines in hindi (anchor: same). Writer C, batch 2026-12-20-prop
 ## Notes
 - Brief said nothing false that this post relies on. Propose Day 2027 = Monday 8 Feb (python datetime; 50 days from 20 Dec 2026).
 - No native-speaker review; stated in the body.
+
+## Phase 8 remediation (20 Dec 2026)
+- Phase 8 (20 Dec 2026): the one facts.md line the writer used was cut as a forced figure (orchestrator ruling), so factsUsed is empty and the 3-fact gate fails honestly; facts.md has no Propose Day or per-language data.
+- Phase 8: Kellogg §259's remark that तू can turn contemptuous was considered for the table but left out, because teddy-day-wishes-girlfriend-hindi already cites §259 for that point; this post uses §259 only for मैं over हम and for तुम as a plural used for one person.
+- Phase 8 findpapers.mjs queries 'Hindi pronoun aap tum politeness' and 'Hindi honorific address forms' returned Routledge and SAGE Open items (banned) and closed De Gruyter titles; the scholarly item passes on Kellogg (1893) and Platts (1884), public-domain scholarly works, as the brief allows for language rows.
+- Phase 8 overlap check against live propose-day-quotes-in-hindi, propose-day-wishes-in-hindi, propose-message-in-hindi and propose-girlfriend-in-hindi: no shared line, H2 or table design (table rebuilt as a writing-to/word/verb-ending/source grid); ngram 0.
+- Body words after Phase 8: 1781 (plain split).
+- Phase 8 word checks (fetched 20 Dec 2026): Platts प्रिय (p. 259: beloved, dear; priya-tam dearest, sweetheart, husband), Platts شادی (p. 716: pleasure, delight, joy, rejoicing, festivity; marriage), Platts آپ (pron. rever.: You, Sir), Kellogg 1893 §259 djvu text ("The singular of the 1st person is to be preferred, in High Hindi…"). All match the post.

@@ -260,11 +260,15 @@
       "weakCount": "10 of 10 weak for this intent: 3 dictionary entries, 5 Wikipedia/radio-bulletin pages and 2 off-intent essays; no page in the US-index top 10 offers Bengali proposal lines at all"
     },
     "structuralLimitations": [
-      "Only one current facts.md line (38.5% password) bears on the reader's choice, and it is worded conditionally because template-spec.md does not say whether the Propose Day templates offer a password; the 3-fact gate fails honestly.",
+      "Phase 8 (20 Dec 2026): the one facts.md line the writer used was cut as a forced figure (orchestrator ruling), so factsUsed is empty and the 3-fact gate fails honestly; facts.md has no Propose Day or per-language data.",
       "The US-index SERP returned almost no on-intent pages; the WeddingWire Bengali section was read as the nearest on-intent competitor.",
       "No peer-reviewed paper on Bengali romantic address was found: findpapers.mjs 'Bengali pronoun address tumi apni', 'Bengali address terms sociolinguistics' and Crossref 'Bangla honorific pronoun address' returned nothing on point. Pal et al. (2019) is used for one narrow point and only its abstract was readable (Europe PMC full text returned HTTP 500; PMC page served a captcha).",
       "Mayar Khela's 1888 date comes from Wikipedia's list of Tagore's works (read via the API), not from the Wikisource page, which prints the Gitabitan 1993 edition page numbers.",
-      "No native speaker reviewed the lines."
+      "No native speaker reviewed the lines.",
+      "Phase 8: Mayar Khela membership verified on bn.wikisource (গীতবিতান/গীতিনাট্য ও নৃত্যনাট্য/মায়ার খেলা contains the song) and the 1888 date on Wikipedia's list of Tagore's works; the Prem 142 text matches the post word for word.",
+      "Phase 8: table row for কেহ corrected — Wiktionary glosses it 'someone' (কেহ নাই = no one), with কেউ as its other form; the draft had glossed it 'no one'.",
+      "Phase 8 findpapers.mjs queries 'Bengali pronoun honorific tumi apni' and 'Bengali address terms politeness' found Mukherjee et al. (EMNLP 2025, open access) on Bengali/Hindi honorifics, but live propose-day-wishes-in-hindi already uses it for the honorific point, so it was not swapped in; Pal et al. (2019) stays as a narrow, abstract-only pointer.",
+      "Phase 8: ngram flags only the song title 'আমার পরান যাহা চায়', shared with valentines-day-captions-in-bengali and rose-day-quotes-for-girlfriend-in-bengali; it is a public-domain title, and this post quotes the later consent verses for a different point. No shared line, H2 or table with live propose-day-quotes-in-bengali."
     ],
     "auditReport": {
       "passed": [
@@ -327,7 +331,7 @@
           "why": "Structural: no first-party measurement exists for Bengali word forms; a platform-wide column would not measure these rows. Closes with Propose Day 2027 page data."
         }
       ],
-      "honestAssessment": "The US-index top 10 has no Bengali proposal lines at all, and the nearest on-intent page prints untranslated quotes with 'Anonymous' attributions, so original lines in script, Roman and English, sorted by tumi/apni, plus a verified Tagore song with a built-in release, fill a real gap. It carries one first-party fact, no native-speaker review and a young domain, so expect months before it surfaces."
+      "honestAssessment": "The US-index top 10 has no Bengali proposal lines, so original lines in Bengali script, Roman and English sorted by আপনি/তুমি, a cholit-versus-song-form table and Tagore's 'আমার পরান যাহা চায়' (Gitabitan, Prem 142; Mayar Khela, 1888), verified on Wikisource with its consent verse, fill a real gap. Its one paper (Pal et al. 2019) is abstract-only and tangential, it has no first-party fact and no native-speaker review, and a young domain means months before it surfaces."
     },
     "generatedAt": "2026-12-20T10:53:22.104Z"
   }

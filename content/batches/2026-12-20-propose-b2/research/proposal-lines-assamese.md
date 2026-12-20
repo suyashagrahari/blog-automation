@@ -27,3 +27,12 @@ Keyword: proposal lines in assamese (anchor: same). Writer C. Written 2026-12-20
 
 ## Notes
 - Propose Day 2027 = Monday 8 Feb (python). Assamese sentences composed from dictionary-checked words; no native-speaker review — flagged in body, audit and report as the main risk for this row.
+
+## Phase 8 remediation (20 Dec 2026)
+- Phase 8 (20 Dec 2026): the one facts.md line the writer used was cut as a forced figure (orchestrator ruling), so factsUsed is empty and the 3-fact gate fails honestly; facts.md has no Propose Day or per-language data.
+- Phase 8: lines 5 and 7 rewritten to drop সূৰ্যাস্ত and দূৰত্ব, which neither Wiktionary nor Xobdo lists; line 10 now ends on Wiktionary's attested 'বিয়া হ'বানে'; Roman made consistent with the stated স→x / চ→s convention (xonman, xiddhantotu, sah).
+- Phase 8: Xobdo (xobdo.org, community dictionary, reachable) added to verify মান্তি, সংগী, খৰখেদা, হেঁচা, মুখামুখি and ওচৰ; Xobdo records আপোন মানুহ as 'kin, relative', so the post now ties it to a marriage ask, not a first ask. Native review is still owed.
+- Phase 8: the peer-reviewed/scholarly item moved to failed — Wiktionary and Xobdo are not scholarly; Bronson 1867's OCR has no Assamese-script characters.
+- Phase 8 overlap check against live propose-day-wishes-in-assamese (its 11 lines and send-route table): no shared line; this post's table is now a closeness ladder, distinct from the Hindi sibling's grid; ngram 0.
+- Body words after Phase 8: 1615 (plain split).
+- Phase 8 word checks (fetched 20 Dec 2026): Wiktionary নে, নহয়, মৰমৰ, জান, আপোন, মৰমলগা, মৰমিয়াল, বিয়া, মৰম, হিয়া, সন্মান, পঠিওৱা, উত্তৰ, বিচৰা, হেঁচা, জীৱন, বিহু, ব্ৰহ্মপুত্ৰ, সন্ধিয়া, কটোৱা; Xobdo মান্তি, সংগী, খৰখেদা, হেঁচা, মুখামুখি, ওচৰ, বন্ধুত্ব, আপোন মানুহ, দূৰ. Not found in either: দূৰত্ব, সূৰ্যাস্ত, সদায় (cut).

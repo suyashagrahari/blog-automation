@@ -30,3 +30,12 @@ Keyword: proposal lines in bengali (anchor: same). Writer C. Written 2026-12-20.
 
 ## Notes
 - Propose Day 2027 = Monday 8 Feb (python). No native-speaker review (stated).
+
+## Phase 8 remediation (20 Dec 2026)
+- Phase 8 (20 Dec 2026): the one facts.md line the writer used was cut as a forced figure (orchestrator ruling), so factsUsed is empty and the 3-fact gate fails honestly; facts.md has no Propose Day or per-language data.
+- Phase 8: Mayar Khela membership verified on bn.wikisource (গীতবিতান/গীতিনাট্য ও নৃত্যনাট্য/মায়ার খেলা contains the song) and the 1888 date on Wikipedia's list of Tagore's works; the Prem 142 text matches the post word for word.
+- Phase 8: table row for কেহ corrected — Wiktionary glosses it 'someone' (কেহ নাই = no one), with কেউ as its other form; the draft had glossed it 'no one'.
+- Phase 8 findpapers.mjs queries 'Bengali pronoun honorific tumi apni' and 'Bengali address terms politeness' found Mukherjee et al. (EMNLP 2025, open access) on Bengali/Hindi honorifics, but live propose-day-wishes-in-hindi already uses it for the honorific point, so it was not swapped in; Pal et al. (2019) stays as a narrow, abstract-only pointer.
+- Phase 8: ngram flags only the song title 'আমার পরান যাহা চায়', shared with valentines-day-captions-in-bengali and rose-day-quotes-for-girlfriend-in-bengali; it is a public-domain title, and this post quotes the later consent verses for a different point. No shared line, H2 or table with live propose-day-quotes-in-bengali.
+- Body words after Phase 8: 1738 (plain split).
+- Phase 8 word checks (fetched 20 Dec 2026): Wiktionary কেহ (someone; alt. form কেউ), ভালোবাসা (ভালো good + বাসা to feel); Prem 142 text incl. রহিব, তোমারে, নাহি, কেহ; Pal et al. abstract via Europe PMC REST (Kolkata memory clinic, 42 AD patients, honorific use as recognition measure).

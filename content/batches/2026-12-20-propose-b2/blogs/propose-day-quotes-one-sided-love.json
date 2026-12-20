@@ -185,9 +185,7 @@
       "https://subhsandesh.in/happy-propose-day-premium",
       "https://subhsandesh.in/happy-propose-day-ultra"
     ],
-    "factsUsed": [
-      "38.5% of creators password-protect their page before sharing it (2,000 of 5,199) — measured 2026-09-24"
-    ],
+    "factsUsed": [],
     "sources": [
       {
         "url": "https://europepmc.org/article/PMC/PMC11117554",
@@ -229,12 +227,13 @@
       "weakCount": 8
     },
     "structuralLimitations": [
-      "Only one facts.md line (password share) bears on this reader; there is no Propose Day or rejection data, so the 3-fact gate fails honestly.",
+      "No facts.md line is used: the 38.5% password line was cut in remediation as forced (it did not answer the reader); facts.md has no Propose Day, confession or rejection data, so the 3-fact gate fails honestly.",
       "No ranking page targets one-sided love; the SERP is the generic Propose Day quotes cluster shared with sibling rows (8+ shared URLs).",
       "Langeslag 2024 was used in promise-day-ideas-girlfriend for the \"love is controllable / positive reappraisal\" point; this post uses only the \"love need not be dyadic\" and \"negative effects\" points.",
       "Behavioral Sciences is an MDPI journal the Valentine-week batches leaned on; no OA non-banned empirical paper on unrequited love was found (Bringle et al. 2013 is SAGE; Baumeister et al. 1993 not OA; Frontiers humorous-coping paper banned). Queries recorded in the research brief.",
       "Yeats: the Gutenberg copy is the 1903 fourth edition; the first-edition year is not stated in the body because we did not verify it at a source we read.",
-      "PIB is the one generic government source. A different PIB release from the sibling emotional-quotes post is cited so the helpline point does not reuse a URL."
+      "PIB is the one generic government source. A different PIB release from the sibling emotional-quotes post is cited so the helpline point does not reuse a URL.",
+      "Phase 8 remediation (2026-12-20, cluster E): all 24 word counts recounted; two confess lines rewritten (a coffee invitation and a 'no pressure' line near-duplicated the copy-paste sibling). Unmeasured claim 'every proposal guide skips this' removed. Yeats text verified verbatim at Gutenberg #32233; title page reads 'Elkin Mathews ... MDCCCCIII, Fourth Edition' (1903, pre-1929) and Gutenberg's catalogue marks it public domain in the USA and gives Yeats 1865-1939, so the poem is also out of copyright in India; the body now says this. PIB PRID=2118790 (4 Apr 2025) re-verified: 14416, 24x7, 53 cells, 36 States/UTs, 20 languages. Langeslag quotes re-verified in full text. An immediate-danger line now precedes the helpline."
     ],
     "auditReport": {
       "passed": [
@@ -290,14 +289,14 @@
       "failed": [
         {
           "item": "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
-          "why": "Structural: only the password-protection line genuinely bears on one-sided love; facts.md has no Propose Day, confession or rejection data. Closes only with new first-party data on unsent or private pages."
+          "why": "Structural: zero facts.md lines genuinely bear on one-sided love; the password line was cut as forced. facts.md has no Propose Day, confession or rejection data. Closes only with first-party data on unsent or private pages."
         },
         {
           "item": "At least one table column uses first-party data",
           "why": "Structural: the send/keep/let-go table counts our own lines; no facts.md figure measures these paths."
         }
       ],
-      "honestAssessment": "Every page ranking for this keyword ignores one-sided love, so a post that splits lines into send, keep and let go, teaches how to accept a no and links a helpline answers the query the others dodge. Authority is the obstacle: WeddingWire and India TV outrank on domain, and with one first-party fact the post relies on being the only useful answer."
+      "honestAssessment": "On four ranking pages we checked on 20 Dec 2026, none of 183 lines addressed love that is not returned, so lines split into send, keep and let go, rules for taking a no, a verified public-domain Yeats couplet and a verified helpline answer the query the others ignore. The scholarly support is one narrative review (no new data), there is no first-party data, and WeddingWire and India TV outrank on domain, so it relies on being the most useful answer."
     },
     "generatedAt": "2026-12-20T16:00:00.000Z"
   }

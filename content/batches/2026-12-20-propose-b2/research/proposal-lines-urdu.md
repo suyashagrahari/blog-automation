@@ -38,3 +38,11 @@ Keyword: proposal lines in urdu (anchor: same). Writer C. Written 2026-12-20.
 
 ## Notes
 - Propose Day 2027 = Monday 8 Feb (python). No native-speaker review (stated in body).
+
+## Phase 8 remediation (20 Dec 2026)
+- Phase 8 (20 Dec 2026): the one facts.md line the writer used was cut as a forced figure (orchestrator ruling), so factsUsed is empty and the 3-fact gate fails honestly; facts.md has no Propose Day or per-language data.
+- Phase 8: the couplet 'عشق پر زور نہیں…' was replaced by 'جان تم پر نثار کرتا ہوں / میں نہیں جانتا دعا کیا ہے؟' from the same ghazal (verified on ur.wikisource, oldid 10487) because valentine-day-shayari-for-wife already quotes the former in full; the former's ghazal page is now cited only to flag shortened versions. Platts نثار added as the gloss source (6 outbound links).
+- Phase 8 findpapers.mjs queries 'Urdu politeness adab register' and 'Urdu honorifics address': Kumar 2017 (closed, already used for the same point), a UC Press adab chapter (closed), nothing open-access and allowed.
+- Phase 8 overlap check against live propose-day-wishes-in-urdu (its Platts-sense pronoun table and line set), love-proposal-short-lines and love-proposal-lines-in-kannada: no shared line, H2 or table design; ngram 0.
+- Body words after Phase 8: 1785 (plain split).
+- Phase 8 word checks (fetched 20 Dec 2026): Platts ادب, اجازت, مدعا, رضا (will; approval; consent, assent), احترام (respect), نثار (offering; sacrifice), ham-safar (fellow-traveller, under هم). Both Ghalib couplets match ur.wikisource word for word.
