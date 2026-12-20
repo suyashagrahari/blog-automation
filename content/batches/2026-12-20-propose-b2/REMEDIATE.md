@@ -86,3 +86,6 @@ Rules:
   post's layout must be rebuilt, not only reworded; factsUsed is never forced.
 - Language rows: retry for an allowed OA paper before calling the OA item structural; record queries. Native review stays owed.
 - "first-party table column" is structural in nearly every post — leave it with a precise why.
+
+- Orchestrator (2026-12-20): writers converged on the same template-section H2 and an "add a password" closing line — make both distinct per post. Forced facts.md figures (miss-you letters, 48.3% phones, 38.5% password, touch-device) are cut unless they answer the reader; 0–2 facts is an honest structural fail.
+- Ruling: a public-domain line already quoted in an earlier Valentine-week post may stay only if it makes a different point and is not the post's centrepiece; otherwise swap for a fresh PD line.
