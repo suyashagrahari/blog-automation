@@ -49,3 +49,13 @@ Each batch dir has `existing-<day>-slugs.txt` (all earlier slugs for that day, d
 - rose J done: gujarati, assamese (needs native reader), bangla gf (Wiktionary-only sources), marathi bf, shayari-english. OWNER: Assamese native review first.
 - Review rose B done. FINAL-CHECK: messages-fiance cites NFHS-6 63.6% women phone ownership from an Indian consulate page (check source quality).
 - rose I done: tamil quotes/bf wishes, malayalam, kannada quotes/gf wishes. ALL 50 rose drafts written. irjt URL at cap; wiley at 3.
+- Review rose D done: 3rd links added (nhm.gov.in peer-educator books).
+- Review rose E done.
+- teddy C done: gift-quotes, message-her, gift-captions, captions-instagram, captions-girls. REVIEW: gift-quotes/message-her no scholarly source & subject test fail; verify 'Bulchevy's Book of English Verse' on gutenberg; captions SERP overlaps.
+- Review rose G done.
+- teddy B done: kids, best-friend, chocolate, big-size, light. Sci Rep FULL. REVIEW: big-size research thin (PeerJ spider analogy).
+- Review rose F done: forced facts cut; Marathi now has Stewart 2026 OA.
+- Review rose H done. FINAL-CHECK: rose-day-shayari-hindi-2-line H1 changed — confirm keyword still in H1.
+- Review rose J done (Tagore Sonar Tori couplets added to bangla gf).
+- Review rose I done: IRJT/IOR Press dropped as dubious; ಗುಲಾಬಿ≠pink fixed. ALL 50 rose reviewed.
+- teddy D done: valentines, india, gift-photo, card-messages, inspirational. REVIEW MUST: valentines cites Close & Zinkhan 2006 via SSRN (Elsevier-owned = BANNED) — replace with journal version or other source. bis.gov.in 1 slot left.
