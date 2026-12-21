@@ -46,3 +46,6 @@ Each batch dir has `existing-<day>-slugs.txt` (all earlier slugs for that day, d
 - Review rose A done: doi.org removed batch-wide (was 4); forced facts cut; Wiley + Collabra at 3.
 - rose H done: hindi 2-line, shayari-bf (Subhadra Kumari Chauhan Mukul 1930 — d.1948, PD in India since 2009), emotional hindi, all-of-you (Tamaddun small journal), wishes-bf hindi.
 - Review rose C done.
+- rose J done: gujarati, assamese (needs native reader), bangla gf (Wiktionary-only sources), marathi bf, shayari-english. OWNER: Assamese native review first.
+- Review rose B done. FINAL-CHECK: messages-fiance cites NFHS-6 63.6% women phone ownership from an Indian consulate page (check source quality).
+- rose I done: tamil quotes/bf wishes, malayalam, kannada quotes/gf wishes. ALL 50 rose drafts written. irjt URL at cap; wiley at 3.
