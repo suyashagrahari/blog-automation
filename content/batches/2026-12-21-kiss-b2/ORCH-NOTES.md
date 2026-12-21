@@ -26,3 +26,12 @@ Each batch dir has `existing-<day>-slugs.txt` (all earlier slugs for that day, d
 - kiss J done: bengali shayari/gf/wife, odia shayari, nepali gf. All 50 kiss drafts except H. Reviews start (cluster = writer group).
 - Review kiss B done: Gilbert White cut (same point as valentine-b5); all facts cut as forced; Premium descriptions fixed to template-spec (BRIEF §2 Kiss Premium text was over-specified — corrected 2026-12-21).
 - kiss H done: 2-line hindi, sad hindi, punjabi shayari/quotes, nepali shayari. telemanas domain at 3. ALL 50 kiss drafts written.
+- Review kiss A done: forced facts cut, Premium fixed; hindi now has Schapper 2019 OA.
+- Review kiss C done. FINAL-CHECK: types-of-kisses-chocolate now cites Hershey Community Archives (brand-affiliated; BRIEF bans a gift brand's own site) — decide at final check (replace or justify as archive history only).
+- rose C done: emotional, one-line, kids, copy-paste, status-sad. PLOS ONE FULL in rose-b3. REVIEW: emotional uses 3 facts (apology page share etc — forced?), status-sad 2 miss-you facts.
+- Review kiss D done: all facts cut; Shelley→Tennyson (valentine-b5 used Shelley); CC0 confirmed.
+- Review kiss E done: wishes-link keeps 48.3%/38.5% (answer the link question); swap test structural on all 5.
+- 5-hour usage limit hit (reset 6:40am IST); rose D/E writers + kiss reviews F/H/I paused, resumed via SendMessage after reset.
+- rose E (4/5 before limit): messages-her, letter-gf, gift-message, roses-bf-birthday; book-and-rose-day pending. Sant Jordi 2027 = Fri 23 Apr.
+- rose D (3/5 before limit): ex-gf, ex-bf, proposal-gf; Collabra FULL (3) in rose-b3. REVIEW: ex-gf cites Wiley 403 abstract; ex-bf cites PsyArXiv preprint of Collabra paper.
+- Review kiss G done: facts cut; help lines verified; emoji claim corrected.
