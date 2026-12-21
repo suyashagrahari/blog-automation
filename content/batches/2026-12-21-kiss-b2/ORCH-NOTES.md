@@ -59,3 +59,14 @@ Each batch dir has `existing-<day>-slugs.txt` (all earlier slugs for that day, d
 - Review rose J done (Tagore Sonar Tori couplets added to bangla gf).
 - Review rose I done: IRJT/IOR Press dropped as dubious; ಗುಲಾಬಿ≠pink fixed. ALL 50 rose reviewed.
 - teddy D done: valentines, india, gift-photo, card-messages, inspirational. REVIEW MUST: valentines cites Close & Zinkhan 2006 via SSRN (Elsevier-owned = BANNED) — replace with journal version or other source. bis.gov.in 1 slot left.
+- Second 5-hour limit (reset 11:40am IST): teddy E–J paused; resumed via SendMessage on user 'continue'. teddy F: emotional + daughter done. PLOS ONE at 4 in teddy-b3?? — fix at review.
+- teddy E done: images love/wife/husband/good-morning, photo-editing. REVIEW: images-husband 2 outbound links (fixable); wife Wiley 403 abstracts.
+- teddy F done (wishes-line, ideas-bf, images-hindi after reset).
+- Review teddy A done: Howard 1992 J Consumer Psychology (Erlbaum→T&F, banned) removed from wrap. FINAL-CHECK: grep all 3 batches for Journal of Consumer Psychology / T&F journals.
+- Review teddy B done.
+- teddy G done: LDR bf/gf, shayari gf/husband/love. REVIEW: gf-LDR inherited sibling SERP; shayari-gf uses apology-dashboard facts (forced?); customs only Australia 2008 notice.
+- teddy H done: 2-line, urdu, tamil, malayalam, kannada-husband. ur.wikisource 1 slot left.
+- Review teddy E done.
+- teddy I done: marathi shayari/caption/love-quotes/gf-wishes, nepali. REVIEW: Bhojpuri Gupta 2015 used for Marathi rows (subject test); sameAs Bhojpuri QID unverified.
+- Review teddy C done.
+- Review teddy D done: SSRN removed (author full text instead).
