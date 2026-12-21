@@ -40,3 +40,9 @@ Each batch dir has `existing-<day>-slugs.txt` (all earlier slugs for that day, d
 - Review kiss I done: Farag labelled working paper (peer-reviewed item failed); Rahaman sample corrected.
 - rose E done (book-and-rose-day: Barcelona City Council sources; UNESCO 1995 vs 1996 both reported; Sant Jordi 2027 Fri 23 Apr).
 - rose D done. REVIEW: proposal-quotes-gf and messages-girl at 2 outbound links (fixable: add cap-safe source); en.wikipedia FULL in rose-b3.
+- rose G done: funeral, mom, cartoon, hand-pic, baby photoshoot. egfl PDF at URL cap. REVIEW: cartoon uses 3 facts (check forced).
+- teddy A done: box, packing, wrap, tags, hamper. REVIEW: packing uses 2 Raksha Bandhan facts (forced?); swap test fails all 5; wrap has Wikipedia x2 + paywalled Howard 1992.
+- rose F done: colour meanings hindi/tamil/bengali/marathi/new-beginnings. REVIEW: same 2 facts (22.9% digital bouquet, 48.3% phones) in all 5 — likely forced; Molesworth OCR inference on 2 glosses; Bengali legacy-font decode.
+- Review rose A done: doi.org removed batch-wide (was 4); forced facts cut; Wiley + Collabra at 3.
+- rose H done: hindi 2-line, shayari-bf (Subhadra Kumari Chauhan Mukul 1930 — d.1948, PD in India since 2009), emotional hindi, all-of-you (Tamaddun small journal), wishes-bf hindi.
+- Review rose C done.
