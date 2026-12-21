@@ -35,3 +35,8 @@ Each batch dir has `existing-<day>-slugs.txt` (all earlier slugs for that day, d
 - rose E (4/5 before limit): messages-her, letter-gf, gift-message, roses-bf-birthday; book-and-rose-day pending. Sant Jordi 2027 = Fri 23 Apr.
 - rose D (3/5 before limit): ex-gf, ex-bf, proposal-gf; Collabra FULL (3) in rose-b3. REVIEW: ex-gf cites Wiley 403 abstract; ex-bf cites PsyArXiv preprint of Collabra paper.
 - Review kiss G done: facts cut; help lines verified; emoji claim corrected.
+- Review kiss H done: Global Regional Review (HumaPub, fee-based dubious) cut; Muna Madan PD confirmed.
+- Review kiss F done.
+- Review kiss I done: Farag labelled working paper (peer-reviewed item failed); Rahaman sample corrected.
+- rose E done (book-and-rose-day: Barcelona City Council sources; UNESCO 1995 vs 1996 both reported; Sant Jordi 2027 Fri 23 Apr).
+- rose D done. REVIEW: proposal-quotes-gf and messages-girl at 2 outbound links (fixable: add cap-safe source); en.wikipedia FULL in rose-b3.

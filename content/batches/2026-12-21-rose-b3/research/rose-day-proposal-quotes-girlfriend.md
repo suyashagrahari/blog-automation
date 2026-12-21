@@ -26,6 +26,6 @@ Weak: 8/10.
 ## Phase 3 — sources (fetched 21 Dec 2026)
 1. Tennyson, Maud (1855), Gutenberg #56913 (1859 new edition) — Part I XXII quoted; "mine, but mine… For ever and ever, mine"; Part II opens on the duel in which Maud's brother falls.
 2. Raleigh, "The Nymph's Reply to the Shepherd" (1600), Wikisource wikitext via API — "beds of roses … All these in me no means can move".
-3. Wikipedia "Maud, and Other Poems" — entity/date check only (1855), Q6792271.
+3. Wikipedia "Maud, and Other Poems" — date check only (1855), not linked: en.wikipedia.org hit its 3-post batch cap.
 Paper searches and rejections: see structuralLimitations (all OA initiation papers already used across Valentine week for the same point; PMC13880152 favour-asking paper read and rejected on the swap test).
-Outbound links counted by script: 3. ngram: 1 remaining (template proper name).
+Outbound links counted by script: 2 (recorded as a failed audit item). ngram: 1 remaining (template proper name).
