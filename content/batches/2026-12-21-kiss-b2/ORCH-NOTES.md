@@ -70,3 +70,10 @@ Each batch dir has `existing-<day>-slugs.txt` (all earlier slugs for that day, d
 - teddy I done: marathi shayari/caption/love-quotes/gf-wishes, nepali. REVIEW: Bhojpuri Gupta 2015 used for Marathi rows (subject test); sameAs Bhojpuri QID unverified.
 - Review teddy C done.
 - Review teddy D done: SSRN removed (author full text instead).
+- Review teddy F done.
+- teddy J done: odia, bengali, gujarati, wife-hindi, hindi-meaning. ALL 50 teddy drafts written. hi.wikisource FULL.
+- Review teddy H done (Pritchett translations replaced with own glosses; Mir sher exempt ruling).
+- Review teddy G done.
+- Review teddy J done.
+- Review teddy I done. ALL 50 teddy reviewed.
+- Final checks teddy done; REPORT written. All 150 complete.

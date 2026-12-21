@@ -20,9 +20,9 @@
     "keyTakeaways": [
       "This page gives 10 original Marathi Teddy Day love quotes for Wednesday 10 February 2027, 2 for each of 5 pet images.",
       "पाखरू (bird) is neuter, so it suits either partner; मैना and चांदणी are feminine; चिमणा and चिमणी make a male-female pair.",
-      "A 2015 study of 10 Bhojpuri films found wives often avoided a husband's name and used the interjection aji, a pattern the author says is changing.",
+      "Molesworth's 1857 dictionary glosses मैना as \"a kind of Jay\" and lists चांदणी both as a star and as an ornament for a woman's head.",
       "None of the top 5 pages we read on 21 December 2026 printed a Marathi love quote.",
-      "48.3% of SubhSandesh visits come from phones, so every quote is 1 or 2 lines."
+      "Every quote is 1 or 2 lines, so it can go as a single message or a status."
     ],
     "faqs": [
       {
@@ -54,8 +54,8 @@
         "answer": "It depends on him. The two टेडी quotes tease gently about being tough outside and soft inside; if he dislikes public teasing, send them privately instead of posting them."
       },
       {
-        "question": "Why do some couples avoid saying each other's names?",
-        "answer": "In some Indian families a wife traditionally does not say her husband's name. A 2015 study of Bhojpuri found wives using the interjection aji instead, and noted the pattern is changing over time."
+        "question": "Why is चांदणी a love quote for her?",
+        "answer": "Wiktionary marks चांदणी (star) as feminine, and Molesworth's 1857 Marathi-English dictionary lists, besides \"a star\", an ornament worn on a woman's head. Both make it a natural word for her."
       },
       {
         "question": "Can I put a Marathi love quote on a SubhSandesh Teddy Day page?",
@@ -89,14 +89,6 @@
             ]
           },
           {
-            "@type": "Language",
-            "name": "Bhojpuri language",
-            "sameAs": [
-              "https://en.wikipedia.org/wiki/Bhojpuri_language",
-              "https://www.wikidata.org/wiki/Q33268"
-            ]
-          },
-          {
             "@type": "Thing",
             "name": "Valentine's Day",
             "sameAs": [
@@ -106,22 +98,6 @@
           }
         ],
         "citation": [
-          {
-            "@type": "ScholarlyArticle",
-            "name": "Vocative Interjections in Address Forms in Bhojpuri: A Study of Honorifics",
-            "url": "http://pressto.amu.edu.pl/index.php/il/article/view/6914",
-            "datePublished": "2015-12-31",
-            "author": [
-              {
-                "@type": "Person",
-                "name": "Ganesh Kumar Gupta"
-              }
-            ],
-            "publisher": {
-              "@type": "Organization",
-              "name": "Adam Mickiewicz University Poznań (Investigationes Linguisticae)"
-            }
-          },
           {
             "@type": "CreativeWork",
             "name": "पाखरू — Wiktionary (Marathi entry)",
@@ -142,8 +118,8 @@
           },
           {
             "@type": "CreativeWork",
-            "name": "चिमणी — Wiktionary (Marathi entry)",
-            "url": "https://en.wiktionary.org/wiki/%E0%A4%9A%E0%A4%BF%E0%A4%AE%E0%A4%A3%E0%A5%80",
+            "name": "चांदणी — Wiktionary (Marathi entry)",
+            "url": "https://en.wiktionary.org/wiki/%E0%A4%9A%E0%A4%BE%E0%A4%82%E0%A4%A6%E0%A4%A3%E0%A5%80",
             "publisher": {
               "@type": "Organization",
               "name": "Wiktionary"
@@ -151,11 +127,50 @@
           },
           {
             "@type": "CreativeWork",
-            "name": "चांदणी — Wiktionary (Marathi entry)",
-            "url": "https://en.wiktionary.org/wiki/%E0%A4%9A%E0%A4%BE%E0%A4%82%E0%A4%A6%E0%A4%A3%E0%A5%80",
+            "name": "मैना — A Dictionary, Marathi and English (Molesworth, 2nd ed.), p. 667",
+            "url": "https://dsal.uchicago.edu/cgi-bin/app/molesworth_query.py?qs=%E0%A4%AE%E0%A5%88%E0%A4%A8%E0%A4%BE&searchhws=yes&matchtype=exact",
+            "datePublished": "1857",
+            "author": [
+              {
+                "@type": "Person",
+                "name": "J. T. Molesworth"
+              }
+            ],
             "publisher": {
               "@type": "Organization",
-              "name": "Wiktionary"
+              "name": "Digital Dictionaries of South Asia, University of Chicago"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "चिमणी — A Dictionary, Marathi and English (Molesworth, 2nd ed.), p. 285",
+            "url": "https://dsal.uchicago.edu/cgi-bin/app/molesworth_query.py?qs=%E0%A4%9A%E0%A4%BF%E0%A4%AE%E0%A4%A3%E0%A5%80&searchhws=yes&matchtype=exact",
+            "datePublished": "1857",
+            "author": [
+              {
+                "@type": "Person",
+                "name": "J. T. Molesworth"
+              }
+            ],
+            "publisher": {
+              "@type": "Organization",
+              "name": "Digital Dictionaries of South Asia, University of Chicago"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "चांदणी — A Dictionary, Marathi and English (Molesworth, 2nd ed.), p. 277",
+            "url": "https://dsal.uchicago.edu/cgi-bin/app/molesworth_query.py?qs=%E0%A4%9A%E0%A4%BE%E0%A4%82%E0%A4%A6%E0%A4%A3%E0%A5%80&searchhws=yes&matchtype=exact",
+            "datePublished": "1857",
+            "author": [
+              {
+                "@type": "Person",
+                "name": "J. T. Molesworth"
+              }
+            ],
+            "publisher": {
+              "@type": "Organization",
+              "name": "Digital Dictionaries of South Asia, University of Chicago"
             }
           }
         ]
@@ -200,7 +215,7 @@
         ]
       }
     ],
-    "contentMarkdown": "# Teddy Day Quotes for Love in Marathi: Myna, Sparrow and Star\n\nThese are Teddy Day quotes for love in Marathi that call your partner by a picture instead of a name: 10 original lines for Wednesday 10 February 2027, built on four Marathi words from the garden and the night sky, plus the teddy itself. Every line is shown three ways (Marathi script, a Roman spelling, an English meaning) and labelled for her, for him, or for either.\n\nA pet image does two jobs a name cannot. It is private, so it can go on a status or a card without announcing who it is for, and it travels across the awkward rules some families still keep about saying a partner's name aloud. Phones carry 48.3% of the visits SubhSandesh logs, and every quote here is one or two lines so it reads whole on that small screen.\n\n## How couples call each other: what a 2015 study of 10 Bhojpuri films found\n\nMarathi is not the only Indian language where calling a partner is loaded. A 2015 paper by Ganesh Kumar Gupta in [Investigationes Linguisticae, Adam Mickiewicz University's linguistics journal](http://pressto.amu.edu.pl/index.php/il/article/view/6914), studied vocative interjections, the little \"hey\" words before a name, in ten Bhojpuri films and in speech the author observed first-hand.\n\nGupta found that a husband could call his wife with the casual re, while a wife using re to her husband was treated as very offensive outside an argument. Because of a social norm that a woman does not say her husband's name, wives often used only the interjection aji, and the paper notes this pattern between husband and wife is changing with time.\n\nLove quotes sidestep that tangle by naming an image instead of a person. A line that calls someone a myna or a star needs no \"hey\" word and no name, which is why every group below is built around one.\n\n## 4 Marathi words for a beloved, from the garden and the sky\n\nWe checked each word in Wiktionary's Marathi entries, which cite Molesworth, Berntsen and Vaze; Chicago's DSAL site would not load that day, 21 December 2026, so the older dictionaries themselves went unopened. The gender of each word decides who the quote can go to.\n\n- **पाखरू (pākhrū), bird.** [Wiktionary's पाखरू entry](https://en.wiktionary.org/wiki/%E0%A4%AA%E0%A4%BE%E0%A4%96%E0%A4%B0%E0%A5%82) traces it through Old Marathi to Sanskrit पक्षिरूप, \"bird-shape\", and marks it neuter, so \"तू माझं पाखरू\" works for a man or a woman.\n- **मैना (mainā), myna.** [The मैना entry](https://en.wiktionary.org/wiki/%E0%A4%AE%E0%A5%88%E0%A4%A8%E0%A4%BE) marks it feminine and borrowed from Hindi-Urdu मैना, citing page 667 of Molesworth. It is a quote for her.\n- **चिमणी (cimṇī), sparrow.** [The चिमणी entry](https://en.wiktionary.org/wiki/%E0%A4%9A%E0%A4%BF%E0%A4%AE%E0%A4%A3%E0%A5%80) pairs the feminine चिमणी with a masculine चिमणा, which gives a couple their own pair of birds.\n- **चांदणी (cāndṇī), star.** [The चांदणी entry](https://en.wiktionary.org/wiki/%E0%A4%9A%E0%A4%BE%E0%A4%82%E0%A4%A6%E0%A4%A3%E0%A5%80) derives it, through Prakrit, from Sanskrit चन्द्र, \"moon\", and relates it to चांदणे, moonlight.\n\nThe fifth image is borrowed from the day itself: the teddy. Calling a man \"माझा टेडी\" is gentle teasing, and it gives him a pet image of his own.\n\n## 10 Teddy Day quotes for love in Marathi, 2 for each image\n\nEvery quote here is original and written for this page; none is a translation of anything published. Lines for her use feminine verb endings, and lines for him use masculine ones.\n\n### 1. पाखरू: 2 quotes for either partner\n\n> **तू माझं पाखरू आहेस; कितीही दूर उडून जा, संध्याकाळी घरट्यात परत ये.**\n> *Tu majha pakhru aahes; kitihi dur udun ja, sandhyakali gharatyat parat ye.*\n> \"You are my little bird; fly as far as you like, but come back to the nest in the evening.\"\n\n> **पाखराला पिंजरा नको, फांदी हवी; माझं प्रेम तुझी फांदी होऊ दे.**\n> *Pakhrala pinjra nako, phandi havi; majha prem tujhi phandi hou de.*\n> \"A bird needs a branch, not a cage; let my love be your branch.\"\n\n### 2. मैना: 2 quotes for her\n\n> **माझी मैना बोलते कमी, पण तिच्या एका \"हं\"ने माझा दिवस बनतो.**\n> *Majhi maina bolte kami, pan tichya eka \"hm\"ne majha divas banto.*\n> \"My myna says little, but one \"hmm\" from her makes my day.\"\n\n> **मैना, हा टेडी फक्त तुझा; मी नसताना तो तुझ्याशी बोलत राहील.**\n> *Maina, ha teddy phakt tujha; mi nastana to tujhyashi bolat rahil.*\n> \"Myna, this teddy is yours alone; when I'm not around, he will keep talking to you.\"\n\n### 3. चिमणा and चिमणी: 2 quotes for the two of you\n\n> **चिमणा-चिमणीसारखं आपलं घरटं लहान आहे, पण त्यात प्रेम भरपूर आहे.**\n> *Chimna-chimnisarkha aapla gharata lahan aahe, pan tyat prem bharpur aahe.*\n> \"Like a sparrow pair's, our nest is small, but it holds plenty of love.\"\n\n> **चिमणीसारखी तू रोज सकाळी माझ्या मनाच्या खिडकीत येतेस.**\n> *Chimnisarkhi tu roj sakali majhya manachya khidkit yetes.*\n> \"Like a sparrow, you come every morning to the window of my mind.\"\n\n### 4. चांदणी: 2 quotes for her, especially from far away\n\n> **अंधार कितीही असू दे, एक चांदणी पुरते; माझ्यासाठी ती चांदणी तू.**\n> *Andhar kitihi asu de, ek chandni purte; majhyasathi ti chandni tu.*\n> \"However dark it gets, one star is enough; for me, that star is you.\"\n\n> **चांदणी, झोपताना टेडीला घट्ट धर आणि समज की तो मीच आहे.**\n> *Chandni, jhoptana teddila ghatta dhar aani samaj ki to mich aahe.*\n> \"My star, hold the teddy tight as you fall asleep and pretend it is me.\"\n\n### 5. टेडी: 2 quotes for him\n\n> **तू माझा टेडी: दिसायला गंभीर, आतून कापसासारखा मऊ.**\n> *Tu majha teddy: disayla gambhir, aatun kapsasarkha mau.*\n> \"You are my teddy: serious to look at, soft as cotton inside.\"\n\n> **जगासमोर तू कडक, माझ्यासमोर टेडी; आणि मला दोन्ही आवडतात.**\n> *Jagasamor tu kadak, majhyasamor teddy; aani mala donhi aavadtat.*\n> \"Tough in front of the world, a teddy in front of me, and I love both.\"\n\n## Which image suits whom: the 5 compared\n\nThe table sets the five images side by side by grammatical gender, who each quote addresses and what the image says about the person. The genders come from the Wiktionary entries above; the rest is our reading.\n\n| Image | Gender of the word | Quotes here, and for whom | What it says about them | Skip it if |\n|---|---|---|---|---|\n| पाखरू (bird) | Neuter | 2, either partner | Free, always returns | They dislike being called little |\n| मैना (myna) | Feminine | 2, her | Quiet, worth listening to | She talks more than you do |\n| चिमणा / चिमणी (sparrows) | Masculine / feminine pair | 2, the couple | A small, shared home | You do not live together yet |\n| चांदणी (star) | Feminine | 2, her | One light in a dark patch | The relationship is days old |\n| टेडी (teddy) | Loan, used for him | 2, him | Tough outside, soft inside | He hates being teased in public |\n\nThe takeaway: if you are not sure how a partner will take a pet image, पाखरू is the safest choice, because its neuter gender fits anyone and a bird that \"comes home\" flatters rather than teases. Keep the टेडी lines for a man who enjoys being teased.\n\n## Sending a quote on a Wednesday: names, privacy and timing\n\nThis Teddy Day is a Wednesday, mid-week, so many quotes will be read on a commute or at a desk. A pet image is useful there, because a status that says \"माझी मैना\" tells one person everything and tells colleagues nothing.\n\nIf your partner's family still keeps the old rule about names, the bird and star quotes also let a wife write to a husband, or a husband to a wife, without breaking it. That is the same problem Gupta's Bhojpuri study describes, solved with a picture rather than an interjection.\n\n## Love quotes inside a gift: SubhSandesh's 3 Teddy Day pages\n\nA quote can travel on its own, but it can also arrive at the end of a small game. SubhSandesh has three Teddy Day pages, each finishing with a letter where one of these Marathi quotes can sit; they differ in how much the recipient has to do first.\n\n- [The Teddy Day claw-game page](https://subhsandesh.in/happy-teddy-day) lets them work an arcade claw that cannot fail; the teddy it hooks already has the name and outfit you chose, and it hands over your letter. A single मैना or चांदणी quote fits here.\n- [The Teddy House, SubhSandesh's Premium Teddy Day design](https://subhsandesh.in/happy-teddy-day-premium) begins with a parcel: out climbs a bear, and a pastel cottage becomes his home. A heart stirs him awake, your partner names and dresses him, and squeezing his tummy releases your letter; after supper he is tucked in, and when your song's chorus arrives, dozens of tiny teddies drift down and form a heart, with your photo in the middle. The पाखरू nest quote suits its bedtime scene.\n- [Stuffed With You, the Ultra Teddy Day design](https://subhsandesh.in/happy-teddy-day-ultra) hands them a limp, unfilled bear across a tailoring bench. Once stuffed and given a heart, he needs a last stitch, and he opens his eyes just as your chorus lands, and after a cuddle they christen him and sign the adoption form. The टेडी quotes for him, about softness inside, belong here.\n\n## What these 10 quotes cannot promise\n\nNo native Marathi editor has reviewed these lines, and the words were checked in one dictionary source. A pet image that reads as sweet in Pune may read as old-fashioned to someone else, so try each one out loud first.\n\nThe Bhojpuri study is about a neighbouring language and about films as well as speech, so it explains why names can be tricky; it does not measure how Marathi couples talk today. For a partner who wants plain words, a short \"I love you\" in your own voice will beat any image here.\n\n## Sources\n\n- Gupta, G. K. (2015). Vocative interjections in address forms in Bhojpuri: a study of honorifics. Investigationes Linguisticae 32, Adam Mickiewicz University, Poznań. Full text read.\n- Wiktionary, Marathi entries for पाखरू, मैना, चिमणी and चांदणी (undated; read 21 December 2026).\n",
+    "contentMarkdown": "# Teddy Day Quotes for Love in Marathi: Myna, Sparrow and Star\n\nThese are Teddy Day quotes for love in Marathi that call your partner by a picture instead of a name: 10 original lines for Wednesday 10 February 2027, built on four Marathi words from the garden and the night sky, plus the teddy itself. Every line is shown three ways (Marathi script, a Roman spelling, an English meaning) and labelled for her, for him, or for either.\n\nA pet image does two jobs a name cannot. It is private, so it can go on a status or a card without announcing who it is for, and it lets someone shy about names say something tender anyway. Every quote here is one or two lines, brief enough for one message.\n\n## Myna or jay? 4 Marathi words for a beloved, checked against an 1857 dictionary\n\nWe checked each word in Wiktionary's Marathi entries, then went back to Chicago's DSAL site after an earlier failed attempt and opened J. T. Molesworth's *A Dictionary, Marathi and English* (2nd edition, 1857) for three of them. The gender of each word decides who the quote can go to.\n\n- **पाखरू (pākhrū), bird.** [Wiktionary's पाखरू entry](https://en.wiktionary.org/wiki/%E0%A4%AA%E0%A4%BE%E0%A4%96%E0%A4%B0%E0%A5%82) traces it through Old Marathi to Sanskrit पक्षिरूप, \"bird-shape\", and marks it neuter, so \"तू माझं पाखरू\" works for a man or a woman.\n- **मैना (mainā), myna.** [The मैना entry](https://en.wiktionary.org/wiki/%E0%A4%AE%E0%A5%88%E0%A4%A8%E0%A4%BE) marks it feminine and borrowed from Hindi-Urdu मैना, citing page 667 of Molesworth. [Molesworth's own entry](https://dsal.uchicago.edu/cgi-bin/app/molesworth_query.py?qs=%E0%A4%AE%E0%A5%88%E0%A4%A8%E0%A4%BE&searchhws=yes&matchtype=exact) glosses it as \"a kind of Jay\", with the Latin name Gracula religiosa; either way the word is feminine, so it is a quote for her.\n- **चिमणी (cimṇī), sparrow.** [Molesworth's चिमणी entry](https://dsal.uchicago.edu/cgi-bin/app/molesworth_query.py?qs=%E0%A4%9A%E0%A4%BF%E0%A4%AE%E0%A4%A3%E0%A5%80&searchhws=yes&matchtype=exact), on page 285, defines it as a hen-sparrow and lists a cock-sparrow, चिमणा, on the same page, which gives a couple their own pair of birds. He also records चिमणी as a child's toy and a window-shutter button, so keep the bird context the lines below give it.\n- **चांदणी (cāndṇī), star.** [The चांदणी entry](https://en.wiktionary.org/wiki/%E0%A4%9A%E0%A4%BE%E0%A4%82%E0%A4%A6%E0%A4%A3%E0%A5%80) derives it, through Prakrit, from Sanskrit चन्द्र, \"moon\", and relates it to चांदणे, moonlight. [Molesworth's entry](https://dsal.uchicago.edu/cgi-bin/app/molesworth_query.py?qs=%E0%A4%9A%E0%A4%BE%E0%A4%82%E0%A4%A6%E0%A4%A3%E0%A5%80&searchhws=yes&matchtype=exact) on page 277 lists five senses: the first is \"A star\", and the third is an ornament worn on a woman's head.\n\nThe fifth image is borrowed from the day itself: the teddy. Calling a man \"माझा टेडी\" is gentle teasing, and it gives him a pet image of his own.\n\n## 10 Teddy Day quotes for love in Marathi, 2 for each image\n\nEvery quote here is original and written for this page; none is a translation of anything published. Lines for her use feminine verb endings, and lines for him use masculine ones.\n\n### 1. पाखरू: 2 quotes for either partner\n\n> **तू माझं पाखरू आहेस; कितीही दूर उडून जा, संध्याकाळी घरट्यात परत ये.**\n> *Tu majha pakhru aahes; kitihi dur udun ja, sandhyakali gharatyat parat ye.*\n> \"You are my little bird; fly as far as you like, but come back to the nest in the evening.\"\n\n> **पाखराला पिंजरा नको, फांदी हवी; माझं प्रेम तुझी फांदी होऊ दे.**\n> *Pakhrala pinjra nako, phandi havi; majha prem tujhi phandi hou de.*\n> \"A bird needs a branch, not a cage; let my love be your branch.\"\n\n### 2. मैना: 2 quotes for her\n\n> **माझी मैना बोलते कमी, पण तिच्या एका \"हं\"ने माझा दिवस बनतो.**\n> *Majhi maina bolte kami, pan tichya eka \"hm\"ne majha divas banto.*\n> \"My myna says little, but one \"hmm\" from her makes my day.\"\n\n> **मैना, हा टेडी फक्त तुझा; मी नसताना तो तुझ्याशी बोलत राहील.**\n> *Maina, ha teddy phakt tujha; mi nastana to tujhyashi bolat rahil.*\n> \"Myna, this teddy is yours alone; when I'm not around, he will keep talking to you.\"\n\n### 3. चिमणा and चिमणी: 2 quotes for the two of you\n\n> **चिमणा-चिमणीसारखं आपलं घरटं लहान आहे, पण त्यात प्रेम भरपूर आहे.**\n> *Chimna-chimnisarkha aapla gharata lahan aahe, pan tyat prem bharpur aahe.*\n> \"Like a sparrow pair's, our nest is small, but it holds plenty of love.\"\n\n> **चिमणीसारखी तू रोज सकाळी माझ्या मनाच्या खिडकीत येतेस.**\n> *Chimnisarkhi tu roj sakali majhya manachya khidkit yetes.*\n> \"Like a sparrow, you come every morning to the window of my mind.\"\n\n### 4. चांदणी: 2 quotes for her, especially from far away\n\n> **अंधार कितीही असू दे, एक चांदणी पुरते; माझ्यासाठी ती चांदणी तू.**\n> *Andhar kitihi asu de, ek chandni purte; majhyasathi ti chandni tu.*\n> \"However dark it gets, one star is enough; for me, that star is you.\"\n\n> **चांदणी, झोपताना टेडीला घट्ट धर आणि समज की तो मीच आहे.**\n> *Chandni, jhoptana teddila ghatta dhar aani samaj ki to mich aahe.*\n> \"My star, hold the teddy tight as you fall asleep and pretend it is me.\"\n\n### 5. टेडी: 2 quotes for him\n\n> **तू माझा टेडी: दिसायला गंभीर, आतून कापसासारखा मऊ.**\n> *Tu majha teddy: disayla gambhir, aatun kapsasarkha mau.*\n> \"You are my teddy: serious to look at, soft as cotton inside.\"\n\n> **जगासमोर तू कडक, माझ्यासमोर टेडी; आणि मला दोन्ही आवडतात.**\n> *Jagasamor tu kadak, majhyasamor teddy; aani mala donhi aavadtat.*\n> \"Tough in front of the world, a teddy in front of me, and I love both.\"\n\n## Which image suits whom: gender, addressee and risk for 5 images\n\nThe table sets the five images side by side by grammatical gender, who each quote addresses and what the image says about the person. The genders come from the dictionary entries above; the rest is our reading.\n\n| Image | Gender of the word | Quotes here, and for whom | What it says about them | Skip it if |\n|---|---|---|---|---|\n| पाखरू (bird) | Neuter | 2, either partner | Free, always returns | They dislike being called little |\n| मैना (myna) | Feminine | 2, her | Quiet, worth listening to | She talks more than you do |\n| चिमणा / चिमणी (sparrows) | Masculine / feminine pair | 2, the couple | A small, shared home | You do not live together yet |\n| चांदणी (star) | Feminine | 2, her | One light in a dark patch | The relationship is days old |\n| टेडी (teddy) | Loan, used for him | 2, him | Tough outside, soft inside | He hates being teased in public |\n\nThe takeaway: if you are not sure how a partner will take a pet image, पाखरू is the safest choice, because its neuter gender fits anyone and a bird that \"comes home\" flatters rather than teases. Keep the टेडी lines for a man who enjoys being teased.\n\n## Sending a quote on Wednesday 10 February: privacy and timing\n\nThis Teddy Day is a Wednesday, mid-week, so many quotes will be read on a commute or at a desk. A pet image is useful there, because a status that says \"माझी मैना\" tells one person everything and tells colleagues nothing.\n\nIf either family is formal about first names, the bird and star quotes say something tender without using one. Read the line aloud once before it goes; an image that sounds sweet in a private chat can sound odd on a public status.\n\n## A quote at the end of a game: the claw, the Teddy House, the tailor's bench\n\nA quote can travel on its own, but it can also arrive at the end of a small game. SubhSandesh's 3 Teddy Day pages are meant for couples, and each finishes with a letter where one of these Marathi quotes can sit; they differ in how much the recipient has to do first.\n\n- [Teddy Day](https://subhsandesh.in/happy-teddy-day) lets them work an arcade claw that cannot fail; the teddy it hooks already has the name and outfit you chose, and it hands over your letter. A single मैना or चांदणी quote fits here.\n- [Teddy Day ✦ Premium — The Teddy House](https://subhsandesh.in/happy-teddy-day-premium) begins with a box: out climbs a bear, and a pastel house becomes his home. A heart stirs him awake, your partner names and dresses him, and squeezing him releases your letter; after supper he is tucked in, and when your song's chorus arrives, tiny teddies drift down into a heart around your photo. The पाखरू nest quote suits its bedtime scene.\n- [Teddy Day ✦ Ultra — Stuffed With You](https://subhsandesh.in/happy-teddy-day-ultra) hands them a limp, unfilled bear on a tailor's table. Once stuffed and given a heart, he needs a last stitch, and he opens his eyes as your chorus lands; after a cuddle they name him and sign his adoption certificate. The टेडी quotes for him, about softness inside, belong here.\n\n## Before you call her मैना: 3 cautions\n\nFirst, no native Marathi editor has reviewed these lines, and the words rest on Wiktionary plus, for three of them, Molesworth's 1857 dictionary. A pet image that reads as sweet in Pune may read as old-fashioned elsewhere, so try each one out loud.\n\nSecond, an 1857 gloss is not today's usage: \"a kind of Jay\" is not what anyone in Mumbai calls a मैना now. Third, for a partner who wants plain words, a short \"I love you\" in your own voice will beat any image on this page.\n\n## Sources\n\n- Molesworth's Marathi and English dictionary, second edition of 1857, read on DSAL: मैना p. 667, चिमणी p. 285, चांदणी p. 277.\n- Wiktionary, Marathi entries for पाखरू, मैना and चांदणी (undated; read 21 December 2026).\n",
     "readingTime": 8
   },
   "batchMeta": {
@@ -213,15 +228,8 @@
       "https://subhsandesh.in/happy-teddy-day-premium",
       "https://subhsandesh.in/happy-teddy-day-ultra"
     ],
-    "factsUsed": [
-      "48.3% of shared pages are opened on a phone (27,725 of 57,456 views) — measured 2026-09-24"
-    ],
+    "factsUsed": [],
     "sources": [
-      {
-        "url": "http://pressto.amu.edu.pl/index.php/il/article/view/6914",
-        "stat": "Data from 10 Bhojpuri films plus direct observation: a husband may address his wife with \"re\" but a wife using \"re\" to her husband is regarded as very offensive; because a woman does not use her husband's name, wives address husbands with the interjection \"aji\"; the wife-husband pattern is changing with time. Full PDF read (Investigationes Linguisticae vol. 32).",
-        "publishedDate": "2015-12-31"
-      },
       {
         "url": "https://en.wiktionary.org/wiki/%E0%A4%AA%E0%A4%BE%E0%A4%96%E0%A4%B0%E0%A5%82",
         "stat": "पाखरू: neuter noun \"bird\", via Old Marathi from Sanskrit पक्षिरूप (\"bird-shape\")."
@@ -231,12 +239,23 @@
         "stat": "मैना: feminine noun \"myna\", borrowed from Hindi-Urdu मैना; cites Molesworth p. 667."
       },
       {
-        "url": "https://en.wiktionary.org/wiki/%E0%A4%9A%E0%A4%BF%E0%A4%AE%E0%A4%A3%E0%A5%80",
-        "stat": "चिमणी: feminine noun \"sparrow\", paired with masculine चिमणा."
-      },
-      {
         "url": "https://en.wiktionary.org/wiki/%E0%A4%9A%E0%A4%BE%E0%A4%82%E0%A4%A6%E0%A4%A3%E0%A5%80",
         "stat": "चांदणी: \"star\", derived via Prakrit from Sanskrit चन्द्र (\"moon\"); related to चांदणे (\"moonlight\")."
+      },
+      {
+        "url": "https://dsal.uchicago.edu/cgi-bin/app/molesworth_query.py?qs=%E0%A4%AE%E0%A5%88%E0%A4%A8%E0%A4%BE&searchhws=yes&matchtype=exact",
+        "stat": "Molesworth (1857), p. 667: मैना, feminine, \"A kind of Jay, Gracula religiosa\", from Hindustani.",
+        "publishedDate": "1857"
+      },
+      {
+        "url": "https://dsal.uchicago.edu/cgi-bin/app/molesworth_query.py?qs=%E0%A4%9A%E0%A4%BF%E0%A4%AE%E0%A4%A3%E0%A5%80&searchhws=yes&matchtype=exact",
+        "stat": "Molesworth (1857), p. 285: चिमणी, feminine, \"A hen-sparrow\", also a toy and a window-shutter button; चिमणा (same page) \"A cock-sparrow\".",
+        "publishedDate": "1857"
+      },
+      {
+        "url": "https://dsal.uchicago.edu/cgi-bin/app/molesworth_query.py?qs=%E0%A4%9A%E0%A4%BE%E0%A4%82%E0%A4%A6%E0%A4%A3%E0%A5%80&searchhws=yes&matchtype=exact",
+        "stat": "Molesworth (1857), p. 277: चांदणी, feminine, 1 \"A star\"; 3 an ornament for the head of women.",
+        "publishedDate": "1857"
       }
     ],
     "serp": {
@@ -264,12 +283,11 @@
       "weakCount": "10 of 10 have no Marathi love quote; 4 of 10 off-intent."
     },
     "structuralLimitations": [
-      "No native Marathi speaker reviewed the quotes.",
-      "dsal.uchicago.edu timed out on 21 Dec 2026; words verified in en.wiktionary only. Cut as unverifiable: राघू, चिमणा as a lemma (only via चिमणी's gender pair), गप्पा, गप्प in the sense \"quiet\" (Wiktionary lists only \"chatter\"), पुरेसा, शहाणा, साजण, सजण, प्रियतम, संबोधन.",
-      "The Bhojpuri study (Gupta 2015) is about a neighbouring Indo-Aryan language and draws on 10 films plus observation; it is used only to explain why a name can be avoided, not as evidence about Marathi couples. It was cited by navratri-partner-b1 (an October, non-Valentine batch) for honorific patterns.",
+      "No native Marathi speaker reviewed the quotes; that review is still owed.",
+      "Words verified in en.wiktionary on 21 Dec 2026 (DSAL then timed out); DSAL retried in Phase 8 and Molesworth (1857) entries for मैना, चिमणी and चांदणी read. पाखरू is not in Molesworth's index under the spellings tried (पाखरू, पाखरूं, पांखरूं), so it rests on Wiktionary alone. Cut as unverifiable earlier: राघू, गप्पा, पुरेसा, शहाणा, साजण, सजण, प्रियतम, संबोधन.",
+      "Phase 8: Gupta 2015 (Bhojpuri vocatives) removed: it failed the subject test for a Marathi row and was shared with teddy-day-wishes-girlfriend-marathi (swap test). findpapers.mjs queries tried for a Marathi-specific open-access replacement: \"Marathi honorific pronoun address\", \"Marathi address terms kinship\", \"Marathi ukhane name taboo wife husband\", \"Marathi terms of endearment\" — no open-access paper allowed; the public-domain Molesworth dictionary is the scholarly source instead.",
       "Pet-image readings in the table (\"what it says about them\", \"skip it if\") are editorial judgement, labelled as such.",
-      "factsUsed is 1; facts.md has no Teddy Day or love-quote data.",
-      "Wikipedia API HTTP 429 on 21 Dec 2026; sameAs pairs for Marathi language, Teddy bear and Valentine's Day reused from earlier verified posts; Bhojpuri language Q33268 written from memory of the standard QID and NOT verified.",
+      "factsUsed is 0: the one platform-wide line (48.3% phone opens) did not answer the reader's question and was cut in Phase 8; facts.md has no Teddy Day or love-quote data.",
       "SERP from a US-index WebSearch."
     ],
     "auditReport": {
@@ -320,23 +338,20 @@
         "Batch JSON validates against references/article-json-schema.md",
         "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
         "At least 2 sources pass the **subject test** — about siblings / ritual / distance / the language / the platform behaviour, not merely about India or the internet",
-        "At least 1 of those is peer-reviewed or scholarly, and open-access"
+        "At least 1 of those is peer-reviewed or scholarly, and open-access",
+        "Every sameAs in about/mentions verified against the Wikipedia API with its Wikidata QID paired"
       ],
       "failed": [
         {
           "item": "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
-          "why": "Structural: facts.md has no Teddy Day or quote data; only the 48.3% phone-open line bears on quote length and sits in the first 150 words. Closes only with a Teddy Day usage probe."
+          "why": "Structural: facts.md has no Teddy Day, Marathi or love-quote data; the one platform-wide line used before (48.3% phone opens) did not answer the reader and was cut in Phase 8, so 0 are used. Closes only with a Teddy Day usage probe of the production DB (owner-run)."
         },
         {
           "item": "At least one table column uses first-party data",
           "why": "Structural: the table compares pet images by grammatical gender and use; SubhSandesh holds no data on pet names, and a platform-wide column beside these rows would not measure them (BRIEF ruling)."
-        },
-        {
-          "item": "Every sameAs in about/mentions verified against the Wikipedia API with its Wikidata QID paired",
-          "why": "Not verified this session: Wikipedia API returned HTTP 429. Three pairs were copied from earlier verified posts; the Bhojpuri language pair (Q33268) is unverified. Re-run the API check when the limit clears."
         }
       ],
-      "honestAssessment": "It is the only page among those we read with Marathi Teddy Day love quotes, and the only one that organises them by a pet image whose grammatical gender is checked, with a peer-reviewed reason why an image can replace a name. The scholarly source is about Bhojpuri, not Marathi, the lines lack a native editor, and the competing domains carry far more authority, so expect months, not weeks."
+      "honestAssessment": "It is the only page among those we read with Marathi Teddy Day love quotes, and the only one that organises them by a pet image whose gender is checked in Wiktionary and, for three words, in Molesworth's 1857 dictionary. It has no first-party data, no native-speaker review and no peer-reviewed study (a public-domain dictionary stands in), and the ranking news domains carry far more authority, so it is unlikely to outrank them soon; ranking, if any, takes months."
     },
     "generatedAt": "2026-12-21T06:35:48.000Z"
   }
