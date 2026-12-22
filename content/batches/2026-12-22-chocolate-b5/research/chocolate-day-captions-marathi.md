@@ -27,9 +27,9 @@ Fan-out sub-queries → H2s: what Marathi word for caption / which words (H2 1);
 ## Phase 3 — sources (all fetched 2026-12-23)
 1. Berntsen, Marathi Teaching Materials (AIIS 1982–83) via DSAL: मथळा = "headline" (p. 113); गोडवा = "sweetness" (p. 38). DSAL front page confirms bibliographic data.
 2. Molesworth 1857 via DSAL: गोडी (p. 245) senses 1 sweetness ... 5 "a liking, fondness, or taste for"; चव (p. 274) "taste, relish, perception (by the palate, the ear, or the understanding)"; proverb तापल्या पाण्यास चव येत नाहीं "Friendship &c. once destroyed cannot be renewed."
-3. Roark et al., Dakshina dataset, LREC 2020 (aclanthology.org/2020.lrec-1.294, PDF read): Table 1 romanization lexicon "entries per type": mr 2.3, hi 1.8, gu 4.2; romanizations attested by native speakers; no standard Latin orthography.
-- Checked: none of these words/URLs used for the same point in Valentine-week posts (dsal word scan across all batches: मथळा, गोडी, गोडवा, चव unused). Dakshina LREC paper not used in any Valentine post (valentines-day-messages-in-marathi cites a differently titled item; ngram matched only on the title, which the sources list now paraphrases).
-- Rejected: Kirov et al. 2023 Computational Linguistics (full text 403); PBML 2017 back-transliteration (already used in 4 posts elsewhere).
+3. Kirov et al. 2024, Computational Linguistics 50(2):475–534 (aclanthology.org/2024.cl-2.2, full PDF read): Table 1 Marathi 1.5 distinct romanizations per word (words occurring >1 in Dakshina full-sentence romanized dev set); Table 16 best context-aware ensemble WER mr 9.7% (non-contextual 12.6%); "without a standard orthography in the Latin script ... extensive degree of spelling variation".
+- Checked: none of these words/URLs used for the same point in Valentine-week posts (dsal word scan across all batches: मथळा, गोडी, गोडवा, चव unused; Kirov 2024 CL paper unused anywhere — the Kirov in rose-day-quotes-in-hindi is a different 2023 workshop paper).
+- Rejected: Dakshina LREC 2020 (its 2.3-per-word figure already made the same point in valentine-b2/valentines-day-messages-in-marathi); PBML 2017 back-transliteration (same valentine post).
 - findpapers queries: "Marathi English code-mixing social media", "Romanized Marathi transliteration", "Marathi romantic poetry love expression" — no OA peer-reviewed paper on Marathi romantic expression.
 
 ## Angle

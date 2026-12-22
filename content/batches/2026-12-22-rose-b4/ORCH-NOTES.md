@@ -45,3 +45,5 @@ Request (owner, 2026-12-22): "now create rose day choclate day and teddy day cre
 - rose-b4 I done (5): kaise wish kare, dosti, funny shayari, jokes, motivational (Hindi). hi.wikisource FULL. FINDING: ngram.mjs regex strips Devanagari matras → false 8-gram hits on Hindi posts; final check must use a mark-preserving variant. chocolate-b5 A launched.
 - teddy-b4 I done (5): gif/stickers/status video/dp/IG story. faq.whatsapp FULL in teddy-b4. teddy-b5 A launched.
 - rose-b4 J done (5): nepal/korea/uk/national-rose-day/uae. ALL 50 rose-b4 WRITTEN. rose-b5 B launched.
+- chocolate-b4 J done (5): letter gf/love notes/paragraph/wishes website/virtual gift. ALL 50 chocolate-b4 WRITTEN. Reviewer: J passes factsUsed — check facts are not forced (letter/notes/paragraph). chocolate-b5 B launched.
+- teddy-b4 J done (5): poem/letter/paragraph/songs/hashtags. ALL 50 teddy-b4 WRITTEN → all 150 b4 written. Poem quotes Milne 1924 (Milne d.1956: PD in India since 2017; US PD 2020) — ok. teddy-b5 B launched.
