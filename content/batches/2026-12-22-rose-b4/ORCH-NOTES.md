@@ -43,3 +43,5 @@ Request (owner, 2026-12-22): "now create rose day choclate day and teddy day cre
 - teddy-b4 H done (5): adults gifts/sleeping/display/storage/names. Reviewer: check gift-with-name vs name-ideas overlap; avoid Ko 2024 PMC11720695 (5 teddy posts). teddy-b4 J launched.
 - chocolate-b4 I done (5): gif/wallpaper/couple-dp/emoji/stickers. support.apple.com FULL. rose-b5 A launched (first b5 writer).
 - rose-b4 I done (5): kaise wish kare, dosti, funny shayari, jokes, motivational (Hindi). hi.wikisource FULL. FINDING: ngram.mjs regex strips Devanagari matras → false 8-gram hits on Hindi posts; final check must use a mark-preserving variant. chocolate-b5 A launched.
+- teddy-b4 I done (5): gif/stickers/status video/dp/IG story. faq.whatsapp FULL in teddy-b4. teddy-b5 A launched.
+- rose-b4 J done (5): nepal/korea/uk/national-rose-day/uae. ALL 50 rose-b4 WRITTEN. rose-b5 B launched.
