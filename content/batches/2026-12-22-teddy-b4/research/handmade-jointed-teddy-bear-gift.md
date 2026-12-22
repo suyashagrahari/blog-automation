@@ -20,3 +20,8 @@ Nothing in the SERP explains how joints work, which joint type to choose, why jo
 
 ## Checks
 verify-batch: only factsUsed 0 (keyword-in-slug passes for this row). ngram 0 after 5 rounds of template-blurb rewrites. capcheck/jcheck: no caps hit.
+
+## Phase 8 remediation (23 Dec 2026)
+- Removed PMC12240306 (IKEA-effect study): batch bans IKEA-effect citations. Peer-reviewed OA item now failed.
+- findpapers.mjs queries tried: handmade products perceived value; effort heuristic valuation; teddy bear adults attachment; soft toy adults comfort object; craftsmanship perceived love handmade; self-made product valuation; teddy bear; stuffed toys adults; made with love handmade. On-topic OA hits were Frontiers/SAGE (banned) or PLOS ONE (batch cap full).
+- Steiff 1902 history cut to one sentence (teddy-day-meaning owns history). New stuffing section from the same teddymakingtips post (re-read). Bonhams lot 3 (£3,500, 61 cm, pads replaced, bald areas) verified.

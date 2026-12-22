@@ -33,3 +33,7 @@ Angle: only result quoting a free pattern's actual use terms (incl. no Save as P
 
 ## Checks
 verify-batch: only factsUsed 0 (structural). ngram: 0 after rewrites. capcheck/jcheck clean at time of writing.
+
+## Phase 8 remediation (23 Dec 2026)
+- PMC11790931 reframed: teddy-day-craft-ideas cites it for the attention result; this post now cites its Methods inclusion bar (≥1 h/day, 5 days/week, 2 months) and Discussion on motor-skill learning stages (no novices tested).
+- Removed unverifiable claims: "12 inches" (from an unlinked Ravelry listing; the pattern page gives no size) and "ad-free PDF she sells" (not on the page). Licence box re-read: selling finished items allowed with credit; no copying, Reader Mode, Print View, Save as PDF; no factory production.

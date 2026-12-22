@@ -76,3 +76,7 @@ Request (owner, 2026-12-22): "now create rose day choclate day and teddy day cre
 - rose-b5 I done (5): songs/memes/funny captions/attitude/anti. Behav Sci + BMC Psychology FULL in rose-b5. REVIEW PHASE START: rose-b4 A reviewer launched.
 - chocolate-b5 I done (5): how-to-wish/meaning hindi/urdu/japan/us. en.wikipedia FULL chocolate-b5. Review: chocolate-b4 A launched.
 - chocolate-b5 J done (5): stylish name/good morning/good night/radha-krishna/video status. ALL 50 chocolate-b5 WRITTEN. Behav Sci FULL chocolate-b5. Review: teddy-b4 A launched.
+- REVIEW rose-b4 A done: 11 repeated wish ideas rewritten across languages; forced 48.3% cut (urdu); same-point Sahoo 2013 reuse cut (odia); Malayalam/Punjabi gloss errors fixed. Queue: scratchpad/review-queue.txt + nextrev.sh.
+- REVIEW chocolate-b4 A done: 96.3%/38.5% cut everywhere; poster contrast table (dup of teddy poster) replaced with colour-blindness (IJO 2026); repeated H2s renamed.
+- REVIEW teddy-b4 A done: banned IKEA-effect paper removed from jointed-bear (PLAN phenomenon was IKEA effect — DECISION: ban stands; OA-peer-reviewed fail accepted as structural). Unlinked size/vendor claims removed; repeated H2s/FAQs rewritten; PMC11790931 reframed.
+- teddy-b5 J done (5): sali-ji/baby boy/cute quotes/themed gifts/price guide. Sci Rep FULL teddy-b5; bis.gov.in 3. FOR PROMISE/HUG/KISS RUN: ban Puente-Díaz 2026 PMC13603195 (in 25 posts). sali-ji cites Karve 1953 (not PD, d.1970) — reviewer: quotes must be short.
