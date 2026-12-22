@@ -17,7 +17,7 @@ Gaps closed: cards built around revealing a question, private reply card, ₹ co
 
 ## Research
 - V&A O1446850 peepshow valentine c.1840 and O37797 sliding-tab card 1885–1900 — pages and API read.
-- Tsumura & Yamada 2025 PLOS One PMC12240306 — full text (n=40, Japan).
+- Marano et al. 2026 Children PMC13406639 (handwriting review). Tsumura & Yamada 2025 PLOS One PMC12240306 read but dropped (PLOS One at 4 posts in b4).
 - Europe PMC queries (handmade gift love effort; handwritten note perception; greeting card wellbeing; effort gift recipient; handwriting vs typed) found nothing usable and unused.
 
 ## Overlap
