@@ -69,3 +69,4 @@ Request (owner, 2026-12-22): "create all the batch of propose day next 3 batch c
 - b5 review F done: all 5 ≥3 sources; BNS s.78 gender wording corrected; UGC definition corrected; Browning quotes exact. Ruling: BNS PDF in 2 posts for different clauses — OK (at cap 2, statute). Remaining: b5 J + final-fix agent.
 - final-fix done: JLTR removed (Farag 2026 TWPL working paper added, labelled); husband peer-reviewed item moved to failed.
 - b5 review J done: ALL 150 REVIEWED. Reed/Wong switched to unused findings; no SMA notice claim (no official page read).
+- FINAL: all checks clean except structural factsUsed; arranged-marriage + tell-parents Wikipedia sources linked in body (out 2→3); REPORTs written; PR opened.
