@@ -12,3 +12,4 @@ Request (owner, 2026-12-22): "create all the batch of propose day next 3 batch c
 ## Writers (5 rows each, max 6 concurrent; resume a rate-limited one with SendMessage, never relaunch)
 - b3 A–F launched 2026-12-22 (agent ids in the session transcript).
 - b3 A done (5): wishes tamil/telugu/malayalam/kannada/gujarati. facts 2 structural; no PR paper on 3 language rows. b3 G launched.
+- b3 B done (5): punjabi/nepali/odia/assamese/urdu. All 5 used 48.3% phone line — reviewers: check it is not forced. hamropatro Magh URL at 2. b3 H launched.
