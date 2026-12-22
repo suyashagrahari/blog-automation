@@ -72,3 +72,7 @@ Request (owner, 2026-12-22): "now create rose day choclate day and teddy day cre
 - rose-b5 H done (5): under-100/hamper/best friend/fiance/jewellery. OWNER FOLLOW-UP: BIS Oct-2026 brief lists 7 gold caratages + Rs75/article hallmark charge; live propose-b4 (6 grades) and propose-b5 (Rs45) may be stale. rose-b5 J launched.
 - teddy-b5 H done (5): wife bengali (Tagore letter)/wife gujarati (Gandhi)/captions bangla/images marathi/images bengali. REVIEWER: compare 3 Bengali posts with G's husband-bengali. teddy-b5 I launched.
 - teddy-b5 G done (5): kannada gf/bf, telugu gf quotes (Gurajada), nepali gf (Devkota), bengali husband (Tagore Streer Patra). bn.wikisource at 2. teddy-b5 J launched (last writer).
+- Review prompt generator ready: scratchpad/rp.py <batch> <writer> (flags per slug from these notes). Reviews start as writer slots free (b4 first).
+- rose-b5 I done (5): songs/memes/funny captions/attitude/anti. Behav Sci + BMC Psychology FULL in rose-b5. REVIEW PHASE START: rose-b4 A reviewer launched.
+- chocolate-b5 I done (5): how-to-wish/meaning hindi/urdu/japan/us. en.wikipedia FULL chocolate-b5. Review: chocolate-b4 A launched.
+- chocolate-b5 J done (5): stylish name/good morning/good night/radha-krishna/video status. ALL 50 chocolate-b5 WRITTEN. Behav Sci FULL chocolate-b5. Review: teddy-b4 A launched.
