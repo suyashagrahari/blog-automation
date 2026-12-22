@@ -36,3 +36,7 @@ Request (owner, 2026-12-22): "now create rose day choclate day and teddy day cre
 - chocolate-b4 F done (5): card/paper-craft/packing/under-200/props. Sci Rep + en.wikipedia FULL. Reviewer: gift-packing cites fat-bloom PMC11243742 — writer B said earlier posts use it for the same point; check/reframe. chocolate-b4 H launched.
 - rose-b4 G done (5): sister/brother/mother/papa/bhabhi. Slug-keyword fails (PLAN-fixed slugs) accepted as structural, same as propose. Reviewer: bhabhi vs jiju structure parallel. teddy-b4 H launched.
 - chocolate-b4 G done (5): recipes/cake/buffet/games/bouquet. fsis.usda.gov FULL. chocolate-b4 I launched.
+- teddy-b4 F done (5): photo poses, AI prompts, couple/cartoon/good-night images. Reviewer: couple-images uses 38.5% password line — check forced; research thin. rose-b4 I launched.
+- rose-b4 H done (5): jiju/teacher/crush/one-sided/life-partner. ur.wikisource at 2. Reviewer: rerun ngram on bhabhi (shared template phrase). teddy-b4 I launched.
+- teddy-b4 G done (5): bouquet/rose box/voice-recording/heartbeat/name. poison.org FULL. Reviewer: verify kftrj 2026 DOI 10.5805/sfti.2026.28.2.154 resolves and says what's claimed. rose-b4 J launched.
+- chocolate-b4 H done (5): photo-editing/AI prompt/IG story/reel/couple photoshoot. support.google.com FULL; help.instagram.com + ojs.aaai.org at 2. chocolate-b4 J launched.

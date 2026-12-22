@@ -27,7 +27,7 @@ Phase 8 (remediation) is run later by the orchestrator. **Do not spawn agents.**
 - **Caps are per batch** (other batches' usage does not count toward caps) — but the cross-batch rule applies:
   a source used in an earlier Propose / Hug / Kiss / Promise / Teddy / Chocolate / Rose / Valentine post must not be used
   to make the SAME point again. The sister batch (2026-12-22-rose-b4, 2026-12-22-rose-b5, 2026-12-22-chocolate-b4, 2026-12-22-chocolate-b5, 2026-12-22-teddy-b5) is written in parallel — check its `blogs/` too.
-  Live cap notes (orchestrator appends as domains/journals fill): [teddy-b4 FULL: PLOS ONE 3. JEMR at 2.] [ALL: PMC13203665 (self-expansion) is in ~30 posts — do not cite it.] [teddy-b4 FULL: vam.ac.uk (V&A collections) 3, Behavioral Sciences 3.] Over-used across Valentine-week posts (do not cite for
+  Live cap notes (orchestrator appends as domains/journals fill): [teddy-b4 FULL: poison.org 3. ecfr.gov at 2.] [teddy-b4 FULL: PLOS ONE 3. JEMR at 2.] [ALL: PMC13203665 (self-expansion) is in ~30 posts — do not cite it.] [teddy-b4 FULL: vam.ac.uk (V&A collections) 3, Behavioral Sciences 3.] Over-used across Valentine-week posts (do not cite for
   gratitude/affection points): Pala & Güler 2026 BMC Psychology PMC13072604; Bengaluru singlehood paper PMC12183412.
   Also read same-language posts from OTHER Valentine days (rose, kiss, teddy, hug, promise, chocolate, valentine) —
   existing-teddy-slugs.txt lists only Teddy Day posts. Run `capcheck.mjs` and `jcheck.mjs`
