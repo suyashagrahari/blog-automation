@@ -1,0 +1,345 @@
+{
+  "kind": "blog-automation/batch-blog",
+  "version": 1,
+  "article": {
+    "title": "Rose Day Prompt for AI Image Generator: 8 Lines That Get the Stems, Colours and Faces Right",
+    "slug": "rose-day-ai-image-prompts",
+    "excerpt": "Eight copy-ready Rose Day AI image prompts built around what generators get wrong — stem counts and two-colour bouquets — plus how to ask before using their face and how to label the result honestly.",
+    "metaTitle": "Rose Day Prompt for AI Image Generator | 8 Lines + Consent",
+    "metaDescription": "A rose day prompt for AI image generator tools needs 6 slots: rose, stem count, colour per object, setting, light, exclusions. 8 prompts, consent and labels.",
+    "keywords": "rose day prompt for ai image generator, rose day ai image prompt, rose day ai photo prompt, happy rose day ai image, rose day gemini prompt, ai rose image prompt",
+    "canonicalURL": "https://subhsandesh.in/blog/rose-day-ai-image-prompts",
+    "ogType": "article",
+    "tags": [
+      "rose day",
+      "ai image prompts",
+      "valentine week",
+      "consent",
+      "ai labels"
+    ],
+    "keyTakeaways": [
+      "Fill six slots in order: the rose, an exact stem count, one colour per object, the setting, light and frame, and exclusions.",
+      "In GenEval (NeurIPS 2023) the best open model bound two colours to two objects correctly in only 35% of images, and counted 2–4 objects right in 66%.",
+      "Ask before uploading your partner's face: which photo, where it will be seen, drawn or photoreal, and whether the app may have it.",
+      "India's IT Rules, updated 10 February 2026, require platforms to label realistic synthetic content and block deceptive depictions of real people.",
+      "Label what you did (\"our real photo, background changed with AI\"): a 4,976-person study found a bare \"AI-generated\" label cut trust even in true content."
+    ],
+    "faqs": [
+      {
+        "question": "What is a good AI prompt for a Rose Day image?",
+        "answer": "Name the rose (colour, how open it is), an exact small stem count, one colour per object, a real setting such as a steel tumbler or a hostel door, the light and frame, and end with exclusions like \"no text, no extra flowers, no people\"."
+      },
+      {
+        "question": "Why does the AI give me the wrong number of roses?",
+        "answer": "Counting is a known weak spot. In GenEval, a 2023 benchmark that tested counts of two to four objects, Stable Diffusion XL got the count right in 39% of images and DeepFloyd IF-XL in 66%. Keep the number small, count before sending, or add stems in an editor."
+      },
+      {
+        "question": "How do I get a red rose and a white rose without the colours mixing?",
+        "answer": "Describe each flower in its own sentence and say which object holds which colour, then check both in every result. GenEval found the best model of 2023 bound two colours to two objects correctly only 35% of the time, so expect retries."
+      },
+      {
+        "question": "Should I put \"Happy Rose Day\" text inside the prompt?",
+        "answer": "Keep text out of the prompt and add it afterwards in any photo editor, where you control the spelling, font and position. Ask the generator for \"no text\" so it leaves clean space."
+      },
+      {
+        "question": "Can I upload my girlfriend's or boyfriend's photo to make a Rose Day AI image?",
+        "answer": "Only after asking: which photo, where it will be shared, whether they prefer an illustrated look, and whether they are fine with the app processing it. If any answer is no, use a hands-only or no-people prompt, or restyle your own selfie."
+      },
+      {
+        "question": "Is it legal in India to make an AI picture of my partner?",
+        "answer": "India's IT Rules, as updated on 10 February 2026, put duties on platforms: they must block deceptive depictions of real people and non-consensual intimate imagery, and label other realistic synthetic content. A sweet, consented, private picture is a different thing, but keep realistic images of real people private and labelled."
+      },
+      {
+        "question": "Do I have to say my Rose Day picture was made with AI?",
+        "answer": "Say it, and say what the AI did. Research on 4,976 people found a bare \"AI-generated\" label made people trust even true content less, because they assumed no human was involved. \"Our real photo, background changed with AI\" is more accurate."
+      },
+      {
+        "question": "Does ChatGPT mark its images as AI-made?",
+        "answer": "OpenAI's March 2025 announcement says every GPT-4o image carries C2PA metadata identifying it as made by GPT-4o. That label sits inside the file, so the person who receives it will not see it unless they check."
+      },
+      {
+        "question": "Which Rose Day AI prompt is safest to share in a family group?",
+        "answer": "A no-people still life, such as one rose in a steel tumbler or a pressed rose in a diary. Relatives may take a photoreal picture of people at face value once it is forwarded."
+      },
+      {
+        "question": "When is Rose Day 2027?",
+        "answer": "It is on Sunday 7 February 2027, the day that opens Valentine Week."
+      }
+    ],
+    "coverImageQuery": "single red rose steel tumbler window",
+    "coverImagePrompt": "A single half-open red rose standing in a steel tumbler of water on a wooden windowsill, soft early-morning light falling through a window grille, three fallen petals beside it. Photorealistic, shallow depth of field, warm and quiet mood. Clean negative space at the top for a title overlay, 16:9. No text except a small subtle \"subhsandesh.in\" watermark bottom-right.",
+    "contentMarkdown": "# Rose Day Prompt for AI Image Generator: 8 Lines That Get the Stems, Colours and Faces Right\n\nA good rose day prompt for AI image generator tools names six things in order: the rose itself, an exact stem count, the colour of each object, the setting, the light, and what to leave out. Type any \"Happy Rose Day\" wording later in a photo editor, not inside the prompt. Never upload another person's face without asking them first.\n\nMark Sunday 7 February 2027 for Rose Day; from 23 December 2026 that leaves 46 days. The eight prompts below are written around the two jobs image models measurably fumble: counting objects and keeping two colours on the right objects. In GenEval, a 2023 benchmark, the best model tested got two colours onto two objects correctly in only 35% of images.\n\n## A Rose Day prompt in 6 slots, filled in this order\n\nThe prompt pages we read on 23 December 2026 mostly describe a mood (\"romantic\", \"cinematic\") and stop. A model fills every gap with its average rose, usually a glossy florist bloom, so name what makes yours different.\n\n1. **The rose.** \"One half-open red rose, outer petals curled, one dewdrop\" beats \"beautiful rose\".\n2. **The count.** Keep it small. GenEval tested only two to four objects, and scores were already weak.\n3. **One colour per object.** Say which thing is red and which is white, in separate sentences.\n4. **The setting.** A steel tumbler or a hostel door looks like your life, not a stock catalogue.\n5. **Light and frame.** \"Soft 7 am window light, vertical frame\" covers what a phone screen needs.\n6. **Exclusions.** End with \"no text, no watermark, no extra flowers, no people\" as a plain sentence.\n\n## 8 Rose Day AI image prompts to copy and change\n\nEach prompt is a starting point. Swap the colour and the place for ones that belong to you two.\n\n### 1. One rose in a steel tumbler at 7 am\n\n> A single half-open red rose standing in a steel tumbler of water on a wooden windowsill, soft 7 am light through a window grille, three fallen petals, shallow depth of field, photorealistic, vertical frame, no text, no people.\n\nOne object in one colour is the easiest request there is. In GenEval, both leading models drew a single object correctly 97% of the time or more.\n\n### 2. Three stems, counted\n\n> Exactly three long-stemmed yellow roses tied with jute twine, lying across a white cotton bedsheet, morning light, top-down view, photorealistic, square frame, no other flowers, no text.\n\nCount the stems before you send it. For seven or twelve, generate fewer and add the rest in an editor.\n\n### 3. Red and white without the colours swapping\n\n> A glass jar holding red roses only. Next to the jar, one separate small white rose lies on a folded paper letter. Warm evening lamp light, photorealistic, vertical frame, no text.\n\nGiving each colour its own sentence is our workaround, not a measured fix. Expect a few retries, and check both flowers each time.\n\n### 4. A pink rose pressed in a diary\n\n> An open handwritten diary with a flattened pink rose pressed between the pages, faint ink lines with no readable words, warm desk-lamp light, close-up, film photograph look.\n\n\"No readable words\" leaves room for your own line, added afterwards. Pink reads softer than red, which suits a new relationship.\n\n### 5. The rose on a hostel door\n\n> One red rose tucked into the metal handle of a blue hostel room door, a small blank paper tag tied to the stem, corridor tube light, slightly grainy phone-photo look, no people, no text.\n\nIt shows the gesture without showing anybody, which suits a first Rose Day. Match the door colour to the real one and it becomes a private joke.\n\n### 6. Two hands, one rose, in watercolour\n\n> Watercolour illustration of two hands passing one red rose, one wrist wearing a red thread bracelet, soft paper texture, pastel peach background, no faces, no text.\n\nHands and an illustrated style keep the picture clearly unreal. That matters for the rules below.\n\n### 7. Restyle a photo of the rose you actually bought\n\nImage-to-image editing starts from a picture you supply. Upload your own photo of the rose, with no people in it, and type:\n\n> Keep the rose, the vase and the camera angle exactly as in my photo. Change only the background to a softly blurred balcony at sunset and warm the light slightly. Do not add flowers, people or text.\n\nThe real rose stays real, so the picture records something you did. Only the backdrop changes.\n\n### 8. Your own selfie, and nobody else's\n\n> Using my uploaded selfie, show me holding one red rose against my chest on a rooftop at golden hour. Keep my face, skin tone and glasses unchanged, natural colours, vertical frame, no text.\n\nYour own face is yours to restyle. Your partner's face needs the conversation in the section after next.\n\n## Why \"seven red roses\" often comes back wrong: GenEval's 2023 scores\n\n[GenEval](https://proceedings.neurips.cc/paper_files/paper/2023/hash/a3bf71c7c63f0c3bcb7ff67c67b1e7b1-Abstract-Datasets_and_Benchmarks.html), presented at NeurIPS 2023 by Dhruba Ghosh, Hannaneh Hajishirzi and Ludwig Schmidt, checked open text-to-image models with object detectors and agreed with human raters 83% of the time. Its scores line up neatly with what a Rose Day prompt asks for.\n\n| What your Rose Day prompt asks for | GenEval task | Stable Diffusion XL | DeepFloyd IF-XL | What to do |\n|---|---|---|---|---|\n| One rose | Single object | 98% | 97% | Ask as written |\n| A rose of one colour | Colours | 85% | 81% | Name the colour once, plainly |\n| Exactly three stems | Counting (2 to 4 objects) | 39% | 66% | Count, regenerate, or add stems in an editor |\n| A red rose and a white rose | Attribute binding | 23% | 35% | One colour per sentence, check both |\n| A rose to the left of a card | Position | 15% | 13% | Arrange it afterwards by cropping |\n\nThese were open models from 2023, not today's Gemini or ChatGPT, and the authors note recent models had improved. Treat the table as a map of where to look before sending, not a score for any tool you use now.\n\n## Their face in your Rose Day picture: ask first, then read the tool's rules\n\nA photo of your partner is their likeness, and an AI tool processes what you upload. Before adding it, ask four things:\n\n- Which photo may I use, and is anyone else in it?\n- Is this for our chat only, or a status or story others will see?\n- Would you rather be drawn than look photographed?\n- Are you fine with this app having the photo at all?\n\nIf any answer is no, use prompt 6 or 8 instead. A no on Rose Day is an answer, not an obstacle.\n\nOpenAI's [March 2025 announcement of GPT-4o image generation](https://openai.com/index/introducing-4o-image-generation/) says requests involving real people face \"heightened restrictions\", and that every image it generates carries C2PA metadata naming GPT-4o as its source. That label sits inside the file rather than on the picture, so the person you send it to will not see it unless they check.\n\n## Where India's IT Rules draw the line, as updated on 10 February 2026\n\nMeitY's [consolidated IT Rules, updated as on 10 February 2026](https://www.meity.gov.in/static/uploads/2026/02/550681ab908f8afb135b0ad42816a1c9.pdf), define \"synthetically generated information\" as AI-made or AI-altered content that looks real and shows a person or event as if it actually happened. Platforms that offer such tools must block, among other things, non-consensual intimate imagery and content that misrepresents a real person's identity or actions in a way likely to deceive.\n\nOther synthetic content must carry a prominent label and, where feasible, permanent metadata. These duties fall on platforms, not on you, but they show where the line runs: realistic, about a real person, likely to mislead. A photoreal picture of your partner holding a rose they never held sits close to it, so keep it private and say it is AI.\n\n## Say what the AI did: a 4,976-person experiment from 2024\n\nSacha Altay and Fabrizio Gilardi ran two preregistered experiments with 4,976 people in the US and UK, published in [PNAS Nexus in October 2024](https://europepmc.org/article/PMC/PMC11443540). Labelling a headline \"AI-generated\" lowered how accurate people judged it and how willing they were to share it, even when the headline was true or written by a human.\n\nPeople read the bare label as \"made entirely by AI, with no human involved\". The study used headlines, not pictures, but the lesson carries: say what you did. \"Our real photo, background changed with AI\" is honest and keeps credit for your part.\n\n## Where a generated rose stops: SubhSandesh's 3 Rose Day pages\n\nA prompt gives you one still frame. When you would rather they play with a rose than stare at one, SubhSandesh has three Rose Day pages, each sent as one link, and your picture can ride along.\n\nThe [Rose Day page](https://subhsandesh.in/happy-rose-day) takes the least time. A fingertip held on the glass makes a bloom swell open in whichever shade you set, a petal-pulling round of loves-me-not follows, and your note waits under wax. [Rose Day ✦ Premium — The Rose Garden](https://subhsandesh.in/happy-rose-day-premium) grows a whole plot instead: the seed packet is labelled with their name, and once it is torn the shoot wants water and a colour, a petal game runs, a ribbon-tied letter opens, your voice plays, photos of you two become a bouquet, and their yes sets the roses blooming to your song.\n\n[Rose Day ✦ Ultra — Seven Stems, Pressed for Keeps](https://subhsandesh.in/happy-rose-day-ultra) begins at an illustrated roadside rose stall with the clock at 7am. Your partner draws out seven stems and finds a sentence of yours on every tag; after the wrapping come your letter and your recorded voice, and finally the best-loved bloom gets pressed flat in a journal. Seven is the count an image model fumbles; here every stem is there.\n\n## 3 times a phone photo of a real rose beats any prompt\n\nOn 7 February 2027, three situations call for the real thing. In each, skip the generator.\n\n- **The rose is the gift.** If you are handing over a real stem, photograph that one. A generated rose next to a real one looks like a stand-in.\n- **The family group is watching.** Relatives may take a photoreal picture at face value once it is forwarded.\n- **You have ten minutes.** Counting and colour errors mean retries that a two-line handwritten note would not need.\n\nAn AI rose is a fine extra. It should never be the only thing that says you meant it.\n",
+    "readingTime": 8,
+    "structuredData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "@id": "https://subhsandesh.in/blog/rose-day-ai-image-prompts#post",
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Text-to-image model",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Text-to-image_model",
+              "https://www.wikidata.org/wiki/Q113940039"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Rose",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Rose",
+              "https://www.wikidata.org/wiki/Q34687"
+            ]
+          }
+        ],
+        "mentions": [
+          {
+            "@type": "Thing",
+            "name": "Valentine's Day",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Valentine's_Day",
+              "https://www.wikidata.org/wiki/Q37587"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Deepfake",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Deepfake",
+              "https://www.wikidata.org/wiki/Q49473179"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Content Authenticity Initiative",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Content_Authenticity_Initiative",
+              "https://www.wikidata.org/wiki/Q111376432"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Information Technology Rules, 2021",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Information_Technology_Rules,_2021",
+              "https://www.wikidata.org/wiki/Q85769422"
+            ]
+          }
+        ],
+        "citation": [
+          {
+            "@type": "ScholarlyArticle",
+            "name": "GenEval: An object-focused framework for evaluating text-to-image alignment (Ghosh, Hajishirzi & Schmidt, NeurIPS 2023 Datasets and Benchmarks)",
+            "url": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/a3bf71c7c63f0c3bcb7ff67c67b1e7b1-Abstract-Datasets_and_Benchmarks.html",
+            "datePublished": "2023-12",
+            "publisher": {
+              "@type": "Organization",
+              "name": "NeurIPS Proceedings"
+            }
+          },
+          {
+            "@type": "WebPage",
+            "name": "Introducing 4o Image Generation (OpenAI)",
+            "url": "https://openai.com/index/introducing-4o-image-generation/",
+            "datePublished": "2025-03-25",
+            "publisher": {
+              "@type": "Organization",
+              "name": "OpenAI"
+            }
+          },
+          {
+            "@type": "Legislation",
+            "name": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021 — updated as on 10.02.2026 (MeitY)",
+            "url": "https://www.meity.gov.in/static/uploads/2026/02/550681ab908f8afb135b0ad42816a1c9.pdf",
+            "datePublished": "2026-02-10",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Ministry of Electronics and Information Technology, Government of India"
+            }
+          },
+          {
+            "@type": "ScholarlyArticle",
+            "name": "People are skeptical of headlines labeled as AI-generated, even if true or human-made, because they assume full AI automation (Altay & Gilardi, PNAS Nexus 2024)",
+            "url": "https://europepmc.org/article/PMC/PMC11443540",
+            "datePublished": "2024-10-01",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Oxford University Press (PNAS Nexus)"
+            }
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "name": "Rose Day AI image prompts",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "One rose in a steel tumbler at 7 am"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Three stems, counted"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Red and white without the colours swapping"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "A pink rose pressed in a diary"
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "name": "The rose on a hostel door"
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "name": "Two hands, one rose, in watercolour"
+          },
+          {
+            "@type": "ListItem",
+            "position": 7,
+            "name": "Restyle a photo of the rose you actually bought"
+          },
+          {
+            "@type": "ListItem",
+            "position": 8,
+            "name": "Your own selfie, and nobody else's"
+          }
+        ]
+      }
+    ]
+  },
+  "batchMeta": {
+    "keyword": "rose day prompt for ai image generator",
+    "anchorKeyword": "rose day prompt for ai image generator",
+    "angle": "This post wins by being the only checked page that builds Rose Day prompts around measured generator failures (GenEval 2023: counting 39–66%, two-colour binding 23–35%), with a consent conversation before uploading a partner's face, the line India's 2026 IT Rules draw, and label wording backed by a 4,976-person study.",
+    "categorySlug": "valentines-day",
+    "templateUrls": [
+      "https://subhsandesh.in/happy-rose-day",
+      "https://subhsandesh.in/happy-rose-day-premium",
+      "https://subhsandesh.in/happy-rose-day-ultra"
+    ],
+    "language": "en",
+    "factsUsed": [],
+    "sources": [
+      {
+        "url": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/a3bf71c7c63f0c3bcb7ff67c67b1e7b1-Abstract-Datasets_and_Benchmarks.html",
+        "stat": "Full paper read. Table 2: single object SD-XL 0.98 / IF-XL 0.97; colours 0.85 / 0.81; counting (2–4 objects) 0.39 / 0.66; position 0.15 / 0.13; attribute binding 0.23 / 0.35; overall 0.55 / 0.61. GenEval reaches 83% agreement with human annotation. Authors: recent models improved but lack spatial relations and attribute binding; SD-XL fails to improve at counting.",
+        "publishedDate": "2023-12"
+      },
+      {
+        "url": "https://openai.com/index/introducing-4o-image-generation/",
+        "stat": "All generated images come with C2PA metadata identifying them as coming from GPT-4o; \"When images of real people are in context, we have heightened restrictions\"; sexual deepfakes blocked. Read 23 Dec 2026.",
+        "publishedDate": "2025-03-25"
+      },
+      {
+        "url": "https://www.meity.gov.in/static/uploads/2026/02/550681ab908f8afb135b0ad42816a1c9.pdf",
+        "stat": "Rule 2(1)(wa) defines synthetically generated information (appears real; depicts individual or event as indistinguishable from real). Rule 3(3): intermediaries offering such tools must block SGI that is non-consensual intimate imagery, invasive of privacy, or falsely depicts a natural person in a manner likely to deceive; other SGI prominently labelled with permanent metadata where technically feasible (G.S.R. 120(E), 10.02.2026). Definitions and rule 3(3) read.",
+        "publishedDate": "2026-02-10"
+      },
+      {
+        "url": "https://europepmc.org/article/PMC/PMC11443540",
+        "stat": "Two preregistered experiments, US and UK, N = 4,976: labelling headlines AI-generated lowered perceived accuracy and willingness to share regardless of truth or human authorship; effect three times smaller than a \"false\" label; driven by assumption of full AI automation. Abstract read.",
+        "publishedDate": "2024-10-01"
+      }
+    ],
+    "serp": {
+      "method": "serp-ddg.mjs skipped per BRIEF live note. One WebSearch \"rose day prompt for ai image generator India\" on 2026-12-23 (US index, not Google India). Pages read with a node fetch script.",
+      "top10": [
+        "filmora.wondershare.com rose-day-photo-prompt (tool page, ~2,800 words)",
+        "media.io/id rose-day-ai-photo-prompt (Indonesian duplicate)",
+        "media.io rose-day-ai-photo-prompt (tool page)",
+        "media.io/ai/tr valentine-rose-photos (duplicate)",
+        "buildfastwithai.com valentine-roses-photo-prompt (287 words)",
+        "media.io valentine-rose-photos (Gemini prompts)",
+        "filmora.wondershare.com.br duplicate",
+        "media.io/ai/ru duplicate",
+        "media.io/ai/id duplicate",
+        "media.io/it duplicate"
+      ],
+      "weak": 10,
+      "notes": "Measured 2026-12-23. Top 10 is two vendors (Filmora, Media.io) in several languages plus one prompt library; dataconomy.com 2024 guide at #13. Read: Filmora (20+ prompts for Gemini/Nano Banana, upsells its editor, no consent or label note), Media.io prompt page (girl/boy/couple selfie prompts, upload-your-photo flow, no consent note), Media.io valentine-rose-photos (one-click effect), Buildfastwithai (one selfie prompt), Dataconomy 2024 (Bing Image Creator and WOMBO, puts \"Happy Rose Day\" text inside the prompt). Table stakes: copyable prompts, couple/selfie options, lighting words. Gaps closed: why counts and two-colour bouquets fail (with numbers), no-people prompts, consent before uploading a face, India 2026 rules, honest label wording, a no-AI alternative."
+    },
+    "structuralLimitations": [
+      "No Rose Day or AI-image data exists in facts.md; factsUsed is empty and the 3-fact gate fails honestly (BRIEF forbids forcing platform-wide lines).",
+      "SERP is one US-index WebSearch; Google India may rank YouTube or Instagram prompt reels that were not measured.",
+      "The prompts were not run through every tool; they are written to the failure points GenEval measured on 2023 open models, which are older than current Gemini/ChatGPT models — the body says so.",
+      "Altay & Gilardi studied text headlines, not images; the body states this. Only the abstract was read.",
+      "No same-format sibling for Rose Day; nearest analogs are teddy-b4 teddy-day-ai-photo-prompts, chocolate-b4 chocolate-day-ai-image-prompt, kiss-b2 kiss-day-ai-image-prompt and propose-b4 propose-day-ai-prompt. This post uses different sources (GenEval, OpenAI 4o page, MeitY rules PDF, Altay 2024) and a benchmark-score table rather than their tool-rules, failure-fix or consent-case tables."
+    ],
+    "auditReport": {
+      "passed": [
+        "The post contains at least one claim none of the top 5 pages make",
+        "The angle statement is honestly answerable: \"wins by being the only post that ___\"",
+        "Direct answer in the first 150 words, before any context-setting",
+        "Every H2 section answerable standalone in 2–3 sentences",
+        "Paragraphs 2–3 sentences throughout",
+        "At least one specific number, date, price or named source per H2 section",
+        "One comparison table with real values, 3–5 rows",
+        "FAQ with 8–12 naturally phrased questions",
+        "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
+        "H2s map to the fan-out sub-queries identified in Phase 2",
+        "Target keyword in H1, metaTitle, slug, and first 100 words",
+        "metaTitle 50–60 characters, exact keyword in the first five words (hard cap 70)",
+        "metaTitle differs from the H1, uses one separator, and carries a differentiator no competitor could claim",
+        "No banned booster in metaTitle (Best, Top, Ultimate, Complete Guide, Everything You Need to Know)",
+        "No year-stamp on an evergreen title; no brand suffix; one keyword only",
+        "metaDescription 150–160 characters (hard cap 170)",
+        "metaDescription leads with the answer, carries the keyword near the start and at least one number, and has no CTA cliché",
+        "excerpt under 300 characters",
+        "Exactly one H1; no skipped heading levels",
+        "1,500–1,800 words in contentMarkdown excluding FAQs, no padding",
+        "Slug short, hyphenated, lowercase, no stop words",
+        "Slug is not already taken in Strapi",
+        "3–6 outbound links, all fetched and verified to contain the cited fact",
+        "Every outbound fact passes the \"would it stay without the link\" test",
+        "Zero competitor links",
+        "Wikipedia links: 0–2, entities only",
+        "2–4 internal links with descriptive anchor text, placed after value is established",
+        "Every internal link is a real URL from TEMPLATE_LINKS",
+        "At least 2 sources pass the **subject test** — about siblings / ritual / distance / the language / the platform behaviour, not merely about India or the internet",
+        "At least 1 of those is peer-reviewed or scholarly, and open-access",
+        "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
+        "At most 1 generic context statistic (PIB / TRAI / Census / MEA)",
+        "No source URL appears in more than 2 posts in this batch; no domain in more than 3. **One exception: the date/festival reference** (e.g. a panchang for the festival date and muhurat). Every post in a festival batch may verify the same date — that is a fact-check, not a citation, and it has no cap. It only earns a place in `citation` where the post actually states the time; a post that merely mentions the date keeps it out of `sources` and `citation` entirely.",
+        "Any paywalled citation records that only the abstract was read",
+        "No figure, chart, table or substantial passage reproduced from a source",
+        "Sources list with publication dates, omitted where the source publishes none",
+        "At least one section naming a downside, limit, or case where SubhSandesh loses",
+        "keyTakeaways present, 3–5 bullets, each standalone with a number where possible",
+        "structuredData contains no type the renderer already builds, except an @id-matched enrichment block on <canonicalURL>#post",
+        "The enrichment block carries citation mirroring batchMeta.sources one-to-one, plus about and mentions",
+        "Every sameAs in about/mentions verified against the Wikipedia API with its Wikidata QID paired",
+        "An ItemList is present if the body ranks or numbers things, mirroring the H3s in the same order",
+        "No AggregateRating, Review or HowTo anywhere in structuredData",
+        "article.faqs drives the FAQPage the renderer builds, and matches it exactly",
+        "categorySlug matches a real Strapi category slug",
+        "templateUrls all exist in TEMPLATE_LINKS",
+        "Batch JSON validates against references/article-json-schema.md",
+        "No section closely mirrors a competitor page's structure or framing"
+      ],
+      "failed": [
+        {
+          "item": "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
+          "why": "Structural: facts.md has no Rose Day or AI-image data, and no platform-wide line answers how to write an image prompt; the BRIEF forbids forcing one. Re-check if SubhSandesh starts logging image uploads on Rose Day pages."
+        },
+        {
+          "item": "At least one table column uses first-party data",
+          "why": "Structural: the table compares benchmark scores for prompt types; SubhSandesh holds no data on image generation to add a column from."
+        }
+      ],
+      "honestAssessment": "An answer engine has a reason to cite this over the vendor prompt pages that fill the top 10: it explains with dated benchmark numbers why stem counts and two-colour bouquets fail, gives no-people prompts, and adds consent, India's February 2026 labelling rules and evidence-based label wording that none of them carry. It has no first-party data, the benchmark covers 2023 open models rather than today's Gemini or ChatGPT, and the vendors have far more authority, so expect months, not weeks."
+    },
+    "generatedAt": "2026-12-22T21:02:53.000Z"
+  }
+}

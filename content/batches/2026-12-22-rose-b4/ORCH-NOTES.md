@@ -60,3 +60,6 @@ Request (owner, 2026-12-22): "now create rose day choclate day and teddy day cre
 - rose-b5 D done (5): school/kids/at-home/outfit/makeup. PLOS ONE FULL in rose-b5. rose-b5 F launched.
 - QUEUED (user 23 Dec): after the 300 are done (reviewed, PR), start Promise 150 + Hug 150 + Kiss 150 (450), all three tiers linked per post, same pipeline.
 - teddy-b5 D done (5): crush/ex/self-love/sad shayari (PMC12396676 dropped, restructured)/thank-you. teddy-b5 F launched.
+- rose-b5 E done (5): poses/snap/reels/hashtags/DP. 4 posts have 9 FAQs (ok, >=8). support.google.com FULL in rose-b5. rose-b5 G launched.
+- chocolate-b5 E done (5): wife/bf/best-friend/sister/funny shayari. REVIEWER: PMC12662943 in shayari-sister AND wishes-brother — check not same point. chocolate-b5 G launched.
+- teddy-b5 E done (5): advance/group/emoji/radha-krishna/memes. REVIEWER: check wishes-emoji vs teddy-bear-emoji-meaning (both unicode, same batch) for same-point overlap. teddy-b5 G launched.
