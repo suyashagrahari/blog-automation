@@ -1,0 +1,341 @@
+{
+  "kind": "blog-automation/batch-blog",
+  "version": 1,
+  "article": {
+    "title": "Happy Chocolate Day Stylish Name: Milk or Dark Lettering That Still Reads as a Name",
+    "slug": "chocolate-day-stylish-name",
+    "excerpt": "Five copy-paste name styles tested for Chocolate Day 2027: what each turns into under Unicode NFKC, round letters for milk-chocolate people and sharp ones for dark, 12 lines to copy, and why a Hindi name needs an image.",
+    "metaTitle": "Happy Chocolate Day Stylish Name: Copy-Paste Styles Tested",
+    "metaDescription": "Happy Chocolate Day stylish name: 5 copy-paste styles tested for 9 Feb 2027, 4 fold back to plain letters, 12 lines to copy, and why Hindi needs an image.",
+    "keywords": "happy chocolate day stylish name, chocolate day stylish name, chocolate day name style, stylish name for chocolate day, chocolate day fancy text name, chocolate day name font",
+    "canonicalURL": "https://subhsandesh.in/blog/chocolate-day-stylish-name",
+    "ogType": "article",
+    "tags": [
+      "chocolate day",
+      "stylish name",
+      "fancy text",
+      "typography",
+      "valentine week"
+    ],
+    "keyTakeaways": [
+      "Chocolate Day 2027 is Tuesday 9 February; a stylish name is either copy-paste Unicode letters or a name set in a font on an image.",
+      "Of 5 copy-paste styles we tested on 23 December 2026, 4 folded back to plain letters under Unicode NFKC; small capitals did not.",
+      "A bold-script letter takes 4 bytes against 1 for a plain letter, so \"Happy Chocolate Day\" grew from 19 to 70 bytes.",
+      "A 115-person study linked rounded, thin lettering with sweetness and bold, sharp lettering with bitterness: round script for milk-chocolate lovers, heavy Fraktur for dark.",
+      "Unicode 18.0 has styled letters for Latin and Greek only, so a Hindi name such as रिया needs an image made with a Devanagari font."
+    ],
+    "faqs": [
+      {
+        "question": "How do I write my name in a stylish font for Chocolate Day?",
+        "answer": "Either paste styled Unicode letters such as 𝓡𝓲𝔂𝓪 into your message, or type the name in a real font in a design app and save it as an image. Copy-paste works for English names in a text; an image works for any script."
+      },
+      {
+        "question": "Why does my stylish name show as boxes on some phones?",
+        "answer": "The letters come from symbol blocks such as Mathematical Alphanumeric Symbols, and they only appear if the phone's font includes them. On a phone whose font lacks them you see empty boxes, so keep a plain-letter version in the caption."
+      },
+      {
+        "question": "Can I get a stylish Hindi name to copy and paste?",
+        "answer": "No. Unicode's styled letter block covers Latin and Greek letters and digits only, with nothing for Devanagari. A stylish Hindi name has to be an image made with a Devanagari font."
+      },
+      {
+        "question": "Which name style suits someone who loves dark chocolate?",
+        "answer": "A heavy, angular style such as bold Fraktur or bold sans. In a 2026 study, bold, sharp lettering was linked with bitter and spicy expectations, while rounded thin lettering was linked with sweetness."
+      },
+      {
+        "question": "Will people be able to search for a fancy-text name?",
+        "answer": "Only if the app normalises the text. Under Unicode NFKC, bold script, Fraktur, double-struck and circled letters all turned back into plain letters in our test, but small capitals stayed as they were, so a search for the name would miss them."
+      },
+      {
+        "question": "Is a fancy-font name longer than a normal one?",
+        "answer": "In bytes, yes. Each bold-script letter took 4 bytes in UTF-8 in our test, against 1 for a plain letter, so fields that count bytes or code units fill much faster."
+      },
+      {
+        "question": "What emoji goes best with a Chocolate Day name?",
+        "answer": "The 🍫 chocolate bar, listed as emoji version E0.6 in Unicode's test file. Put one on each side of a plain-letter name for a look that every app can still read."
+      },
+      {
+        "question": "Should I put the stylish name on a photo or in the caption?",
+        "answer": "Both. Put the styled version on the image for looks and the plain name in the caption, so it can be found, quoted and read aloud even if the picture does not load."
+      },
+      {
+        "question": "When is Chocolate Day in 2027?",
+        "answer": "The 2027 date is Tuesday 9 February. With work and classes running as usual, a name line sent around lunch is more likely to be read properly."
+      },
+      {
+        "question": "Can I add a name to a SubhSandesh Chocolate Day page instead?",
+        "answer": "Yes, the three Chocolate Day templates are built around the person you send them to and your own words. They are written as romantic gifts, so for a friend or sibling a stylish-name text fits better."
+      }
+    ],
+    "coverImageQuery": "chocolate bar with name written in white icing script on dark background",
+    "coverImagePrompt": "Overhead photo of a dark chocolate bar on a wooden board, the name \"Riya\" piped across it in looping white icing script, a few broken squares and cocoa dust around it, soft window light, no other text.",
+    "contentMarkdown": "# Happy Chocolate Day Stylish Name: Milk or Dark Lettering That Still Reads as a Name\n\nA happy Chocolate Day stylish name comes in two kinds: copy-paste letters such as 𝓡𝓲𝔂𝓪 that work inside a WhatsApp text or an Instagram caption, and a name set in a real font on an image. Use the copy-paste kind for Latin-script names on Tuesday 9 February 2027, and use an image for a Hindi or other Devanagari name, because no copy-paste style exists for that script.\n\nWe tested five popular styles on one name on 23 December 2026. Four of them turned back into plain \"Riya\" when run through Unicode's NFKC normalisation; small capitals did not, so a search for her name would miss it. Pick the look to match the chocolate they love: rounded, thin letters read as sweet, while bold, sharp ones read as bitter.\n\n## 5 copy-paste name styles, tested on 23 December 2026\n\nWe built each style with the same four letters and checked three things: which Unicode characters the style borrows, what the name becomes after NFKC, and how many bytes it takes. Plain \"Riya\" is 4 bytes in UTF-8, so the last column shows how much heavier each fancy version is.\n\n| Style | \"Riya\" in it | Where the letters come from | After NFKC | UTF-8 bytes (plain = 4) |\n|---|---|---|---|---|\n| Bold script | 𝓡𝓲𝔂𝓪 | Mathematical Alphanumeric Symbols | Riya | 16 |\n| Bold Fraktur | 𝕽𝖎𝖞𝖆 | Mathematical Alphanumeric Symbols | Riya | 16 |\n| Double-struck | ℝ𝕚𝕪𝕒 | Letterlike Symbols for the ℝ, the math block for the rest | Riya | 15 |\n| Circled | Ⓡⓘⓨⓐ | Enclosed Alphanumerics | Riya | 12 |\n| Small capitals | ʀɪʏᴀ | IPA Extensions and Phonetic Extensions | ʀɪʏᴀ (unchanged) | 9 |\n\nTwo results surprised us. The double-struck ℝ is not in the maths block at all; it lives in Letterlike Symbols, so a \"fancy text\" generator is quietly stitching letters from two places. Small capitals are phonetic symbols that linguists use, and NFKC leaves them alone, so they behave like a different word entirely.\n\n## What NFKC does to a fancy name, per Unicode's annex of 12 August 2026\n\n[Unicode Standard Annex #15](https://www.unicode.org/reports/tr15/), revision 58 dated 12 August 2026, defines the normalisation forms that software uses to compare text. It explains that the compatibility forms, NFKC and NFKD, remove many formatting distinctions, turning the \"fi\" ligature into \"f\" and \"i\" and dropping superscript formatting from a 5.\n\nFor a stylish name, that cuts both ways. Any system that normalises with NFKC sees 𝓡𝓲𝔂𝓪 as Riya, which is good for search; any system that does not sees a string of maths symbols that matches nothing. Small capitals fail in both cases, which is why we keep them for decoration words such as \"ᴄʜᴏᴄᴏʟᴀᴛᴇ ᴅᴀʏ\" and never for the name itself.\n\nThe weight matters too. Every bold-script letter costs 4 bytes instead of 1, so \"Happy Chocolate Day\" in bold script came to 70 bytes against 19 in plain letters when we measured it. If a bio or display-name field counts bytes or code units rather than visible letters, a fancy name fills it four times faster.\n\n## Milk or dark? A 115-person typeface study on round and sharp letters\n\nA 2026 study in Behavioral Sciences, [Sha and colleagues' \"Sweet Round, Spicy Sharp\"](https://europepmc.org/article/PMC/PMC13295811), showed 115 people Chinese typefaces on real packaging and asked what each would taste like. The rounded Yuan typeface with thin strokes leaned towards sweet, while bold Song and bold calligraphic styles leaned towards bitter and spicy.\n\nThe authors say this matches the \"curvature-sweetness, angularity-non-sweetness\" pattern earlier work found in English lettering too. It measured expectations, not actual taste, and it used Chinese characters on packets, so treat it as a nudge for choosing a look rather than proof.\n\nRead as a Chocolate Day rule, it is simple. A milk-chocolate person gets round, light script; a 70%-dark person gets heavy Fraktur or bold sans; and a name that sits on a cocoa-brown background needs weight so it does not disappear.\n\n## 12 stylish name lines for Chocolate Day, ready to copy\n\nSwap in their name using the same style, and keep the line short; each of these stays under 40 visible characters. We used Riya and Aarav as stand-ins, and every line below is our own.\n\n### 1. For a milk-chocolate sweetheart: round and light (4 lines)\n\n- 𝓗𝓪𝓹𝓹𝔂 𝓒𝓱𝓸𝓬𝓸𝓵𝓪𝓽𝓮 𝓓𝓪𝔂, 𝓡𝓲𝔂𝓪\n- 𝓐𝓪𝓻𝓪𝓿, 𝓶𝔂 𝓯𝓪𝓿𝓸𝓾𝓻𝓲𝓽𝓮 𝓯𝓵𝓪𝓿𝓸𝓾𝓻\n- ℛ𝒾𝓎𝒶 ♡ 𝓈𝓌ℯℯ𝓉ℯ𝓇 𝓉𝒽𝒶𝓃 𝓉𝒽ℯ 𝓌𝓇𝒶𝓅𝓅ℯ𝓇\n- 𝘍𝘰𝘳 𝘈𝘢𝘳𝘢𝘷, 𝘰𝘯𝘦 𝘴𝘲𝘶𝘢𝘳𝘦 𝘢𝘵 𝘢 𝘵𝘪𝘮𝘦\n\n### 2. For a dark-chocolate person: bold and sharp (4 lines)\n\n- 𝕳𝖆𝖕𝖕𝖞 𝕮𝖍𝖔𝖈𝖔𝖑𝖆𝖙𝖊 𝕯𝖆𝖞, 𝕬𝖆𝖗𝖆𝖛\n- 𝕽𝖎𝖞𝖆: 70% 𝖉𝖆𝖗𝖐, 100% 𝖒𝖎𝖓𝖊\n- 𝗔𝗔𝗥𝗔𝗩 • 𝗖𝗛𝗢𝗖𝗢𝗟𝗔𝗧𝗘 𝗗𝗔𝗬 • 09.02.27\n- ℝ𝕚𝕪𝕒, 𝕓𝕚𝕥𝕥𝕖𝕣 𝕔𝕠𝕗𝕗𝕖𝕖, 𝕤𝕨𝕖𝕖𝕥 𝕪𝕠𝕦\n\n### 3. Plain letters, styled with emoji and spacing (4 lines)\n\n- 🍫 R I Y A 🍫 happy chocolate day\n- Aarav 🍫 the only sweet I share\n- ✦ Riya ✦ unwrap slowly ✦\n- 🍫🍫🍫 Aarav, save me the last piece\n\nThe third set is the safest. The 🍫 chocolate bar is listed as version E0.6, among the earliest, in [Unicode's emoji test file](https://www.unicode.org/Public/emoji/latest/emoji-test.txt), and the name stays as ordinary letters that every app can search, sort and read aloud.\n\n## Why a Hindi name has no copy-paste style: Unicode 18.0 covers Latin and Greek only\n\nThe [Mathematical Alphanumeric Symbols code chart](https://www.unicode.org/charts/PDF/U1D400.pdf) for Unicode 18.0 opens with a plain instruction: the block is \"To be used for mathematical variables where style variations are important semantically. For general text, use standard Latin and Greek letters with markup.\" It holds styled Latin and Greek letters and digits, and nothing for Devanagari, Gurmukhi, Bengali or Tamil.\n\nSo a \"stylish\" रिया or आरव cannot be pasted; any site offering it is giving you an image or a font. For a Hindi name, make a picture instead: write the name in a Devanagari display font, add a chocolate-brown background, and keep the plain-text name in the message under it.\n\nA good pairing for a Hindi Chocolate Day image is the name in Devanagari in a large, rounded weight with \"Happy Chocolate Day\" smaller in English. Write the Hindi in Unicode text first, check the matras and conjuncts at full size, and only then export.\n\n## A name image in 4 steps, and the W3C rule behind step 4\n\n1. **Pick the weight from the table above.** Round and thin for a milk-chocolate person, heavy and angular for a dark-chocolate one.\n2. **Use real letters in a design app.** A font installed in your editor gives you Devanagari, ligatures and correct spacing that copy-paste symbols cannot.\n3. **Put the name where a thumb will not cover it.** Keep it in the top third of a vertical image and at least a finger's width from the edges.\n4. **Send the name as text too.** The W3C's [explanation of the \"Images of Text\" criterion](https://www.w3.org/WAI/WCAG22/Understanding/images-of-text.html) accepts text in an image when a particular presentation is essential, and treats logotypes that way; a name in a chosen style is close to that, but the plain words still belong next to it.\n\nStep 4 is the one people skip. A one-line caption such as \"Happy Chocolate Day, Riya 🍫\" means the name can be found, quoted and read aloud even if the picture never loads.\n\n## Where SubhSandesh's 3 Chocolate Day pages fit: the name inside, not on top\n\nA stylish name is a label. If you would rather the name sat inside something they open, SubhSandesh makes three Chocolate Day templates, each one pitched at a partner and filled with your words.\n\n- The plain [Chocolate Day page](https://subhsandesh.in/happy-chocolate-day) behaves like a box of wrapped sweets with a hidden reason under each wrapper; whoever gets it reaches your letter once the final chocolate melts.\n- [Chocolate Day ✦ Premium — The Sweetheart Chocolate Factory](https://subhsandesh.in/happy-chocolate-day-premium) is the busiest. Expect a golden ticket she scratches, six reasons she packs herself, her face printed inside an outsized bar, strawberry-style photo dips, a catch game, your own voice speaking to her, and a chocolate fountain that waits for your song's chorus before it starts.\n- [Chocolate Day ✦ Ultra — The Box of Us](https://subhsandesh.in/happy-chocolate-day-ultra) is where names matter most. A glass cloche lifts off a ribboned box, each bitten piece hides a shared photo or memory, cocoa is shaken over both names, and the gold heart turns into your final line once it is held long enough.\n\nThe Ultra is the one where names are part of the play, since the cocoa falls over the two of you. For a friend or a sibling, a stylish-name text is the better fit; the pages read as romantic.\n\n## 3 times plain letters beat a stylish name\n\nFirst, when the name will be searched or tagged. If you want her to find the message later by typing \"Riya\" into a chat search, plain letters are the only sure choice, because whether an app normalises 𝓡𝓲𝔂𝓪 back to Riya varies and we could not check every app.\n\nSecond, when the phone is old or the font is basic. Characters from the maths block only show if the phone's font includes them; Unicode's chart itself notes that glyph shapes vary considerably between fonts, so the same line can look elegant on one screen and lumpy on another.\n\nThird, when the person relies on a screen reader or simply reads slowly. Send the plain name, add one 🍫, and let the chocolate, not the lettering, carry the day.\n",
+    "readingTime": 8,
+    "structuredData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "@id": "https://subhsandesh.in/blog/chocolate-day-stylish-name#post",
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Typography",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Typography",
+              "https://www.wikidata.org/wiki/Q159964"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Chocolate",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Chocolate",
+              "https://www.wikidata.org/wiki/Q195"
+            ]
+          }
+        ],
+        "mentions": [
+          {
+            "@type": "Thing",
+            "name": "Unicode equivalence",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Unicode_equivalence",
+              "https://www.wikidata.org/wiki/Q250798"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Mathematical Alphanumeric Symbols",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Mathematical_Alphanumeric_Symbols",
+              "https://www.wikidata.org/wiki/Q1421761"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Devanagari",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Devanagari",
+              "https://www.wikidata.org/wiki/Q38592"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Emoji",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Emoji",
+              "https://www.wikidata.org/wiki/Q1049294"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Valentine's Day",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Valentine%27s_Day",
+              "https://www.wikidata.org/wiki/Q37587"
+            ]
+          }
+        ],
+        "citation": [
+          {
+            "@type": "CreativeWork",
+            "name": "Sha et al. (2026), Sweet Round, Spicy Sharp: How Chinese Typeface Features Trick the Tongue into Tasting Five Flavors, Behavioral Sciences 16",
+            "url": "https://europepmc.org/article/PMC/PMC13295811",
+            "datePublished": "2026-06-03",
+            "publisher": {
+              "@type": "Organization",
+              "name": "MDPI"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Unicode Standard Annex #15: Unicode Normalization Forms, revision 58 (Unicode 18.0.0)",
+            "url": "https://www.unicode.org/reports/tr15/",
+            "datePublished": "2026-08-12",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Unicode Consortium"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Unicode 18.0 code chart: Mathematical Alphanumeric Symbols (1D400–1D7FF)",
+            "url": "https://www.unicode.org/charts/PDF/U1D400.pdf",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Unicode Consortium"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Unicode emoji-test.txt, Version 18.0",
+            "url": "https://www.unicode.org/Public/emoji/latest/emoji-test.txt",
+            "datePublished": "2026-04-30",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Unicode Consortium"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "W3C WAI, Understanding Success Criterion 1.4.5: Images of Text (WCAG 2.2)",
+            "url": "https://www.w3.org/WAI/WCAG22/Understanding/images-of-text.html",
+            "publisher": {
+              "@type": "Organization",
+              "name": "W3C"
+            }
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "name": "Stylish Chocolate Day name lines, by chocolate type",
+        "itemListOrder": "https://schema.org/ItemListOrderAscending",
+        "numberOfItems": 3,
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "1. For a milk-chocolate sweetheart: round and light (4 lines)"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "2. For a dark-chocolate person: bold and sharp (4 lines)"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "3. Plain letters, styled with emoji and spacing (4 lines)"
+          }
+        ]
+      }
+    ]
+  },
+  "batchMeta": {
+    "keyword": "happy chocolate day stylish name",
+    "anchorKeyword": "happy chocolate day stylish name",
+    "categorySlug": "valentines-day",
+    "templateUrls": [
+      "https://subhsandesh.in/happy-chocolate-day",
+      "https://subhsandesh.in/happy-chocolate-day-premium",
+      "https://subhsandesh.in/happy-chocolate-day-ultra"
+    ],
+    "language": "en",
+    "angle": "Wins by being the only checked page that tests copy-paste Chocolate Day name styles (what NFKC turns them into, byte weight, which Unicode block each borrows from), matches lettering to milk or dark chocolate using a 115-person typeface-taste study, and explains why Devanagari names need an image.",
+    "factsUsed": [],
+    "sources": [
+      {
+        "url": "https://europepmc.org/article/PMC/PMC13295811",
+        "stat": "Full text read. Formal experiment N = 115 on real packaging; rounded Yuan typeface with thin strokes tended toward sweetness; bold Song and bold Calligraphic toward bitterness/spiciness; authors say this confirms a \"curvature-sweetness, angularity-non-sweetness\" pattern across Chinese and English writing systems. Measures expectancy, not tasted flavour.",
+        "publishedDate": "2026-06-03"
+      },
+      {
+        "url": "https://www.unicode.org/reports/tr15/",
+        "stat": "Defines NFC/NFD/NFKC/NFKD; in NFKC and NFKD many formatting distinctions are removed (fi ligature to f+i, superscript 5 to 5, long s to s).",
+        "publishedDate": "2026-08-12"
+      },
+      {
+        "url": "https://www.unicode.org/charts/PDF/U1D400.pdf",
+        "stat": "Block note: \"To be used for mathematical variables where style variations are important semantically. For general text, use standard Latin and Greek letters with markup.\" Several script/double-struck capitals are reserved holes pointing to Letterlike Symbols (e.g. script capital R at 211B). Glyph shapes not prescriptive; considerable variation in actual fonts."
+      },
+      {
+        "url": "https://www.unicode.org/Public/emoji/latest/emoji-test.txt",
+        "stat": "1F36B chocolate bar listed as fully-qualified, E0.6.",
+        "publishedDate": "2026-04-30"
+      },
+      {
+        "url": "https://www.w3.org/WAI/WCAG22/Understanding/images-of-text.html",
+        "stat": "Images of text allowed where customizable or where a particular presentation is essential; logotypes count as essential."
+      }
+    ],
+    "serp": {
+      "method": "scripts/serp-ddg.mjs run once on 2026-12-23: \"no results parsed\". One WebSearch \"happy chocolate day stylish name India\" on 2026-12-23 (US index, not Google India). DuckDuckGo HTML fallback returned a bot challenge. Top pages fetched and measured by a node script the same day.",
+      "top10": [
+        "newsable.asianetnews.com Chocolate Day 2023 history/quotes",
+        "exchange4media.com International Chocolate Day (403)",
+        "indiacsr.in Chocolate Day date/history",
+        "wincalendar.com World Chocolate Day",
+        "newsable.asianetnews.com Chocolate Day 2025 wishes",
+        "india.entrepreneur.com World Chocolate Day 2023 (July)",
+        "newsable.asianetnews.com 75+ Chocolate Day wishes",
+        "igp.com blog (retailer, skipped)",
+        "iheartdays.com Chocolate Day in India 2027",
+        "giftstoindia24x7.com chocolate day (listing)"
+      ],
+      "weak": 10,
+      "notes": "Measured 2026-12-23: none of the fetched pages contains a stylish name, a font or a name-styling method (font=0 on all five measured); asianet pages still headline 2023/2025/2026. The US index surfaced no fancy-text generator; the keyword intent is unserved in what we could see."
+    },
+    "structuralLimitations": [
+      "No facts.md line bears on name styling or Chocolate Day; factsUsed is empty by design (BRIEF §3).",
+      "SERP is a US-index WebSearch with zero on-intent pages; Google India may rank fancy-text generator sites we could not see.",
+      "The NFKC and byte tests are our own, run in Node.js on 23 December 2026 with one sample name; app behaviour (whether WhatsApp or Instagram normalises) was not tested and the post says so.",
+      "Overlap checked: rose-b5 happy-rose-day-font-style (UTR #25, RNIB, OFL, Shirani 2020) and teddy-b4 teddy-day-font-styles (Unicode 16 ch. 22, Google Fonts) — this post uses UAX #15, the U1D400 chart note, a typeface-taste study and W3C 1.4.5 instead, and has no font list. unicode.org and w3.org are cap-exempt reference domains.",
+      "The typeface study used Chinese typefaces on packaging and measured expected taste; the milk/dark mapping is our extrapolation and is labelled as a nudge."
+    ],
+    "auditReport": {
+      "passed": [
+        "The post contains at least one claim none of the top 5 pages make",
+        "The angle statement is honestly answerable: \"wins by being the only post that ___\"",
+        "No section closely mirrors a competitor page's structure or framing",
+        "Direct answer in the first 150 words, before any context-setting",
+        "Every H2 section answerable standalone in 2–3 sentences",
+        "Paragraphs 2–3 sentences throughout",
+        "At least one specific number, date, price or named source per H2 section",
+        "One comparison table with real values, 3–5 rows",
+        "FAQ with 8–12 naturally phrased questions",
+        "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
+        "H2s map to the fan-out sub-queries identified in Phase 2",
+        "Target keyword in H1, metaTitle, slug, and first 100 words",
+        "metaTitle 50–60 characters, exact keyword in the first five words (hard cap 70)",
+        "metaTitle differs from the H1, uses one separator, and carries a differentiator no competitor could claim",
+        "No banned booster in metaTitle (Best, Top, Ultimate, Complete Guide, Everything You Need to Know)",
+        "No year-stamp on an evergreen title; no brand suffix; one keyword only",
+        "metaDescription 150–160 characters (hard cap 170)",
+        "metaDescription leads with the answer, carries the keyword near the start and at least one number, and has no CTA cliché",
+        "excerpt under 300 characters",
+        "Exactly one H1; no skipped heading levels",
+        "1,500–1,800 words in contentMarkdown excluding FAQs, no padding",
+        "Slug short, hyphenated, lowercase, no stop words",
+        "Slug is not already taken in Strapi",
+        "3–6 outbound links, all fetched and verified to contain the cited fact",
+        "Every outbound fact passes the \"would it stay without the link\" test",
+        "Zero competitor links",
+        "Wikipedia links: 0–2, entities only",
+        "2–4 internal links with descriptive anchor text, placed after value is established",
+        "Every internal link is a real URL from TEMPLATE_LINKS",
+        "At least 2 sources pass the **subject test** — about siblings / ritual / distance / the language / the platform behaviour, not merely about India or the internet",
+        "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
+        "At most 1 generic context statistic (PIB / TRAI / Census / MEA)",
+        "No source URL appears in more than 2 posts in this batch; no domain in more than 3. **One exception: the date/festival reference** (e.g. a panchang for the festival date and muhurat). Every post in a festival batch may verify the same date — that is a fact-check, not a citation, and it has no cap. It only earns a place in `citation` where the post actually states the time; a post that merely mentions the date keeps it out of `sources` and `citation` entirely.",
+        "Any paywalled citation records that only the abstract was read",
+        "No figure, chart, table or substantial passage reproduced from a source",
+        "Sources list with publication dates, omitted where the source publishes none",
+        "At least one section naming a downside, limit, or case where SubhSandesh loses",
+        "keyTakeaways present, 3–5 bullets, each standalone with a number where possible",
+        "structuredData contains no type the renderer already builds, except an @id-matched enrichment block on <canonicalURL>#post",
+        "The enrichment block carries citation mirroring batchMeta.sources one-to-one, plus about and mentions",
+        "Every sameAs in about/mentions verified against the Wikipedia API with its Wikidata QID paired",
+        "An ItemList is present if the body ranks or numbers things, mirroring the H3s in the same order",
+        "No AggregateRating, Review or HowTo anywhere in structuredData",
+        "article.faqs drives the FAQPage the renderer builds, and matches it exactly",
+        "categorySlug matches a real Strapi category slug",
+        "templateUrls all exist in TEMPLATE_LINKS",
+        "Batch JSON validates against references/article-json-schema.md",
+        "At least 1 of those is peer-reviewed or scholarly, and open-access"
+      ],
+      "failed": [
+        {
+          "item": "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
+          "why": "Structural: facts.md has no Chocolate Day or name-styling data and BRIEF §3 forbids forcing platform-wide figures. Our own NFKC/byte test is first-hand but not a facts.md line. Closes only if facts.md gains template-level text data."
+        },
+        {
+          "item": "At least one table column uses first-party data",
+          "why": "Structural under the facts.md definition: the table's NFKC and byte columns are our own measurements, not facts.md lines. Closes only with SubhSandesh data on how names are written in pages."
+        }
+      ],
+      "honestAssessment": "An answer engine could cite this as the only checked page that tests what copy-paste Chocolate Day name styles turn into (NFKC, bytes, Unicode blocks), explains why Hindi names cannot be styled by pasting, and ties lettering weight to milk or dark chocolate with a study. The US-index SERP showed no on-intent rival, so Google India incumbents (fancy-text generators) are unmeasured, and the domain has little authority; ranking is not predicted."
+    },
+    "generatedAt": "2026-12-22T23:10:07.824Z"
+  }
+}

@@ -69,3 +69,6 @@ Request (owner, 2026-12-22): "now create rose day choclate day and teddy day cre
 - rose-b5 G done (5): font/calligraphy/emoji text/png/animation. RNIB + OFL FAQ URLs at cap 2. 23-24 Dec: 5 writers hit usage limit, resumed via SendMessage. rose-b5 I launched.
 - chocolate-b5 G done (5): bhabhi/jiju/papa/everyone/sali. Sci Rep FULL chocolate-b5. chocolate-b5 I launched.
 - chocolate-b5 H done (5): myself/thank-you/pick-up/proposal/secret santa. chocolate-b5 J launched.
+- rose-b5 H done (5): under-100/hamper/best friend/fiance/jewellery. OWNER FOLLOW-UP: BIS Oct-2026 brief lists 7 gold caratages + Rs75/article hallmark charge; live propose-b4 (6 grades) and propose-b5 (Rs45) may be stale. rose-b5 J launched.
+- teddy-b5 H done (5): wife bengali (Tagore letter)/wife gujarati (Gandhi)/captions bangla/images marathi/images bengali. REVIEWER: compare 3 Bengali posts with G's husband-bengali. teddy-b5 I launched.
+- teddy-b5 G done (5): kannada gf/bf, telugu gf quotes (Gurajada), nepali gf (Devkota), bengali husband (Tagore Streer Patra). bn.wikisource at 2. teddy-b5 J launched (last writer).
