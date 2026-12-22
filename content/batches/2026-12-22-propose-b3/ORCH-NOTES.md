@@ -44,3 +44,4 @@ Request (owner, 2026-12-22): "create all the batch of propose day next 3 batch c
 - b5 H done (5): budget, rooftop, in-car, park, cafe. SERP unmeasured rows 37-40. Sci Rep FULL in b5. ALL 150 WRITTEN. b3 review G launched.
 - b3 review C done: 48.3% cut; Bhawalkar on mr.wikisource is CC BY-SA 4.0 (author relicensed, VRT ticket) — paraphrase only, licence credited. OWNER FOLLOW-UP: publish propose-day-shayari-nepali on/after 1 Jan 2027 (Lekhnath d. 1965/66; Indian 60-year term ends by 1 Jan 2027 at latest). b3 review H launched.
 - b3 review F done: phone/touch figures cut; Gujarati હોકર claim verified, wording corrected to હોકાર/હકાર; PMC13586125 verified; H2s de-converged. b3 review I launched.
+- b3 review A done: wishes cluster de-duplicated (were translations of one structure); Telugu శ్రీమతి/శ్రీవారు gloss corrected; Premanand dates cut. b3 review J launched.
