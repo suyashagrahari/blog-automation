@@ -64,3 +64,4 @@ Request (owner, 2026-12-22): "create all the batch of propose day next 3 batch c
 - b5 review G done: public-proposal + photo-album now 3 sources (YouGov 2014, Gilovich 2000, Surrey 2022 photobook); POSH sections verified + s.6 added; claims scoped to abstracts. b5 review J launched (LAST).
 - b5 review H done: RBI EMI scoped; CO facts verified; overlaps (park/picture-ideas sunset, cafe/restaurant ring) removed. Remaining: b5 D, E, F, I, J in flight.
 - b5 review D done: a-boy / boy-on-chat / for-engagement now ≥3 on-subject sources each (Ross 2009, Ohnishi 2019, Pruchniewska 2020, Reed 2025, Sagarkar 2026); BIS overlap with b4 jewellery removed. Remaining: b5 E, F, I, J.
+- b5 review I done: photos/candles/balloons/dog/sunset verified; facts cut. Remaining: b5 E, F, J.
