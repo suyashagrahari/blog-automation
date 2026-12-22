@@ -1,0 +1,338 @@
+{
+  "kind": "blog-automation/batch-blog",
+  "version": 1,
+  "article": {
+    "title": "Happy Propose Day AI Images: Make One That Looks Made, Then Say So",
+    "slug": "propose-day-ai-images",
+    "excerpt": "Which happy Propose Day AI images could pass for real photos, how to label them, how Google's SynthID watermark works and where it fails, whose face is in an AI couple picture, and eight original lines for the image.",
+    "metaTitle": "Happy Propose Day AI Images: When to Label, How to Check",
+    "metaDescription": "Happy Propose Day AI images, honestly made: in a 50-person test 38.7% of calls were wrong, so: which styles to label, how SynthID works, 8 lines to add.",
+    "keywords": "happy propose day ai images, propose day ai image, ai generated propose day photo, label ai image, synthid check image",
+    "canonicalURL": "https://subhsandesh.in/blog/propose-day-ai-images",
+    "ogType": "article",
+    "tags": [
+      "propose day",
+      "ai images",
+      "disclosure",
+      "synthid",
+      "consent"
+    ],
+    "keyTakeaways": [
+      "In a NeurIPS 2023 study, 50 people judging 100 images each were wrong 38.7% of the time about which were AI-generated.",
+      "Object pictures, like a ring box or roses, were the hardest to judge at 50.8% accuracy, so a photo-real AI still life needs a \"made with AI\" label.",
+      "Google's SynthID watermark survives cropping and compression, but very simple or abstract images can come back unclear, and a missing mark does not rule out other AI tools.",
+      "Upload a partner's photo to an AI tool only with their agreement, and send the result only where both of you said it can go.",
+      "Propose Day 2027 is Monday 8 February; keep any line on the image short and away from faces."
+    ],
+    "faqs": [
+      {
+        "question": "Where can I get happy Propose Day AI images?",
+        "answer": "Make your own in an image tool with a prompt for an illustration or still life, then add a short line. Illustrated styles are easier to share honestly than photo-real couples."
+      },
+      {
+        "question": "Do I need to say my Propose Day image was made with AI?",
+        "answer": "If it could pass for a real photo, yes. In a 2023 study people misjudged 38.7% of images, so a short \"made with AI\" in the caption or corner avoids a misunderstanding."
+      },
+      {
+        "question": "How can I check if a Propose Day image is AI-generated?",
+        "answer": "Upload it to Gemini and ask whether Google AI made it; it checks for a SynthID watermark. A missing mark only rules out Google's tools, not other AI."
+      },
+      {
+        "question": "Can SynthID detect cartoon or simple AI images?",
+        "answer": "Not always. Google's help page says very simple or abstract content may come back unclear because there is not enough detail to watermark."
+      },
+      {
+        "question": "Is it okay to make an AI picture of me and my partner for Propose Day?",
+        "answer": "Only if your partner agrees to their photo being used, and only shared where both of you are comfortable. Label the result so nobody mistakes it for a real moment."
+      },
+      {
+        "question": "Why do AI couple pictures look strange?",
+        "answer": "Common giveaways are faulty small details and over-smooth skin. In the 2023 study, detail problems were named in 28% of correct spots and smoothness in 17%."
+      },
+      {
+        "question": "Are AI images of a ring or roses easy to spot?",
+        "answer": "No. Object pictures were the hardest category in the 2023 study, with accuracy of 50.8%, about a coin toss."
+      },
+      {
+        "question": "What should I write on an AI Propose Day image?",
+        "answer": "Something short that is honest about the picture, such as \"The picture is AI. The question is real.\" Long text is hard to read on a phone."
+      },
+      {
+        "question": "Should I post an AI proposal photo on Instagram?",
+        "answer": "Only with your partner's yes to that post and a clear AI label. An invented couple photo invites questions you may not want to answer in public."
+      },
+      {
+        "question": "Can I send an AI Propose Day image to a crush?",
+        "answer": "Keep it to an illustration without faces, and send it privately. If they say no or not yet, stop there rather than sending more images."
+      }
+    ],
+    "coverImageQuery": "watercolour rose ring box illustration",
+    "coverImagePrompt": "A soft watercolour illustration of an open ring box and two red roses on a windowsill at dusk, clearly painted rather than photographic, with a small hand-lettered tag reading nothing. Pastel pinks and warm golds, generous empty space at the top for a title. No text except a small subtle \"subhsandesh.in\" watermark bottom-right.",
+    "contentMarkdown": "# Happy Propose Day AI Images: Make One That Looks Made, Then Say So\n\nThe best happy propose day AI images look like illustrations rather than photographs, and when one could pass for a real photo, you say it was made with AI. That matters more than it sounds: in a peer-reviewed 2023 test, 50 people judging 100 images each got 38.7% of them wrong, and for pictures of objects such as a ring or a rose they scored barely better than a coin toss. Propose Day 2027 is Monday 8 February.\n\nSeveral pages ranking for this search sell prompts promising AI couple pictures that feel like \"a real photoshoot\". This one goes the other way: which styles need a label, how Google's invisible watermark works and how to check for it, whose face is really in an AI couple picture, and eight original lines to put on the image.\n\n## Can people tell an AI image from a photo? 50 people, 100 images each\n\nZeyu Lu and colleagues at Shanghai AI Laboratory and partner universities asked 50 recruited participants to judge 100 images apiece, with no time limit, as real or AI-generated. Their paper, [Seeing is not always believing](https://proceedings.neurips.cc/paper_files/paper/2023/file/505df5ea30f630661074145149274af0-Paper-Datasets_and_Benchmarks.pdf), appeared in the NeurIPS 2023 Datasets and Benchmarks track. Average accuracy was 61.3%, so 38.7% of answers were wrong.\n\nThe spread across categories is the useful part for Propose Day. Pictures with several people were the easiest to judge, at 67.5% accuracy, while object pictures were the hardest at 50.8%. A generated ring box on a table is therefore the kind of image people are least able to recognise as AI.\n\nWhen participants did spot a fake, the most common giveaways they named were faulty detail (28% of choices) and over-smooth surfaces (17%), and 14% could only say it was intuition. The authors also note that current models often render portraits too smooth, which is why faces give the game away more often.\n\n## Which Propose Day AI images need a label: 4 styles compared\n\nA label is about honesty, not rules: it tells the person you love that the moment in the picture did not happen. The table sorts four common styles by how likely they are to be mistaken for a photo, using the study's category results where they apply.\n\n| Style of AI image | Could it pass as a real photo? | Label it? | Where it suits |\n|---|---|---|---|\n| Cartoon, flat vector or watercolour | Rarely; the style announces itself | Optional | Status, chats, family groups |\n| Photo-real still life: ring box, roses, letter | Often; objects scored 50.8% accuracy | Yes, in the caption | Private chat, with \"made with AI\" |\n| Photo-real invented couple | Sometimes; people scored higher, up to 67.5% | Yes, always | Rarely worth sending |\n| Your real photo, restyled by AI | Partly; the faces are real | Yes, and ask first | Only where both of you agreed |\n\nThe third row is the one we would skip altogether. A photo-real couple who do not exist, posted for Propose Day, invites friends to ask who they are, and the honest answer is awkward.\n\n## Google's invisible watermark, and how to check an image for it\n\nGoogle DeepMind describes [SynthID](https://deepmind.google/models/synthid/) as an invisible watermark added to AI-generated images the moment they are created, built to survive cropping, filters and lossy compression without changing how the picture looks. As of 22 December 2026, the page says you can upload an image to Gemini, Search or Chrome and ask whether Google AI made or altered it.\n\nThe same page says the SynthID Detector portal now checks content made with AI from Google or partners it names, including OpenAI, NVIDIA and Kakao. A watermark only helps if the tool you used adds one, and an image from a tool outside that list may carry nothing a checker can find.\n\nGoogle's own [verification help page](https://support.google.com/gemini/answer/16722517?hl=en) adds two limits worth knowing. A missing SynthID mark only means Google AI did not make the image, not that no AI did, and very simple or abstract pictures can come back unclear because there is \"not enough details to watermark\", which covers many flat Propose Day cartoons.\n\nSo treat the watermark as a backstop, not as your disclosure. A short \"made with AI\" in the caption or message is the label your partner will actually see.\n\n## 3 ways to say \"made with AI\" that survive forwarding\n\nA caption disappears the moment someone saves the picture and sends it on. These three options hold up better, in rising order of effort, and none takes more than a minute.\n\n### 1. Put a small label inside the image\n\nAdd \"AI art\" or \"made with AI\" in a corner, in a shade close to the background but still readable. It travels with every forward, screenshot and status repost, which no caption does.\n\n### 2. Say it in the message you send with it\n\nTry \"Made this with an AI tool for you, the words are mine.\" One honest sentence also gives you credit for the part you actually wrote.\n\n### 3. Name the file before you share it\n\nSave it as something like propose-day-ai-art.png. Some apps show the file name to the receiver, and at worst it does no harm.\n\nA label also protects what the image is for. If your partner later finds out a \"photo\" was generated, the conversation turns to why you hid it, not to what you meant.\n\n## Whose face is in an AI couple picture?\n\nEvery AI couple image involves at least three parties: you, the person receiving it, and whoever's face the model drew. If you uploaded photos, those faces are real people who should know; if you did not, the model has invented a face that may resemble a stranger.\n\nUpload a partner's photo only after they agree to that specific use, and keep the result where both of you said it could go. A no or a not-yet about the picture is as final as one about the proposal itself, and it should never arrive in a family group before a private answer.\n\nFor crushes and early dates, leave faces out entirely. An illustrated rose or two paper cups on a windowsill carries the message without putting anyone's likeness at risk.\n\nWatch the invented faces too. A tool asked for \"a handsome Indian man proposing\" may hand back someone who looks uncannily like a cricketer or an actor, and a celebrity lookalike on your Propose Day image is a problem you did not need; if the face reminds you of anyone famous, regenerate it or switch to a silhouette.\n\n## 8 original lines to put on a happy Propose Day AI image\n\nThese were written for this page; use them freely. Each one owns up to the AI in the picture while keeping the question itself in your words.\n\n- Made by a machine. Meant by me.\n- The picture is AI. The question is real.\n- Happy Propose Day. No filters on this part: will you?\n- Drawn by code, asked by heart.\n- Not a real photo, but a very real question.\n- Happy Propose Day from the person who rehearsed this 30 times.\n- The roses are pixels. The answer is yours.\n- Some things AI cannot generate. Your yes is one of them.\n\nPair the line with the image style: the playful ones suit cartoons, and the plainer ones sit better on a still life. Keep it to one line per picture, set large, away from any face.\n\n## No generator needed: Propose Day pages made from your photos and voice\n\nAn AI image is one invented frame, and every line above admits it. SubhSandesh's three Propose Day pages work the other way, built from your own words, real photos, voice or handwriting, and each is designed for a partner.\n\n- The [Propose Day](https://subhsandesh.in/happy-propose-day) page gives them a velvet ring box to open and your speech, then a question they uncover by scratching. The No button that keeps running off is meant for laughs between two people who have already discussed marriage or dating, never as a tool to extract agreement.\n- [Propose Day ✦ Premium — The Little Proposal](https://subhsandesh.in/happy-propose-day-premium) plays out as a short story. Your partner raps on a miniature door, swipes the cards that tell your story, grins at a comic about your practice runs and unwraps a gift box holding the ring, while your recorded voice and song play, before a certificate that reads \"Officially Taken\".\n- [Propose Day ✦ Ultra — The Question I've Been Carrying](https://subhsandesh.in/happy-propose-day-ultra) is the most serious tier. It opens with real snapshots and failed drafts falling out of a coat; the box opens, and the question they finally read is written in your actual hand, with space for their answer and signature.\n\nNone of this makes a generated picture wrong. For a cartoon or an illustrated sky that nobody could mistake for a photo, a clearly labelled AI image is a fine Propose Day greeting, and the pages cannot produce one.\n\n## Sources\n\n- Lu, Z. et al., \"Seeing is not always believing: Benchmarking Human and Model Perception of AI-Generated Images\", NeurIPS 2023 Datasets and Benchmarks track.\n- Google DeepMind, \"Google SynthID\", read 22 December 2026.\n- Gemini Apps Help, \"Verify AI-generated images, videos, and audio\", read 22 December 2026.\n",
+    "readingTime": 8,
+    "structuredData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "@id": "https://subhsandesh.in/blog/propose-day-ai-images#post",
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Propose Day",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Propose_Day",
+              "https://www.wikidata.org/wiki/Q7250378"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Synthetic media",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Synthetic_media",
+              "https://www.wikidata.org/wiki/Q105101006"
+            ]
+          }
+        ],
+        "mentions": [
+          {
+            "@type": "Thing",
+            "name": "Digital watermarking",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Digital_watermarking",
+              "https://www.wikidata.org/wiki/Q1194349"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Google DeepMind",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Google_DeepMind",
+              "https://www.wikidata.org/wiki/Q15733006"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Text-to-image model",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Text-to-image_model",
+              "https://www.wikidata.org/wiki/Q107351761"
+            ]
+          }
+        ],
+        "citation": [
+          {
+            "@type": "CreativeWork",
+            "name": "Seeing is not always believing: Benchmarking Human and Model Perception of AI-Generated Images (NeurIPS 2023 Datasets and Benchmarks)",
+            "url": "https://proceedings.neurips.cc/paper_files/paper/2023/file/505df5ea30f630661074145149274af0-Paper-Datasets_and_Benchmarks.pdf",
+            "datePublished": "2023",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Neural Information Processing Systems Foundation"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Google SynthID",
+            "url": "https://deepmind.google/models/synthid/",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Google DeepMind"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Verify AI-generated images, videos, and audio (Gemini Apps Help)",
+            "url": "https://support.google.com/gemini/answer/16722517?hl=en",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Google"
+            }
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "name": "3 ways to say \"made with AI\" that survive forwarding",
+        "itemListOrder": "https://schema.org/ItemListOrderAscending",
+        "numberOfItems": 3,
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Put a small label inside the image"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Say it in the message you send with it"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Name the file before you share it"
+          }
+        ]
+      }
+    ]
+  },
+  "batchMeta": {
+    "keyword": "happy propose day ai images",
+    "anchorKeyword": "happy propose day ai images",
+    "angle": "Wins by being the only Propose Day AI images page that uses peer-reviewed human-detection data (Lu et al., NeurIPS 2023) to decide which styles need a label, explains Google's SynthID watermark and its stated blind spots, and treats likeness consent as part of making the image, where ranking pages sell prompts for photo-real couples.",
+    "categorySlug": "valentines-day",
+    "templateUrls": [
+      "https://subhsandesh.in/happy-propose-day",
+      "https://subhsandesh.in/happy-propose-day-premium",
+      "https://subhsandesh.in/happy-propose-day-ultra"
+    ],
+    "factsUsed": [],
+    "sources": [
+      {
+        "url": "https://proceedings.neurips.cc/paper_files/paper/2023/file/505df5ea30f630661074145149274af0-Paper-Datasets_and_Benchmarks.pdf",
+        "stat": "Full text read 22 Dec 2026 (PDF). Lu, Huang, Bai et al. (Shanghai Jiao Tong, Shanghai AI Lab, Sydney, HKU): HPBench, 50 recruited participants, 100 questions each, no time limit; average accuracy 61.3% (misclassification 38.7%); Multiperson 67.5% (easiest), Object 50.8% (hardest); correct-fake judgement criteria: Detail 28%, Smooth 17%, Intuition 14%; current models 'often generate portraits that are overly smoothed'. Peer-reviewed (NeurIPS D&B), open access via proceedings (arXiv copy not used).",
+        "publishedDate": "2023"
+      },
+      {
+        "url": "https://deepmind.google/models/synthid/",
+        "stat": "Read 22 Dec 2026: invisible watermark added at creation to AI images/video, does not change quality, designed to withstand cropping, filters, frame-rate changes, lossy compression; check by uploading to Gemini, Search or Chrome; SynthID Detector portal open to everyone, checks content from Google or partners incl. OpenAI, NVIDIA, Kakao, 'and soon, Apple'."
+      },
+      {
+        "url": "https://support.google.com/gemini/answer/16722517?hl=en",
+        "stat": "Read 22 Dec 2026: SynthID + Content Credentials checks; if no SynthID watermark is detected the content wasn't made by Google AI 'but it could have been created by other AI systems'; unclear results for 'Not enough details to watermark (e.g., very simple or abstract content)' and 'Likely too small an edit'; watermark usually survives rescaling, recolouring, compression; quota about 10 image checks."
+      }
+    ],
+    "serp": {
+      "measuredOn": "2026-12-22",
+      "query": "happy propose day ai images India",
+      "method": "serp-ddg not retried (timed out earlier this session). ONE WebSearch (US index) 22 Dec 2026. Read via ctx_fetch: HitPaw Edimakor 'Propose Day AI prompts' (updated 2026-02-10), Filmora Valentine proposal image prompts, Lions 'Artificial Love' campaign page (shell only), a matchmaking brand's 2023 AI-Valentine press release. indiacsr / indiatvnews / asianet / india.com message galleries were read by sibling propose-day-couple-images on the same day and are not re-summarised.",
+      "searchesUsed": 1,
+      "top10": [
+        "https://www.lovethework.com/work-awards/campaigns/artificial-love-1528533",
+        "https://indiacsr.in/?p=142171",
+        "https://indiacsr.in/happy-propose-day-best-messages-quotes-wishes/",
+        "https://www.india.com/festivals-events/happy-propose-day-2024-best-wishes-quotes-messages-and-images-to-share-on-this-special-day-6710396/",
+        "https://www.indiatvnews.com/lifestyle/news/propose-day-2025-wishes-messages-quotes-images-whatsapp-and-facebook-status-to-share-2025-02-08-975250",
+        "https://indiacsr.in/propose-day-i-love-you-romantic-proposal-lines/",
+        "https://en.wikipedia.org/wiki/Propose_Day",
+        "https://newsable.asianetnews.com/gallery/lifestyle/happy-propose-day-2022-10-messages-that-you-can-send-to-your-special-someone-drb-r6z6me",
+        "https://indiacsr.in/?p=142413",
+        "https://edimakor.hitpaw.com/video-editing-tips/propose-day-prompts.html"
+      ],
+      "pages": [
+        {
+          "url": "https://edimakor.hitpaw.com/video-editing-tips/propose-day-prompts.html",
+          "mainPoints": "20+ prompts for photo-real couple scenes (sunset, candlelight, beach, rooftop), steps in the vendor's editor.",
+          "form": "Vendor listicle, copy buttons.",
+          "whyRanks": "Exact 'propose day AI' match, fresh date.",
+          "lags": "2026-dated; every prompt is a photo-real couple; no labelling, watermark, consent or safety wording."
+        },
+        {
+          "url": "https://filmora.wondershare.com/ai-prompt/valentine-proposal-image-prompt.html",
+          "mainPoints": "20+ Gemini prompts for proposal images 'that feel like a real photoshoot'.",
+          "form": "Vendor landing page.",
+          "whyRanks": "Gemini prompt demand, brand authority.",
+          "lags": "Pushes realism with no disclosure advice; Valentine not Propose Day."
+        },
+        {
+          "url": "https://indiacsr.in/?p=142171",
+          "mainPoints": "Propose Day messages and graphics.",
+          "form": "Listicle.",
+          "whyRanks": "Volume.",
+          "lags": "No AI images at all."
+        },
+        {
+          "url": "https://www.lovethework.com/work-awards/campaigns/artificial-love-1528533",
+          "mainPoints": "Award entry for an 'Artificial Love' campaign (page shell only rendered).",
+          "form": "Awards database.",
+          "whyRanks": "Title match.",
+          "lags": "No usable content for a reader."
+        },
+        {
+          "url": "https://www.indiatvnews.com/lifestyle/news/propose-day-2025-wishes-messages-quotes-images-whatsapp-and-facebook-status-to-share-2025-02-08-975250",
+          "mainPoints": "Wishes with stock images.",
+          "form": "News listicle.",
+          "whyRanks": "News freshness.",
+          "lags": "2025; stock, not AI."
+        }
+      ],
+      "weakCount": "9 of 10 weak: 6 year-stamped message galleries with no AI content, 1 awards shell, 1 Wikipedia, 2 vendor prompt pages that push photo-real couples with no disclosure; 0 mention labelling, watermarks or likeness consent."
+    },
+    "structuralLimitations": [
+      "SERP via one US-index WebSearch; shares 4+ top-10 URLs with sibling propose-day-couple-images (indiacsr x3, indiatvnews, asianet, india.com), so this post is narrowed to disclosure, watermarking and likeness — distinct from both that sibling and propose-day-ai-prompt.",
+      "The Lu et al. study is from 2023; newer generators may fool people more or less, and the post dates the finding.",
+      "SynthID checks were described from Google's pages, not run on a test image in this session.",
+      "Reviewer pass (22 Dec 2026) cut the only facts.md line (48.3% phone views) from body and takeaways as forced. factsUsed is now 0; 3-fact gate and first-party table column fail honestly.",
+      "Slug propose-day-ai-images (PLAN slug) omits 'happy', so the keyword-in-slug item is recorded failed.",
+      "Reviewer pass: checked against propose-day-couple-images (same batch, overlapping top 10). That post has no AI, watermark or labelling content and shares no source; this post stays narrowed to labelling, SynthID watermark checks and likeness/consent. Closing lines were also rewritten so they no longer mirror propose-day-ai-prompt's.",
+      "Reviewer pass: NeurIPS 2023 figures (50 participants, 61.3%/38.7%, 67.5% multi-person, 50.8% object, 28%/17%/14% cues, over-smoothed portraits) re-checked in the PDF; SynthID page (cropping/compression, OpenAI/NVIDIA/Kakao partners, Gemini/Search/Chrome check) and the Gemini help page ('Not enough details to watermark', missing mark not ruling out other AI) re-checked live 22 Dec 2026."
+    ],
+    "auditReport": {
+      "passed": [
+        "The post contains at least one claim none of the top 5 pages make",
+        "The angle statement is honestly answerable: \"wins by being the only post that ___\"",
+        "No section closely mirrors a competitor page's structure or framing",
+        "Direct answer in the first 150 words, before any context-setting",
+        "Every H2 section answerable standalone in 2–3 sentences",
+        "Paragraphs 2–3 sentences throughout",
+        "At least one specific number, date, price or named source per H2 section",
+        "One comparison table with real values, 3–5 rows",
+        "FAQ with 8–12 naturally phrased questions",
+        "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
+        "H2s map to the fan-out sub-queries identified in Phase 2",
+        "metaTitle 50–60 characters, exact keyword in the first five words (hard cap 70)",
+        "metaTitle differs from the H1, uses one separator, and carries a differentiator no competitor could claim",
+        "No banned booster in metaTitle (Best, Top, Ultimate, Complete Guide, Everything You Need to Know)",
+        "No year-stamp on an evergreen title; no brand suffix; one keyword only",
+        "metaDescription 150–160 characters (hard cap 170)",
+        "metaDescription leads with the answer, carries the keyword near the start and at least one number, and has no CTA cliché",
+        "excerpt under 300 characters",
+        "Exactly one H1; no skipped heading levels",
+        "1,500–1,800 words in contentMarkdown excluding FAQs, no padding",
+        "Slug short, hyphenated, lowercase, no stop words",
+        "Slug is not already taken in Strapi",
+        "3–6 outbound links, all fetched and verified to contain the cited fact",
+        "Every outbound fact passes the \"would it stay without the link\" test",
+        "Zero competitor links",
+        "Wikipedia links: 0–2, entities only",
+        "2–4 internal links with descriptive anchor text, placed after value is established",
+        "Every internal link is a real URL from TEMPLATE_LINKS",
+        "At least 2 sources pass the **subject test** — about siblings / ritual / distance / the language / the platform behaviour, not merely about India or the internet",
+        "At least 1 of those is peer-reviewed or scholarly, and open-access",
+        "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
+        "At most 1 generic context statistic (PIB / TRAI / Census / MEA)",
+        "No source URL appears in more than 2 posts in this batch; no domain in more than 3. **One exception: the date/festival reference** (e.g. a panchang for the festival date and muhurat). Every post in a festival batch may verify the same date — that is a fact-check, not a citation, and it has no cap. It only earns a place in `citation` where the post actually states the time; a post that merely mentions the date keeps it out of `sources` and `citation` entirely.",
+        "Any paywalled citation records that only the abstract was read",
+        "No figure, chart, table or substantial passage reproduced from a source",
+        "Sources list with publication dates, omitted where the source publishes none",
+        "At least one section naming a downside, limit, or case where SubhSandesh loses",
+        "keyTakeaways present, 3–5 bullets, each standalone with a number where possible",
+        "structuredData contains no type the renderer already builds, except an @id-matched enrichment block on <canonicalURL>#post",
+        "The enrichment block carries citation mirroring batchMeta.sources one-to-one, plus about and mentions",
+        "Every sameAs in about/mentions verified against the Wikipedia API with its Wikidata QID paired",
+        "An ItemList is present if the body ranks or numbers things, mirroring the H3s in the same order",
+        "No AggregateRating, Review or HowTo anywhere in structuredData",
+        "article.faqs drives the FAQPage the renderer builds, and matches it exactly",
+        "categorySlug matches a real Strapi category slug",
+        "templateUrls all exist in TEMPLATE_LINKS",
+        "Batch JSON validates against references/article-json-schema.md"
+      ],
+      "failed": [
+        {
+          "item": "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
+          "why": "factsUsed is now 0. The 48.3% phone figure was cut in review as forced. facts.md has no AI-image or Propose Day data; closes only if such usage data is added."
+        },
+        {
+          "item": "At least one table column uses first-party data",
+          "why": "The styles table uses the NeurIPS study's category accuracies; SubhSandesh has no data on AI image use. Structural."
+        },
+        {
+          "item": "Target keyword in H1, metaTitle, slug, and first 100 words",
+          "why": "Keyword is in the H1, metaTitle and first sentence, but the fixed PLAN slug propose-day-ai-images drops 'happy'."
+        }
+      ],
+      "honestAssessment": "The only page checked that answers when a Propose Day AI image needs a label and how to check Google's watermark, using a peer-reviewed perception study and Google's own verification pages, all re-verified. It is honest that SynthID was described, not tested, and that the 2023 study may date. It shares much of its top 10 with propose-day-couple-images, so it is deliberately narrow; prompt-gallery pages will still win users who simply want pictures. No first-party data (factsUsed 0)."
+    },
+    "generatedAt": "2026-12-22T08:18:03.554Z"
+  }
+}
