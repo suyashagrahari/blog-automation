@@ -1,0 +1,13 @@
+# Orchestrator notes — Propose b3/b4/b5 (2026-12-22)
+
+Request (owner, 2026-12-22): "create all the batch of propose day next 3 batch create 150 blogs like above type and make sure you put all the links related to propose day".
+
+## Row selection
+- valentine-week PLAN.json propose rows: 250; b1+b2 used 100. Of the other 150, 84 map to a near-identical live/disk post
+  and most of the rest differ only by a generic word (romantic / unique / best / short). Writing them = cannibalisation.
+- So rows came from the Propose autocomplete harvests (3,744 distinct queries, 3,369 with no slug covering every content
+  word), curated to 150 single sub-intents: b3 languages/regional, b4 images/formats/creative, b5 proposal ideas/how-to.
+- Every row links all three Propose Day tiers (verify.config mandatoryLinks).
+
+## Writers (5 rows each, max 6 concurrent; resume a rate-limited one with SendMessage, never relaunch)
+- b3 A–F launched 2026-12-22 (agent ids in the session transcript).
