@@ -23,6 +23,6 @@ Gaps closed: ideas sorted by minutes available (5/15/30/60), novel set-ups (Wi-F
 
 ## Phase 3 — sources
 1. Zhang & Epley 2012, JEP: General (APA) — abstract only; givers mispredict when thought counts.
-2. Hart, Warren & Edwards 2025, PLOS ONE (PMC12445496) — full text; n = 33; time-on-task overestimated 78% of the time, median 1.45 h per actual hour.
+2. Microsoft Learn DOT11_SSID reference — SSID max length 32 bytes (for the Wi-Fi idea). Hart, Warren & Edwards 2025 PLOS ONE dropped: PLOS ONE hit 4 posts in the batch.
 3. DENSO WAVE QR Code FAQ — free use under JIS/ISO standards.
 Rejected: Wiese, Buehler & Griffin 2016 (already used for planning in a live proposal post), Kruger 2004 (Elsevier).
