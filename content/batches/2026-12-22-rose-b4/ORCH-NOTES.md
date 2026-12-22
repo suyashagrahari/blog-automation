@@ -80,3 +80,5 @@ Request (owner, 2026-12-22): "now create rose day choclate day and teddy day cre
 - REVIEW chocolate-b4 A done: 96.3%/38.5% cut everywhere; poster contrast table (dup of teddy poster) replaced with colour-blindness (IJO 2026); repeated H2s renamed.
 - REVIEW teddy-b4 A done: banned IKEA-effect paper removed from jointed-bear (PLAN phenomenon was IKEA effect — DECISION: ban stands; OA-peer-reviewed fail accepted as structural). Unlinked size/vendor claims removed; repeated H2s/FAQs rewritten; PMC11790931 reframed.
 - teddy-b5 J done (5): sali-ji/baby boy/cute quotes/themed gifts/price guide. Sci Rep FULL teddy-b5; bis.gov.in 3. FOR PROMISE/HUG/KISS RUN: ban Puente-Díaz 2026 PMC13603195 (in 25 posts). sali-ji cites Karve 1953 (not PD, d.1970) — reviewer: quotes must be short.
+- rose-b5 J done (5): aesthetic/wallpaper/video maker/good morning/memories. ALL 100 ROSE WRITTEN. support.apple.com at 3 in rose-b5.
+- teddy-b5 I done (5): shayari bf/captions gf/images bf/gf/best friend. ALL 300 WRITTEN (24 Dec). commons + creativecommons at 3 in teddy-b5.
