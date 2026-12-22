@@ -53,3 +53,6 @@ Request (owner, 2026-12-22): "now create rose day choclate day and teddy day cre
 - chocolate-b5 B done (5): bengali captions/shayari, punjabi/nepali shayari, nepali gf wishes. Reviewer: captions-bengali + wishes-gf-nepali cite only dsal — add a non-dictionary source if possible. chocolate-b5 D launched.
 - rose-b5 B done (5): card/letter bf/poem bf/journal/IG notes. V&A at 2 in rose-b5. rose-b5 D launched.
 - teddy-b5 B done (5): meaning kannada/urdu/nepali/bangla + kaise-wish-kare. Reviewer: kaise-wish-kare uses 48.3% phone line — check forced. teddy-b5 D launched.
+- rose-b5 C done (5): craft/drawing/decoration/board/diy gift. Sci Rep FULL in rose-b5. Reviewer: board-decoration rose-hip vitamin C fact — check relevance (no health claim). rose-b5 E launched.
+- chocolate-b5 C done (5): tamil/telugu wishes, tamil wife/husband quotes, kannada husband. Note for owner: Chocolate Premium template-spec copy is female-addressed ('her photo') — husband posts advise previewing. chocolate-b5 E launched.
+- teddy-b5 C done (5): son/brother/jiju/mom/teacher. REVIEWER: jiju (Radcliffe-Brown) and teacher (KVS + DoPT) reuse sources for the SAME point as earlier rakhi/diwali posts — reframe or replace. Check jiju vs sali-ji overlap. teddy-b5 E launched.
