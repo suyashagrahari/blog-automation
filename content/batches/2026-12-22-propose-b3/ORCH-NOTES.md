@@ -51,3 +51,4 @@ Request (owner, 2026-12-22): "create all the batch of propose day next 3 batch c
 - b3 review G done: retracted PMC10231823 fully gone; Urdu gets Dowson 1887 grammar; Schaffnit sample corrected; Tagore quote verified; forced facts cut. b4 review D launched.
 - b3 review I done: tables rebuilt (shared design); Akka Mahadevi quote corrected (comma); USNO moon re-verified; pick-up-lines-hindi de-mirrored from b4. b4 review E launched.
 - b4 review D done: CapCut post now says India status unverified, points to Meta Reels templates/Edits; PIB orders re-checked; PLOS ONE b4 = 3 (at cap); Tagore s.22 scoped; forced facts cut. b4 review F launched.
+- b4 review A done: image cluster tables rebuilt (were mirroring live hug/teddy image tables); CC licence wording corrected; rose study misdescription fixed (Hůla & Flegr excluded roses); doi.org links resolved. b4 review G launched.
