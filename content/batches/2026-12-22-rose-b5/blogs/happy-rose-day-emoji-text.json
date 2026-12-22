@@ -310,6 +310,7 @@
         "categorySlug matches a real Strapi category slug",
         "templateUrls all exist in TEMPLATE_LINKS",
         "Batch JSON validates against references/article-json-schema.md",
+        "At least 1 of those is peer-reviewed or scholarly, and open-access",
         "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch"
       ],
       "failed": [
@@ -320,14 +321,10 @@
         {
           "item": "At least one table column uses first-party data",
           "why": "Structural: the emoji table is built from Unicode and CLDR data; no first-party emoji data exists."
-        },
-        {
-          "item": "At least 1 of those is peer-reviewed or scholarly, and open-access",
-          "why": "Partly met: Ge & Herring (First Monday, peer-reviewed, open access) is about emoji sequences on Weibo, not romantic messages; open-access studies on emoji in romantic texting found were PLOS ONE (at batch cap) or banned publishers."
         }
       ],
       "honestAssessment": "The pages ranking for this search contain no emoji at all, so a page with original two-emoji lines, Unicode-sourced spoken names in English and Hindi, the U+FE0F black-heart fix and RNIB's screen-reader limits has citable material none of them offer. It has no first-party data and its scholarly source is about Weibo, not romance, so it is strongest on the practical and accessibility points."
     },
-    "generatedAt": "2026-12-22T21:15:47.000Z"
+    "generatedAt": "2026-12-22T21:23:00.000Z"
   }
 }

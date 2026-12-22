@@ -1,0 +1,292 @@
+{
+  "kind": "blog-automation/batch-blog",
+  "version": 1,
+  "article": {
+    "title": "Rose Day Wish Animation: Make the Rose Bloom Once, Let the Words Stay Still",
+    "slug": "rose-day-wish-animation",
+    "excerpt": "An animated Rose Day wish works when the rose blooms once and the words then stay still. A 2026 motion-onset study, WCAG's 5-second rule and the reduced-motion setting explain why, plus a 4-beat script and an honest look at Lottie files and SubhSandesh's Rose Day pages.",
+    "metaTitle": "Rose Day Wish Animation: Bloom Once, Then Let Words Stay",
+    "metaDescription": "Rose day wish animation that gets read: why the bloom should play once (2026 study), WCAG's 5-second rule, reduced motion, a 4-beat script and 3 Rose Day pages.",
+    "keywords": "rose day wish animation, rose day animation, animated rose day wishes, happy rose day animation, rose day animated message",
+    "canonicalURL": "https://subhsandesh.in/blog/rose-day-wish-animation",
+    "ogType": "article",
+    "tags": [
+      "rose day",
+      "animation",
+      "accessibility",
+      "valentine week",
+      "digital greetings"
+    ],
+    "keyTakeaways": [
+      "Motion onset grabs attention, but people learn to avoid capture by irrelevant motion (Nair, Ma and Abrams, 2026), so let the rose bloom once.",
+      "WCAG 2.2 SC 2.2.2: moving content that starts automatically, lasts over 5 seconds and runs beside other content needs a pause, stop or hide control.",
+      "The prefers-reduced-motion 'reduce' value signals a user wants motion removed or replaced, for vestibular sensitivity or attention reasons.",
+      "A 4-beat script: bloom in 0 to 3 s, one line by 6 s, then stillness, then one thing to do.",
+      "A Lottie file is a JSON vector animation that needs a player; it will not bloom when dropped into a chat."
+    ],
+    "faqs": [
+      {
+        "question": "What is a Rose Day wish animation?",
+        "answer": "A greeting where a rose blooms or your words appear in motion, sent as a short clip, a GIF or a link to a page that plays in the browser."
+      },
+      {
+        "question": "How long should a Rose Day wish animation be?",
+        "answer": "Keep the moving part within about 5 seconds, then let the screen hold still. WCAG 2.2 says moving content that starts by itself, lasts over 5 seconds and runs beside other content needs a pause or stop control."
+      },
+      {
+        "question": "Is a looping GIF a good Rose Day wish animation?",
+        "answer": "It works as a reaction in chat, but a loop never finishes. Research on motion onset suggests readers learn to tune out repeating motion, so a bloom that plays once suits a message better."
+      },
+      {
+        "question": "What should the animation say?",
+        "answer": "One sentence of about ten words or fewer, appearing after the bloom, for example \"Happy Rose Day to the reason I notice flowers now\"."
+      },
+      {
+        "question": "Can I send a Lottie Rose Day animation on WhatsApp?",
+        "answer": "Not as a Lottie file. The Lottie specification describes a JSON-based format for animated vector graphics that needs a player in an app or web page; convert it to a video or send a link instead."
+      },
+      {
+        "question": "What is reduced motion and why does it matter for my wish?",
+        "answer": "It is a phone or computer setting. Media Queries Level 5 says its 'reduce' value means the user wants motion-based animation removed or replaced, for example because of vestibular sensitivity. Offer a still version to such readers."
+      },
+      {
+        "question": "Do SubhSandesh's Rose Day pages animate?",
+        "answer": "Yes. They are the animated option: the rose grows while the reader presses and holds, petals are pulled one by one, and the Premium page's roses flower on your song. The movement responds to the reader rather than looping."
+      },
+      {
+        "question": "Are the Rose Day Premium and Ultra pages suitable for friends?",
+        "answer": "They are written for a partner, with a closing yes and personal letters. For a friend or family member, a short still message or the basic Rose Day page with friendly wording fits better."
+      },
+      {
+        "question": "Should I send a video wish or a link?",
+        "answer": "A video suits anyone who simply wants to watch. A link suits a reader you want to interact, since a web page can respond to touch and a video can only play and pause."
+      },
+      {
+        "question": "When should I skip animation entirely?",
+        "answer": "When the reader finds moving screens uncomfortable, when your message is long, or in formal and family chats where a still \"Happy Rose Day\" is warmer."
+      }
+    ],
+    "coverImageQuery": "rose blooming phone screen",
+    "coverImagePrompt": "A smartphone held in one hand showing a single red rose mid-bloom on screen, with a short line of text appearing below it, soft motion blur only on the petals, warm evening light, minimal background, 16:9, generous negative space at the top for a title. No other text except a small subtle \"subhsandesh.in\" watermark bottom-right.",
+    "contentMarkdown": "# Rose Day Wish Animation: Make the Rose Bloom Once, Let the Words Stay Still\n\nA rose day wish animation works best when the motion plays out once and then stops. The rose blooms or the line types itself in, and then the screen holds still so your words can be read. Send it as a link if you want it to respond to the reader's touch, or as a short clip if a file is all you need.\n\nRose Day next lands on a Sunday, 7 February 2027. This guide covers what attention research and the web's accessibility rules say about motion in a message. It also gives a four-beat script for your own animation and is honest about what SubhSandesh's Rose Day pages can and cannot do.\n\n## The 10 results this search returned on 23 December 2026\n\nThe results were GIF libraries, Lottie animation downloads, a downloadable video wish, a Snapchat topic page that returned \"not found\", and two Wikipedia pages about a Disney film and a children's show that share the word \"wish\". Nothing explained how to design an animated wish that someone actually reads.\n\nThe top GIF page we opened offered a 2.5-second loop at 498 × 498 pixels. Its own description called it \"a card that says good things take time\", which is a fair summary of what a looping card does: it repeats, but it never finishes saying anything.\n\n## Why the bloom should happen once: a 2026 motion-onset study\n\nIn the journal *Attention, Perception, & Psychophysics*, Jahnavi Nair, Xiaojin Ma and Richard Abrams of Washington University in St. Louis tested how motion grabs the eye ([Nair, Ma and Abrams, 2026](https://europepmc.org/article/PMC/PMC12891046)). Across 3 experiments, they confirmed that an irrelevant motion onset is salient and can slow visual search.\n\nThey also found that when people were searching for a specific shape, a moving distractor had no effect, because the capture had been avoided. Translated to a Rose Day screen, motion is good at pulling the eye in at the start. A rose that keeps looping beside your sentence, though, is something a reader soon learns to tune out.\n\nSo use the motion as an entrance. Let the bloom say \"look here\", then stop it, because by the time they reach your second line the movement is no longer helping.\n\n## The 5-second rule from WCAG 2.2 success criterion 2.2.2\n\nThe Web Content Accessibility Guidelines include a rule called [Pause, Stop, Hide](https://www.w3.org/WAI/WCAG22/Understanding/pause-stop-hide.html). It applies to moving content that starts automatically, lasts more than five seconds and runs alongside other content: such content needs a way to pause, stop or hide it.\n\nW3C explains why: some people with cognitive disabilities and attention deficits are distracted by continuous movement. One of its own examples is an advert that blinks to get attention and then stops after 5 seconds, and the same timing suits a Rose Day animation playing above your message.\n\n## 4 kinds of animated wish, checked against that rule\n\n| Animation | Starts by itself? | Moves for more than 5 seconds beside your words? | Needs a pause or stop control under WCAG 2.2.2? | Reacts to the reader? |\n|---|---|---|---|---|\n| A looping GIF placed above your message | Yes | Yes, it loops without end | Yes | No |\n| A 30-second video wish in a chat | No, it plays on tap | Yes, while it plays | Already has one in the player | Only play and pause |\n| A 3-second bloom that then freezes | Yes | No | No | No |\n| A rose that grows only while the reader presses and holds | No, it waits for a touch | Only while they keep holding | No, letting go stops it | Yes |\n\nThe last two rows are the easy wins. A bloom that ends within five seconds never needs a stop control, and motion that only happens under the reader's finger is something they already control.\n\n## 1 phone setting your animation should respect: reduced motion\n\nPhones and computers let people ask for less animation. The W3C's [Media Queries Level 5](https://www.w3.org/TR/mediaqueries-5/) working draft, dated 19 February 2026, defines this as the prefers-reduced-motion feature.\n\nIts \"reduce\" value means the user has asked for an interface that removes or replaces motion-based animation. That covers motion which can trigger discomfort for people with vestibular motion sensitivity, or distraction for people with attention deficits.\n\nIf you build your own animated wish as a web page, give it a still version for that setting. If you are sending a video to someone you know gets motion-sick on screens, send a still card with a warm line instead; the thought is the same and the experience is kinder.\n\n## A 4-beat script for your own Rose Day wish animation\n\n**Beat 1, 0 to 3 seconds: the bloom.** One rose opens, or a bud turns towards the camera. Keep it to a single movement so it reads as an entrance and not a screensaver.\n\n**Beat 2, 3 to 6 seconds: the line arrives.** Your words appear, typed letter by letter or faded in whole. Use one sentence of no more than about ten words, such as \"Happy Rose Day to the reason I notice flowers now\".\n\n**Beat 3, from 6 seconds: stillness.** Everything stops. The rose stays open and the sentence stays on screen for as long as they want to read it, which is the moment the whole animation was building towards.\n\n**Beat 4: one thing to do.** End on something the reader can act on: a reply, a voice note, or a link that opens the rest of your message. An animation with no next step ends the conversation instead of starting one.\n\n## 2 ways to make the animation yourself with only a phone\n\nThe first is a real bloom. Put a half-open rose in water by a window, set your phone's time-lapse mode on a steady surface, and leave it for an evening; a few seconds of a real flower opening beats any stock loop, because it is your rose.\n\nThe second is a typed line. Set a photo of the rose as the background of a notes or chat screen, start a screen recording, and type your sentence slowly. Trim the clip so it ends two seconds after the last word, and you have beats 1 to 3 of the script in one take.\n\nEither way, watch the finished clip once on mute and once at arm's length. If the words are hard to read before the motion stops, slow the typing or shorten the line.\n\n## Where a Lottie file fits, and where it doesn't\n\nSeveral search results sell or give away Rose Day animations as Lottie files. The [Lottie specification](https://lottie.github.io/lottie-spec/latest/) describes Lottie as a JSON-based format for animated vector graphics, written for developers who build tools that read it.\n\nIn plain terms, a Lottie file is a set of instructions that needs a player inside an app or a web page. That makes it ideal inside a website you are building, but you cannot drop one into a chat and expect a blooming rose at the other end.\n\n## The animated option on SubhSandesh: 3 Rose Day pages that move under their finger\n\nIf you want a Rose Day wish that animates without making anything yourself, SubhSandesh's Rose Day pages are that option. You send a link, and the movement happens as the reader interacts rather than as a loop running beside your words; all three are written for a partner.\n\n- [Rose Day](https://subhsandesh.in/happy-rose-day): a rose in the colour you picked rises while the reader's finger stays down, its petals settle the loves-me question, and your letter sits under a seal of wax until they open it.\n- [Rose Day ✦ Premium — The Rose Garden](https://subhsandesh.in/happy-rose-day-premium): a seed packet printed with their name is opened and watered, they choose the bloom's colour and pull its petals, and your letter, voice and photo bouquet lead to a yes while the roses flower over your song.\n- [Rose Day ✦ Ultra — Seven Stems, Pressed for Keeps](https://subhsandesh.in/happy-rose-day-ultra): at an illustrated 7am flower stall they draw out seven stems carrying seven tags in your words, tie them into a bouquet, open your letter and voice note, and press one rose into a journal.\n\nWhat we cannot tell you from the page descriptions is how long each animation runs or how it handles a reduced-motion setting. Open the page yourself before you send it, so you know what they will see.\n\n## 3 times a still message beats any animation\n\nThe first is a reader who has told you that moving screens make them dizzy. A typed line or a photo of a real rose respects that, and no clever bloom is worth a queasy recipient.\n\nThe second is a long message. If you have a paragraph to say, put it where it can be read slowly, such as a letter on a page, and not inside a timed animation that moves on before they finish.\n\nThe third is a formal or family chat, where a single still image with \"Happy Rose Day\" is warmer and far less likely to be misread than an animated heart.\n",
+    "readingTime": 7,
+    "structuredData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "@id": "https://subhsandesh.in/blog/rose-day-wish-animation#post",
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Animation",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Animation",
+              "https://www.wikidata.org/wiki/Q11425"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Rose",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Rose",
+              "https://www.wikidata.org/wiki/Q34687"
+            ]
+          }
+        ],
+        "mentions": [
+          {
+            "@type": "Thing",
+            "name": "Lottie (file format)",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Lottie_(file_format)",
+              "https://www.wikidata.org/wiki/Q98855048"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "GIF",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/GIF",
+              "https://www.wikidata.org/wiki/Q2192"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Valentine's Day",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Valentine's_Day",
+              "https://www.wikidata.org/wiki/Q37587"
+            ]
+          }
+        ],
+        "citation": [
+          {
+            "@type": "ScholarlyArticle",
+            "name": "Avoidance of capture by motion onset (Nair, Ma & Abrams, Attention, Perception, & Psychophysics, 2026)",
+            "url": "https://europepmc.org/article/PMC/PMC12891046",
+            "datePublished": "2026-01-11",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Springer Nature (Psychonomic Society)"
+            }
+          },
+          {
+            "@type": "TechArticle",
+            "name": "Understanding Success Criterion 2.2.2: Pause, Stop, Hide (WCAG 2.2)",
+            "url": "https://www.w3.org/WAI/WCAG22/Understanding/pause-stop-hide.html",
+            "publisher": {
+              "@type": "Organization",
+              "name": "W3C WAI"
+            }
+          },
+          {
+            "@type": "TechArticle",
+            "name": "Media Queries Level 5 (W3C Working Draft)",
+            "url": "https://www.w3.org/TR/mediaqueries-5/",
+            "datePublished": "2026-02-19",
+            "publisher": {
+              "@type": "Organization",
+              "name": "W3C"
+            }
+          },
+          {
+            "@type": "TechArticle",
+            "name": "Lottie Animation Format specification",
+            "url": "https://lottie.github.io/lottie-spec/latest/",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Lottie Animation Community"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "batchMeta": {
+    "keyword": "rose day wish animation",
+    "anchorKeyword": "rose day wish animation",
+    "angle": "Wins by treating the animated wish as a message with a beginning and an end: a 2026 motion-onset study on why the bloom should play once, WCAG 2.2.2's 5-second rule, the reduced-motion setting from Media Queries 5, a 4-row table checking animation types against that rule, a 4-beat script, an honest note on Lottie files, and SubhSandesh's Rose Day pages as the touch-driven animated option.",
+    "categorySlug": "valentines-day",
+    "templateUrls": [
+      "https://subhsandesh.in/happy-rose-day",
+      "https://subhsandesh.in/happy-rose-day-premium",
+      "https://subhsandesh.in/happy-rose-day-ultra"
+    ],
+    "language": "en",
+    "factsUsed": [],
+    "sources": [
+      {
+        "url": "https://europepmc.org/article/PMC/PMC12891046",
+        "stat": "CC BY, DOI 10.3758/s13414-026-03232-9, accepted 11 Jan 2026. Experiment 1: irrelevant motion onsets are salient and can impair visual search. Experiment 2: in search for a prespecified shape, a motion-onset distractor had no effect, so capture was avoided; Experiment 3 replicated this with probe trials.",
+        "publishedDate": "2026-01-11"
+      },
+      {
+        "url": "https://www.w3.org/WAI/WCAG22/Understanding/pause-stop-hide.html",
+        "stat": "Moving, blinking or scrolling information that starts automatically, lasts more than five seconds and is presented in parallel with other content needs a mechanism to pause, stop or hide it; some people with cognitive disabilities and attention deficits are distracted by continuous movement; example: an advertisement blinks then stops after 5 seconds."
+      },
+      {
+        "url": "https://www.w3.org/TR/mediaqueries-5/",
+        "stat": "prefers-reduced-motion: 'reduce' indicates the user prefers an interface that removes or replaces motion-based animation that triggers discomfort for those with vestibular motion sensitivity, or distraction for those with attention deficits.",
+        "publishedDate": "2026-02-19"
+      },
+      {
+        "url": "https://lottie.github.io/lottie-spec/latest/",
+        "stat": "Lottie is a JSON-based format for animated vector graphics; the manual targets developers building tools in the Lottie ecosystem; the specification is a work in progress."
+      }
+    ],
+    "serp": {
+      "method": "scripts/serp-ddg.mjs tried once 23 Dec 2026 (connect timeout). One WebSearch 'rose day wish animation', 23 Dec 2026, US index. Top results fetched by script.",
+      "top10": [
+        "snapchat.com/topic/rose-day-wishes (HTTP 404)",
+        "tenor.com Rose Day GIF 27396966",
+        "tenor.com search happy-rose-day-gifs",
+        "in.pinterest.com ideas rose-day-gif",
+        "iconscout.com lottie-animations happy-rose-day (HTTP 403)",
+        "iconscout.com lottie-animation happy-rose-day-10726655",
+        "powercalculators.com wishes rose-day (HTTP 406)",
+        "mediamozaic.com canva happy-rose-day-2023 (HTTP 406)",
+        "en.wikipedia.org Wish (film)",
+        "en.wikipedia.org Super Wish"
+      ],
+      "readInFull": [
+        "tenor.com GIF 27396966: 2.5 s loop, 498x498, content description 'a card that says good things take time', created 14 Jan 2023; no message design guidance.",
+        "tenor.com search: grid of GIFs, no text guidance.",
+        "snapchat topic: HTTP 404 on 23 Dec 2026.",
+        "iconscout, powercalculators, mediamozaic: blocked automated fetch (403/406); judged from snippets (Lottie/GIF downloads; 1080x1080 animated cards; a 30 s 1920x1080 video zip).",
+        "Wikipedia results: off-intent (a film and a TV series)."
+      ],
+      "weakCount": "10 of 10 weak: asset libraries, a dead topic page and 2 off-intent Wikipedia pages; none address how an animated wish should be paced or read."
+    },
+    "structuralLimitations": [
+      "No animation or engagement data in facts.md; factsUsed is empty and the 3-fact gate fails honestly.",
+      "Template-spec lists interactions but not animation durations or reduced-motion behaviour; the post says so and tells readers to preview the page.",
+      "The table classifies animation types against WCAG 2.2.2 wording; it is analysis, not a measurement.",
+      "Nair, Ma & Abrams studied visual search with shapes in a lab, not greetings; it is applied only to the pacing advice.",
+      "Sibling rose-day-gif (Telegram, GIPHY, two GIF-use papers) was diffed: no shared sources, and file-size or format conversion points were deliberately left out."
+    ],
+    "auditReport": {
+      "passed": [
+        "The post contains at least one claim none of the top 5 pages make",
+        "The angle statement is honestly answerable: \"wins by being the only post that ___\"",
+        "No section closely mirrors a competitor page's structure or framing",
+        "Direct answer in the first 150 words, before any context-setting",
+        "Every H2 section answerable standalone in 2–3 sentences",
+        "Paragraphs 2–3 sentences throughout",
+        "At least one specific number, date, price or named source per H2 section",
+        "One comparison table with real values, 3–5 rows",
+        "FAQ with 8–12 naturally phrased questions",
+        "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
+        "H2s map to the fan-out sub-queries identified in Phase 2",
+        "Target keyword in H1, metaTitle, slug, and first 100 words",
+        "metaTitle 50–60 characters, exact keyword in the first five words (hard cap 70)",
+        "metaTitle differs from the H1, uses one separator, and carries a differentiator no competitor could claim",
+        "No banned booster in metaTitle (Best, Top, Ultimate, Complete Guide, Everything You Need to Know)",
+        "No year-stamp on an evergreen title; no brand suffix; one keyword only",
+        "metaDescription 150–160 characters (hard cap 170)",
+        "metaDescription leads with the answer, carries the keyword near the start and at least one number, and has no CTA cliché",
+        "excerpt under 300 characters",
+        "Exactly one H1; no skipped heading levels",
+        "1,500–1,800 words in contentMarkdown excluding FAQs, no padding",
+        "Slug short, hyphenated, lowercase, no stop words",
+        "Slug is not already taken in Strapi",
+        "3–6 outbound links, all fetched and verified to contain the cited fact",
+        "Every outbound fact passes the \"would it stay without the link\" test",
+        "Zero competitor links",
+        "Wikipedia links: 0–2, entities only",
+        "2–4 internal links with descriptive anchor text, placed after value is established",
+        "Every internal link is a real URL from TEMPLATE_LINKS",
+        "At least 2 sources pass the **subject test** — about siblings / ritual / distance / the language / the platform behaviour, not merely about India or the internet",
+        "At most 1 generic context statistic (PIB / TRAI / Census / MEA)",
+        "No source URL appears in more than 2 posts in this batch; no domain in more than 3. **One exception: the date/festival reference** (e.g. a panchang for the festival date and muhurat). Every post in a festival batch may verify the same date — that is a fact-check, not a citation, and it has no cap. It only earns a place in `citation` where the post actually states the time; a post that merely mentions the date keeps it out of `sources` and `citation` entirely.",
+        "Any paywalled citation records that only the abstract was read",
+        "No figure, chart, table or substantial passage reproduced from a source",
+        "Sources list with publication dates, omitted where the source publishes none",
+        "At least one section naming a downside, limit, or case where SubhSandesh loses",
+        "keyTakeaways present, 3–5 bullets, each standalone with a number where possible",
+        "structuredData contains no type the renderer already builds, except an @id-matched enrichment block on <canonicalURL>#post",
+        "The enrichment block carries citation mirroring batchMeta.sources one-to-one, plus about and mentions",
+        "Every sameAs in about/mentions verified against the Wikipedia API with its Wikidata QID paired",
+        "An ItemList is present if the body ranks or numbers things, mirroring the H3s in the same order",
+        "No AggregateRating, Review or HowTo anywhere in structuredData",
+        "article.faqs drives the FAQPage the renderer builds, and matches it exactly",
+        "categorySlug matches a real Strapi category slug",
+        "templateUrls all exist in TEMPLATE_LINKS",
+        "Batch JSON validates against references/article-json-schema.md",
+        "At least 1 of those is peer-reviewed or scholarly, and open-access",
+        "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch"
+      ],
+      "failed": [
+        {
+          "item": "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
+          "why": "Structural: facts.md has no animation or Rose Day engagement data, and forcing unrelated platform figures is banned by BRIEF. Closes if SubhSandesh logs how long readers spend on the Rose Day pages."
+        },
+        {
+          "item": "At least one table column uses first-party data",
+          "why": "Structural: the table applies WCAG 2.2.2 to animation types; no first-party data exists."
+        }
+      ],
+      "honestAssessment": "The ranking pages are asset libraries, so a page that explains how to pace an animated wish, grounded in a 2026 attention study, WCAG 2.2.2 and the reduced-motion setting, fills a real gap and is honest that SubhSandesh's pages are the touch-driven animated option. It has no first-party data and cannot state the pages' animation timings."
+    },
+    "generatedAt": "2026-12-22T21:28:36.000Z"
+  }
+}

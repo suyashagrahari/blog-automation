@@ -66,3 +66,6 @@ Request (owner, 2026-12-22): "now create rose day choclate day and teddy day cre
 - chocolate-b5 F done (5): crush/daughter/mom/brother/ex. REVIEWER MUST CHECK: daughter claims 'CDC says no added sugar under age 11' — Dietary Guidelines say under age 2; verify against the cdc.gov page and fix. ex has 11 FAQs (ok). chocolate-b5 H launched.
 - rose-b5 F done (5): ai-image/ai-video/gif/stickers/qr. MeitY PDF URL at cap 2. (rose-day-gif 'modified' was just my progress commit of its draft.) rose-b5 H launched.
 - teddy-b5 F done (5): anniversary/bday gift gf/bday wishes/hug quotes/valentines images. PLOS ONE FULL teddy-b5. teddy-b5 H launched.
+- rose-b5 G done (5): font/calligraphy/emoji text/png/animation. RNIB + OFL FAQ URLs at cap 2. 23-24 Dec: 5 writers hit usage limit, resumed via SendMessage. rose-b5 I launched.
+- chocolate-b5 G done (5): bhabhi/jiju/papa/everyone/sali. Sci Rep FULL chocolate-b5. chocolate-b5 I launched.
+- chocolate-b5 H done (5): myself/thank-you/pick-up/proposal/secret santa. chocolate-b5 J launched.

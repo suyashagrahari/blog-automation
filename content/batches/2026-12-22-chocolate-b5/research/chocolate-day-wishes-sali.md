@@ -1,0 +1,24 @@
+# Research — chocolate-day-wishes-sali (row 35, writer G)
+
+Keyword: happy chocolate day sali ji · language hi · sender: jiju · phenomenon: respectful in-law teasing · written 2026-12-23
+
+## Phase 1 — SERP
+- `serp-ddg.mjs` not run (BRIEF live note). One WebSearch, 2026-12-23 (US index); same generic Chocolate Day results as sibling rows (asianet ×6, zeenews 404, freepressjournal/thehansindia July World Chocolate Day, sundayguardian couples).
+- Measured: no page has a sali / sister-in-law line, Hindi script, or guidance on respect. Weak 10/10.
+
+## Phase 2 — Gap and angle
+- Table stakes: a list of lines, the date.
+- Gap: jiju-to-sali lines, life-stage sorting, a "dinner-table test", the meaning of "ji", and why the "aadhi gharwali" joke is left out.
+- Structure, different from the jiju, bhabhi, rose-b4 and teddy-b5 posts: a dictionary H2; 5 life-stage sets; a half-wife/teasing H2; a situation table; "from both of you" co-sign habits; pages for the wife; limits.
+
+## Phase 3 — Sources (fetched 2026-12-23)
+- McGregor साली p.1009 (dsal): "[syāla-] f. wife's sister, sister-in-law" plus the homonym "[P.] annual". This is a different entry and point from teddy-b5's Platts साली "ruder meaning".
+- Platts जी p.412 (dsal): "a form of address, a term of endearment or respect, Sir, Master, Madam".
+- Laumer et al. 2024 Proc R Soc B PMC10864999: full-text XML via Europe PMC. Table 1 T1 one-sidedness: "action coming mostly from teaser … unreciprocated or minimally reciprocated". 142 events. The jiju sibling uses this source for escalation and audience points, and chocolate-b1 for response looking; here it supports only one-sidedness (paper count 2 in this batch).
+- Wiktionary REST साली / जीजा returned 200 but was not cited, so the source is not doubled with dsal.
+- Rejected: Radcliffe-Brown (teddy-b5), Andrews & Dawes, Eckert, Kreuder (Scientific Reports at the batch cap), and the POSH Act PDF (fetch failed).
+
+## Notes
+- No sexual or "half-wife" content in any line. The trope is named once, only to explain why it is left out.
+- The Hindi lines are original and use the आप form throughout. No native review.
+- ngram 0.
