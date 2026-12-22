@@ -8,7 +8,7 @@ for(const d of fs.readdirSync(R).filter(d=>/-(rose|propose|chocolate|teddy|promi
  for(const f of fs.readdirSync(bd)){if(!f.endsWith('.json'))continue;let j;try{j=JSON.parse(fs.readFileSync(bd+'/'+f,'utf8'))}catch(e){continue}
   let t=j.article.contentMarkdown+' '+(j.article.faqs||[]).map(q=>q.answer).join(' ')+' '+(j.article.excerpt||'')+' '+(j.article.metaDescription||'');
   t=t.replace(/https?:\/\/\S+/g,' ').replace(/(Rose|Propose|Chocolate|Teddy|Promise|Hug|Kiss|Valentine.s) Day ✦ (Premium|Ultra) — [^\]\)]+/g,' ');
-  docs.push({id:d.replace(/2026-12-(0[89]|1[01])-/,'')+'/'+f.replace('.json',''),slug:f.replace('.json',''),t:t.toLowerCase().replace(/[^\p{L}\p{N}\s]/gu,' ').split(/\s+/).filter(Boolean)});}}
+  docs.push({id:d.replace(/2026-12-(0[89]|1[01])-/,'')+'/'+f.replace('.json',''),slug:f.replace('.json',''),t:t.toLowerCase().replace(/[^\p{L}\p{M}\p{N}\s]/gu,' ').split(/\s+/).filter(Boolean)});}}
 const me=docs.find(d=>d.slug===want); if(!me){console.log('slug not found');process.exit(1);}
 const grams=new Map();for(let k=0;k+N<=me.t.length;k++)grams.set(me.t.slice(k,k+N).join(' '),k);
 const hits=new Map();

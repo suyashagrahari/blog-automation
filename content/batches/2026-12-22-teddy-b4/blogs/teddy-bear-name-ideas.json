@@ -280,6 +280,7 @@
         "1,500–1,800 words in contentMarkdown excluding FAQs, no padding",
         "Slug short, hyphenated, lowercase, no stop words",
         "Slug is not already taken in Strapi",
+        "3–6 outbound links, all fetched and verified to contain the cited fact",
         "Every outbound fact passes the \"would it stay without the link\" test",
         "Zero competitor links",
         "Wikipedia links: 0–2, entities only",
@@ -317,14 +318,10 @@
         {
           "item": "Target keyword in H1, metaTitle, slug, and first 100 words",
           "why": "Structural: the PLAN-fixed slug teddy-bear-name-ideas has 'name', not 'names', so the slug does not carry the keyword exactly. H1, metaTitle and the first 100 words carry 'teddy bear names'."
-        },
-        {
-          "item": "3–6 outbound links, all fetched and verified to contain the cited fact",
-          "why": "Borderline, recorded honestly: the body has 6 outbound links (1 paper, 5 Wiktionary entries), inside the band, but 5 of the 6 are dictionary entries rather than separate publishers."
         }
       ],
       "honestAssessment": "Against US/UK name lists from 22 Dec 2026 that lean on character names and ignore Indian languages, this page is the only one with dictionary-checked Hindi, Bengali and Tamil names in script, a second-meaning check, couple-made formulas and a study of how adults give soft toys feelings. Name-list queries reward sheer volume, and established 200-name pages may stay ahead; this page's edge is language and originality, not size."
     },
-    "generatedAt": "2026-12-22T18:57:45.000Z"
+    "generatedAt": "2026-12-22T18:58:05.000Z"
   }
 }

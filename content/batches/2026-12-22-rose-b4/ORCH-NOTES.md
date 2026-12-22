@@ -40,3 +40,6 @@ Request (owner, 2026-12-22): "now create rose day choclate day and teddy day cre
 - rose-b4 H done (5): jiju/teacher/crush/one-sided/life-partner. ur.wikisource at 2. Reviewer: rerun ngram on bhabhi (shared template phrase). teddy-b4 I launched.
 - teddy-b4 G done (5): bouquet/rose box/voice-recording/heartbeat/name. poison.org FULL. Reviewer: verify kftrj 2026 DOI 10.5805/sfti.2026.28.2.154 resolves and says what's claimed. rose-b4 J launched.
 - chocolate-b4 H done (5): photo-editing/AI prompt/IG story/reel/couple photoshoot. support.google.com FULL; help.instagram.com + ojs.aaai.org at 2. chocolate-b4 J launched.
+- teddy-b4 H done (5): adults gifts/sleeping/display/storage/names. Reviewer: check gift-with-name vs name-ideas overlap; avoid Ko 2024 PMC11720695 (5 teddy posts). teddy-b4 J launched.
+- chocolate-b4 I done (5): gif/wallpaper/couple-dp/emoji/stickers. support.apple.com FULL. rose-b5 A launched (first b5 writer).
+- rose-b4 I done (5): kaise wish kare, dosti, funny shayari, jokes, motivational (Hindi). hi.wikisource FULL. FINDING: ngram.mjs regex strips Devanagari matras → false 8-gram hits on Hindi posts; final check must use a mark-preserving variant. chocolate-b5 A launched.
