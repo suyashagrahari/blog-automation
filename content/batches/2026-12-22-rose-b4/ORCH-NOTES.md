@@ -63,3 +63,6 @@ Request (owner, 2026-12-22): "now create rose day choclate day and teddy day cre
 - rose-b5 E done (5): poses/snap/reels/hashtags/DP. 4 posts have 9 FAQs (ok, >=8). support.google.com FULL in rose-b5. rose-b5 G launched.
 - chocolate-b5 E done (5): wife/bf/best-friend/sister/funny shayari. REVIEWER: PMC12662943 in shayari-sister AND wishes-brother — check not same point. chocolate-b5 G launched.
 - teddy-b5 E done (5): advance/group/emoji/radha-krishna/memes. REVIEWER: check wishes-emoji vs teddy-bear-emoji-meaning (both unicode, same batch) for same-point overlap. teddy-b5 G launched.
+- chocolate-b5 F done (5): crush/daughter/mom/brother/ex. REVIEWER MUST CHECK: daughter claims 'CDC says no added sugar under age 11' — Dietary Guidelines say under age 2; verify against the cdc.gov page and fix. ex has 11 FAQs (ok). chocolate-b5 H launched.
+- rose-b5 F done (5): ai-image/ai-video/gif/stickers/qr. MeitY PDF URL at cap 2. (rose-day-gif 'modified' was just my progress commit of its draft.) rose-b5 H launched.
+- teddy-b5 F done (5): anniversary/bday gift gf/bday wishes/hug quotes/valentines images. PLOS ONE FULL teddy-b5. teddy-b5 H launched.
