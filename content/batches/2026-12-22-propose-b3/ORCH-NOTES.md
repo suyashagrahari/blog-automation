@@ -49,3 +49,4 @@ Request (owner, 2026-12-22): "create all the batch of propose day next 3 batch c
 - b3 review H done: forced facts cut in all 5; Marathi shayari pair and Bengali pair restructured apart; Keshavsut verified. b4 review B launched.
 - b3 review E done: Matina Paru day backed by Nepal Minute (note-passing detail still Wikipedia-only, said so); BS date verified; Tarai abstract verified; Tamil/Telugu/Malayalam lines de-duplicated. NOTE: orchestrator commits sweep in-flight reviewer edits — final commit after all reviews captures final state. b4 review C launched.
 - b3 review G done: retracted PMC10231823 fully gone; Urdu gets Dowson 1887 grammar; Schaffnit sample corrected; Tagore quote verified; forced facts cut. b4 review D launched.
+- b3 review I done: tables rebuilt (shared design); Akka Mahadevi quote corrected (comma); USNO moon re-verified; pick-up-lines-hindi de-mirrored from b4. b4 review E launched.
