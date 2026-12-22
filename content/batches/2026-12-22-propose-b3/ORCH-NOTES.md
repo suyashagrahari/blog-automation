@@ -15,3 +15,4 @@ Request (owner, 2026-12-22): "create all the batch of propose day next 3 batch c
 - b3 B done (5): punjabi/nepali/odia/assamese/urdu. All 5 used 48.3% phone line — reviewers: check it is not forced. hamropatro Magh URL at 2. b3 H launched.
 - b3 E done (5): meaning odia/nepali, proposal-lines tamil/telugu/malayalam. Reviewer: Matina Paru claim rests on unreferenced Wikipedia — verify or soften. b3 I launched.
 - b3 F done (5): proposal-lines punjabi/gujarati/nepali, how-to kannada/tamil. Nepali SERP unmeasured. b3 J launched (all 10 b3 writers now launched).
+- b3 C done (5): shayari gujarati/odia/nepali, tamil-kavithai, ukhane-marathi. Reviewer: ukhane cites mr.wikisource Tara Bhawalkar 2009 — modern author, check licence/quote length (no copyrighted text quoted). b4 A launched.
