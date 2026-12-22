@@ -45,3 +45,4 @@ Request (owner, 2026-12-22): "create all the batch of propose day next 3 batch c
 - b3 review C done: 48.3% cut; Bhawalkar on mr.wikisource is CC BY-SA 4.0 (author relicensed, VRT ticket) — paraphrase only, licence credited. OWNER FOLLOW-UP: publish propose-day-shayari-nepali on/after 1 Jan 2027 (Lekhnath d. 1965/66; Indian 60-year term ends by 1 Jan 2027 at latest). b3 review H launched.
 - b3 review F done: phone/touch figures cut; Gujarati હોકર claim verified, wording corrected to હોકાર/હકાર; PMC13586125 verified; H2s de-converged. b3 review I launched.
 - b3 review A done: wishes cluster de-duplicated (were translations of one structure); Telugu శ్రీమతి/శ్రీవారు gloss corrected; Premanand dates cut. b3 review J launched.
+- b3 review D done: meaning cluster de-converged; Telugu stock phrase replaced; Bengali 2017 claim verified via MediaWiki API; Kittel edition fixed. Urdu 'اور ایک سوال' not Platts-checked (native review). b4 review A launched.
