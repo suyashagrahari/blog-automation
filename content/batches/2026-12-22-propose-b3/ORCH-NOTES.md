@@ -24,3 +24,4 @@ Request (owner, 2026-12-22): "create all the batch of propose day next 3 batch c
 - b3 I done (5): quotes tamil-gf, love telugu/kannada, wishes marathi-gf, pick-up-lines hindi. b4 G launched. b3 remaining: J.
 - b3 J done (5): shayari english husband/wife/gf, funny, sad. ur.wikisource + en.wikipedia FULL in b3. ALL 50 b3 WRITTEN. b4 H launched.
 - b4 C done (5): stickers, radha-krishna, ai-prompt, ai-images, drawing-easy. doi.org FULL in b4. drawing-easy research thin (subject test fail). b4 I launched.
+- b4 D done (5): video-status, reels, capcut-template, song, status. Reviewer: capcut post — CapCut's availability in India is unclear (ByteDance app; not named in PIB 2020 lists per writer) — post must not imply it is available/legal in India; recommend in-app alternatives and say status unverified. PLOS ONE FULL in b4. b4 J launched.
