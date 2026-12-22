@@ -34,3 +34,4 @@ Request (owner, 2026-12-22): "create all the batch of propose day next 3 batch c
 - b5 A done (5): mumbai, delhi, goa, dubai, new-york. Reviewer: delhi uses Raksha Bandhan lead-time line (forced — remove); dubai has 3 sources (no official UAE PDA page readable). PLOS ONE FULL in b5. b5 G launched.
 - b5 D done (5): propose-a-boy, boy-on-chat, with-ring, promise-ring, for-engagement. Reviewer PRIORITY: a-boy, boy-on-chat, for-engagement have only 1 outbound link — add 2+ on-subject open-access sources each (fixable). b5 H launched.
 - b5 C done (5): winter, vacation, private, quick, places. Reviewer: vacation — Baggage Rules 2026 claim rests on a Mangaluru Customs public notice; verify wording is accurate and scoped. quick-proposal-ideas has no OA peer-reviewed source. b5 I launched.
+- b5 B done (5): london, toronto, sydney, paris, hawaii. Wikipedia/Wikidata 429 late. b5 J launched (LAST writer).
