@@ -31,3 +31,4 @@ Request (owner, 2026-12-22): "create all the batch of propose day next 3 batch c
 - b4 H done (5): cake, nail-art, outfit, card-ideas, journal-ideas. Reviewer: outfit + journal have 2 outbound links; cake + card swap-test fail. b5 D launched.
 - b4 I done (5): celebration, last-minute gift (keyword names Zepto; used once as query; keyword items failed — orchestrator ruling: OK, PLAN keyword names a shop, no link), jewellery, hashtags, for-friendship. Reviewer: for-friendship cites West 2025 (Comms Psych), used in 6 earlier posts — check same point; replace if so. b5 E launched.
 - b4 J done (5): national-proposal-day-2027, uk, sms, ecard, images-wife. support.google.com FULL in b4. ALL 50 b4 WRITTEN. b5 F launched.
+- b5 A done (5): mumbai, delhi, goa, dubai, new-york. Reviewer: delhi uses Raksha Bandhan lead-time line (forced — remove); dubai has 3 sources (no official UAE PDA page readable). PLOS ONE FULL in b5. b5 G launched.
