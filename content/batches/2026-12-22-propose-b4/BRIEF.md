@@ -35,7 +35,7 @@ Phase 8 (remediation) is run later by the orchestrator. **Do not spawn agents.**
   gratitude/affection points): Pala & Güler 2026 BMC Psychology PMC13072604; Bengaluru singlehood paper PMC12183412.
   Also read same-language posts from OTHER Valentine days (rose, kiss, teddy, hug, promise, chocolate, valentine) —
   existing-propose-slugs.txt lists only Propose/proposal posts.
-  b4 FULL: en.wikipedia.org (3). PMC10231823 is RETRACTED — never cite. Hoelscher et al. 2022 (women proposing, double bind) already used by live can-a-girl-propose-to-her-boyfriend. Run `capcheck.mjs` and `jcheck.mjs`
+  b4 FULL: en.wikipedia.org (3), doi.org (3) — link papers via europepmc.org or the publisher page. support.google.com at 2. PMC10231823 is RETRACTED — never cite. Hoelscher et al. 2022 (women proposing, double bind) already used by live can-a-girl-propose-to-her-boyfriend. Run `capcheck.mjs` and `jcheck.mjs`
   before finishing — siblings write in parallel.
   Journals the Valentine-week batches leaned on hardest (prefer others): PLOS ONE, Scientific Reports, PNAS, Foods,
   Behavioral Sciences, BMC Psychology, IJERPH, BMC Public Health, J Exp Psychol Gen, JPSP. Wiley journals and

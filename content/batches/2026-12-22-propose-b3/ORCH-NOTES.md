@@ -23,3 +23,4 @@ Request (owner, 2026-12-22): "create all the batch of propose day next 3 batch c
 - b4 B done (5): good-morning images, gif, dp, wallpaper, poster. Reviewer: dp uses 38.5% password + 48.3% phone — check forced; gif table counts an ffmpeg test on a SubhSandesh promo clip as first-party — check the clip source is real and the claim is worded as a one-off test. b4 F launched.
 - b3 I done (5): quotes tamil-gf, love telugu/kannada, wishes marathi-gf, pick-up-lines hindi. b4 G launched. b3 remaining: J.
 - b3 J done (5): shayari english husband/wife/gf, funny, sad. ur.wikisource + en.wikipedia FULL in b3. ALL 50 b3 WRITTEN. b4 H launched.
+- b4 C done (5): stickers, radha-krishna, ai-prompt, ai-images, drawing-easy. doi.org FULL in b4. drawing-easy research thin (subject test fail). b4 I launched.
