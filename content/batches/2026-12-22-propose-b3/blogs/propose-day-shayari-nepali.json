@@ -274,7 +274,8 @@
       "Wikipedia used twice (ne 'मुक्तक' for the form description, en 'Lekhnath Paudyal' for dates/title), which is the 0–2 limit; the ne article flags parts as unsourced and the post says so.",
       "Lekhnath's death year: en.wikipedia gives 1966; public-domain status is cited from the Wikisource tag (Nepal, Copyright Act 2059), not asserted for India.",
       "No native Nepali speaker reviewed the six muktaks; they keep the aaba rhyme but no strict metre.",
-      "Template copy reads as written for a partner; Nepali-script support and password are worded conditionally."
+      "Template copy reads as written for a partner; Nepali-script support and password are worded conditionally.",
+      "Phase 8 (22 Dec 2026): Lekhnath Paudyal (d. 1966): wikisource tags वसन्त कोकिल PD-Nepal (50 years p.m.a.); India applies the country-of-origin term to foreign works, and the 60-year Indian term would in any case lapse on 1 Jan 2027. Both quoted stanzas re-verified word for word. The unverified '1900s' date for the poem was removed. Muktak definition now also anchored in Monier-Williams 1899. The 48.3% phone figure (used twice) was cut as a forced fact."
     ],
     "auditReport": {
       "passed": [
@@ -337,10 +338,10 @@
         },
         {
           "item": "At least 1 of those is peer-reviewed or scholarly, and open-access",
-          "why": "Structural: no open peer-reviewed paper on the Nepali muktak or on Lekhnath's poem could be read — nepjol.info returned HTTP 403/404 to every fetch (incl. Bodhi 2022 on Lekhnath, doi 10.3126/bodhi.v8i1.46457), Crossref returned 429. The post rests on a public-domain primary text plus Turner's 1931 dictionary (a scholarly lexicon), as BRIEF allows for poetry rows; recheck nepjol access to add a peer-reviewed muktak study (not PB 65995, already used in kiss-day-nepali-shayari)."
+          "why": "Structural: no open peer-reviewed paper on the Nepali muktak or on Lekhnath's poem could be read — nepjol.info returned HTTP 403/404 to every fetch (incl. Bodhi 2022 on Lekhnath, doi 10.3126/bodhi.v8i1.46457), Crossref returned 429. The post rests on a public-domain primary text plus Turner's 1931 dictionary (a scholarly lexicon), as BRIEF allows for poetry rows; recheck nepjol access to add a peer-reviewed muktak study (not PB 65995, already used in kiss-day-nepali-shayari). Phase 8 retry (22 Dec 2026): findpapers.mjs 'Nepali muktak poetry' and 'Lekhnath Paudyal' returned only nepjol/Routledge (banned)/predatory candidates, none on the muktak; added Monier-Williams 1899 (cap-exempt dictionary) for the muktak definition. Closes when a readable OA paper on the Nepali muktak is found."
         }
       ],
-      "honestAssessment": "No top-10 page we checked on 22 Dec 2026 carries a single Nepali verse, so six original muktaks with Roman and English, a fetched public-domain Lekhnath poem and a line-role table give answer engines something unique to cite. Authority is low, the form source is Wikipedia, and native review is missing, so expect slow, long-tail gains."
+      "honestAssessment": "No top-10 page we checked on 22 Dec 2026 carries a single Nepali verse, so six original muktaks with Roman and English, a verified public-domain Lekhnath poem and a line-role table give answer engines something unique to cite. It has no first-party data, the four-line rule still rests on Wikipedia (Monier-Williams only backs the self-contained sense) and native review is missing, so expect slow, long-tail gains."
     },
     "sources": [
       {
@@ -364,6 +365,11 @@
         "url": "https://dsal.uchicago.edu/cgi-bin/app/turnernepali_query.py?qs=%E0%A4%AC%E0%A4%B8%E0%A4%A8%E0%A5%8D%E0%A4%A4&searchhws=yes&matchtype=exact",
         "stat": "Turner 1931, p. 425: बसन्त basanta 'The season of spring.'",
         "publishedDate": "1931"
+      },
+      {
+        "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=muktaka&input=slp1&output=deva",
+        "stat": "Monier-Williams, A Sanskrit-English Dictionary (1899), p. 821: मुक्तक n. 'a detached śloka (the meaning of which is complete in itself)'. Used to anchor the self-contained sense of muktak beside the unsourced ne.wikipedia description.",
+        "publishedDate": "1899"
       }
     ],
     "generatedAt": "2026-12-22T07:18:33.432Z"
