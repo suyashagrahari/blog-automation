@@ -46,3 +46,4 @@ Request (owner, 2026-12-22): "create all the batch of propose day next 3 batch c
 - b3 review F done: phone/touch figures cut; Gujarati હોકર claim verified, wording corrected to હોકાર/હકાર; PMC13586125 verified; H2s de-converged. b3 review I launched.
 - b3 review A done: wishes cluster de-duplicated (were translations of one structure); Telugu శ్రీమతి/శ్రీవారు gloss corrected; Premanand dates cut. b3 review J launched.
 - b3 review D done: meaning cluster de-converged; Telugu stock phrase replaced; Bengali 2017 claim verified via MediaWiki API; Kittel edition fixed. Urdu 'اور ایک سوال' not Platts-checked (native review). b4 review A launched.
+- b3 review H done: forced facts cut in all 5; Marathi shayari pair and Bengali pair restructured apart; Keshavsut verified. b4 review B launched.
