@@ -39,3 +39,4 @@ Request (owner, 2026-12-22): "create all the batch of propose day next 3 batch c
 - b5 F done (5): phone-call, letter, restaurant, instagram, college. Reviewer: instagram + college 1 outbound link, letter + restaurant 2 — add sources. Writer fetched NCRB/UGC PDFs with TLS verification off (public gov PDFs, read-only). b3 review B launched.
 - b5 G done (5): colleague, after-long-friendship, with-a-song, photo-album, public-proposal. PNAS FULL in b5. Reviewer: public-proposal has 1 source; photo-album 2. b3 review C launched.
 - b3 review B done: 48.3% cut in all 5; Urdu 1855 date corrected (letters undated; collection 1271-1276 AH); Rose Day FAQ fixed. Ruling: broadly similar section order across different-language posts accepted (headings/lines/tables distinct). b3 review D launched.
+- b5 J done (5): introverts, second-marriage, older-couples, arranged-marriage, tell-parents. b3 review E launched. Writers left: b5 H, I.
