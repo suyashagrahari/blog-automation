@@ -56,3 +56,4 @@ Request (owner, 2026-12-22): "create all the batch of propose day next 3 batch c
 - b3 review J done: ALL 50 b3 REVIEWED. husband shayari de-overlapped from live b2 husband post; unconfirmed ranking cut from funny; Manalastas claims scoped to abstract. b4 review I launched.
 - b4 review B done: gif clip confirmed (marketing/love-gf-viral-reel.mp4), worded as one-off test; NDSS numbers verified; good-morning rebuilt away from teddy/kiss twins; forced facts cut. b4 review J launched.
 - b4 review E done: letters restructured away from rose/b3 letters; Darwin + R&J quotes corrected; about.fb.com = 3 posts (at cap); good-night got 3rd source. b5 review A launched.
+- b4 reviews G, H, I, J done: Hardy quote errors fixed; WHO figure replaces over-used West 2025; NIFT INDIAsize 3rd link; cake swap test passes (PMC10009361); Premium 'recorded voice' wording removed where found; equinox/Pancake Day/SMS counts verified. b4 left: F (running). b5 reviews B-E launched.
