@@ -21,12 +21,12 @@ Table stakes: a list of activities; crafts/colour theme; some food element. Gaps
 
 Fan-out sub-queries → H2s: why play-based (evidence); activities by skill; which activity for which skill (table); safety if real chocolate; a timed plan for 9 Feb 2027; templates (for couples); limits.
 
-Angle: only kindergarten Chocolate Day page mapping each game to a measured guided-play effect, food-free, with AAP choking and FDA allergen checks.
+Angle: only kindergarten Chocolate Day page mapping each game to a measured guided-play effect, food-free, with AAP choking and NHS allergy checks.
 
 ## Phase 3 — sources (all fetched 22 Dec 2026)
 - Skene et al. 2022, Child Development (Wiley/SRCD, CC BY), europepmc PMC9545698 — full text read. 17 studies meta-analysed, N = 3,893, ages 1–8; guided play > direct instruction: maths g = 0.24, shapes g = 0.63, task switching g = 0.40; > free play: spatial vocabulary g = 0.93; heterogeneous definitions.
 - AAP HealthyChildren.org Choking Prevention (updated 27 Feb 2026): most choking deaths under 5; keep hard/gooey/sticky candy, nuts, marshmallows, popcorn from children until 4+; avoid toys with small parts.
-- FDA Food Allergies: What You Need to Know (current as of 16 Aug 2024): nine major allergens incl. sesame from 1 Jan 2023.
+- NHS Food allergy (reviewed 20 Aug 2026): commonest triggers incl. cows milk, peanuts, tree nuts, soybeans, wheat. (FDA allergen page was read but dropped: valentines-day-dinner-at-home already used it for the same list.)
 Rejected: FSSAI 2020 school-food press release and CBSE circular (already used by chocolate-day-ideas-school for the same point); CDC choking page (at URL cap 2); WHO sugars (over-used). findpapers.mjs and Europe PMC queries tried: "guided play preschool learning meta-analysis", "\"guided play\" AND (meta-analysis OR systematic review)", "\"guidance during play\"".
 
 ## Overlap check

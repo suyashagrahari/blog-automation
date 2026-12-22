@@ -28,8 +28,8 @@ Fan-out: best pen; without brush pen (faux); uniform thickness fix; fitting the 
 - Johnston, *Writing & Illuminating, & Lettering*, London 1906 (Gutenberg #47089): quotes on "a little pains", "legibility, beauty, and character", spacing "only to be attained by practice". Public domain.
 - Palmer, *Palmer Method of Business Writing* (copyright 1901–1915; Gutenberg #66476): "The arm is the machine…". Public domain.
 - Li, Zhang & Jung 2026, J. Korea Contents Association 26(11):575–592 (DBpia abstract only): real handwriting > handwriting font on perceived sincerity → closeness → helping intentions; Chinese fast-food scenario.
-- Zhang et al. 2025, Sustainability 17(9):3961 (MDPI, full text): Study 1 N=139, Study 2 N=206 (Credamo, China); handwritten typeface > machine font via congruence and sincerity; stronger in first person.
+- Zhang et al. 2025, Sustainability 17(9):3961 (MDPI, full text) read but DROPPED: teddy-b1 teddy-bear-gift-card already uses it for the same sincerity/first-person point. Result: no open-access peer-reviewed source; recorded as a failed checklist item.
 Queries tried: EPMC handwritten/handwriting × warmth/sincerity/typed/font; calligraphy × mood/stress; Crossref "handwritten font human presence", "handwritten typeface warmth consumer", "handwritten message effort perceived". Excluded: Frontiers calligraphy papers, Elsevier (Sleep Med X, J Retailing & Consumer Services, J Business Research), SAGE (Cornell Hospitality Quarterly), F1000Res (T&F).
 
 ## Checks
-capcheck: clean. jcheck: Sustainability 1 post. ngram: 0.
+capcheck: clean. ngram: 0.
