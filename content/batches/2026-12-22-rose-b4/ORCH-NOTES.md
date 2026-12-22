@@ -32,3 +32,7 @@ Request (owner, 2026-12-22): "now create rose day choclate day and teddy day cre
 - rose-b4 E done (5): french/spanish/japanese/sanskrit, meaning-in-hindi (Hindi body). Sanskrit 'rose' = śatapatrī per MW (PLAN angle wrong). rose-b4 G launched.
 - teddy-b4 D done (5): school celebration, preschool picnic, preschool crafts, coloring pages, quotes for kids. cdc.gov at 2 in teddy-b4. My Milne note was over-cautious (Milne d.1956 → PD in India since 2017; Shepard art still in copyright) — no harm, no Milne quoted. chocolate-b4 G launched.
 - rose-b4 F done (5): bayko marathi, bangla funny/sad captions, wife telugu/tamil. bn.wikisource FULL. Reviewer: verify Tele MANAS numbers (14416 / 1-800-891-4416) against an official page. teddy-b4 G launched.
+- teddy-b4 E done (5): celebration/decoration/picnic adults/games/cake. fda.gov at 2 in teddy-b4. rose-b4 H launched.
+- chocolate-b4 F done (5): card/paper-craft/packing/under-200/props. Sci Rep + en.wikipedia FULL. Reviewer: gift-packing cites fat-bloom PMC11243742 — writer B said earlier posts use it for the same point; check/reframe. chocolate-b4 H launched.
+- rose-b4 G done (5): sister/brother/mother/papa/bhabhi. Slug-keyword fails (PLAN-fixed slugs) accepted as structural, same as propose. Reviewer: bhabhi vs jiju structure parallel. teddy-b4 H launched.
+- chocolate-b4 G done (5): recipes/cake/buffet/games/bouquet. fsis.usda.gov FULL. chocolate-b4 I launched.
