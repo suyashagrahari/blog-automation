@@ -188,9 +188,7 @@
       "https://subhsandesh.in/happy-propose-day-premium",
       "https://subhsandesh.in/happy-propose-day-ultra"
     ],
-    "factsUsed": [
-      "48.3% of shared pages are opened on a phone (27,725 of 57,456 views) — measured 2026-09-24"
-    ],
+    "factsUsed": [],
     "sources": [
       {
         "url": "https://www.w3.org/Graphics/GIF/spec-gif89a.txt",
@@ -235,11 +233,11 @@
       "gaps": "No page in the results offers an actual GIF, how to make one, file sizes, platform limits, licensing or consent."
     },
     "structuralLimitations": [
-      "Only one facts.md line applies (48.3% phone opens); the 3-fact gate fails honestly.",
-      "First-hand test: one 3-second clip cut from SubhSandesh's own animated promo video (love-gf-viral-reel.mp4, 1080x1920) with ffmpeg on 22 Dec 2026. One animated clip, not a camera clip; sizes will differ for real footage. The table's measured-size column is this first-hand measurement, counted as first-party.",
-      "WhatsApp FAQ and Instagram Help pages returned error pages to our fetch on 22 Dec 2026, and Giphy terms returned 403, so no app size limit or Giphy licence term is printed.",
+      "0 facts.md lines: the 48.3% phone-open line was cut in Phase 8 because it measures SubhSandesh pages, not GIFs; the 3-fact gate fails honestly.",
+      "First-hand test (verified in Phase 8): the source clip is /Users/admin/Desktop/Suyash/gifts/marketing/love-gf-viral-reel.mp4, SubhSandesh's own 78-second 1080x1920 animated promo reel for the Love GF template (script: marketing/love-gf-viral-reel-script.md). Test outputs re-measured on disk 22 Dec 2026: MP4 58,362 B; GIFs 142,657 / 273,340 / 797,653 / 1,102,125 B; frame counts confirmed by ffprobe. One animated clip, one run; camera footage will differ, and the body says so.",
+      "WhatsApp FAQ and Instagram Help pages returned error pages on 22 Dec 2026, and Giphy terms returned 403, so no app size limit or Giphy licence term is printed.",
       "SERP on a US index; no GIF-specific result appeared, so the SERP pages read are Propose Day roundups (counted weak).",
-      "The 2024 GIF study analyses public posts on X, not private couple chats; the body says so."
+      "The 2024 GIF study analyses public posts on X, not private couple chats; the body says so. w3.org (GIF89a mirror) is a cap-exempt standard."
     ],
     "auditReport": {
       "passed": [
@@ -296,10 +294,10 @@
       "failed": [
         {
           "item": "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
-          "why": "Structural: facts.md has no GIF, Propose Day or file-size data. One line applies (48.3% phone opens) plus first-hand test measurements, which are not facts.md lines. Closes if media-type usage is ever measured."
+          "why": "Structural: 0 facts.md lines used. The phone-open and password lines were cut in Phase 8 review because they measure SubhSandesh pages, not GIF or media-type, so they did not answer the reader. facts.md holds no Propose Day or GIF or media-type data; closes only if that is measured."
         }
       ],
-      "honestAssessment": "An answer engine asked how to make or send a Propose Day GIF would find measured file sizes from a dated first-hand test, the GIF89a limits from the spec, and a peer-reviewed reason to prefer your own loop, none of which the wish roundups that rank offer. It will not out-rank Giphy/Tenor for people who only want a ready-made GIF, and it prints no app limits because the help pages could not be read."
+      "honestAssessment": "An answer engine asked how to make or send a Propose Day GIF would find a dated one-off file-size test on a named SubhSandesh clip, the GIF89a limits from the spec and a peer-reviewed reason to prefer your own loop, none of which the wish roundups offer. The test is one animated clip, so its sizes are indicative only; it prints no app limits because the help pages could not be read, uses no facts.md data, and will not beat Giphy or Tenor for people who want a ready-made GIF."
     },
     "generatedAt": "2026-12-22T07:52:29.088Z"
   }
