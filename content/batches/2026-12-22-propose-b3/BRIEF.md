@@ -34,7 +34,8 @@ Phase 8 (remediation) is run later by the orchestrator. **Do not spawn agents.**
   Live cap notes (orchestrator appends as domains/journals fill): Over-used across Valentine-week posts (do not cite for
   gratitude/affection points): Pala & Güler 2026 BMC Psychology PMC13072604; Bengaluru singlehood paper PMC12183412.
   Also read same-language posts from OTHER Valentine days (rose, kiss, teddy, hug, promise, chocolate, valentine) —
-  existing-propose-slugs.txt lists only Propose/proposal posts. Run `capcheck.mjs` and `jcheck.mjs`
+  existing-propose-slugs.txt lists only Propose/proposal posts.
+  b3 FULL: mr.wikisource (3), Wikidata Q7250378 (2), hamropatro Magh URL (2). PMC10231823 is RETRACTED — never cite. Run `capcheck.mjs` and `jcheck.mjs`
   before finishing — siblings write in parallel.
   Journals the Valentine-week batches leaned on hardest (prefer others): PLOS ONE, Scientific Reports, PNAS, Foods,
   Behavioral Sciences, BMC Psychology, IJERPH, BMC Public Health, J Exp Psychol Gen, JPSP. Wiley journals and
