@@ -62,3 +62,4 @@ Request (owner, 2026-12-22): "create all the batch of propose day next 3 batch c
 - b5 review B done: city facts verified (Sky Garden 18 Jan release etc.); NOAA times verified; QIDs re-checked. FINAL-FIX TODO: Toronto Normal tier says 'speech in your voice' — normalise to 'your speech'. b5 review H launched.
 - b5 review C done: Baggage Rules 2026 verified on Mangaluru notice; Atithi wording fixed; Zhang & Epley over-used — replaced with Bioud 2022 eLife; overlaps with live best-proposal-ideas / simple-proposal-ideas-her removed. b5 review I launched.
 - b5 review G done: public-proposal + photo-album now 3 sources (YouGov 2014, Gilovich 2000, Surrey 2022 photobook); POSH sections verified + s.6 added; claims scoped to abstracts. b5 review J launched (LAST).
+- b5 review H done: RBI EMI scoped; CO facts verified; overlaps (park/picture-ideas sunset, cafe/restaurant ring) removed. Remaining: b5 D, E, F, I, J in flight.
