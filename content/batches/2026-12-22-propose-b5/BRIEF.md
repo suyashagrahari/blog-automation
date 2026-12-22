@@ -35,7 +35,7 @@ Phase 8 (remediation) is run later by the orchestrator. **Do not spawn agents.**
   gratitude/affection points): Pala & Güler 2026 BMC Psychology PMC13072604; Bengaluru singlehood paper PMC12183412.
   Also read same-language posts from OTHER Valentine days (rose, kiss, teddy, hug, promise, chocolate, valentine) —
   existing-propose-slugs.txt lists only Propose/proposal posts.
-  b5 FULL: PLOS ONE (3). PMC10231823 is RETRACTED — never cite. Hoelscher 2022 and West 2025 (Comms Psych) already used — not for the same point. Run `capcheck.mjs` and `jcheck.mjs`
+  b5 FULL: PLOS ONE (3), PNAS (3), IJERPH (3). PMC10231823 is RETRACTED — never cite. Hoelscher 2022 and West 2025 (Comms Psych) already used — not for the same point. Run `capcheck.mjs` and `jcheck.mjs`
   before finishing — siblings write in parallel.
   Journals the Valentine-week batches leaned on hardest (prefer others): PLOS ONE, Scientific Reports, PNAS, Foods,
   Behavioral Sciences, BMC Psychology, IJERPH, BMC Public Health, J Exp Psychol Gen, JPSP. Wiley journals and
