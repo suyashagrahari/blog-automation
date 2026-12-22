@@ -56,3 +56,7 @@ Request (owner, 2026-12-22): "now create rose day choclate day and teddy day cre
 - rose-b5 C done (5): craft/drawing/decoration/board/diy gift. Sci Rep FULL in rose-b5. Reviewer: board-decoration rose-hip vitamin C fact — check relevance (no health claim). rose-b5 E launched.
 - chocolate-b5 C done (5): tamil/telugu wishes, tamil wife/husband quotes, kannada husband. Note for owner: Chocolate Premium template-spec copy is female-addressed ('her photo') — husband posts advise previewing. chocolate-b5 E launched.
 - teddy-b5 C done (5): son/brother/jiju/mom/teacher. REVIEWER: jiju (Radcliffe-Brown) and teacher (KVS + DoPT) reuse sources for the SAME point as earlier rakhi/diwali posts — reframe or replace. Check jiju vs sali-ji overlap. teddy-b5 E launched.
+- chocolate-b5 D done (5): 2-line/sad/attitude/husband/gf Hindi shayari. REVIEWER: sad-shayari shares PMC12396676 with teddy-b5 teddy-day-sad-shayari — writer reports near-copied sentences; teddy-b5 D warned via SendMessage; re-run ngram on both pairs. verify-batch FAQ-vs-heading check only counts Latin tokens. chocolate-b5 F launched.
+- rose-b5 D done (5): school/kids/at-home/outfit/makeup. PLOS ONE FULL in rose-b5. rose-b5 F launched.
+- QUEUED (user 23 Dec): after the 300 are done (reviewed, PR), start Promise 150 + Hug 150 + Kiss 150 (450), all three tiers linked per post, same pipeline.
+- teddy-b5 D done (5): crush/ex/self-love/sad shayari (PMC12396676 dropped, restructured)/thank-you. teddy-b5 F launched.
