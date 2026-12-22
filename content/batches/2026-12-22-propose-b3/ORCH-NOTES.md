@@ -48,3 +48,4 @@ Request (owner, 2026-12-22): "create all the batch of propose day next 3 batch c
 - b3 review D done: meaning cluster de-converged; Telugu stock phrase replaced; Bengali 2017 claim verified via MediaWiki API; Kittel edition fixed. Urdu 'اور ایک سوال' not Platts-checked (native review). b4 review A launched.
 - b3 review H done: forced facts cut in all 5; Marathi shayari pair and Bengali pair restructured apart; Keshavsut verified. b4 review B launched.
 - b3 review E done: Matina Paru day backed by Nepal Minute (note-passing detail still Wikipedia-only, said so); BS date verified; Tarai abstract verified; Tamil/Telugu/Malayalam lines de-duplicated. NOTE: orchestrator commits sweep in-flight reviewer edits — final commit after all reviews captures final state. b4 review C launched.
+- b3 review G done: retracted PMC10231823 fully gone; Urdu gets Dowson 1887 grammar; Schaffnit sample corrected; Tagore quote verified; forced facts cut. b4 review D launched.
