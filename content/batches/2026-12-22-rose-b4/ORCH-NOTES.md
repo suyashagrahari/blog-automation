@@ -50,3 +50,6 @@ Request (owner, 2026-12-22): "now create rose day choclate day and teddy day cre
 - rose-b5 A done (5): how-to-wish/who-gives/without-rose/in-advance/next-day. REVIEWER: in-advance uses 3 Raksha Bandhan lead-time lines (exactly the forced-fact pattern banned in lessons) — cut; next-day uses 11.2% late-built line — check. rose-b5 C launched.
 - chocolate-b5 A done (5): marathi captions/shayari/bf/gf, gujarati shayari (Kant d.1923 PD). Kirov 2024 URL at 2. Reviewer: shayari-marathi + gf-marathi cite only dsal (one domain) — consider adding a non-dictionary source. chocolate-b5 C launched.
 - teddy-b5 A done (5): name history/who invented/gift meaning/colour/emoji. Reviewer: check emoji-meaning vs teddy-day-wishes-emoji (b5) overlap. teddy-b5 C launched.
+- chocolate-b5 B done (5): bengali captions/shayari, punjabi/nepali shayari, nepali gf wishes. Reviewer: captions-bengali + wishes-gf-nepali cite only dsal — add a non-dictionary source if possible. chocolate-b5 D launched.
+- rose-b5 B done (5): card/letter bf/poem bf/journal/IG notes. V&A at 2 in rose-b5. rose-b5 D launched.
+- teddy-b5 B done (5): meaning kannada/urdu/nepali/bangla + kaise-wish-kare. Reviewer: kaise-wish-kare uses 48.3% phone line — check forced. teddy-b5 D launched.
