@@ -30,3 +30,4 @@ Request (owner, 2026-12-22): "create all the batch of propose day next 3 batch c
 - b4 E done (5): letters gf/bf, notes-instagram, thank-you, good-night. Reviewer: notes-instagram cites 4 about.fb.com pages — check b4 domain cap for about.fb.com (writer D also said FULL); good-night has 2 outbound links. b5 C launched.
 - b4 H done (5): cake, nail-art, outfit, card-ideas, journal-ideas. Reviewer: outfit + journal have 2 outbound links; cake + card swap-test fail. b5 D launched.
 - b4 I done (5): celebration, last-minute gift (keyword names Zepto; used once as query; keyword items failed — orchestrator ruling: OK, PLAN keyword names a shop, no link), jewellery, hashtags, for-friendship. Reviewer: for-friendship cites West 2025 (Comms Psych), used in 6 earlier posts — check same point; replace if so. b5 E launched.
+- b4 J done (5): national-proposal-day-2027, uk, sms, ecard, images-wife. support.google.com FULL in b4. ALL 50 b4 WRITTEN. b5 F launched.
