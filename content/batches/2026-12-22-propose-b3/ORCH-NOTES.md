@@ -17,3 +17,4 @@ Request (owner, 2026-12-22): "create all the batch of propose day next 3 batch c
 - b3 F done (5): proposal-lines punjabi/gujarati/nepali, how-to kannada/tamil. Nepali SERP unmeasured. b3 J launched (all 10 b3 writers now launched).
 - b3 C done (5): shayari gujarati/odia/nepali, tamil-kavithai, ukhane-marathi. Reviewer: ukhane cites mr.wikisource Tara Bhawalkar 2009 — modern author, check licence/quote length (no copyrighted text quoted). b4 A launched.
 - b3 D done (5): meaning tamil/telugu/bengali/urdu/kannada. Wikidata Q7250378 at 2. Stock Telugu phrase shared by 2 siblings — reviewer check. b4 B launched.
+- b3 H done (5): message bengali, caption marathi, shayari marathi gf/husband, wishes wife bangla. Reviewer: wife-bangla uses 2.5h edit gap; husband-marathi uses miss-you voice-note share — check not forced. Rows 38/39 share 8/10 SERP URLs. b4 C launched.
