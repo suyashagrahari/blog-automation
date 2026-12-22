@@ -1,0 +1,344 @@
+{
+  "kind": "blog-automation/batch-blog",
+  "version": 1,
+  "article": {
+    "title": "Propose Day Wishes SMS: 12 Texts That Fit One 160-Character Text",
+    "slug": "propose-day-sms",
+    "excerpt": "Twelve Propose Day wishes that fit a single 160-character SMS, each counted against the GSM 03.38 alphabet, with the 3GPP limits explained, a table of what one emoji or curly apostrophe does, and a 70-character plan for Hindi texts.",
+    "metaTitle": "Propose Day Wishes SMS: 12 Lines Under 160, Counted",
+    "metaDescription": "Propose Day wishes SMS that fit one text: 12 lines of 86 to 130 characters, counted against the GSM standard, plus why one emoji drops the limit to 70.",
+    "keywords": "propose day wishes sms, propose day sms, propose day text message, propose day sms 160 characters, short propose day wishes",
+    "canonicalURL": "https://subhsandesh.in/blog/propose-day-sms",
+    "ogType": "article",
+    "tags": [
+      "propose day",
+      "sms",
+      "wishes",
+      "text messages",
+      "valentine week"
+    ],
+    "keyTakeaways": [
+      "One SMS holds 160 GSM 7-bit characters or 70 UCS2 characters, per 3GPP TS 23.038 version 17.0.0.",
+      "All 12 wishes here run 86 to 130 characters with straight apostrophes and no emoji, so each fits one text.",
+      "Changing one apostrophe to a curly one turns a 130-character wish into a 2-part Unicode message.",
+      "€, brackets, ~, ^, | and the backslash count as two characters each in GSM-7.",
+      "48.3% of views of SubhSandesh pages are on phones, but an SMS needs no data connection at all."
+    ],
+    "faqs": [
+      {
+        "question": "How many characters can a Propose Day SMS have?",
+        "answer": "One standard SMS holds 160 characters in the GSM 7-bit alphabet, or 70 if any character forces Unicode (UCS2). Longer texts are split into parts and rejoined on the receiving phone."
+      },
+      {
+        "question": "Why did my short Propose Day text arrive in two parts?",
+        "answer": "Usually one character outside the GSM alphabet, such as an emoji, a curly apostrophe or the rupee sign, switched the whole message to Unicode and cut the limit to 70. Retype apostrophes as straight ones and drop the emoji from long wishes."
+      },
+      {
+        "question": "Can I put emojis in a Propose Day SMS?",
+        "answer": "Yes, in a short one. Any emoji moves the message to the 70-unit Unicode limit, and emojis such as the ring take two 16-bit units each, so keep emoji wishes well under 70."
+      },
+      {
+        "question": "How long can a Hindi Propose Day SMS be?",
+        "answer": "Plan for 70 characters. The GSM standard defines Hindi shift tables that could allow more, but support depends on the phone and network, which we could not verify."
+      },
+      {
+        "question": "Do € or brackets count as one character in an SMS?",
+        "answer": "No. The GSM standard puts €, square and curly brackets, ~, ^, | and the backslash in an extension table, so each counts as two characters in the 160."
+      },
+      {
+        "question": "When should I send a Propose Day SMS in 2027?",
+        "answer": "Many people will be at work: 8 February 2027 lands on a Monday. A morning text reads as a greeting and an evening text reads as a real question, so time it to match what you mean."
+      },
+      {
+        "question": "Should I propose by SMS?",
+        "answer": "Use the text to say how you feel or to set up a call or meeting, not as the whole proposal. A marriage question in particular deserves to be asked out loud."
+      },
+      {
+        "question": "What if they don't reply to my Propose Day text?",
+        "answer": "Give it time and do not send another the same day. Silence or a no is an answer, and it should never be pushed into a group chat or a public post."
+      },
+      {
+        "question": "Does a link in an SMS count towards the 160 characters?",
+        "answer": "Yes, every character of the link counts. If your wish is near the limit, send the link as a separate text."
+      },
+      {
+        "question": "Is an SMS better than WhatsApp for Propose Day?",
+        "answer": "An SMS needs no data connection or app, so it suits basic phones and patchy networks. WhatsApp allows longer messages and media but depends on mobile data."
+      }
+    ],
+    "coverImageQuery": "phone text message heart evening",
+    "coverImagePrompt": "A photorealistic close-up of a hand holding a simple smartphone showing a short unread text message bubble, with a single red rose and a cup of chai on a wooden table behind it. Warm evening light, shallow depth of field, clean negative space at the top for a title, 16:9. No readable text on screen except a small subtle \"subhsandesh.in\" watermark bottom-right.",
+    "contentMarkdown": "# Propose Day Wishes SMS: 12 Texts That Fit One 160-Character Text\n\nPropose Day wishes by SMS travel best at 160 characters or fewer, written only in plain GSM-7 characters, because that is what one standard text holds. A single emoji or a curly apostrophe switches the whole message to Unicode, the limit falls to 70, and a wish of 130 characters arrives as two joined parts. The 12 lines below were counted by script, run from 86 to 130 characters, and each fits one text.\n\nFor 2027, the wish goes out on a Monday: 8 February. A text also works where a link may not: in our 24 September 2026 count, SubhSandesh's own logs credit phones with 48.3% of all views, a tally of 27,725 within 57,456, yet an SMS needs no mobile data at all. Below are the limits from the GSM standard itself, the 12 counted lines, a table showing what one character does, advice for Hindi and other scripts, and when a text is the wrong tool.\n\n## How long can a Propose Day SMS be? 160 or 70, per 3GPP TS 23.038\n\nThe 3GPP standard for SMS alphabets, [TS 23.038, the Release 17 edition published by ETSI in 2022](https://www.etsi.org/deliver/etsi_ts/123000_123099/123038/17.00.00_60/ts_123038v170000p.pdf), gives a single message 140 octets of user data. Packed in the 7-bit GSM alphabet that is up to 160 characters; in UCS2, 16 bits per character, it is up to 70.\n\nLonger texts are split and stitched back together on the receiving phone. Each part loses some room to the joining header; with the common 6-octet header that leaves 153 GSM-7 characters or 67 UCS2 characters per part, by our arithmetic from the same 140 octets.\n\nNine symbols also cost double even in GSM-7: the standard puts € [ ] { } ~ ^ | and the backslash in an extension table reached with an escape code. A wish that ends \"I'll pay the €\" is 27 characters on screen but 28 in the message.\n\n## 12 Propose Day wishes SMS, each counted\n\nEvery line uses straight apostrophes and no emoji, so all 12 stay in GSM-7 and one segment. Counts were made with a script that checks each character against the [Unicode Consortium's GSM 03.38 mapping table](https://www.unicode.org/Public/MAPPINGS/ETSI/GSM0338.TXT) and counts extension symbols twice.\n\n### For a first ask, when you are not yet together\n\n- I've rehearsed this text 11 times, so here it is, unpolished: I like you, more than a friend. No rush to reply. Happy Propose Day. (130)\n- Happy Propose Day. I'd like to take you for chai on Saturday, as a date. If it's a no, we stay friends and I still buy the chai. (128)\n- It's Propose Day and I'm done hinting. I really like you. Can I ask you out properly when we next meet? (103)\n\n### For a partner you are already dating\n\n- Happy Propose Day to the person I'd pick again on any ordinary Monday. Same question as always: still us? (105)\n- We skipped Propose Day last year. Not this time: be my Valentine for all 8 days, and the dull ones after? (105)\n- I don't need a special day to choose you, but since there is one: I choose you. Happy Propose Day. (98)\n\n### For a husband or wife\n\n- Happy Propose Day. Years later I'd still give the whole speech again, stammer included. (87)\n- Happy Propose Day. Whatever you say this week, you're the best decision I almost lacked the nerve to make. (106)\n\n### For a long-distance partner or a bigger question later\n\n- Happy Propose Day from 1,800 km away. Call me at 9 tonight? There's a question I'd rather say out loud. (103)\n- The question is too big for a text, so this is only the trailer. Happy Propose Day. Full version on our call tonight. (117)\n- Happy Propose Day. Keep Sunday evening free; I have something to ask, and I'd like to be looking at you when I do. (114)\n- No ring in this text, I promise. Just: Happy Propose Day, and dinner at 8 on Saturday? (86)\n\nThe longest is 130 characters, which leaves 30 spare for a name. Add a name in plain Latin letters and the line still fits; add \"jaan\" in Devanagari and it does not.\n\n## What one character does: the same wish in GSM-7 and Unicode\n\nA text can arrive in two parts without being long; one character from outside GSM-7 is enough. The table takes the first line above and changes one thing at a time, using the counting script and the limits in TS 23.038.\n\n| Version of the 130-character wish | Encoding | Length counted | Parts sent |\n|---|---|---|---|\n| As printed, straight apostrophe (') | GSM-7 | 130 of 160 | 1 |\n| Same text, curly apostrophe (’) | UCS2 | 130 of 70 | 2 |\n| Same text plus a ring emoji 💍 at the end | UTF-16 | 133 units of 70 | 2 |\n| Short wish \"Happy Propose Day 💍\" | UTF-16 | 20 units of 70 | 1 |\n\nThe lesson is that a short wish can carry an emoji safely, while a long one should not. The ring emoji sits outside Unicode's basic plane, and the [Unicode FAQ on UTF-16](https://www.unicode.org/faq/utf_bom.html) explains that such characters take two 16-bit code units, which is why 132 visible characters counted as 133 units in our test.\n\nCurly apostrophes are the hidden cause. They often come in when a line is copied from a website or typed on a keyboard with smart punctuation switched on, so paste your wish into a plain notes app and retype the apostrophes before you send.\n\n## Hindi, Tamil and Bengali SMS: plan for 70 characters\n\nTS 23.038 includes national language shift tables for 10 Indian languages, Hindi, Bengali, Tamil and Urdu among them, which in principle let those scripts travel in 7-bit form. Whether your phone and your partner's network use them is something we could not verify, so for Devanagari or any other Indian script, plan for the 70-character UCS2 limit.\n\nAt 70 characters, a Hindi wish has room for about one sentence. If you want to write more, a Romanised Hinglish line keeps you in GSM-7 and the 160 limit, or you can send two short texts on purpose rather than one that splits by accident.\n\nThe rupee sign is another trap. \"₹\" is not in the GSM 03.38 table, so a joke about paying for dinner in rupees switches the whole message to Unicode; write \"Rs\" instead.\n\n## Sending on Monday 8 February 2027: time and privacy\n\nBecause 8 February 2027 is a Monday with work for most people, a text at 7:30 am reads as a good-morning note and one at 9 pm reads as a real question. Pick the time that matches what you mean.\n\nSMS previews show on lock screens. If the phone in question is shared with parents or siblings, or leaves it on a desk at work, keep the wish gentle and save the actual question for a call or a meeting.\n\n## A text is easy to ignore, and that is allowed\n\nA proposal is a question, and silence, \"not yet\" and \"no\" are all answers. If your text gets no reply, do not send another the same day, and never move the question into a group chat or a public post to force a response.\n\nThis matters most for a first ask. Lines 1 to 3 above all leave an easy way out on purpose, because someone who is not interested should be able to say so without a scene.\n\n## When 160 characters are too few: three SubhSandesh Propose Day pages\n\nAn SMS is the right size for a wish, not for a whole proposal. If you want more room for photos, a voice note or your own handwriting, the text can simply carry a link to a fuller page. SubhSandesh makes three for Propose Day:\n\n- [Propose Day with the scratch-to-reveal question](https://subhsandesh.in/happy-propose-day): a velvet ring box, a speech in your words and a question that appears only when a scratch panel is rubbed off. A No button wriggles off when touched; treat it as a gag reserved for a couple whose answer is already known, and never as a trick for getting a yes.\n- [Propose Day Premium, The Little Proposal](https://subhsandesh.in/happy-propose-day-premium): your partner knocks first, then works through story cards, a comic about your rehearsals, a boxed ring and your recorded voice. They give their answer when the song you chose reaches its chorus, and the finale is a cheeky \"Officially Taken\" certificate that asks for their signature at the very end.\n- [Propose Day Ultra, The Question I've Been Carrying](https://subhsandesh.in/happy-propose-day-ultra): it begins with a coat pocket spilling out snapshots and scribbled-over practice cards. Your partner steadies your trembling fingers, after which the box opens on the question written in your handwriting; for a marriage question, this is the one to choose.\n\nA link in an SMS counts towards the 160 like any other text, and a long one can push a wish into a second part. Put the link on its own in a second text if your wish is already near the limit.\n\n## When a plain SMS beats a link\n\nA link needs mobile data and a smartphone, and an SMS does not. For a partner on a basic phone, on a patchy rural connection, or who simply prefers texts, the 12 lines above are the better choice.\n\nA text is also more private on a shared device than a page left open in a browser. Our notes on these pages say nothing about password locks, so on a family phone, a short SMS and a phone call are the safer pair.\n\n## Sources\n\n- 3GPP, Alphabets and language-specific information, Release 17 specification, published by ETSI in 2022.\n- Unicode Consortium, GSM 03.38 to Unicode mapping table, version 2.0, header dated 2 December 2015.\n- Unicode Consortium, FAQ: UTF-8, UTF-16, UTF-32 and BOM (no publication date).",
+    "readingTime": 8,
+    "structuredData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "@id": "https://subhsandesh.in/blog/propose-day-sms#post",
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "SMS",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/SMS",
+              "https://www.wikidata.org/wiki/Q43024"
+            ]
+          }
+        ],
+        "mentions": [
+          {
+            "@type": "Thing",
+            "name": "Propose Day",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Propose_Day",
+              "https://www.wikidata.org/wiki/Q7250378"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "GSM 03.38",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/GSM_03.38",
+              "https://www.wikidata.org/wiki/Q1441241"
+            ]
+          },
+          {
+            "@type": "Organization",
+            "name": "Unicode Consortium",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Unicode_Consortium",
+              "https://www.wikidata.org/wiki/Q1572774"
+            ]
+          }
+        ],
+        "citation": [
+          {
+            "@type": "CreativeWork",
+            "name": "3GPP TS 23.038 version 17.0.0 Release 17: Alphabets and language-specific information (ETSI TS 123 038 V17.0.0)",
+            "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123038/17.00.00_60/ts_123038v170000p.pdf",
+            "publisher": {
+              "@type": "Organization",
+              "name": "ETSI / 3GPP"
+            },
+            "datePublished": "2022-04"
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "GSM 03.38 to Unicode mapping table, version 2.0",
+            "url": "https://www.unicode.org/Public/MAPPINGS/ETSI/GSM0338.TXT",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Unicode, Inc."
+            },
+            "datePublished": "2015-12-02"
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "FAQ: UTF-8, UTF-16, UTF-32 & BOM",
+            "url": "https://www.unicode.org/faq/utf_bom.html",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Unicode, Inc."
+            }
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "name": "12 Propose Day wishes SMS, grouped by situation",
+        "itemListOrder": "https://schema.org/ItemListUnordered",
+        "numberOfItems": 4,
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "For a first ask, when you are not yet together",
+            "description": "3 lines, 103 to 130 GSM-7 characters, 1 segment each."
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "For a partner you are already dating",
+            "description": "3 lines, 98 to 105 characters."
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "For a husband or wife",
+            "description": "2 lines, 87 and 106 characters."
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "For a long-distance partner or a bigger question later",
+            "description": "4 lines, 86 to 117 characters."
+          }
+        ]
+      }
+    ]
+  },
+  "batchMeta": {
+    "keyword": "propose day wishes sms",
+    "anchorKeyword": "propose day wishes sms",
+    "angle": "Wins by being the only Propose Day SMS page that counts every line against the GSM 03.38 alphabet, cites the 3GPP limits directly, shows with a tested table how one emoji, curly apostrophe or rupee sign doubles a message, and gives a 70-character plan for Indian scripts.",
+    "categorySlug": "valentines-day",
+    "templateUrls": [
+      "https://subhsandesh.in/happy-propose-day",
+      "https://subhsandesh.in/happy-propose-day-premium",
+      "https://subhsandesh.in/happy-propose-day-ultra"
+    ],
+    "factsUsed": [
+      "48.3% of shared pages are opened on a phone (27,725 of 57,456 views) — measured 2026-09-24"
+    ],
+    "sources": [
+      {
+        "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123038/17.00.00_60/ts_123038v170000p.pdf",
+        "stat": "GSM 7-bit default alphabet: up to 160 characters in 140 octets; UCS2: up to 70 characters; each extension-table character reduces displayable characters by one; extension table holds € [ ] { } ~ ^ | ; national language shift tables for Bengali, Gujarati, Hindi, Kannada, Malayalam, Oriya, Punjabi, Tamil, Telugu, Urdu",
+        "publishedDate": "2022-04"
+      },
+      {
+        "url": "https://www.unicode.org/Public/MAPPINGS/ETSI/GSM0338.TXT",
+        "stat": "128 basic-set mappings plus escape-sequence extension characters; U+0027 apostrophe is in the basic set, U+2019 right single quotation mark is absent; rupee sign absent",
+        "publishedDate": "2015-12-02"
+      },
+      {
+        "url": "https://www.unicode.org/faq/utf_bom.html",
+        "stat": "In UTF-16 each character is one or two 16-bit code units; characters beyond the BMP use surrogate pairs"
+      }
+    ],
+    "serp": {
+      "measuredOn": "2026-12-22",
+      "query": "propose day wishes sms India",
+      "method": "serp-ddg.mjs timed out earlier this session; ONE WebSearch on a US index, 22 Dec 2026.",
+      "searchesUsed": 1,
+      "top10": [
+        "https://newsable.asianetnews.com/gallery/lifestyle/happy-propose-day-2022-10-messages-that-you-can-send-to-your-special-someone-drb-r6z6me",
+        "https://www.india.com/festivals-events/happy-propose-day-2024-best-wishes-quotes-messages-and-images-to-share-on-this-special-day-6710396/",
+        "https://indiacsr.in/happy-propose-day-best-messages-quotes-wishes/",
+        "https://www.indiatvnews.com/lifestyle/news/propose-day-2025-wishes-messages-quotes-images-whatsapp-and-facebook-status-to-share-2025-02-08-975250",
+        "https://zeenews.india.com/culture/propose-day-2019-best-whatsapp-facebook-and-text-messages-to-confess-your-love-2178284.html",
+        "https://indiacsr.in/?p=142171",
+        "https://en.wikipedia.org/wiki/Propose_Day",
+        "https://indiacsr.in/propose-day-wishes-in-hindi/",
+        "https://myrepublica.nagariknetwork.com/news/happy-propose-day",
+        "https://www.thequint.com/lifestyle/happy-propose-day-2024-wishes-quotes-greetings-images-whatsapp-status-and-sms"
+      ],
+      "pagesRead": [
+        {
+          "url": "https://newsable.asianetnews.com/gallery/lifestyle/happy-propose-day-2022-10-messages-that-you-can-send-to-your-special-someone-drb-r6z6me",
+          "notes": "2022 photo gallery, 10 messages one per slide; WhatsApp/Facebook framing, no length, no SMS limits, says Propose Day fell on a Tuesday (2022)."
+        },
+        {
+          "url": "https://www.thequint.com/lifestyle/happy-propose-day-2024-wishes-quotes-greetings-images-whatsapp-status-and-sms",
+          "notes": "2024; 'SMS' only in the title; wishes/greetings/quotes lists; several lines over 160 characters with no count; consent mentioned only as 'make sure the other person has similar feelings'."
+        },
+        {
+          "url": "https://www.indiatvnews.com/lifestyle/news/propose-day-2025-wishes-messages-quotes-images-whatsapp-and-facebook-status-to-share-2025-02-08-975250",
+          "notes": "2025; wishes ending 'Will you marry me?' in bulk; no length, no consent, images from Freepik."
+        },
+        {
+          "url": "https://indiacsr.in/happy-propose-day-best-messages-quotes-wishes/",
+          "notes": "'50 Best Messages' 2024; long list, mostly WhatsApp-length; no counts or SMS guidance."
+        },
+        {
+          "url": "https://zeenews.india.com/culture/propose-day-2019-best-whatsapp-facebook-and-text-messages-to-confess-your-love-2178284.html",
+          "notes": "HTTP 404 (2019 page removed); judged from title only."
+        },
+        {
+          "url": "https://www.india.com/festivals-events/happy-propose-day-2024-best-wishes-quotes-messages-and-images-to-share-on-this-special-day-6710396/",
+          "notes": "Redirects to a lifestyle index (noted by sibling propose-day-status); not readable."
+        }
+      ],
+      "weakCount": "10 of 10 weak: every on-intent page is dated 2019-2025, none counts characters or explains the 160/70 limits despite 'SMS' in titles, none mentions emoji or apostrophe splitting; 2 are Wikipedia/off-intent, 1 is a 404.",
+      "gaps": [
+        "no character counts",
+        "no GSM-7 vs Unicode explanation",
+        "no Indian-script limit",
+        "stale years",
+        "no consent note",
+        "no advice on links inside SMS"
+      ]
+    },
+    "structuralLimitations": [
+      "Slug propose-day-sms omits 'wishes' from the keyword 'propose day wishes sms' (fixed by PLAN): keyword-in-slug fails.",
+      "No peer-reviewed source on text-message length in romantic messaging that is open, unbanned and not already used for the same point: candidates were SAGE (J Soc Pers Relat 2021, banned), PLOS ONE (b4 over cap: PMC12221085, PMC11623465, the latter also used in 4 earlier posts), Sci Rep PMC10834538 (texting vs face-to-face synchrony, same point already made in kiss-day-messages-her and a Halloween post), JMIR Form Res PMC12052294 (adolescents; used in hug-b2). Queries: 'text message/texting/SMS AND romantic/relationship', 'message length AND texting', 'emoji AND romantic', 'Hinglish OR code-mixed AND SMS'. The post rests on the primary standard (3GPP TS 23.038) and Unicode reference files.",
+      "3GPP TS 23.038 (same ETSI URL) was also cited in promise-b2/promise-day-quotes-copy-paste for the 160/70 limits and the missing curly quotes; the task prompt required this spec. This post adds points that post does not make (extension-table characters counting double, the 10 Indian national-language shift tables). Twilio's character-limit page was read but not cited: it already made the same 160/70 point in valentines-day-messages and halloween-paragraph-for-girlfriend.",
+      "153/67 per concatenated part is our arithmetic from a 6-octet header, stated as such; TS 23.040 (which defines the header) was not read.",
+      "Whether Indian phones/networks use the Hindi national language shift tables is unverified; the post advises planning for 70.",
+      "Counts are GSM-7 septets (extension characters x2) or UTF-16 code units, computed with the Unicode GSM0338.TXT table; carriers or phones may display counts differently.",
+      "Only 1 facts.md line is genuinely relevant (phone opens); no Propose Day data exists.",
+      "Template password support is not documented in template-spec.md; privacy advice worded conditionally."
+    ],
+    "auditReport": {
+      "passed": [
+        "The post contains at least one claim none of the top 5 pages make",
+        "The angle statement is honestly answerable: \"wins by being the only post that ___\"",
+        "No section closely mirrors a competitor page's structure or framing",
+        "Direct answer in the first 150 words, before any context-setting",
+        "Every H2 section answerable standalone in 2–3 sentences",
+        "Paragraphs 2–3 sentences throughout",
+        "At least one specific number, date, price or named source per H2 section",
+        "One comparison table with real values, 3–5 rows",
+        "FAQ with 8–12 naturally phrased questions",
+        "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
+        "H2s map to the fan-out sub-queries identified in Phase 2",
+        "metaTitle 50–60 characters, exact keyword in the first five words (hard cap 70)",
+        "metaTitle differs from the H1, uses one separator, and carries a differentiator no competitor could claim",
+        "No banned booster in metaTitle (Best, Top, Ultimate, Complete Guide, Everything You Need to Know)",
+        "No year-stamp on an evergreen title; no brand suffix; one keyword only",
+        "metaDescription 150–160 characters (hard cap 170)",
+        "metaDescription leads with the answer, carries the keyword near the start and at least one number, and has no CTA cliché",
+        "excerpt under 300 characters",
+        "Exactly one H1; no skipped heading levels",
+        "1,500–1,800 words in contentMarkdown excluding FAQs, no padding",
+        "Slug short, hyphenated, lowercase, no stop words",
+        "Slug is not already taken in Strapi",
+        "3–6 outbound links, all fetched and verified to contain the cited fact",
+        "Every outbound fact passes the \"would it stay without the link\" test",
+        "Zero competitor links",
+        "Wikipedia links: 0–2, entities only",
+        "2–4 internal links with descriptive anchor text, placed after value is established",
+        "Every internal link is a real URL from TEMPLATE_LINKS",
+        "At least 2 sources pass the **subject test** — about siblings / ritual / distance / the language / the platform behaviour, not merely about India or the internet",
+        "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
+        "At most 1 generic context statistic (PIB / TRAI / Census / MEA)",
+        "No source URL appears in more than 2 posts in this batch; no domain in more than 3. **One exception: the date/festival reference** (e.g. a panchang for the festival date and muhurat). Every post in a festival batch may verify the same date — that is a fact-check, not a citation, and it has no cap. It only earns a place in `citation` where the post actually states the time; a post that merely mentions the date keeps it out of `sources` and `citation` entirely.",
+        "Any paywalled citation records that only the abstract was read",
+        "No figure, chart, table or substantial passage reproduced from a source",
+        "Sources list with publication dates, omitted where the source publishes none",
+        "At least one section naming a downside, limit, or case where SubhSandesh loses",
+        "keyTakeaways present, 3–5 bullets, each standalone with a number where possible",
+        "structuredData contains no type the renderer already builds, except an @id-matched enrichment block on <canonicalURL>#post",
+        "The enrichment block carries citation mirroring batchMeta.sources one-to-one, plus about and mentions",
+        "Every sameAs in about/mentions verified against the Wikipedia API with its Wikidata QID paired",
+        "An ItemList is present if the body ranks or numbers things, mirroring the H3s in the same order",
+        "No AggregateRating, Review or HowTo anywhere in structuredData",
+        "article.faqs drives the FAQPage the renderer builds, and matches it exactly",
+        "categorySlug matches a real Strapi category slug",
+        "templateUrls all exist in TEMPLATE_LINKS",
+        "Batch JSON validates against references/article-json-schema.md"
+      ],
+      "failed": [
+        {
+          "item": "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
+          "why": "Structural: facts.md has no SMS, Propose Day or text-length data; only the phone-open line bears on choosing SMS versus a link. Closes if SubhSandesh measures link-share channels (SMS vs WhatsApp) or Propose Day usage."
+        },
+        {
+          "item": "At least one table column uses first-party data",
+          "why": "Structural: the table is a tested encoding comparison; SubhSandesh has no SMS data for a column."
+        },
+        {
+          "item": "Target keyword in H1, metaTitle, slug, and first 100 words",
+          "why": "Structural: slug propose-day-sms (fixed in PLAN) omits 'wishes'; H1, metaTitle and first sentence carry the full keyword."
+        },
+        {
+          "item": "At least 1 of those is peer-reviewed or scholarly, and open-access",
+          "why": "Structural: no eligible open-access paper on SMS length or romantic texting (see structuralLimitations for queries and rejected candidates). The primary standard 3GPP TS 23.038 is an open technical specification, not peer-reviewed research."
+        }
+      ],
+      "honestAssessment": "An answer engine has a concrete reason to cite this page: it is the only result we saw that answers 'how long can a Propose Day SMS be' from the 3GPP standard, counts every line, and shows by test that one emoji or curly apostrophe splits a 130-character wish. The incumbents are high-authority news pages with recycled wish lists, and the post has no peer-reviewed source or first-party SMS data, so its edge is technical accuracy rather than authority."
+    },
+    "generatedAt": "2026-12-22T09:32:32.689Z"
+  }
+}
