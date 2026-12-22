@@ -43,3 +43,4 @@ Request (owner, 2026-12-22): "create all the batch of propose day next 3 batch c
 - b5 I done (5): photos, candles, balloons, dog, sunset. Reviewer: all 5 use 48.3% + 38.5% — likely forced, cut where not answering. balloons adds /happy-valentines-day-premium as 4th internal link (allowed, max 4). b3 review F launched. Writers left: b5 H.
 - b5 H done (5): budget, rooftop, in-car, park, cafe. SERP unmeasured rows 37-40. Sci Rep FULL in b5. ALL 150 WRITTEN. b3 review G launched.
 - b3 review C done: 48.3% cut; Bhawalkar on mr.wikisource is CC BY-SA 4.0 (author relicensed, VRT ticket) — paraphrase only, licence credited. OWNER FOLLOW-UP: publish propose-day-shayari-nepali on/after 1 Jan 2027 (Lekhnath d. 1965/66; Indian 60-year term ends by 1 Jan 2027 at latest). b3 review H launched.
+- b3 review F done: phone/touch figures cut; Gujarati હોકર claim verified, wording corrected to હોકાર/હકાર; PMC13586125 verified; H2s de-converged. b3 review I launched.
