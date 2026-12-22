@@ -301,8 +301,7 @@
         "Slug short, hyphenated, lowercase, no stop words",
         "3–6 outbound links, all fetched and verified to contain the cited fact",
         "At least 2 sources pass the **subject test** — about siblings / ritual / distance / the language / the platform behaviour, not merely about India or the internet",
-        "Every sameAs in about/mentions verified against the Wikipedia API with its Wikidata QID paired",
-        "At least 1 of those is peer-reviewed or scholarly, and open-access"
+        "Every sameAs in about/mentions verified against the Wikipedia API with its Wikidata QID paired"
       ],
       "failed": [
         {
@@ -312,6 +311,10 @@
         {
           "item": "At least one table column uses first-party data",
           "why": "Structural: the table compares re-proposal ideas by estimated time and cost; SubhSandesh holds no data on them."
+        },
+        {
+          "item": "At least 1 of those is peer-reviewed or scholarly, and open-access",
+          "why": "Not met: the two subject-test sources are an encyclopedia entry (Braithwaite, International Encyclopedia of Marriage and Family, via Encyclopedia.com) and a university think-tank report (Rhoades & Stanley, Before I Do, National Marriage Project, UVA, 2014); neither is peer-reviewed. Tried (research file): Europe PMC \"vow renewal\", \"renewal of vows\", \"marital rituals\", \"couple rituals\", \"relationship rituals\", \"family rituals\" marriage satisfaction, \"anniversary\" couples ritual, \"recommitment\" marriage, \"reminiscing\" couples, \"shared memories\" couples, \"self-expansion\" couples, \"novel activities\" couples, \"relationship boredom\"; rejected PMC13881885 (same point in different-proposal-lines), PMC13203665 and PMC11761567 (20+ uses), IJCHP sanctification paper (Elsevier), JSPR relational boredom (SAGE), Fam Process PMC13249789 (used twice, theory only). Closes when an open-access peer-reviewed paper on vow renewal, recommitment or couple rituals, not Elsevier/SAGE/Frontiers/T&F/predatory and not already used in this batch or for the same point in Valentine-week posts, is fetched in full and cited for a claim the post makes."
         }
       ],
       "honestAssessment": "The top 10 for this keyword does not address husbands at all, so a page that answers the actual intent with a seven-step format, original wording, estimated costs and the Hindu Marriage Act's definition of the Saptapadi gives an answer engine a clear reason to cite it. Its research is thin by necessity: one encyclopedia entry on vow renewals and one US report, no study of re-proposals and no first-party data, and the competing domains are much older."
