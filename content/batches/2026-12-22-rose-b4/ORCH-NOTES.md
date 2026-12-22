@@ -47,3 +47,6 @@ Request (owner, 2026-12-22): "now create rose day choclate day and teddy day cre
 - rose-b4 J done (5): nepal/korea/uk/national-rose-day/uae. ALL 50 rose-b4 WRITTEN. rose-b5 B launched.
 - chocolate-b4 J done (5): letter gf/love notes/paragraph/wishes website/virtual gift. ALL 50 chocolate-b4 WRITTEN. Reviewer: J passes factsUsed — check facts are not forced (letter/notes/paragraph). chocolate-b5 B launched.
 - teddy-b4 J done (5): poem/letter/paragraph/songs/hashtags. ALL 50 teddy-b4 WRITTEN → all 150 b4 written. Poem quotes Milne 1924 (Milne d.1956: PD in India since 2017; US PD 2020) — ok. teddy-b5 B launched.
+- rose-b5 A done (5): how-to-wish/who-gives/without-rose/in-advance/next-day. REVIEWER: in-advance uses 3 Raksha Bandhan lead-time lines (exactly the forced-fact pattern banned in lessons) — cut; next-day uses 11.2% late-built line — check. rose-b5 C launched.
+- chocolate-b5 A done (5): marathi captions/shayari/bf/gf, gujarati shayari (Kant d.1923 PD). Kirov 2024 URL at 2. Reviewer: shayari-marathi + gf-marathi cite only dsal (one domain) — consider adding a non-dictionary source. chocolate-b5 C launched.
+- teddy-b5 A done (5): name history/who invented/gift meaning/colour/emoji. Reviewer: check emoji-meaning vs teddy-day-wishes-emoji (b5) overlap. teddy-b5 C launched.
