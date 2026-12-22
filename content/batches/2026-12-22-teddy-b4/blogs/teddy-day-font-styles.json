@@ -1,0 +1,312 @@
+{
+  "kind": "blog-automation/batch-blog",
+  "version": 1,
+  "article": {
+    "title": "Happy Teddy Day Font Style: 5 Open-Licence Fonts, Hindi Pairing and the Fancy-Text Trap",
+    "slug": "teddy-day-font-styles",
+    "excerpt": "Five open-licence Google Fonts for Teddy Day text, which three also cover Devanagari for a Hindi line, three phone-friendly pairings, and why copy-paste fancy-text letters are not fonts at all, according to the Unicode Standard.",
+    "metaTitle": "Happy Teddy Day Font Style: 5 OFL Fonts and 3 Pairings",
+    "metaDescription": "Happy teddy day font style picks: Pacifico, Dancing Script, Baloo 2, Kalam and Poppins, all OFL-licensed, 3 with Devanagari, plus why fancy-text letters fail.",
+    "keywords": "happy teddy day font style, teddy day fonts, teddy day text font, hindi english font pairing, fancy text teddy day",
+    "canonicalURL": "https://subhsandesh.in/blog/teddy-day-font-styles",
+    "ogType": "article",
+    "tags": [
+      "teddy day",
+      "valentine week",
+      "fonts",
+      "typography",
+      "hindi"
+    ],
+    "keyTakeaways": [
+      "Pacifico, Dancing Script, Baloo 2, Kalam and Poppins are all under the SIL Open Font License 1.1 in Google’s fonts repository, checked 22 December 2026.",
+      "Baloo 2, Kalam and Poppins cover both Latin and Devanagari, so one family can set an English heading and a Hindi line together.",
+      "Copy-paste \"fancy fonts\" are characters from Unicode’s Mathematical Alphanumeric Symbols block (U+1D400–U+1D7FF), which Unicode says are not for nontechnical text.",
+      "In a 2022 eye-tracking study of 24 students, disliked fonts drew extra looks but did not change how much people liked the pair; the image did.",
+      "Keep the decorative font to three words or fewer and set the message in a plain face that stays readable on a phone."
+    ],
+    "faqs": [
+      {
+        "question": "What is the best font style for Happy Teddy Day?",
+        "answer": "A rounded script such as Pacifico for the words \"Teddy Day\", paired with a plain sans-serif such as Poppins for the message. Both are under the SIL Open Font License 1.1 in Google’s fonts repository as of 22 December 2026."
+      },
+      {
+        "question": "Which fonts support Hindi and English together for Teddy Day?",
+        "answer": "Baloo 2, Kalam and Poppins all list both Latin and Devanagari in their Google Fonts metadata. Baloo 2 suits round display headings, Kalam looks handwritten and Poppins works for body text."
+      },
+      {
+        "question": "Can I use Google Fonts on a Teddy Day card I sell or print?",
+        "answer": "For these five, yes for designs: the SIL Open Font License 1.1 lets you use and embed the fonts and states that its conditions do not apply to documents made with them. It forbids selling the font files on their own. Check each font’s OFL.txt for any other you pick."
+      },
+      {
+        "question": "Are fancy text generators real fonts?",
+        "answer": "No. They replace each letter with a character from Unicode’s Mathematical Alphanumeric Symbols block, which the Unicode Standard says is intended only for mathematical or technical notation, not nontechnical text."
+      },
+      {
+        "question": "Can I make Hindi Teddy Day wishes in fancy text?",
+        "answer": "No. The mathematical alphabets that fancy-text generators use are built only from Latin letters, Latin digits and Greek letters, so there are no styled Devanagari equivalents."
+      },
+      {
+        "question": "How many fonts should one Teddy Day image use?",
+        "answer": "Two at most: one decorative face for a short heading of three words or fewer, and one plain face for everything else. Two decorative faces together are tiring to read on a small phone screen."
+      },
+      {
+        "question": "Which font looks most like handwriting for a Teddy Day note?",
+        "answer": "Kalam, from Indian Type Foundry, is an informal handwriting face that covers both English and Devanagari. Dancing Script is a bouncier joined script, but Latin only."
+      },
+      {
+        "question": "Does the font really change how a message feels?",
+        "answer": "Less than you might think on its own. A 2022 eye-tracking study found disliked fonts slowed people down but did not change how much they liked a logo pair, while a 2025 study found handwritten typefaces felt more sincere when they fitted the message."
+      },
+      {
+        "question": "Why does my Hindi line look different from my English heading?",
+        "answer": "Probably because the heading font has no Devanagari, so the app substituted a system font for the Hindi. Switch to a family that covers both scripts, such as Baloo 2, Kalam or Poppins."
+      },
+      {
+        "question": "Can I pick a font on the SubhSandesh Teddy Day pages?",
+        "answer": "Font choice is not among the features listed for the three Teddy Day pages. If a particular typeface matters to you, design an image with it yourself and send it alongside the page or on its own."
+      }
+    ],
+    "coverImageQuery": "teddy day typography card design",
+    "coverImagePrompt": "A flat-lay of a phone screen and a printed A5 card side by side, both showing a cute teddy bear illustration with the heading set in a thick rounded brush script and a short message in a clean geometric sans-serif. Pastel pink and cream palette, soft daylight, a few printed type specimen swatches scattered at the edge. Clean negative space at the top for a title overlay, 16:9. No readable text except a small subtle \"subhsandesh.in\" watermark bottom-right.",
+    "contentMarkdown": "# Happy Teddy Day Font Style: 5 Open-Licence Fonts, Hindi Pairing and the Fancy-Text Trap\n\nThe best happy teddy day font style is a rounded script for the words \"Teddy Day\" paired with a plain, sturdy sans-serif for everything else, and both should carry a licence you have actually read. Five Google Fonts families that fit, all licensed under SIL's Open Font License, version 1.1, as of 22 December 2026, are Pacifico, Dancing Script, Baloo 2, Kalam and Poppins; three of the five also cover Devanagari, so one family can set an English and a Hindi line side by side. Teddy Day 2027 is Wednesday 10 February.\n\nIf by \"font style\" you mean the copy-paste 𝓯𝓪𝓷𝓬𝔂 text that generator sites produce for WhatsApp and Instagram, read the section on that first. Those are not fonts at all, and Unicode itself says they do not belong in ordinary messages.\n\n## 5 Teddy Day fonts compared: style, scripts and licence\n\nEvery font below was checked in Google's public fonts repository on 22 December 2026: its `METADATA.pb` file for the licence and supported scripts, and its `OFL.txt` for the licence text itself ([Kalam's OFL.txt, as an example](https://github.com/google/fonts/blob/main/ofl/kalam/OFL.txt)). The OFL allows you to use, embed and redistribute the fonts and says its terms do not extend to documents you create with them, so cards, posters and social images are fine; what it forbids is selling the font files by themselves.\n\n| Font | Designer (per Google's metadata) | Style | Scripts covered | Use it for |\n|---|---|---|---|---|\n| Pacifico | Vernon Adams and others | Thick, rounded brush script | Latin, Cyrillic, Vietnamese | \"Teddy Day\" as a headline |\n| Dancing Script | Impallari Type | Bouncy joined handwriting | Latin, Vietnamese | A name or a short signature line |\n| Baloo 2 | Ek Type | Soft, round display | Latin and Devanagari | Big bilingual headings |\n| Kalam | Indian Type Foundry | Informal handwriting | Latin and Devanagari | A handwritten-looking note in English or Hindi |\n| Poppins | Indian Type Foundry, Jonny Pinhorn, Ninad Kale | Geometric sans-serif | Latin and Devanagari | Body text, dates, small captions |\n\nPacifico and Dancing Script have no Devanagari, so a Hindi line set next to them falls back to whatever system font the app picks, usually a mismatch. If any of your text is in Hindi, start from Baloo 2, Kalam or Poppins.\n\n## 3 pairings that work on a phone screen\n\nA Teddy Day greeting is usually read on a phone, so a font has to survive being shrunk into a WhatsApp preview. Pair one decorative face with one plain one, and keep the decorative one to three words or fewer.\n\n### 1. Pacifico with Poppins\n\nSet \"Teddy Day\" in Pacifico at the largest size on the image, and the message underneath in Poppins Regular. The heavy round script carries the mood while Poppins keeps the readable part readable, and Poppins can also carry a Devanagari line underneath without switching fonts.\n\n### 2. Baloo 2 alone, in two weights\n\nUse Baloo 2 ExtraBold for the heading and Baloo 2 Regular for the message. Because one family covers both Latin and Devanagari, an English heading and a Hindi line share the same round, toy-like shapes, which suits a teddy better than any pairing of two different families.\n\n### 3. Dancing Script with Kalam\n\nFor a card that should feel handwritten from top to bottom, set the recipient's name in Dancing Script and the message in Kalam. Keep the message short, two or three lines, because two handwriting faces together tire the eye quickly on a small screen.\n\n## The fancy-text trap: what Unicode 16.0 says about copy-paste letters\n\nThe \"fonts\" that copy-paste generator sites offer are not fonts. They swap each ordinary letter for a different character from the Mathematical Alphanumeric Symbols block, U+1D400 to U+1D7FF, which exists so mathematicians can tell a bold H from an italic H in plain text.\n\nThe Unicode Standard is direct about it: \"The characters in this block are intended for use only in mathematical or technical notation, and not in nontechnical text\" ([Unicode 16.0, chapter 22](https://www.unicode.org/versions/Unicode16.0.0/core-spec/chapter-22/)). The same chapter lists what the mathematical alphabets are built from: basic Latin letters, Latin digits and Greek letters. There is no mathematical Devanagari, so no generator can turn a Hindi Teddy Day wish into fancy text.\n\nWhat that means in practice: the styled letters are different characters from the normal ones, so a search for \"Teddy Day\" will not find \"𝓣𝓮𝓭𝓭𝔂 𝓓𝓪𝔂\", and how they look depends on whether the reader's phone has a font that covers that block. Use them, if at all, for one word in a bio or status, never for a whole message, and never for a name someone may want to search.\n\n## Does the font change how a message feels? 2 studies\n\nA 2022 eye-tracking study in *Vision* asked 24 undergraduates at New York University Abu Dhabi to rate logo-like pairs of an abstract shape and a made-up word ([Preference at First Sight](https://europepmc.org/article/PMC/PMC9036256)). Liked or disliked shapes moved the ratings, but liked or disliked fonts did not, although words in disliked fonts drew extra looks before people moved on to the shape.\n\nFor a Teddy Day image, that is a useful reality check. The teddy picture will do most of the emotional work, and the font's main job is not to slow the reader down.\n\nA 2025 study in *Sustainability* tested handwritten-style typefaces against machine-typed ones in food adverts with 139 and then 206 online participants in China ([From Pen to Plate](https://www.mdpi.com/2071-1050/17/9/3961)). The handwritten typefaces won, and the authors trace the gain first through perceived congruence, a sense that the type fits the message, and then through sincerity. A soft, handwritten face fits a soft, personal message, which is the case for Kalam or Dancing Script on a line written in the first person.\n\n## Getting the fonts into a card, a story or a print\n\nYou can use these fonts in three places. Each route takes a few minutes the first time, and after that the font stays installed.\n\n- **On a computer:** download the family from Google Fonts, install the files, and they appear in any design or word-processing app you use for a printed card.\n- **In a phone editing app:** some design and story apps include Google Fonts families in their own font menus; search the family name there before trying to import a file.\n- **In a printed card:** for an A5 card, set the headline large and the message no smaller than the body text of a paperback, then print one test copy before the final.\n\n## 3 font mistakes that make a Teddy Day image hard to read\n\nMost unreadable greetings fail for the same few reasons, and all of them are visible before you send if you shrink the image to thumbnail size first. Fix these three and almost any of the five fonts above will hold up.\n\n1. **A thin script over a busy photo.** Dancing Script's fine joins vanish against fur, flowers or a patterned background. Put the script on a plain band of colour, or switch to a heavier face such as Pacifico.\n2. **Script in all capitals.** Joined scripts are designed for lowercase; capital letters in a row lose their joins and turn into a tangle. Use capitals only in a sans-serif such as Poppins or Baloo 2.\n3. **Too many sizes.** A heading, a message and a signature need three sizes at most, each clearly different. Five similar sizes look like a mistake rather than a design.\n\nCheck spelling and spacing in the final font, not in the default one you drafted in. Script faces such as Pacifico join letters differently, and a capital T followed by a lowercase e can sit awkwardly until you adjust the letter spacing.\n\n## A typed greeting or a living page: 3 SubhSandesh Teddy Day templates\n\nA good font makes a still image look cared for, but it stays still. SubhSandesh's Teddy Day pages are interactive instead, and each of the three tiers is built for a romantic partner rather than friends or family.\n\n- At the entry tier, the [Teddy Day claw-machine page](https://subhsandesh.in/happy-teddy-day) runs a claw game that cannot lose: out comes the bear you dressed up and named, carrying your letter.\n- At the middle tier, [Teddy Day Premium, The Teddy House](https://subhsandesh.in/happy-teddy-day-premium), the bear's whole evening plays out in a pastel house: unboxing, a heart to wake him, clothes and a name, a squeeze for your letter, food and bedtime, and finally little teddies falling into a heart shape around your photo as the chorus of your song begins.\n- At the top tier, [Teddy Day Ultra, Stuffed With You](https://subhsandesh.in/happy-teddy-day-ultra), the bear starts unstuffed at a tailor's bench; your partner fills him, adds his heart and closes the seam, he wakes with your chorus, and the hug, the naming and the adoption certificate follow.\n\nChoosing a typeface is not among the features listed for these pages, so do not count on setting Pacifico or Kalam there. If the font is the point of your greeting, design the image yourself and send it alongside, or on its own.\n",
+    "readingTime": 7,
+    "structuredData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "@id": "https://subhsandesh.in/blog/teddy-day-font-styles#post",
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Typeface",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Typeface",
+              "https://www.wikidata.org/wiki/Q17451"
+            ]
+          }
+        ],
+        "mentions": [
+          {
+            "@type": "Thing",
+            "name": "Google Fonts",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Google_Fonts",
+              "https://www.wikidata.org/wiki/Q14799884"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "SIL Open Font License",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/SIL_Open_Font_License",
+              "https://www.wikidata.org/wiki/Q1150837"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Devanagari",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Devanagari",
+              "https://www.wikidata.org/wiki/Q38592"
+            ]
+          },
+          {
+            "@type": "Event",
+            "name": "Valentine's Week",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Valentine's_Week",
+              "https://www.wikidata.org/wiki/Q138309865"
+            ]
+          }
+        ],
+        "citation": [
+          {
+            "@type": "CreativeWork",
+            "name": "Kalam OFL.txt (SIL Open Font License 1.1), google/fonts repository",
+            "url": "https://github.com/google/fonts/blob/main/ofl/kalam/OFL.txt",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Google Fonts (GitHub)"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "The Unicode Standard, Version 16.0, Chapter 22: Symbols",
+            "url": "https://www.unicode.org/versions/Unicode16.0.0/core-spec/chapter-22/",
+            "datePublished": "2024-09-10",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Unicode Consortium"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Preference at First Sight: Effects of Shape and Font Qualities on Evaluation of Object-Word Pairs",
+            "url": "https://europepmc.org/article/PMC/PMC9036256",
+            "datePublished": "2022-04-12",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Vision (MDPI)"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "From Pen to Plate: How Handwritten Typeface and Narrative Perspective Shape Consumer Perceptions in Organic Food Consumption",
+            "url": "https://www.mdpi.com/2071-1050/17/9/3961",
+            "datePublished": "2025-04-28",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Sustainability (MDPI)"
+            }
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "name": "3 Teddy Day font pairings",
+        "itemListOrder": "https://schema.org/ItemListOrderAscending",
+        "numberOfItems": 3,
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Pacifico with Poppins"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Baloo 2 alone, in two weights"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Dancing Script with Kalam"
+          }
+        ]
+      }
+    ]
+  },
+  "batchMeta": {
+    "keyword": "happy teddy day font style",
+    "anchorKeyword": "happy teddy day font style",
+    "angle": "Wins by being the only result for \"happy teddy day font style\" that names actual fonts with their licences read at source and their Devanagari coverage, and that explains, from the Unicode Standard, why the copy-paste fancy-text \"fonts\" many searchers want are math symbols unsuitable for messages; the top 10 we checked are wishes articles and listings with no font guidance.",
+    "categorySlug": "valentines-day",
+    "templateUrls": [
+      "https://subhsandesh.in/happy-teddy-day",
+      "https://subhsandesh.in/happy-teddy-day-premium",
+      "https://subhsandesh.in/happy-teddy-day-ultra"
+    ],
+    "factsUsed": [],
+    "sources": [
+      {
+        "url": "https://github.com/google/fonts/blob/main/ofl/kalam/OFL.txt",
+        "stat": "Read 22 Dec 2026 with METADATA.pb for Pacifico, Dancing Script, Baloo 2, Kalam and Poppins: all license \"OFL\"; subsets include devanagari for Baloo 2, Kalam and Poppins only. OFL 1.1 condition 1: the Font Software \"may [not] be sold by itself\"; condition 5: the licence requirement \"does not apply to any document created using the Font Software\"."
+      },
+      {
+        "url": "https://www.unicode.org/versions/Unicode16.0.0/core-spec/chapter-22/",
+        "stat": "Section 22.2.2: the Mathematical Alphanumeric Symbols block U+1D400–U+1D7FF \"intended for use only in mathematical or technical notation, and not in nontechnical text\"; 22.2.3: the basic set is Latin digits, Latin letters and Greek letters.",
+        "publishedDate": "2024-09-10"
+      },
+      {
+        "url": "https://europepmc.org/article/PMC/PMC9036256",
+        "stat": "Full text read via Europe PMC (22 Dec 2026). 24 undergraduates at New York University Abu Dhabi rated object–pseudoword pairs: only shape qualities, not font qualities, influenced preference ratings; words in disliked fonts drew additional fixations before participants moved to the object.",
+        "publishedDate": "2022-04-12"
+      },
+      {
+        "url": "https://www.mdpi.com/2071-1050/17/9/3961",
+        "stat": "Full text read (22 Dec 2026). Study 1 N = 139, Study 2 N = 206, online participants in China (Credamo): handwritten typefaces beat machine-typed fonts on attitudes; effect sequentially mediated by perceived congruence and perceived sincerity. Used here for the congruence point (the sibling calligraphy post uses its first-person point).",
+        "publishedDate": "2025-04-28"
+      }
+    ],
+    "serp": {
+      "checked": "2026-12-22",
+      "method": "scripts/serp-ddg.mjs tried once (connect timeout). ONE WebSearch \"happy teddy day font style India\" (US index, so Indian rankings may differ; no image pack). On-intent pages read by node fetch; the wishes articles were the same pages read for the sibling calligraphy row the same day.",
+      "top10": [
+        "apnlive.com/?p=519346 (403)",
+        "sundayguardianlive.com Happy Teddy Day 2026 Top 50+ wishes (read: ~2,400 words; no fonts)",
+        "newsable.asianetnews.com Happy Teddy Day 2023 (read: ~940 words; no fonts)",
+        "newsable.asianetnews.com Teddy Day 2025 top 10 quotes (read: ~670 words; no fonts)",
+        "giftstoindia24x7.com /l/narnaul/teddy-day (retailer listing)",
+        "sundayguardianlive.com (duplicate URL of #2)",
+        "indiatvnews.com Happy Teddy Day 2025 wishes (read: ~870 words; no fonts)",
+        "fnp.com blog JSON endpoint (gift retailer, competitor, not read)",
+        "giftstoindia24x7.com /g/teddy-day (listing)",
+        "giftstoindia24x7.com teddy-day-history-celebration (retailer article)"
+      ],
+      "alsoRead": "creativemarket.com FreshTypeINK \"Teddy\" and \"Happy Day\" (paid font listings, ranks 13 and 15; licence terms not read, so neither is named in the post).",
+      "findings": "Of the top 10 checked on 22 Dec 2026, none names a font, a licence or Devanagari support; all 10 are weak for this intent (wishes articles 2023–2026, retailer pages, a duplicate). The query likely also covers copy-paste fancy text for WhatsApp/Instagram; no ranking page explains what that text is."
+    },
+    "structuralLimitations": [
+      "serp-ddg.mjs timed out; the SERP is one WebSearch on a US index with no font pages in its top 10, so the gap analysis is against off-intent wishes pages, and image/tool results that may serve the query in India were not measurable. 5 of its top-10 URLs overlap the sibling calligraphy row’s SERP (same index match on \"happy teddy day\"); this post is sharpened to fonts, licences and fancy text.",
+      "facts.md has no Teddy Day or typography data; factsUsed is empty rather than forced (BRIEF §A).",
+      "Licences were read for the five named fonts only; the post tells readers to check OFL.txt for any other font. No paid font is named because no paid licence was read.",
+      "The Sustainability paper is also cited by the sibling calligraphy post (2 posts, within the URL cap); each uses a different finding.",
+      "Rendering of mathematical alphanumeric characters on specific phones was not tested; the post states only what the Unicode Standard says and the general font-coverage caveat."
+    ],
+    "auditReport": {
+      "passed": [
+        "The post contains at least one claim none of the top 5 pages make",
+        "The angle statement is honestly answerable: \"wins by being the only post that ___\"",
+        "No section closely mirrors a competitor page's structure or framing",
+        "Direct answer in the first 150 words, before any context-setting",
+        "Every H2 section answerable standalone in 2–3 sentences",
+        "Paragraphs 2–3 sentences throughout",
+        "At least one specific number, date, price or named source per H2 section",
+        "One comparison table with real values, 3–5 rows",
+        "FAQ with 8–12 naturally phrased questions",
+        "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
+        "H2s map to the fan-out sub-queries identified in Phase 2",
+        "Target keyword in H1, metaTitle, slug, and first 100 words",
+        "metaTitle 50–60 characters, exact keyword in the first five words (hard cap 70)",
+        "metaTitle differs from the H1, uses one separator, and carries a differentiator no competitor could claim",
+        "No banned booster in metaTitle (Best, Top, Ultimate, Complete Guide, Everything You Need to Know)",
+        "No year-stamp on an evergreen title; no brand suffix; one keyword only",
+        "metaDescription 150–160 characters (hard cap 170)",
+        "metaDescription leads with the answer, carries the keyword near the start and at least one number, and has no CTA cliché",
+        "excerpt under 300 characters",
+        "Exactly one H1; no skipped heading levels",
+        "1,500–1,800 words in contentMarkdown excluding FAQs, no padding",
+        "Slug short, hyphenated, lowercase, no stop words",
+        "Slug is not already taken in Strapi",
+        "3–6 outbound links, all fetched and verified to contain the cited fact",
+        "Every outbound fact passes the \"would it stay without the link\" test",
+        "Zero competitor links",
+        "Wikipedia links: 0–2, entities only",
+        "2–4 internal links with descriptive anchor text, placed after value is established",
+        "Every internal link is a real URL from TEMPLATE_LINKS",
+        "At least 2 sources pass the **subject test** — about siblings / ritual / distance / the language / the platform behaviour, not merely about India or the internet",
+        "At most 1 generic context statistic (PIB / TRAI / Census / MEA)",
+        "No source URL appears in more than 2 posts in this batch; no domain in more than 3. **One exception: the date/festival reference** (e.g. a panchang for the festival date and muhurat). Every post in a festival batch may verify the same date — that is a fact-check, not a citation, and it has no cap. It only earns a place in `citation` where the post actually states the time; a post that merely mentions the date keeps it out of `sources` and `citation` entirely.",
+        "Any paywalled citation records that only the abstract was read",
+        "No figure, chart, table or substantial passage reproduced from a source",
+        "Sources list with publication dates, omitted where the source publishes none",
+        "At least one section naming a downside, limit, or case where SubhSandesh loses",
+        "keyTakeaways present, 3–5 bullets, each standalone with a number where possible",
+        "structuredData contains no type the renderer already builds, except an @id-matched enrichment block on <canonicalURL>#post",
+        "The enrichment block carries citation mirroring batchMeta.sources one-to-one, plus about and mentions",
+        "Every sameAs in about/mentions verified against the Wikipedia API with its Wikidata QID paired",
+        "An ItemList is present if the body ranks or numbers things, mirroring the H3s in the same order",
+        "No AggregateRating, Review or HowTo anywhere in structuredData",
+        "article.faqs drives the FAQPage the renderer builds, and matches it exactly",
+        "categorySlug matches a real Strapi category slug",
+        "templateUrls all exist in TEMPLATE_LINKS",
+        "Batch JSON validates against references/article-json-schema.md",
+        "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
+        "At least 1 of those is peer-reviewed or scholarly, and open-access"
+      ],
+      "failed": [
+        {
+          "item": "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
+          "why": "Structural: facts.md holds platform-wide page counts, phone share and password share, none of which answers which font to use; there is no Teddy Day data. Closes when Teddy Day 2027 usage can be measured after 10 Feb 2027 and a question in this post maps to it."
+        },
+        {
+          "item": "At least one table column uses first-party data",
+          "why": "Structural: SubhSandesh has no data on fonts; a platform-wide column beside font names would not measure them (BRIEF ruling)."
+        }
+      ],
+      "honestAssessment": "None of the ten pages we checked offers any font guidance, so this is the only answer with named fonts, licences read at source, Devanagari coverage and the Unicode explanation of fancy text; searchers who simply want copy-paste styled text may still prefer a generator tool, which this post deliberately does not imitate."
+    },
+    "generatedAt": "2026-12-22T17:29:38.519Z"
+  }
+}

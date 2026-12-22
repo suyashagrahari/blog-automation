@@ -21,7 +21,7 @@ Phase 8 (remediation) is run later by the orchestrator. **Do not spawn agents.**
 - **Caps are per batch** (other batches' usage does not count toward caps) — but the cross-batch rule applies:
   a source used in an earlier Propose / Hug / Kiss / Promise / Teddy / Chocolate / Rose / Valentine post must not be used
   to make the SAME point again. The sister batch (2026-12-22-rose-b4, 2026-12-22-rose-b5, 2026-12-22-chocolate-b5, 2026-12-22-teddy-b4, 2026-12-22-teddy-b5) is written in parallel — check its `blogs/` too.
-  Live cap notes (orchestrator appends as domains/journals fill): Over-used across Valentine-week posts (do not cite for
+  Live cap notes (orchestrator appends as domains/journals fill): [chocolate-b4: URL cdc.gov choking-hazards page at 2.] [ALL: PMC13203665 (self-expansion) is in ~30 posts — do not cite it.] [chocolate-b4 FULL: PLOS ONE 3; URL icco.org/growing-cocoa 2. WCAG 4.5:1 and WHO sugars guideline over-used across Valentine-week — do not cite for the same point.] Over-used across Valentine-week posts (do not cite for
   gratitude/affection points): Pala & Güler 2026 BMC Psychology PMC13072604; Bengaluru singlehood paper PMC12183412.
   Also read same-language posts from OTHER Valentine days (rose, kiss, teddy, hug, promise, chocolate, valentine) —
   existing-chocolate-slugs.txt lists only Chocolate Day posts. Run `capcheck.mjs` and `jcheck.mjs`
@@ -205,7 +205,7 @@ and the source says Y, use Y and record "brief said X, source says Y" in `struct
 - Time-sensitive facts date-stamped ("as of December 2026").
 
 ## 7. Hygiene
-- **Scratch files: `<your-slug>-<purpose>.*` only**, in /private/tmp/claude-501/s/070112879862/scratchpad. Never
+- **Scratch files: `<your-slug>-<purpose>.*` only**, in /private/tmp/claude-501/s/122292859171/scratchpad. Never
   generic names; never save downloads in the repo.
 - Write `blogs/<slug>.json` as soon as you have a full draft and refine in place (an agent can be killed; work held
   only in memory is lost). If a partial file for your slug exists, build on it.

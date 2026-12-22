@@ -161,7 +161,7 @@ and the source says Y, use Y and record "brief said X, source says Y" in `struct
 - Time-sensitive facts date-stamped ("as of December 2026").
 
 ## 7. Hygiene
-- **Scratch files: `<your-slug>-<purpose>.*` only**, in /private/tmp/claude-501/s/070112879862/scratchpad. Never
+- **Scratch files: `<your-slug>-<purpose>.*` only**, in /private/tmp/claude-501/s/122292859171/scratchpad. Never
   generic names; never save downloads in the repo.
 - Write `blogs/<slug>.json` as soon as you have a full draft and refine in place (an agent can be killed; work held
   only in memory is lost). If a partial file for your slug exists, build on it.

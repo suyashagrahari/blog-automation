@@ -16,3 +16,10 @@ Request (owner, 2026-12-22): "now create rose day choclate day and teddy day cre
 - Every row links all three tiers of its own day (verify.config mandatoryLinks).
 
 ## Writers (5 rows each, max 6 concurrent; resume a rate-limited one with SendMessage, never relaunch)
+- Wave 1 launched 2026-12-22: rose-b4 A,B; chocolate-b4 A,B; teddy-b4 A,B. Queue order after: rose-b4 C.., chocolate-b4 C.., teddy-b4 C.. interleaved, then b5s.
+- teddy-b4 B done (5): card/craft/scrapbook/canvas/bookmark. V&A + Behavioral Sciences FULL in teddy-b4. card-ideas uses 1 fact (phone share) — reviewer check not forced. bookmark research link weak (PMC7137728 n mismatch noted). serp-ddg parsed nothing; Met search v1 retired (use v1.1). rose-b4 C launched.
+- chocolate-b4 A done (5): board/chart/poster/wall-magazine/border. PLOS ONE FULL, icco URL at 2. wall-magazine demand unproven (no competitor page). chocolate-b4 C launched.
+- chocolate-b4 B done (5): fancy-dress/ramp/outfit/baby-photoshoot/room-decoration. outfit dropped a PLOS paper (now 3 URLs, 2 domains, an opinion section). CDC choking URL at 2. PMC13203665 banned for all (overused). teddy-b4 C launched.
+- rose-b4 B done (5): poetry urdu, shayari odia/punjabi/gujarati/nepali. All 5 use the 48.3% phone line — reviewer check not forced. rose-day-shayari-nepali quotes Lekhnath (d.1966): publish on/after 1 Jan 2027 (owner follow-up). rose-b4 D launched.
+- teddy-b4 A done (5): sewing/crochet/knitting patterns, jointed bear, repair. Reviewer: PMC11790931 used for SAME attention point in crochet + craft-ideas — reframe one; slug-keyword fail where 'free' dropped (PLAN-fixed, structural); bis.gov.in unreachable. chocolate-b4 D launched.
+- rose-b4 A done (5): wishes urdu/odia/malayalam/telugu/punjabi-gf. Malayalam + Telugu sources thin (dictionary only). Fixed BRIEF §7 scratch path in all 6. teddy-b4 D launched.
