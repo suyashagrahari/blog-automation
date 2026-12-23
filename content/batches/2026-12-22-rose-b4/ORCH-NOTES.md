@@ -103,3 +103,5 @@ Request (owner, 2026-12-22): "now create rose day choclate day and teddy day cre
 - REVIEW chocolate-b4 H done: 48.3% cut; story/reel same-point Instagram claims cut; tables rebuilt. OWNER FOLLOW-UP: help.instagram.com claims (story/reel) in chocolate-day-instagram-story-ideas + reel-ideas couldn't be re-verified by script — check in a browser before Feb.
 - REVIEW rose-b4 H done: jiju rebuilt (thorn/petal/stem/bud); teacher table dedup; crush Wiktionary same-point cut, NCW 14490 verified; one-sided table rebuilt; life-partner template desc corrected.
 - REVIEW teddy-b4 H done: kidult date + Yap&Grisham facets corrected; sleep trial wording accurate; name-ideas author affiliation fixed (York, not Macquarie).
+- REVIEW rose-b4 I done: kaise-wish-kare rebuilt (was copying rose-b5 how-to-wish structure); 48.3% + Floyd 2018 cut; cluster section order varied.
+- REVIEW teddy-b4 I done: 48.3% cut; GIF89a/ACL/PMC7538578/IG resolution same-point reframed or replaced (ICOMACS 2018); false 'under 15 chars' claim fixed. OWNER FOLLOW-UP adds WhatsApp/IG help-page claims in teddy status/dp/story posts (script-rendered, unverifiable by fetch).
