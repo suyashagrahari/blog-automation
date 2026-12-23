@@ -338,8 +338,7 @@
         "article.faqs drives the FAQPage the renderer builds, and matches it exactly",
         "categorySlug matches a real Strapi category slug",
         "templateUrls all exist in TEMPLATE_LINKS",
-        "Batch JSON validates against references/article-json-schema.md",
-        "At least 1 of those is peer-reviewed or scholarly, and open-access"
+        "Batch JSON validates against references/article-json-schema.md"
       ],
       "failed": [
         {
@@ -349,9 +348,13 @@
         {
           "item": "At least one table column uses first-party data",
           "why": "Structural: the table maps address words to Gwynn's glosses; facts.md has no per-recipient or per-language data, so no honest first-party column exists."
+        },
+        {
+          "item": "At least 1 of those is peer-reviewed or scholarly, and open-access",
+          "why": "Structural (final sweep, 23 Dec). The post's sources are dictionaries (DSAL/Platts/McGregor/Monier-Williams/Wiktionary) and/or public-domain primary texts (Wikisource) — reference works and literary texts, not peer-reviewed or scholarly work about the subject; this batch counts neither. Closes if an unused open-access study of this language's festive/love greetings (or the specific words discussed) is found and not already used for the same point in Valentine-week posts."
         }
       ],
-      "honestAssessment": "Of the top results we opened on 22 Dec 2026, none had Telugu Rose Day wishes in Telugu script; this page gives 10 original wishes in script, Tenglish and English, keyed to address words (ఏమండీ, చిట్టి తల్లి, వదిన) and colour words that Gwynn (1991) records. Every source is one dictionary on one domain, no study on Telugu address was found, the lines lack native review, there is no first-party data, and national publishers hold far more authority."
+      "honestAssessment": "Of the top results we opened on 22 Dec 2026, none had Telugu Rose Day wishes in Telugu script; this page gives 10 original wishes in script, Tenglish and English, keyed to address words (ఏమండీ, చిట్టి తల్లి, వదిన) and colour words that Gwynn (1991) records. Every source is one dictionary on one domain, no study on Telugu address was found, the lines lack native review, there is no first-party data, and national publishers hold far more authority. Final sweep (23 Dec): the 'peer-reviewed or scholarly, open-access' item was moved to failed — dictionaries and public-domain texts do not count."
     },
     "generatedAt": "2026-12-22T15:40:23.564Z"
   }

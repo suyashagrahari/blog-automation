@@ -306,7 +306,6 @@
         "2–4 internal links with descriptive anchor text, placed after value is established",
         "Every internal link is a real URL from TEMPLATE_LINKS",
         "At least 2 sources pass the **subject test** — about siblings / ritual / distance / the language / the platform behaviour, not merely about India or the internet",
-        "At least 1 of those is peer-reviewed or scholarly, and open-access",
         "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
         "At most 1 generic context statistic (PIB / TRAI / Census / MEA)",
         "No source URL appears in more than 2 posts in this batch; no domain in more than 3. **One exception: the date/festival reference** (e.g. a panchang for the festival date and muhurat). Every post in a festival batch may verify the same date — that is a fact-check, not a citation, and it has no cap. It only earns a place in `citation` where the post actually states the time; a post that merely mentions the date keeps it out of `sources` and `citation` entirely.",
@@ -333,9 +332,13 @@
         {
           "item": "At least one table column uses first-party data",
           "why": "Structural: the table compares 4 Telugu words for wife by dictionary, word parts (Brown, or labelled as our reading), tone and use; SubhSandesh holds no Telugu or wife-message data that could fill a column. Closes when per-language Rose Day usage data exists."
+        },
+        {
+          "item": "At least 1 of those is peer-reviewed or scholarly, and open-access",
+          "why": "Structural (final sweep, 23 Dec). The post's sources are dictionaries (DSAL/Platts/McGregor/Monier-Williams/Wiktionary) and/or public-domain primary texts (Wikisource) — reference works and literary texts, not peer-reviewed or scholarly work about the subject; this batch counts neither. Closes if an unused open-access study of this language's festive/love greetings (or the specific words discussed) is found and not already used for the same point in Valentine-week posts."
         }
       ],
-      "honestAssessment": "An answer engine could cite this for \"Telugu word for wife\" and for wife-specific Telugu Rose Day lines: none of the 10 results checked on 22 Dec 2026 had Telugu-script quotes for a wife, every word meaning is checked in Brown or Gwynn, and the Varavikrayamu line is quoted exactly from Wikisource. Its scholarly grounding is lexical and literary only (no open-access study on spousal appreciation in Telugu speakers was found), it will not outrank Sakshi or Vedantu on domain strength, and the quotes still await native-speaker review."
+      "honestAssessment": "An answer engine could cite this for \"Telugu word for wife\" and for wife-specific Telugu Rose Day lines: none of the 10 results checked on 22 Dec 2026 had Telugu-script quotes for a wife, every word meaning is checked in Brown or Gwynn, and the Varavikrayamu line is quoted exactly from Wikisource. Its scholarly grounding is lexical and literary only (no open-access study on spousal appreciation in Telugu speakers was found), it will not outrank Sakshi or Vedantu on domain strength, and the quotes still await native-speaker review. Final sweep (23 Dec): the 'peer-reviewed or scholarly, open-access' item was moved to failed — dictionaries and public-domain texts do not count."
     },
     "generatedAt": "2026-12-22T22:10:00.000Z"
   }

@@ -340,8 +340,7 @@
         "article.faqs drives the FAQPage the renderer builds, and matches it exactly",
         "categorySlug matches a real Strapi category slug",
         "templateUrls all exist in TEMPLATE_LINKS",
-        "Batch JSON validates against references/article-json-schema.md",
-        "At least 1 of those is peer-reviewed or scholarly, and open-access"
+        "Batch JSON validates against references/article-json-schema.md"
       ],
       "failed": [
         {
@@ -355,9 +354,13 @@
         {
           "item": "Slug short, hyphenated, lowercase, no stop words",
           "why": "Structural: PLAN.json fixes the slug as happy-rose-day-in-sanskrit, which keeps the stop word 'in'."
+        },
+        {
+          "item": "At least 1 of those is peer-reviewed or scholarly, and open-access",
+          "why": "Structural (final sweep, 23 Dec). The post's sources are dictionaries (DSAL/Platts/McGregor/Monier-Williams/Wiktionary) and/or public-domain primary texts (Wikisource) — reference works and literary texts, not peer-reviewed or scholarly work about the subject; this batch counts neither. Closes if an unused open-access study of this language's festive/love greetings (or the specific words discussed) is found and not already used for the same point in Valentine-week posts."
         }
       ],
-      "honestAssessment": "No readable top result has any Sanskrit; this page gives a greeting and settles the word for rose from Monier-Williams, Apte and Böhtlingk, exposing three common traps (जपा, पाटल, गुलाब) with page references. It has no first-party data and no scholar review of its inflections, and the search demand is small, so its value is accuracy rather than volume."
+      "honestAssessment": "No readable top result has any Sanskrit; this page gives a greeting and settles the word for rose from Monier-Williams, Apte and Böhtlingk, exposing three common traps (जपा, पाटल, गुलाब) with page references. It has no first-party data and no scholar review of its inflections, and the search demand is small, so its value is accuracy rather than volume. Final sweep (23 Dec): the 'peer-reviewed or scholarly, open-access' item was moved to failed — dictionaries and public-domain texts do not count."
     },
     "generatedAt": "2026-12-22T18:00:19.000Z"
   }

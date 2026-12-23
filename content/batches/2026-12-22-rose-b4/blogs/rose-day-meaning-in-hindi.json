@@ -289,8 +289,7 @@
         "article.faqs drives the FAQPage the renderer builds, and matches it exactly",
         "categorySlug matches a real Strapi category slug",
         "templateUrls all exist in TEMPLATE_LINKS",
-        "Batch JSON validates against references/article-json-schema.md",
-        "At least 1 of those is peer-reviewed or scholarly, and open-access"
+        "Batch JSON validates against references/article-json-schema.md"
       ],
       "failed": [
         {
@@ -300,9 +299,13 @@
         {
           "item": "At least one table column uses first-party data",
           "why": "Structural: the table gives our labelled cost and time estimates; no first-party data exists for how people mark Rose Day."
+        },
+        {
+          "item": "At least 1 of those is peer-reviewed or scholarly, and open-access",
+          "why": "Structural (final sweep, 23 Dec). The post's sources are dictionaries (DSAL/Platts/McGregor/Monier-Williams/Wiktionary) and/or public-domain primary texts (Wikisource) — reference works and literary texts, not peer-reviewed or scholarly work about the subject; this batch counts neither. Closes if an unused open-access study of this language's festive/love greetings (or the specific words discussed) is found and not already used for the same point in Valentine-week posts."
         }
       ],
-      "honestAssessment": "The Hindi pages that rank repeat Nur Jahan and Queen Victoria stories with no source; this page answers the question directly, says plainly that no origin is documented, and adds McGregor-backed notes on रोज़ vs रोज and the गुल खिलाना idiom, labelled cost estimates and a consent line for crush messages. It has no first-party data, its prices are estimates, and big Hindi news domains hold the top results, so it is unlikely to outrank them soon."
+      "honestAssessment": "The Hindi pages that rank repeat Nur Jahan and Queen Victoria stories with no source; this page answers the question directly, says plainly that no origin is documented, and adds McGregor-backed notes on रोज़ vs रोज and the गुल खिलाना idiom, labelled cost estimates and a consent line for crush messages. It has no first-party data, its prices are estimates, and big Hindi news domains hold the top results, so it is unlikely to outrank them soon. Final sweep (23 Dec): the 'peer-reviewed or scholarly, open-access' item was moved to failed — dictionaries and public-domain texts do not count."
     },
     "generatedAt": "2026-12-22T18:05:37.000Z"
   }
