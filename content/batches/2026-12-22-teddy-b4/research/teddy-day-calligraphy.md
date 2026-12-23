@@ -33,3 +33,7 @@ Queries tried: EPMC handwritten/handwriting × warmth/sincerity/typed/font; call
 
 ## Checks
 capcheck: clean. ngram: 0.
+
+## Phase 8 remediation (23 Dec 2026)
+- Dropped Johnston's "legibility, beauty, and character" (chocolate-b4 chocolate-day-calligraphy's point); practice week rewritten as prose (chocolate-b4 used a day-by-day bullet plan); faux-calligraphy FAQ replaced (rose-b5 owns it). Gutenberg quotes (47089, 66476) and DBpia abstract re-verified 23 Dec.
+- Extra findpapers queries: "handwriting speed accuracy trade-off legibility adults", "pen pressure handwriting stroke variation", "distributed practice motor skill learning handwriting", "letter spacing legibility handwriting" — OA hits were Frontiers or off-topic clinical/child work.

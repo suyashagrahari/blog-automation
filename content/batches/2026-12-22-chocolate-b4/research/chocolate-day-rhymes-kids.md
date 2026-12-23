@@ -32,3 +32,6 @@ Wiktionary has no rhyme-index page for /ɒklət/ or /ɒklɪt/ (checked) — the 
 
 ## Overlap
 priorOverlap read: chocolate-day-quotes-kids (b1), chocolate-day-ideas-kids (b2) — no reuse of lines, H2s, sources or table design. ngram.mjs: 1 hit, the proper name "Chocolate Day ✦ Ultra, The Box of Us".
+
+## Phase 8 remediation (23 Dec 2026)
+- Cut 96.3% line; factsUsed 0. Added 4th source Katz, Ando & Wiseheart 2021 Cognitive Research: Principles and Implications, PMC8665960 (spacing effect, song recall; university students; abstract read). Not used in any Valentine-week post (only diwali-poem). "voice recording" -> "your voice" (template-spec). Table H2 corrected to 5 of 8. Rossetti "Mix a pancake" re-verified against Gutenberg #76703 plain text.

@@ -36,3 +36,6 @@ Considered and dropped: PLOS ONE "Kindness counts" PMC3530573 (chocolate-b2 choc
 
 ## Checks
 capcheck clean (PLoS One journal now at 3/3 in batch). jcheck OK. verify-batch 48/2. ngram: 0.
+
+## Phase 8 remediation (23 Dec 2026)
+- Theme 1 changed from kind-lines paw grid (same idea as rose-b5 rose-day-board-decoration kindness garden) to first-teddy name paws. Ultra wording tightened to template-spec. Abstracts of PMC13706149, PMC13348431 (single author, Istanbul), PMC6110486 re-checked via Europe PMC.

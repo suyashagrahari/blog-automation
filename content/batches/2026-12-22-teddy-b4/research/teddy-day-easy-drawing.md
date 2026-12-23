@@ -38,3 +38,7 @@ Excluded: Frontiers drawing-mood papers (banned publisher); Kaimal 2016 Art Ther
 
 ## Checks
 Date: Wed 10 Feb 2027, 50 days from 22 Dec 2026 (Python). capcheck/jcheck: Sci Rep now 3/3 in this batch (this post is the 3rd). ngram: 0.
+
+## Phase 8 remediation (23 Dec 2026)
+- PMC10636421 reframed to its free-expression conclusion (halloween-heads easy-halloween-drawings uses its venting-vs-distraction result). Supplies list and comparison table rebuilt (table matched propose-b4 propose-day-drawing-easy). Crush wish line replaced. Abstracts of PMC11109233 and PMC10636421 re-checked.
+- Overlap flag: sibling teddy-day-card-ideas-diy has a "Draw any teddy from 3 circles and 2 ovals" section.

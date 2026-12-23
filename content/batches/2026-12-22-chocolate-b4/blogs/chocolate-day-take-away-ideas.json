@@ -193,7 +193,7 @@
   "batchMeta": {
     "keyword": "chocolate day take away ideas",
     "anchorKeyword": "chocolate day take away ideas",
-    "angle": "Wins by being the only Chocolate Day take-away page for school that costs eight mostly food-free favours per child and per class (EST, Dec 2026), tells teachers how to word an allergen tag from NHS rules, and uses two studies (Daniels 2025: 55.9% of 256 teachers use candy rewards, barrier = cost/training; Çoksan 2026: handmade gift swaps raise closeness) to make the favour a swap rather than a sweet.",
+    "angle": "Wins by being the only Chocolate Day take-away page for school that costs eight mostly food-free favours per child and per class (EST, Dec 2026), tells teachers how to word an allergen tag from the NHS allergen list, and uses two studies (Daniels 2025: perceived barriers such as cost and no training predict food rewards; Çoksan 2026: a two-way gift swap improves attitudes) to make the favour a swap rather than a sweet.",
     "categorySlug": "valentines-day",
     "templateUrls": [
       "https://subhsandesh.in/happy-chocolate-day",
@@ -318,14 +318,14 @@
       "failed": [
         {
           "item": "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
-          "why": "Structural: facts.md has no school, favour or Chocolate Day data; only the platform-wide 96.3% romantic/everyday line bears on the post, used in the templates section. Closes only if Valentine Week or school usage is measured."
+          "why": "Structural: facts.md has no school, favour or Chocolate Day data. The platform-wide 96.3% line the draft used was cut in remediation because it did not answer a teacher choosing favours, so factsUsed is empty. Closes only if Valentine Week or school usage is measured."
         },
         {
           "item": "At least one table column uses first-party data",
-          "why": "Structural: the table compares favour types by cost, prep and allergy risk; SubhSandesh has no data on school favours."
+          "why": "Structural: the table compares favour types by cost, prep and allergy risk; SubhSandesh has no data on school favours. Closes only with first-party data the product does not collect."
         }
       ],
-      "honestAssessment": "The top 10 checked on 22 Dec 2026 read the query as delivery or partner gifting, so for the school take-home sense this is likely the only page with costed, mostly food-free favours, allergen tag wording and evidence for swapping; that specificity is what an answer engine can quote. It has no first-party data, its studies are from the US and Türkiye, and it may not match the dominant intent Google currently shows."
+      "honestAssessment": "The ranking pages read 'take away' as delivery or partner gifts; this post serves the school-favour reading with eight costed, mostly food-free favours (EST, Dec 2026), allergen tag wording from the NHS list, and two studies used for their own points (teachers' barriers to non-food rewards; a two-way gift swap improving attitudes). Because it answers a different reading of the query than the current top 10 and has no first-party data, it may not rank for the dominant intent at all."
     }
   },
   "generatedAt": "2026-12-22T17:37:17.373Z"

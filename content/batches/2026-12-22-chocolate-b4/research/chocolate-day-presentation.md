@@ -33,3 +33,6 @@ Melting point: PMC8408162 at URL cap 2 → replaced with a live demo slide.
 
 ## Overlap
 priorOverlap: none. Siblings checked: speech-english, 10-lines (mine) — facts repeated in different wording; ngram.mjs: 1 hit, the proper name "Chocolate Day ✦ Ultra, The Box of Us".
+
+## Phase 8 remediation (23 Dec 2026)
+- Cut 96.3% line; factsUsed 0. Keeps Theobroma + Cornejo 2018 (this post owns those points in the cluster). "clip of your voice" -> "your voice". "many schools" -> "some schools"; competitor claim reworded to dated Phase 1 observation. Template H2 and closing lines made distinct from siblings.

@@ -191,7 +191,7 @@
   "batchMeta": {
     "keyword": "chocolate day activities for kindergarten",
     "anchorKeyword": "chocolate day activities for kindergarten",
-    "angle": "Wins by being the only kindergarten Chocolate Day page that ties each activity to a measured guided-play effect (Skene et al. 2022: 17 studies, N = 3,893; g = 0.24 maths, 0.63 shapes, 0.93 spatial words) and runs entirely on paper, with AAP choking and NHS allergy checks for any real chocolate; the one platform-wide SubhSandesh figure (96.3% romantic/everyday) is used only to say the templates are for couples.",
+    "angle": "Wins by being the only kindergarten Chocolate Day page that ties each activity to a measured guided-play effect (Skene et al. 2022: 17 studies, N = 3,893; g = 0.24 maths, 0.63 shapes, 0.93 spatial words), runs entirely on paper, checks its cocoa story cards against ICCO, and bases any real-chocolate step on a 2025 review of allergy management in childcare and schools (staff training, no-sharing rules).",
     "categorySlug": "valentines-day",
     "templateUrls": [
       "https://subhsandesh.in/happy-chocolate-day",
@@ -315,14 +315,14 @@
       "failed": [
         {
           "item": "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
-          "why": "Structural: facts.md has no kindergarten, school or Chocolate Day data; only the platform-wide 96.3% romantic/everyday line genuinely bears on the post, and it sits in the templates section. Closes only if Valentine Week or school usage is measured."
+          "why": "Structural: facts.md has no kindergarten, school or Chocolate Day data. The one platform-wide line the draft used (96.3% romantic/everyday pages) was cut in remediation because it did not answer a teacher's question, so factsUsed is empty. Closes only if SubhSandesh measures Valentine Week or school-related usage."
         },
         {
           "item": "At least one table column uses first-party data",
-          "why": "Structural: the table maps activities to guided-play effect sizes; SubhSandesh has no data on classroom activities."
+          "why": "Structural: the table maps activities to guided-play effect sizes and timings; SubhSandesh has no data on classroom activities. Closes only with first-party classroom data, which the product does not collect."
         }
       ],
-      "honestAssessment": "Of the top 10 checked on 22 Dec 2026, none gave a kindergarten teacher activities with a skill, set-up, question and timing; this post does, ties each to a published guided-play effect size, and adds choking and allergen checks no ranking page mentions. It has no first-party data and the evidence is not Chocolate-Day-specific, so its edge is method and safety rather than unique data."
+      "honestAssessment": "Of the top 10 checked on 22 Dec 2026, none gave a kindergarten teacher activities with a skill, set-up, question and timing; this post does, ties each to a published guided-play effect size (24 of whose 39 studies were US, none Indian), and grounds its safety section in a 2025 review of allergy management in childcare and schools rather than generic food lists. It has no first-party data and none of the games has been tested as a Chocolate Day lesson, so its edge is method and specificity, not unique data; the school event reports that rank today have local authority this page lacks."
     }
   },
   "generatedAt": "2026-12-22T17:36:06.214Z"

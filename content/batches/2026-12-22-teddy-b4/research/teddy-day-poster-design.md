@@ -37,3 +37,9 @@ Dropped: W3C WCAG 1.4.3 thresholds (same URL/point already in propose-day-images
 
 ## Checks
 capcheck/jcheck clean for this slug. ngram: 0.
+
+## Phase 8 remediation (23 Dec 2026)
+- Cut Snellen/Eye 2022 (PMC10764321): diwali-b1 diwali-poster-ideas makes the same 5-arcmin / 4.4 mm point. Cut JEMR 2023 (PMC10874607): chocolate-day-caption and halloween-b3 use it for the same text-first/headline points.
+- Added Erren & Bourne 2007, PLoS Comput Biol (PMC1876493; full text via Europe PMC REST): Rule 2 ten seconds, Rule 3 title as headline, Rule 7 white space, 24-pt floor, eye level. Added inkscape.org/about (vector, PDF export, GPL).
+- FHWA MUTCD (2009 Part 2A) fetch timed out again; Instagram help page is script-rendered (4:5 size labelled our working size).
+- Replaced office donation line and school FAQ (owned by sibling teddy-day-board-decoration).

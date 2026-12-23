@@ -337,14 +337,14 @@
       "failed": [
         {
           "item": "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
-          "why": "Structural: facts.md has no Chocolate Day, school or speech data. One platform-wide line (96.3% romantic/everyday pages) genuinely bears on the post and sits in the templates section, not the first 150 words. Closes only if SubhSandesh records school or Chocolate Day usage."
+          "why": "Structural: facts.md has no Chocolate Day, school or speech data. The only platform-wide line used before (96.3% romantic/everyday pages) was cut in remediation on 23 Dec 2026 because it did not answer a reader looking for an assembly speech; factsUsed is now 0. Closes only if SubhSandesh records school or Chocolate Day usage (re-query after 9 Feb 2027)."
         },
         {
           "item": "At least one table column uses first-party data",
-          "why": "Structural: the table compares the three scripts by word count, class and checked fact; SubhSandesh holds no data on speeches. Closes only with first-party data on school use, which does not exist."
+          "why": "Structural: the table compares the three scripts by word count, class, checked fact and rehearsal runs; SubhSandesh holds no data on speeches, so no column can be first-party. Closes only if school-use data is ever recorded."
         }
       ],
-      "honestAssessment": "None of the top 10 we checked on 22 Dec 2026 offers a Chocolate Day speech at all; this one gives three original, timed scripts whose facts are each traced to a source, plus a rehearsal plan from a published trial, which an answer engine can lift directly. It has no first-party data and the domain is far weaker than the news sites that rank, so it competes on usefulness and checked facts, not on unique numbers."
+      "honestAssessment": "None of the top 10 we checked on 22 Dec 2026 offers a Chocolate Day speech at all; this page gives three original, timed scripts whose facts trace to a fetched source (a Nature Communications melting study, Wiktionary, and India's cocoa directorate for the India-specific 3-minute script) plus a rehearsal plan from a 27-student trial, which an answer engine can lift directly. It has no first-party data, the timings are estimates, and the domain is far weaker than the news sites that rank, so it competes on usefulness and checked facts, not unique numbers."
     },
     "generatedAt": "2026-12-22T17:36:51.000Z"
   }

@@ -224,7 +224,7 @@
   "batchMeta": {
     "keyword": "chocolate day quiz questions and answers",
     "anchorKeyword": "chocolate day quiz questions and answers",
-    "angle": "Wins by being the only Chocolate Day quiz where every answer is checked against a named source (Wiktionary, a 2026 J Chem Educ chocolate-science course, the Fry's entry), uses 2027 Valentine Week dates, and corrects errors that ranking quizzes print (Cadbury 1847, \"food of the earth\", one melting point), framed by a 2026 analysis of 23,850 testing-effect papers.",
+    "angle": "Wins by being the only Chocolate Day quiz where every answer is checked against a named source (Wiktionary, a 2026 J Chem Educ chocolate-science course, Bristol Museums' Fry's collection note), uses 2027 Valentine Week dates, and corrects errors that ranking quizzes print (Cadbury 1847, \"food of the earth\"), framed by a 2026 analysis of 23,850 testing-effect papers.",
     "categorySlug": "valentines-day",
     "templateUrls": [
       "https://subhsandesh.in/happy-chocolate-day",
@@ -354,23 +354,20 @@
         "templateUrls all exist in TEMPLATE_LINKS",
         "Batch JSON validates against references/article-json-schema.md",
         "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
-        "Sources list with publication dates, omitted where the source publishes none"
+        "Sources list with publication dates, omitted where the source publishes none",
+        "Wikipedia links: 0–2, entities only"
       ],
       "failed": [
-        {
-          "item": "Wikipedia links: 0–2, entities only",
-          "why": "Fixable but not fixed: the Wikipedia entry for J. S. Fry & Sons is an entity page, yet Round 4 relies on it for dates (1761, 1847, 1853, 1866, 1919). Closes by swapping in a primary source (a company history, museum or archive record) for those dates."
-        },
         {
           "item": "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
           "why": "Structural: facts.md has no quiz, school or Chocolate Day data, and no platform-wide line answers a quiz question, so none is cited. Closes only if SubhSandesh measures Court of Love or Valentine Week usage."
         },
         {
           "item": "At least one table column uses first-party data",
-          "why": "Structural: the table compares quiz rounds by topic, difficulty and source; SubhSandesh has no data on quizzes."
+          "why": "Structural: the table compares quiz rounds by topic, difficulty and source; SubhSandesh has no data on quizzes. Closes only with first-party quiz data."
         }
       ],
-      "honestAssessment": "Of the top 10 checked on 22 Dec 2026, every quiz was unsourced World Chocolate Day trivia and the top result printed wrong answers; this is the only one with a source per round, 2027 Valentine Week dates and explicit corrections, which is what an answer engine needs to cite a quiz answer. Its weak points are a Wikipedia-sourced history round and no first-party data."
+      "honestAssessment": "Ranking chocolate quizzes print unsourced answers, and the two read on 22 Dec 2026 contain errors (Cadbury credited with the 1847 bar; a 'food of the earth' lead); this post sources every round, now to a museum note, Wiktionary and an open-access chemistry paper rather than Wikipedia, and adds 2027 Valentine Week dates. Its trivia is still mostly obtainable elsewhere, it has no first-party data, and exam-prep sites with more authority rank for the query, so it is unlikely to outrank them on content alone."
     }
   },
   "generatedAt": "2026-12-22T15:46:37.332Z"

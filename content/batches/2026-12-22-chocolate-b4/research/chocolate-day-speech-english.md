@@ -37,3 +37,6 @@ facts.md has no Chocolate Day/school data. Used: 96.3% romantic/everyday line (t
 
 ## Overlap checks
 priorOverlap read: chocolate-day-wishes-english, chocolate-day-shayari-english, chocolate-day-quotes-english (b1/b2). Also read chocolate-day-quotes-school's 2-minute speech (kindness theme, Layous study, Merchant of Venice) — not reused; this post's themes are etymology, melting science and gratitude. ngram.mjs: 2 hits, both the proper name "Chocolate Day ✦ Ultra, The Box of Us".
+
+## Phase 8 remediation (23 Dec 2026)
+- Cut 96.3% facts line (forced); factsUsed 0. Removed PMC6191438 (owned by sibling presentation) and OWID cocoa chart (same production point in chocolate-b2/chocolate-day-ideas-school). 3-minute script rebuilt on DCCD crop history (https://dccd.gov.in/crop-history-cocoa, read 23 Dec 2026: Amazon origin, entry to India early 20th c., Kerala 29,000 ha by 1980-81, Karnataka/AP/TN from 1997-98, grown under coconut/arecanut palms). World Chocolate Day Wikipedia re-read: 2009 start; 1550 "some suggest". Competitor claim reworded to the dated observation from Phase 1. Template H2/closing lines made distinct from siblings.

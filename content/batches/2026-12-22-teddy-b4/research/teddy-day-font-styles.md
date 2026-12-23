@@ -35,3 +35,6 @@ Excluded: Psychol Rep (SAGE), Frontiers, Sci Rep (batch journal cap full), Behav
 
 ## Checks
 capcheck: mdpi.com 2 posts; the Sustainability URL now at cap 2. ngram: 0.
+
+## Phase 8 remediation (23 Dec 2026)
+- Fancy-text section cut (rose-b5 happy-rose-day-font-style, chocolate-b5 chocolate-day-stylish-name own it); Devanagari fallback sentence cut (rose-b5, propose-b4 propose-day-poster); conjunct/virama fallback rejected (chocolate-b3, promise-b2 use it). New Devanagari angle: Hindi date digits under Constitution Art. 343 (en.wikisource Constitution of India (2020)/Part XVII, read 23 Dec). Table rebuilt with weights from METADATA.pb (re-read 23 Dec). MDPI Sustainability first-person phrase removed (teddy-b1's point).

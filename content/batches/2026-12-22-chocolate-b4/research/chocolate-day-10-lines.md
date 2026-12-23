@@ -34,3 +34,6 @@ Only page with class-graded few lines (6-word / joined / complex) plus a diction
 ## Overlap
 priorOverlap: none. Siblings on disk at write time: speech-english (mine). ngram.mjs: 0 shared 8-grams after rewrites.
 Slug lacks "few" (PLAN-fixed) → keyword-in-slug recorded as structural fail.
+
+## Phase 8 remediation (23 Dec 2026)
+- Cut 96.3% line; factsUsed 0. Removed PMC8408162 (melting point, kept in sibling speech-english), Wiktionary chocolate/Theobroma (sibling speech/presentation own them) and OWID (cross-batch same point). Replaced with DCCD cocoa FAQ (https://dccd.gov.in/faq-cocoa, read 23 Dec 2026: Criollo/Forastero/Trinitario; 15-35 C; 1,500-2,000 mm rain; Western Ghats; arecanut/coconut/oil-palm gardens with 50% shade). Table averages recounted (14.0, 19.6). Two FAQs replaced (Theobroma, melting) to avoid duplicating siblings.
