@@ -95,3 +95,6 @@ Request (owner, 2026-12-22): "now create rose day choclate day and teddy day cre
 - REVIEW chocolate-b4 E done: 48.3% cut; coloring/makeup same-point vs teddy/rose siblings cleared, tables rebuilt; unsupported claims cut.
 - REVIEW rose-b4 F done: Tele MANAS 14416 / 1-800-891-4416 VERIFIED (telemanas.mohfw.gov.in); Kural 53 quote corrected to Wikisource text; Marathi grammar note fixed; tamil/telugu wife cross-dup rewritten.
 - REVIEW teddy-b4 E done: 48.3% cut; decoration/game/cake tables rebuilt (dup chocolate); Dunbar replaced; metaTitle overclaim fixed.
+- REVIEW chocolate-b4 F done: fat-bloom PMC11243742 replaced (Hou 2025); PMC12595072 same-point cut; 48.3% cut; Gujarat study 'matched' corrected; Reich&Azar described accurately. Foods at 3 chocolate-b4.
+- REVIEW rose-b4 G done: bhabhi rebuilt (no longer mirrors jiju); family posts cross-dup wishes replaced; study figures verified.
+- REVIEW teddy-b4 F done: 38.5% cut; Ward 2018 same-point replaced (Samsung support); invented template details cut ('plays your letter', 'six spreads').
