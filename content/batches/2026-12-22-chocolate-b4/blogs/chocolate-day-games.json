@@ -261,9 +261,10 @@
     "structuralLimitations": [
       "facts.md holds no game or Chocolate Day data; factsUsed is empty by design.",
       "SERP is a US-index WebSearch and no top-19 page was on intent, so table stakes come from the query's sub-questions, not competitors.",
-      "Scientific Reports is full in this batch (3 posts), so the playfulness-in-couples paper (PMC11364825) could not be used; Frontiers hits were excluded under the brief. The laughter paper (PMC9247916) has been cited in other batches for laughter as a signal; here it is used only for the 57% friend-vs-partner accuracy and the 'less spontaneous' finding, with the post's own inference labelled as such.",
       "The dice-and-gloves game is a widely played traditional party game with no single source; it is described in the post's own words.",
-      "No game here has been tested as a relationship intervention."
+      "No game here has been tested as a relationship intervention.",
+      "Phase 8: the laughter paper (PMC9247916) was cut because valentine-b1 and rose-b5 posts already used its 57% friend-vs-partner finding. Replaced with a 2026 Communications Psychology study of children's smile synchrony (PMC13886004); its tasks were a story and a discussion, not games, and the post labels its game advice as our inference. Scientific Reports and Foods are full in this batch and Frontiers/SAGE hits were excluded, so no couples-play study could be used (queries 23 Dec 2026: 'playfulness romantic relationship', '\"shared laughter\" couples', '\"couple leisure\"', '\"having fun\" couples').",
+      "The Unicode emoji-test link now supports the food-sweet group (14 emoji), not the 🍫 version/compatibility point already made in chocolate-b1/chocolate-day-caption."
     ],
     "auditReport": {
       "passed": [
@@ -326,7 +327,7 @@
           "why": "Structural: the table compares players, time and chocolate needed; SubhSandesh has no data on games."
         }
       ],
-      "honestAssessment": "No ranking page gives a single playable Chocolate Day game, so six rule sets sorted by group, one built on a 2026 sensory experiment, give an answer engine something concrete to cite. The games themselves are simple and not novel, and the page has no first-party data."
+      "honestAssessment": "No ranking page gives a playable Chocolate Day game, so six rule sets sorted by group, one built on a 2026 chocolate-and-sound experiment, give an answer engine something concrete to cite. The games are simple and not new, the group-play evidence comes from a classroom discussion study rather than games, and the page has no first-party data, so it may not displace stronger domains."
     },
     "generatedAt": "2026-12-22T18:32:58.000Z"
   }

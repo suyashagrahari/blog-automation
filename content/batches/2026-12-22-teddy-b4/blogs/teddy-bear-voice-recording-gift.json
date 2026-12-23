@@ -215,9 +215,10 @@
       "facts.md has no Teddy Day or audio data; factsUsed is empty by design (BRIEF).",
       "Module lengths and Indian prices are labelled estimates (EST, Dec 2026) drawn from listings seen in the SERP, not a market survey.",
       "The ICU trial (n=60, Türkiye) measured hospital patients hearing relatives, not romantic partners hearing a teddy; the post says so and borrows only its message structure.",
-      "Earlier Valentine-week posts already use Seltzer et al. (voice and oxytocin) and Kumar & Epley (voice vs text); both were avoided for that reason, leaving no open-access paper on voice and romantic closeness.",
+      "Earlier Valentine-week posts already use Seltzer et al. (voice and oxytocin) and Kumar & Epley (voice vs text); both were avoided. Phase 8 added a 2026 Nursing in Critical Care meta-analysis (PMC13080060, abstract read, 7 RCTs, n=582) on live or recorded family voices; like the ICU trial it concerns patients, not couples.",
       "The battery source is a US poison centre; India has no equivalent national battery hotline we could verify, so the post says to go to hospital immediately.",
-      "Wikipedia is used only to decode the LR44/CR2032 cell names; the 2026-12-10-teddy-b2/teddy-bear-gift-holder post covers button batteries with different sources (PMC12731419), so this post uses the NCPC page for different practical checks."
+      "Wikipedia is used only to decode the LR44/CR2032 cell names; the 2026-12-10-teddy-b2/teddy-bear-gift-holder post covers button batteries with different sources (PMC12731419), so this post uses the NCPC page for different practical checks.",
+      "Phase 8: an unsourced claim about one US recordable bear's 30-second, three-LR44 spec was cut; template wording changed from 'records your voice' to 'lists a voice-recording feature' because template-spec.md lists none. poison.org battery advice is kept in this post only (its PLAN angle owns battery safety); the sibling heartbeat post dropped it."
     ],
     "auditReport": {
       "passed": [
@@ -267,23 +268,20 @@
         "article.faqs drives the FAQPage the renderer builds, and matches it exactly",
         "categorySlug matches a real Strapi category slug",
         "templateUrls all exist in TEMPLATE_LINKS",
-        "Batch JSON validates against references/article-json-schema.md"
+        "Batch JSON validates against references/article-json-schema.md",
+        "At least 2 sources pass the **subject test** — about siblings / ritual / distance / the language / the platform behaviour, not merely about India or the internet"
       ],
       "failed": [
         {
           "item": "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
-          "why": "Structural: facts.md holds no Teddy Day or audio-gift data; BRIEF forbids forcing platform figures. Closes only if SubhSandesh measures Teddy Day behaviour."
+          "why": "Structural: factsUsed is 0. facts.md (current vintage) holds no Teddy Day, Valentine-week or audio-gift data, and the platform-wide lines (phone share, password share, edit gap, Raksha Bandhan lead time) do not answer this reader's question, so the batch rule forbids forcing them. Closes only when SubhSandesh measures Teddy Day 2027 page behaviour (re-query after 10 Feb 2027)."
         },
         {
           "item": "At least one table column uses first-party data",
-          "why": "Structural: the table compares physical voice modules; SubhSandesh has no data on them and its pages do not record voice."
-        },
-        {
-          "item": "At least 2 sources pass the **subject test** — about siblings / ritual / distance / the language / the platform behaviour, not merely about India or the internet",
-          "why": "Partly: the ICU trial is about recorded relatives' voices (on subject) and the poison-centre page is about the module's batteries; the Wikipedia entry is disambiguation only. A study of recorded voices between romantic partners was not found open access and unused."
+          "why": "Structural: the table compares four physical voice-module types; SubhSandesh holds no data on them and its Teddy Day pages list no voice-recording feature, so no first-party column can measure these rows."
         }
       ],
-      "honestAssessment": "No page in this SERP explains how recordable teddies differ, how to fit a module yourself, what to say in 30 seconds or which cell codes to worry about, so an answer engine has specific, quotable material here. The research link is indirect (ICU patients, not couples) and retailers dominate the results; expect slow movement, and better evidence on voice in couples would strengthen it."
+      "honestAssessment": "The SERP is retail listings, and this is the only page we saw that separates the four module types, shows how to fit one into an existing bear, gives a 30-second script shape drawn from an ICU voice-recording trial, and decodes which cell codes need the strictest checks. The research is from intensive-care patients, not couples, there is no first-party data, and retailers hold the head term, so expect any gains to come slowly and on long-tail queries."
     },
     "generatedAt": "2026-12-22T12:00:00.000Z"
   }

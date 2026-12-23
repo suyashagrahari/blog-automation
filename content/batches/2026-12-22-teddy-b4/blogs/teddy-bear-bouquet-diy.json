@@ -233,12 +233,13 @@
     },
     "structuralLimitations": [
       "SERP is one US-index WebSearch; all ten results were retail listings, so 'top 5 read in full' could not be met with editorial pages. The category page was read; the rest were judged from listing snippets.",
-      "facts.md has no Teddy Day data; the one fact used (digital bouquet page count) is platform-wide and dated 24 Sep 2026. factsUsed is under 3 by design (BRIEF: do not force facts).",
+      "facts.md has no Teddy Day data. Phase 8 cut the one fact the writer used (digital bouquet page count, 24 Sep 2026) because it did not answer a DIY-bouquet reader; factsUsed is now 0.",
       "Material costs and making times are the writer's estimates for December 2026, labelled EST; no Indian market survey was run.",
       "The Korean study (n=15, women, mean age 45.4) measured people arranging flowers, not recipients; the post says so.",
       "Wire gauge and step timings come from common craft practice, not a cited source.",
       "The vase-water study (Environment Control in Biology, 2006) was read as an abstract only; one rose cultivar in a lab.",
-      "The ASPCA lily page carries no publication date. The FDA lily page and Kate Greenaway's Language of Flowers were dropped in revision because earlier Valentine-week posts already used them for the same points."
+      "The ASPCA lily page carries no publication date. The FDA lily page and Kate Greenaway's Language of Flowers were dropped in revision because earlier Valentine-week posts already used them for the same points.",
+      "Phase 8 cluster review: closing 'Ultra echoes your handwork' line, the template H2 and the 'wrong gift: 3 cases' H2 were rewritten because sibling posts (rose-gift-box, heartbeat, voice, name) used the same shapes."
     ],
     "auditReport": {
       "passed": [
@@ -294,14 +295,14 @@
       "failed": [
         {
           "item": "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
-          "why": "Structural: facts.md holds no Teddy Day or bouquet-craft data; only one platform-wide line (digital bouquet page count) genuinely fits, and BRIEF forbids forcing others. Closes only if SubhSandesh measures Teddy Day or bouquet-page behaviour."
+          "why": "Structural: factsUsed is 0. facts.md (current vintage) holds no Teddy Day, Valentine-week or bouquet-craft data, and the platform-wide lines (phone share, password share, edit gap, Raksha Bandhan lead time) do not answer this reader's question, so the batch rule forbids forcing them. Closes only when SubhSandesh measures Teddy Day 2027 page behaviour (re-query after 10 Feb 2027)."
         },
         {
           "item": "At least one table column uses first-party data",
-          "why": "Structural: the table compares DIY builds by bears, flowers, time and estimated cost; SubhSandesh has no data on physical bouquet builds."
+          "why": "Structural: the table compares five physical DIY builds by bears, flowers, making time and estimated material cost; SubhSandesh holds no data on physical bouquets, and the one platform-wide line (digital bouquet page count) does not measure these rows, so it was cut from the body in Phase 8."
         }
       ],
-      "honestAssessment": "The SERP for this keyword is ten shop listings with no instructions, so a page that actually shows how to build five teddy bouquets, what they cost to make, how to wire a bear without glue, and which flowers to avoid around cats fills a real gap an answer engine can quote. Domain authority is far below the retailers, and the Victorian flower meanings and the small Korean study are supporting colour rather than decisive evidence; ranking will take months, if it comes."
+      "honestAssessment": "Its edge is practical: the ten ranking pages are shop listings, and this is the only page we saw that gives five buildable designs with estimated costs, a glue-free wiring method, a cat-safe flower rule (ASPCA) and a dated cold-water plan backed by a vase-life study. The evidence is thin (a 15-person arranging study and an abstract-only lab test), there is no first-party data, and retail domains far outrank this one, so it can at best pick up long-tail how-to queries over months; nothing here guarantees it beats the top five."
     },
     "generatedAt": "2026-12-22T12:00:00.000Z"
   }

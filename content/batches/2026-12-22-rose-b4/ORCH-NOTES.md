@@ -98,3 +98,6 @@ Request (owner, 2026-12-22): "now create rose day choclate day and teddy day cre
 - REVIEW chocolate-b4 F done: fat-bloom PMC11243742 replaced (Hou 2025); PMC12595072 same-point cut; 48.3% cut; Gujarat study 'matched' corrected; Reich&Azar described accurately. Foods at 3 chocolate-b4.
 - REVIEW rose-b4 G done: bhabhi rebuilt (no longer mirrors jiju); family posts cross-dup wishes replaced; study figures verified.
 - REVIEW teddy-b4 F done: 38.5% cut; Ward 2018 same-point replaced (Samsung support); invented template details cut ('plays your letter', 'six spreads').
+- REVIEW teddy-b4 G done: kftrj DOI VERIFIED (185 analysed, p=.027); heartbeat poison.org same-point replaced with FDA (fda.gov cap 3); rose-box 'fully open' error fixed. Reviewer wildcard-mv'd other scratch files (restored) — rule added: no wildcards in scratch.
+- REVIEW chocolate-b4 G done: long-distance point dedup'd; laughter paper + Chocolate Curriculum same-point cut; buffet figures corrected to medians; thermocol removed (banned by cited release). fsis.usda.gov at 3.
+- REVIEW chocolate-b4 H done: 48.3% cut; story/reel same-point Instagram claims cut; tables rebuilt. OWNER FOLLOW-UP: help.instagram.com claims (story/reel) in chocolate-day-instagram-story-ideas + reel-ideas couldn't be re-verified by script — check in a browser before Feb.
