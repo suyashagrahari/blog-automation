@@ -107,3 +107,5 @@ Request (owner, 2026-12-22): "now create rose day choclate day and teddy day cre
 - REVIEW teddy-b4 I done: 48.3% cut; GIF89a/ACL/PMC7538578/IG resolution same-point reframed or replaced (ICOMACS 2018); false 'under 15 chars' claim fixed. OWNER FOLLOW-UP adds WhatsApp/IG help-page claims in teddy status/dp/story posts (script-rendered, unverifiable by fetch).
 - REVIEW chocolate-b4 I done: 48.3% cut; Groggel 2023 same-point cut; tables/pairs dedup'd; invented 'lift the cloche'/'advent box' removed.
 - REVIEW rose-b4 J done: ROSE-B4 ALL REVIEWED. 48.3% cut (nepal, uae); Zonta yellow rose sourced; UK Alexandra Rose date claim removed; House rule claim corrected per CRS R44431.
+- REVIEW chocolate-b4 J done: CHOCOLATE-B4 ALL REVIEWED. 48.3%/38.5%/2.5h/88-word forced facts cut; Margery Brews quotes verified vs Gutenberg; Wiktionary paragraph same-point replaced w/ UNC handout; 'every top result sells chocolate' corrected to 9 shops + 1 Wikipedia.
+- REVIEW teddy-b5 A done: emoji-test.txt same-point swapped for emoji-list v18; who-invented Ngram table rebuilt Teddy-only (Propose already used); colour code dedup; PIB/PLOS/SciRep at 3 in teddy-b5.
