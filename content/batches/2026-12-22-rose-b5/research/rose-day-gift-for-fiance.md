@@ -28,3 +28,7 @@ rose-b3 rose-day-messages-fiance, chocolate-b3 messages-fiance, hug-b2 messages-
 
 ## First-party data
 None; factsUsed empty (structural).
+
+
+## Phase 8 remediation (23 Dec 2026)
+- Added Rao (2001) World Bank PRWP 2528, https://documents.worldbank.org/curated/en/433791468773973485/pdf/multi-page.pdf, full PDF read: typical rural South Indian household spends ~7x annual income on a daughter's marriage (wedding + dowry); celebrations as "arenas for status-making competitions". Bloch/Rao/Desai 2004 confirmed closed (Unpaywall, OpenAlex). findpapers queries tried: "engagement period couples before marriage", "wedding expenses marital duration" (Francis-Tan & Mialon OA copy only on SSRN = banned), "wedding spending India status", "premarital relationship quality engaged couples".
