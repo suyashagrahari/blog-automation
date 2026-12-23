@@ -160,7 +160,7 @@
   "batchMeta": {
     "keyword": "rose day hashtags",
     "anchorKeyword": "rose day hashtags",
-    "angle": "Wins by being the only rose day hashtags page that counts its tags (6 sets of exactly 5, 15 distinct), matches each set to a post type, and checks the tag rules of Instagram, Threads and YouTube on their own pages in December 2026.",
+    "angle": "Wins by being the only rose day hashtags page that sizes its tags to each app (a five-tag Instagram set, three YouTube tags and one Threads topic for each of 5 post types, 13 distinct tags counted), says who should agree before each post, and checks Instagram, Threads and YouTube rules on their own pages in December 2026.",
     "categorySlug": "valentines-day",
     "templateUrls": [
       "https://subhsandesh.in/happy-rose-day",
@@ -213,7 +213,10 @@
       "Instagram's 5-tag rule was read on help.instagram.com/351460621611097 on 23 Dec 2026 but is not linked: teddy-b4 teddy-day-hashtags and propose-b4 propose-day-hashtags already cite that page for the same point (BRIEF cross-batch rule). It is named as Instagram's Help Center in the text. Those posts also report Meta's developer reference giving 30; this post states only what the Help Center says now.",
       "No tag-page post counts were measured; the post makes no popularity claim and says so in an FAQ.",
       "Seitanidi et al. (2023) read as abstract only; it studies tweets about organic food.",
-      "SERP shares 4+ URLs (indiacsr x2, trvst, thursd, indiatvnews) with sibling rows; this post stays on tags."
+      "SERP shares 4+ URLs (indiacsr x2, trvst, thursd, indiatvnews) with sibling rows; this post stays on tags.",
+      "Phase 8 review (23 Dec 2026): moved 'peer-reviewed or scholarly, and open-access' to passed: Crossref lists Seitanidi et al. (2023) under CC BY 4.0 from publication and Unpaywall lists the publisher copy as open access; Springer's bot wall still blocked the full text on 23 Dec 2026, so only the abstract was read (recorded under the paywalled-citation item and in the body).",
+      "Phase 8 review (23 Dec 2026): rebuilt the 6-sets-of-5 design, which matched propose-b4 propose-day-hashtags (6 five-tag sets), into one table of 5 post types with an Instagram five, a YouTube three and a consent column; dropped the 'single' set; recounted to 25 slots / 13 distinct tags; renamed the '4 checks', template and closing sections, which echoed propose-b4 and teddy-b4 hashtag posts.",
+      "Phase 8 review (23 Dec 2026): Instagram Help Center (help.instagram.com/351460621611097) re-read 23 Dec 2026: 'You can use up to 5 tags on a post'; Meta's IG User Media developer reference (updated 28 Sep 2026) re-read the same day: 'Maximum 2200 characters, 30 hashtags'. Both are named, not linked, because teddy-b4 and propose-b4 already link them for this point."
     ],
     "auditReport": {
       "passed": [
@@ -262,7 +265,8 @@
         "article.faqs drives the FAQPage the renderer builds, and matches it exactly",
         "categorySlug matches a real Strapi category slug",
         "templateUrls all exist in TEMPLATE_LINKS",
-        "Batch JSON validates against references/article-json-schema.md"
+        "Batch JSON validates against references/article-json-schema.md",
+        "At least 1 of those is peer-reviewed or scholarly, and open-access"
       ],
       "failed": [
         {
@@ -274,15 +278,11 @@
           "why": "Structural: the table compares platform tag rules read on official pages; SubhSandesh holds no hashtag data."
         },
         {
-          "item": "At least 1 of those is peer-reviewed or scholarly, and open-access",
-          "why": "Partly met: the Corpus Pragmatics paper is peer-reviewed and CC BY, but Springer blocked automated reading, so only the abstract was read."
-        },
-        {
           "item": "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
-          "why": "Partly met: the YouTube hashtag help page could sit unchanged in another hashtag post; it is the only page carrying YouTube's 3-shown / 60-ignored rule."
+          "why": "Partly met: the YouTube hashtag help page could sit unchanged in another hashtag post; it is the only page carrying YouTube's 3-shown / 60-ignored rule. Closes if YouTube publishes a festival-specific tagging page or the rule moves into a source tied to this post's sets."
         }
       ],
-      "honestAssessment": "The two top-10 pages that list Rose Day tags give no counts, no per-app limits and no matching to post type; this page is the only one with counted sets and Instagram, Threads and YouTube rules checked on their own pages, which is a citable difference. It cannot say which tag is most used, holds no first-party data, and the abstract-only paper is weak support."
+      "honestAssessment": "The two top-10 pages that list Rose Day tags give no counts and no per-app limits; this page sizes every set to Instagram's 5, YouTube's 3 and Threads' single topic, checked on each platform's own pages, and says who should agree before each kind of post goes up, which is a citable difference. It cannot say which tag is busiest, holds no first-party data, and its one paper was read in abstract only."
     },
     "generatedAt": "2026-12-22T20:48:56.813Z"
   }

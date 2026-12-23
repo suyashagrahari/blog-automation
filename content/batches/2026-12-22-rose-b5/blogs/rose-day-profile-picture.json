@@ -247,7 +247,9 @@
       "Both studies are outside Rose Day: Jaeger & Efendić study sharing-economy sellers (US/UK/NL); Long et al. study US adults rating polished headshots. Each is used only for the narrow point it supports, with its limits stated in the body.",
       "WhatsApp's profile-photo privacy FAQ returned HTTP 400 (renders by script), so the post gives no WhatsApp setting names and tells readers to check each app's settings; the Google Account help page was not cited because support.google.com reached its 3-post cap in this batch.",
       "Time-to-make figures are the writer's estimates, labelled as such.",
-      "SERP shares 4+ URLs (indiacsr x2, newsable, dayfinders) with sibling rows; this post stays on DPs."
+      "SERP shares 4+ URLs (indiacsr x2, newsable, dayfinders) with sibling rows; this post stays on DPs.",
+      "Phase 8 review (23 Dec 2026): moved the subject-test item to passed: the row's phenomenon is self-presentation online, and both papers study profile photos directly (Jaeger & Efendić on absent profile photos; Long et al. on AI-made headshots), as do the Snapchat My Selfie and Telegram pages; none is festival-specific, which the item does not require.",
+      "Phase 8 review (23 Dec 2026): table rebuilt (face/fit columns matched propose-b4 propose-day-dp); template section re-angled on carrying the DP's rose colour into the pages, with 'swaps pictures for words' removed; closing H2 'When to leave your DP alone' was identical to propose-b4 propose-day-dp and was renamed and rewritten."
     ],
     "auditReport": {
       "passed": [
@@ -297,7 +299,8 @@
         "article.faqs drives the FAQPage the renderer builds, and matches it exactly",
         "categorySlug matches a real Strapi category slug",
         "templateUrls all exist in TEMPLATE_LINKS",
-        "Batch JSON validates against references/article-json-schema.md"
+        "Batch JSON validates against references/article-json-schema.md",
+        "At least 2 sources pass the **subject test** — about siblings / ritual / distance / the language / the platform behaviour, not merely about India or the internet"
       ],
       "failed": [
         {
@@ -307,13 +310,9 @@
         {
           "item": "At least one table column uses first-party data",
           "why": "Structural: the table compares the 6 DP ideas on this page (face shown, estimated time, fit, risk); SubhSandesh has no DP data."
-        },
-        {
-          "item": "At least 2 sources pass the **subject test** — about siblings / ritual / distance / the language / the platform behaviour, not merely about India or the internet",
-          "why": "Partly met: both studies are about profile photos (faceless trust; AI-made headshots) and the Telegram and Snapchat pages are about profile images, but none studies festival or Rose Day DPs; no open-access paper on occasion-themed profile pictures was found (searches: 'profile picture self-presentation', '\"profile picture\" OR \"profile photo\"', 'profile picture WhatsApp impression')."
         }
       ],
-      "honestAssessment": "The pages ranking now are image galleries and colour-meaning lists; this one teaches readers to make their own DP and adds two 2025–2026 studies on faceless and AI-made profile photos plus a platform page on who receives your DP, which gives an answer engine something specific to cite. It offers no downloadable images, which is what many searchers want, and has no first-party data."
+      "honestAssessment": "The pages ranking now are image galleries and colour-meaning lists; this one teaches readers to make their own DP, compares six ideas by material, time and how they survive the circle crop, and adds two 2025–2026 studies on faceless and AI-made profile photos plus a platform page on who receives your DP. It offers no downloadable images, which many searchers want, and has no first-party data, so a gallery page may still win the click."
     },
     "generatedAt": "2026-12-22T20:51:12.462Z"
   }
