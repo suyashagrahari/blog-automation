@@ -38,3 +38,10 @@ findpapers.mjs "handwritten letter card gratitude relationship"; Europe PMC quer
 3. V&A O87878 — Marion Wilson / Gordon Fraser Gallery card, 1960s–70s; V&A lists the teddy among "traditional elements" of new-baby cards.
 Wikidata QIDs verified via Wikipedia API: Greeting card Q915196, Teddy bear Q213477, Felt Q189964, Valentine's Week Q138309865.
 Date: Wednesday 10 February 2027, 50 days after 22 Dec 2026 (Python).
+
+## Phase 8 remediation (23 Dec 2026)
+- Cut: PMC12937751 (gratitude letters) — same effort/mood point already in teddy-b1 teddy-day-messages and treated as spent by other Valentine-week posts. Cut the 48.3% phone-share line (did not answer the reader); factsUsed now empty.
+- Cut the unsourced "snags in sorting machines" claim; USPS DMM 101 (read 23 Dec) does support it but valentines-card-for-boyfriend and printable-valentines-day-card already cite it for the same point.
+- Added: Met object 781722, mechanical valentine ca. 1875, German, four layers, card stock + die-cut scraps + white ribbon, 6.8 × 9.6 cm (Met API, 23 Dec).
+- V&A O1240421 re-read: "folded into three parts" (no "zigzag" in the record) — wording corrected.
+- OA paper searches tried (none allowed/usable): greeting card; handmade greeting card; handwritten letter; TITLE:"letter writing" relationships; TITLE:"love letters"; greeting cards social relationships; handmade gifts perceived love (Fan, Lai & Keh 2024 Marketing Letters is closed).

@@ -82,3 +82,7 @@ Request (owner, 2026-12-22): "now create rose day choclate day and teddy day cre
 - teddy-b5 J done (5): sali-ji/baby boy/cute quotes/themed gifts/price guide. Sci Rep FULL teddy-b5; bis.gov.in 3. FOR PROMISE/HUG/KISS RUN: ban Puente-Díaz 2026 PMC13603195 (in 25 posts). sali-ji cites Karve 1953 (not PD, d.1970) — reviewer: quotes must be short.
 - rose-b5 J done (5): aesthetic/wallpaper/video maker/good morning/memories. ALL 100 ROSE WRITTEN. support.apple.com at 3 in rose-b5.
 - teddy-b5 I done (5): shayari bf/captions gf/images bf/gf/best friend. ALL 300 WRITTEN (24 Dec). commons + creativecommons at 3 in teddy-b5.
+- REVIEW rose-b4 B done: 48.3% cut x5; cross-language duplicate distance wish rewritten; Khabardar date fixed (1929 or 1941); nepali PUBLISH ON/AFTER 1 JAN 2027 note added.
+- REVIEW chocolate-b4 B done: baby prop table de-duplicated vs rose; room CDC section cut (dup); praise study described accurately; slug-drops-'ideas' = PLAN-locked, accepted structural (standing decision).
+- REVIEW rose-b4 C done: MDPI Languages Haryanvi paper VERIFIED real; 16 couplets rewritten (cross-language dup ideas); Luminos/Shulman chapter added to bengali+marathi (cap 2) — FINAL CHECK: chocolate-b5 shayari-bengali also cites a Luminos Shulman chapter; confirm different point.
+- REVIEW teddy-b4 B done: 48.3% cut; same-point papers removed (PMC12937751, PMC11790931/PMC11830576 in craft); bookmark paper reframed to what it actually tested. 2 posts now fail OA-peer-reviewed (structural).

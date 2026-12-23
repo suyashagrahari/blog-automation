@@ -33,3 +33,6 @@ priorOverlap (chocolate-day-ideas, chocolate-gift-ideas, chocolate-day-ideas-wor
 
 ## Post-write change (22 Dec 2026)
 Removed Koutsoumpis et al. 2026 PLOS ONE (PMC13132240) and its stripes section: jcheck showed PLOS ONE in 4 batch posts (cap 3). Replaced with an unsourced styling section (finishing pieces), labelled as opinion in the limits section.
+
+## Phase 8 remediation (23 Dec 2026)
+- findpapers.mjs queries: "clothing color perception", "colour of clothing impression formation", "clothing color impression". Added Psihologijske teme 2022 (doi 10.31820/pt.31.1.8, https://hrcak.srce.hr/275627, Univ. of Rijeka, OA) — abstract only: black vs white clothing raised perceived aggressiveness in a photo study (n = 144), not replicated with a 3D avatar (n = 189). Re-fetched Pantone 2027 page (meta description confirms 14-4812 Aqua Splash) and 2025 page (title confirms 17-1230 Mocha Mousse).

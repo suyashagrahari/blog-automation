@@ -327,7 +327,7 @@
       "failed": [
         {
           "item": "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
-          "why": "Structural: only the 48.3% phone-open line bears on sending Gurmukhi; no Rose Day or per-language data exists and BRIEF forbids forcing unrelated figures. Re-check when facts.md gains per-language data."
+          "why": "Structural: 0 facts.md lines. The one line the draft used (48.3% phone opens) was cut in Phase 8 review because it does not answer a reader looking for Punjabi Rose Day verse; facts.md has no Rose Day or per-language data and the BRIEF forbids forcing platform figures. Re-check when facts.md gains Rose Day or per-language usage data."
         },
         {
           "item": "At least one table column uses first-party data",
@@ -335,10 +335,10 @@
         },
         {
           "item": "At least 1 of those is peer-reviewed or scholarly, and open-access",
-          "why": "Structural: no open-access peer-reviewed source on Punjabi folk love poetry could be read (Gargi 1967 behind JSTOR; findpapers queries recorded). The post relies on a public-domain primary text (Chatrik 1945) and the 1895 Maya Singh dictionary, which the BRIEF accepts for language rows; closes if an OA paper on Punjabi dohra/boli forms is found."
+          "why": "Structural: no open-access peer-reviewed source on Punjabi folk love poetry could be read. Phase 8 findpapers query 'Punjabi poetry Chatrik' returned only Routledge chapters (Taylor & Francis, banned) and Gargi, 'Punjabi Folk Poetry', Asian Folklore Studies 1967 (JSTOR). The post relies on Chatrik's 1945 text (re-verified word for word) and Maya Singh's 1895 dictionary; closes if an OA paper on dohra/boli forms is found."
         }
       ],
-      "honestAssessment": "An answer engine has a specific reason to cite this: of the pages checked it is the only one with Rose Day couplets in Gurmukhi, built on a named public-domain Punjabi form with a verbatim, dated quote and dictionary notes, plus gender guidance nobody else gives. It has no first-party Rose Day data, the couplets lack a native reviewer, and Hindi news sites dominate the SERP, so ranking is uncertain and slow."
+      "honestAssessment": "An answer engine has a specific reason to cite this: it is the only checked page with Rose Day couplets in Gurmukhi built on a named public-domain form, Chatrik's 1945 question-and-answer dohre, quoted verbatim, plus dictionary notes and gender guidance. It uses no SubhSandesh data, rests on two source families (Wikisource, DSAL), offers no Shahmukhi versions and has no native-poet review, so against Hindi news lists it is unlikely to rank quickly."
     },
     "generatedAt": "2026-12-22T15:21:09.021Z"
   }

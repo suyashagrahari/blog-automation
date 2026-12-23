@@ -30,3 +30,6 @@ Avoided: NFPA candles and lighting colour-temperature paper (valentines-day-room
 
 ## Overlap
 priorOverlap: none. Distinct from sibling chocolate-day-board-decoration-school (classroom board) and valentines-day-room-decoration-ideas (lighting, candles, flowers). ngram.mjs: 0.
+
+## Phase 8 remediation (23 Dec 2026)
+- Cut the CDC choking-hazards section (same point and URL as chocolate-day-baby-photoshoot in this cluster). Added https://www.energystar.gov/products/decorative_light_strings (read 23 Dec 2026: certified LED strings "cool to the touch, reducing the risk of fire"; ~92% less energy than incandescent strings). Melting section reframed to fat bloom (Bölük 2024 says form V gives bloom resistance) so it does not repeat the outfit post's body-heat point. Noble 2017 re-read: German and US reviews did report Valentine's peaks; body now says so.

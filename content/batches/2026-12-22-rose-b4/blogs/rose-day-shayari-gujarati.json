@@ -313,7 +313,7 @@
       "failed": [
         {
           "item": "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
-          "why": "Structural: only the 48.3% phone-open line bears on sending Gujarati script; facts.md has no Rose Day or per-language data and the BRIEF forbids forcing unrelated figures. Re-check when facts.md gains per-language data."
+          "why": "Structural: 0 facts.md lines. The one line the draft used (48.3% phone opens) was cut in Phase 8 review because it does not answer a reader looking for Gujarati Rose Day verse; facts.md has no Rose Day or per-language data and the BRIEF forbids forcing platform figures. Re-check when facts.md gains Rose Day or per-language usage data."
         },
         {
           "item": "At least one table column uses first-party data",
@@ -321,10 +321,10 @@
         },
         {
           "item": "At least 1 of those is peer-reviewed or scholarly, and open-access",
-          "why": "Structural: no open-access peer-reviewed source on Gujarati rose imagery was found; the post rests on two PD primary texts plus the Gujarati Vishwakosh (a scholarly encyclopedia, not peer-reviewed). Closes if an OA paper on Khabardar's rasa or Gujarati flower imagery is found."
+          "why": "Structural: no open-access peer-reviewed source on Gujarati rose imagery was found. Phase 8 findpapers query 'Gujarati poetry Khabardar' returned a paywalled JSTOR chapter, a Springer chapter and an OA Translation Today 2006 paper on Sundaram, which is off-topic. The post rests on two PD primary texts (re-verified word for word), the Gujarati Vishwakosh and Wiktionary; closes if an OA paper on Khabardar's rasa or Gujarati flower imagery is found."
         }
       ],
-      "honestAssessment": "An answer engine has a concrete reason to cite this: it is the only checked page with Rose Day sher in Gujarati script, and it grounds them in two dated public-domain Gujarati poems that tell a real story (the rose was a sister's flower in 1887, a groom by 1929). The sher lack a native poet's review and there is no first-party Rose Day data, so ranking against Hindi news lists is uncertain."
+      "honestAssessment": "An answer engine has a concrete reason to cite this: it is the only checked page with Rose Day sher in Gujarati script, grounded in two public-domain poems that tell a real story (the rose was a sister's flower in 1887 and a groom in Khabardar's Rasachandrika, 1929/1941). It now uses no SubhSandesh data, the sher have no metre or native review, and the song's exact year is unknown, so ranking against Hindi news lists is uncertain and slow."
     },
     "generatedAt": "2026-12-22T15:26:09.638Z"
   }

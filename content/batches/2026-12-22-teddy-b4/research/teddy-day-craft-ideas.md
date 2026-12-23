@@ -34,3 +34,9 @@ findpapers "handmade gift effort perceived value"; Europe PMC queries: "IKEA eff
 2. PMC11790931 — Scientific Reports 2025, Milan; 41 expert crocheters 20 min crochet vs 12 non-crocheters resting; alerting/orienting improved; beginners not tested crocheting (full text read).
 3. PMC11830576 — Australian Occupational Therapy Journal 2025 systematic review, 19 studies, 10 min–16 weeks, only one follow-up (abstract only). Earlier Christmas post used it for "short-term gains"; this post uses duration range and the single follow-up.
 QIDs verified: Craft Q2207288, Teddy bear Q213477, Felt Q189964, Valentine's Week Q138309865.
+
+## Phase 8 remediation (23 Dec 2026)
+- Cut PMC11790931 (crochet attention; owned by teddy-bear-crochet-pattern-gift) and PMC11830576 (crafts review; owned by teddy-bear-knitting-pattern-gift).
+- Swapped V&A O1122518 (Cattley bear; same family note as teddy-bear-canvas-painting-ideas) for V&A O85230 (Teddy, England 1937–38, 32.5 cm; owner knitted his scarf at seven; spare striped pyjamas).
+- Added V&A O1122513 (1930s English hedgehog, 13 cm, wool pom-pom body, felt head/limbs, red felt coat) and The Mary Frances Sewing Book (Jane Eayre Fryer, © 1913, Gutenberg #58937): doll's bath robe steps "Pin seams together... Baste. Try on doll. Alter, if necessary."; blanket stitch = "an edge-finishing stitch".
+- OA searches tried for a replacement paper: handmade gift; homemade gift; do-it-yourself gift recipient; crafting gift meaning maker; TITLE:crafting; TITLE:"arts and crafts"; crafts AND well-being — only Frontiers/SAGE/Elsevier/closed hits.

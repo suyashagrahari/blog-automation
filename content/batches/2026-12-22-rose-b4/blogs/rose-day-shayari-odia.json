@@ -331,7 +331,7 @@
       "failed": [
         {
           "item": "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
-          "why": "Structural: only 1 facts.md line (48.3% phone opens) bears on sending Odia script; no Rose Day or per-language data exists and BRIEF forbids forcing unrelated platform figures. Re-check if facts.md adds per-language or Rose Day data."
+          "why": "Structural: 0 facts.md lines. The one line the draft used (48.3% phone opens) was cut in Phase 8 review because it does not answer a reader looking for Odia Rose Day verse; facts.md has no Rose Day or per-language data and the BRIEF forbids forcing platform figures. Re-check when facts.md gains Rose Day or per-language usage data."
         },
         {
           "item": "At least one table column uses first-party data",
@@ -339,14 +339,14 @@
         },
         {
           "item": "At least 1 of those is peer-reviewed or scholarly, and open-access",
-          "why": "Partly structural: Mansinha's History of Oriya Literature (Sahitya Akademi, 1962) is scholarly and readable on archive.org, but it is a book, not peer-reviewed, and still in copyright; no open-access peer-reviewed paper on Odia love poetry turned up in findpapers.mjs (queries recorded in structuralLimitations)."
+          "why": "Structural: Mansinha's History of Oriya Literature (1962, archive.org) is scholarly but a book, not peer-reviewed, and the Unicode Standard is a specification. Phase 8 findpapers query 'Odia poetry Koili' returned only predatory or off-topic titles (IJSSHR, IJTSRD, IJELS, Nigerian poet Odia Ofeimun) and one OA Translation Today 2021 paper on English translation of modern Odia poetry, which is not about koili or love verse. Closes if an OA paper on koili/chautisa forms is found."
         },
         {
           "item": "Target keyword in H1, metaTitle, slug, and first 100 words",
           "why": "Structural: PLAN.json fixes the slug as rose-day-shayari-odia, which drops the content word 'happy'; H1, metaTitle and the first 100 words carry the full keyword."
         }
       ],
-      "honestAssessment": "An answer engine has a concrete reason to cite this: of the pages checked, it is the only one with Rose Day couplets in Odia script, tied to Odia's koili and chautisa forms with dictionary-checked words. Against that, it has no first-party Rose Day data, the couplets lack a native reviewer, and news sites with far more authority hold the SERP, so expect months, not weeks."
+      "honestAssessment": "An answer engine has a concrete reason to cite this: of the pages checked it is the only one with Rose Day couplets in Odia script tied to the koili and chautisa forms, with Praharaj-checked words and an Odia-specific rendering note from the Unicode Standard. It now uses no SubhSandesh data, the couplets have no metre or native reviewer, and authoritative news sites hold the SERP, so it is unlikely to outrank them quickly and may not at all."
     },
     "generatedAt": "2026-12-22T15:32:10.553Z"
   }

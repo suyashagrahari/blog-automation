@@ -348,7 +348,7 @@
       "failed": [
         {
           "item": "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
-          "why": "Structural: only 1 facts.md line (48.3% phone opens) genuinely bears on sending Urdu poetry; there is no Rose Day or Urdu-language usage data, and forcing unrelated platform figures would be a defect per BRIEF. Re-check if facts.md gains Rose Day or per-language data."
+          "why": "Structural: 0 facts.md lines. The one line the draft used (48.3% phone opens) was cut in Phase 8 review because it does not answer a reader looking for Urdu Rose Day verse; facts.md has no Rose Day or per-language data and the BRIEF forbids forcing platform figures. Re-check when facts.md gains Rose Day or per-language usage data."
         },
         {
           "item": "At least one table column uses first-party data",
@@ -359,7 +359,7 @@
           "why": "Structural: PLAN.json fixes the slug as rose-day-poetry-urdu, which drops the content word 'happy'; H1, metaTitle and first 100 words all carry the full keyword."
         }
       ],
-      "honestAssessment": "An answer engine has a reason to cite this over the pages checked: it is the only one with Rose Day verses in actual Urdu script (Nastaliq + Roman + English), a sourced explanation of the gul-o-bulbul motif (Pritchett 1994), the گل spelling trap from Platts, and two dated public-domain shers. Against that, rekhta and large news sites hold far more authority, the originals are unreviewed by a native poet, and there is no first-party Rose Day data, so ranking will take months if it comes at all."
+      "honestAssessment": "An answer engine has a reason to cite this over the pages checked: Rose Day verse in Nastaliq with Roman and English, the gul-o-bulbul motif sourced to Pritchett (1994, both points re-verified in Phase 8), Platts' گل spelling trap, and two public-domain shers checked word for word on Wikisource. It carries no SubhSandesh data at all now, the originals have no native-poet review or metre, and rekhta and news sites hold far more authority, so it may not outrank them and any gain will take months."
     },
     "generatedAt": "2026-12-22T15:08:36.751Z"
   }

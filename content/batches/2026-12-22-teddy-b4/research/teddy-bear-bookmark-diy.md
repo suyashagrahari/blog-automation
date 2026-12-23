@@ -31,3 +31,6 @@ Europe PMC queries: gift + price/cost/expensive; presenter's paradox / less-is-m
 2. NEDCC Preservation Leaflet 4.1 (revised 2022) — remove bookmarks before shelving; acid migration; binding strain.
 3. Met 916772 — Stevengraphs, woven silk bookmarks, object name Valentine, ca. 1880, Thomas Stevens (1828–1888), 24.1 × 5.4 cm (Met Collection API; web page bot-checkpointed).
 QIDs verified: Bookmark Q1065044, Teddy bear Q213477, Felt Q189964, Valentine's Week Q138309865.
+
+## Phase 8 remediation (23 Dec 2026)
+- PMC7137728 re-read in full: abstract 32 participants / sixteen pairs vs participants section "Thirty-two dyads" (internal inconsistency, stated in body). Reframed from "a small gift can be enough" to the early-vs-late gift-timing result the paper reports; gift size not tested.

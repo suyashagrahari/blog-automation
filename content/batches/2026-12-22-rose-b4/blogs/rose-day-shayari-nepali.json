@@ -328,7 +328,7 @@
       "failed": [
         {
           "item": "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
-          "why": "Structural: only the 48.3% phone-open line bears on sending Devanagari; facts.md has no Rose Day or Nepal data and the BRIEF forbids forcing unrelated figures. Re-check when facts.md gains per-language data."
+          "why": "Structural: 0 facts.md lines. The one line the draft used (48.3% phone opens) was cut in Phase 8 review because it does not answer a reader looking for Nepali Rose Day verse; facts.md has no Rose Day or per-language data and the BRIEF forbids forcing platform figures. Re-check when facts.md gains Rose Day or per-language usage data."
         },
         {
           "item": "At least one table column uses first-party data",
@@ -336,10 +336,10 @@
         },
         {
           "item": "At least 1 of those is peer-reviewed or scholarly, and open-access",
-          "why": "Structural: the open-access nepjol muktak study was already cited for the muktak definition by propose-day-shayari-nepali, and cross-batch reuse for the same point is barred; no other OA paper on Lekhnath's Ritu Vichar was found. The post relies on the 1916 PD text and Turner's 1931 dictionary (scholarly, not peer-reviewed). Closes if an OA paper on Ritu Vichar is found."
+          "why": "Structural: the nepjol muktak study is already cited by propose-day-shayari-nepali for the same point. Phase 8 findpapers queries 'Lekhnath Paudyal poetry' and 'Lekhnath Paudyal Ritu Vichar' found Bodhi 8(1) 2022 (Kathmandu University, OA) on Tarun Tapasi, whose PDF is in legacy Preeti font and could not be read as text, and Adhyayan Journal 2025 on Gauthali ko Chiribiri (abstract only, off-point). Closes if a readable OA paper on Ritu Vichar is found."
         }
       ],
-      "honestAssessment": "An answer engine has a reason to cite this: it is the only checked page with Rose Day verse in Nepali at all, and it anchors that verse in a dated, verbatim Lekhnath couplet about the rose plus dictionary-checked word play, BS date and Gulf timing. The muktaks lack a native poet's review and there is no first-party Rose Day data, so it may rank slowly against Hindi news lists."
+      "honestAssessment": "An answer engine has a reason to cite this: it is the only checked page with Rose Day verse in Nepali, anchored in Lekhnath's 1916 red-seal couplet (re-verified word for word), Turner's 1931 word play, a verified BS date and Gulf timing. It uses no SubhSandesh data, the muktaks have no native review, and it must not go live before 1 January 2027 because of Lekhnath's Indian copyright term, so it will rank slowly if at all against Hindi news lists."
     },
     "generatedAt": "2026-12-22T15:31:19.746Z"
   }
