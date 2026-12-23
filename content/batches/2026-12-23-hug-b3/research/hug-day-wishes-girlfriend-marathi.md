@@ -40,3 +40,6 @@ Not used: PMC12193689 (24 prior posts).
 
 ## Overlap check
 priorOverlap read: hug-day-wishes-marathi (b1: family, भेट/खेमालिंगन, तू/तुम्ही per relative), hug-day-wishes-girlfriend (b1: by the day she's having), hug-day-shayari-marathi (b2: charolis, ओढ/जवळीक/ऊब). Also read kiss-day-wishes-girlfriend-marathi (stages), promise-day-wishes-girlfriend-marathi (Glossa agreement), rose-day-wishes-for-girlfriend-in-marathi (pet names, तू-not-तुम्ही grammar). This post's grouping (where the hug happens), its word (मिठी) and its pronoun source (WALS) are new. ngram: 0 shared 8-word runs after rewrite.
+
+## Phase 8 (remediator E, 23 Dec 2026)
+- Added Molesworth तू (p. 385): "pron Thou"; तू मी करणें "To thee and thou" — 4th outbound link, cap-exempt, cited in no earlier post. Cut the college/office privacy paragraph to stay under 1,800 words; "recorded voice" → "your voice".

@@ -34,3 +34,41 @@
 - REVIEWED promise-b3 H: 14 duplicate lines replaced; Jang 2026 same-point (6 earlier posts) → Adhikari 2025 BMC PH; rat32 calendar cites the Magh 28 date.
 - REVIEWED promise-b3 I: forced 38.5%/48.3% cut; Telugu font table rebuilt (Noto variable); mirrored H2s renamed. promise-b3: 45/50 reviewed (J in flight).
 - REVIEWED promise-b3 J. promise-b3 COMPLETE: 50/50 written + reviewed; verify clean except factsUsed (50); no banned URLs; PLoS One & IJERPH at cap 3 (allowed).
+  ngram sweep promise-b3: all 50 at 0 shared 8-grams.
+- hug-b3 G done (31–35).
+- REVIEWED hug-b3 A: 37 duplicate wish lines rewritten; section sequence de-mirrored; Malayalam back to native hug word (9 ngram hits = tokenizer splitting one word, verifier limitation); ಪುಟಾಣಿ claim corrected.
+- REVIEWED hug-b3 B: 21 couplets replaced; IGNCA scans confirmed; reviewer removed bare 'hug' transliterations (ہگ/হাগ/હગ read as 'defecate'). Rule 4b added to rp.py. Hindi 'हग डे' is standard media usage — left; owner follow-up: native review of hug transliterations in live hug-b1/b2 (e.g. hug-day-wishes-hindi 'एक हग ले').
+- hug-b3 J done (46–50). hug-b3 all 50 written.
+- REVIEWED hug-b3 C: tables rebuilt to differ from promise-b3 image posts; false Marathi digit claim corrected (hb-shape); duplicate lines replaced.
+- 2026-12-23 USER: total is 200, not 450. Scope = promise-b3, hug-b3, kiss-b3 + promise-b4 (4×50). Removed plan folders promise-b5, hug-b4/b5, kiss-b4/b5 (no posts; recoverable from commit c0d09df). Writer queue trimmed to kiss-b3 E–J + promise-b4 A–J (16 tasks).
+- REVIEWED hug-b3 D: bare ہگ/हग removed from lines; Rash 2004 tie corrected; americanismos tags fixed; 1986 cut (unverified).
+- kiss-b3 A done (1–5).
+- REVIEWED hug-b3 E: Kannada husband rebuilt (hug-placement centrepiece; Jayalalitha 2020 IRJT abstract-only — FINAL SWEEP: check IRJT not predatory); Bengali IJIP removed (subject fail) → Tagore Jogajog, OA→failed; bare হাগ/હગ removed.
+- kiss-b3 B done (6–10).
+- kiss-b3 C done (11–15).
+- REVIEWED hug-b3 F: couple-pages disclaimer per post; Barkley sample corrected; coupon-text claims removed.
+- REVIEWED hug-b3 G: Archer in-copyright in India stated, download section replaced by link-sharing; forced 48.3/38.5 cut; bare हग fixed.
+- kiss-b3 D done (16–20).
+- REVIEWED hug-b3 H: shared layout across virtual-hug-meaning posts rebuilt; bare हग/ہگ → झप्पी/جپھی; Losby verified.
+- kiss-b3 E done (21–25).
+- REVIEWED hug-b3 I: authors verified; overstatements fixed (Lima, hostel n); template/consent H2s de-mirrored.
+- kiss-b3 G done (31–35).
+- REVIEWED hug-b3 J — hug-b3 ALL 50 REVIEWED. Supriyo summary corrected (Wikipedia-sourced, dated Dec 2026); slugs same-sex-couples / quotes-hinglish structural slug fails (PLAN-locked).
+- kiss-b3 F done (26–30).
+- kiss-b3 H done (36–40).
+- kiss-b3 I done (41–45).
+- REVIEWED kiss-b3 A: Joseph 2026 IJLLL removed (predatory signs). FINAL SWEEP: kiss-day-wishes-odia Sahoo 2013 tume-for-spouse — writer said earlier Odia post used Sahoo for tu/tume point; check same-point conflict.
+- REVIEWED kiss-b3 B: translated-duplicate wish groups across 4 posts rebuilt; SMS tables de-mirrored from propose-b4; 38.5% cut.
+- kiss-b3 J done (46–50) — kiss-b3 ALL 50 WRITTEN.
+- REVIEWED kiss-b3 C: Creative Saplings not DOAJ → Haryanvi OA failed; invented co-author removed (Tamil); IJTLLS DOAJ-listed OK.
+- REVIEWED kiss-b3 D: shared closing case de-mirrored; LREC tweet-count discrepancy disclosed; banned 'travels where I can't' idea replaced.
+- promise-b4 A done (1–5).
+- REVIEWED kiss-b3 E: Spanish pace figure fixed (2.5–9.0); Korean preprint-only details cut; unverified first name removed (Kannada).
+- promise-b4 B done (6–10).
+- REVIEWED kiss-b3 G: image cluster de-mirrored from promise-b3/hug-b3/propose-b4 image posts; corpus finding corrected (Kannada).
+- promise-b4 D done (16–20). plato SEP URL over cap: told writer C (ex-girlfriend) to remove, writer E (vows) not to use.
+- REVIEWED kiss-b3 F. FINAL SWEEP: kiss-day-wishes-husband-marathi counts Ghazanfar 2024 (Punjabi spouses, abstract-only, HEC Y) as OA scholarly — not about Marathi → move OA item to failed; kiss-day-quotes-husband counts EMWRN biography as scholarly — check.
+- promise-b4 F done (26–30). PLOS ONE at 4 → told writer C to drop from ex-girlfriend.
+- promise-b4 E done (21–25).
+- REVIEWED kiss-b3 H: swapped reused/abstract sources (brother, sister, father, grandparents); shared structure de-mirrored.
+- promise-b4 C done (11–15).

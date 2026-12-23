@@ -38,3 +38,9 @@ Rejected: Kittel ನೀವು/ನೀನು/ತಾವು, ಅಪ್ಪು, ಅಪ
 
 ## Overlap check
 priorOverlap read: hug-day-shayari-husband (b2: away / after a fight / new parents), hug-day-quotes-kannada (b1: ಅಪ್ಪು/ತಬ್ಬು/ತೆಕ್ಕೆ, ನೀನು/ನೀವು by relationship), hug-day-quotes-husband (b1: doorway/kitchen/time of day). Also valentines-day-wishes-in-kannada-for-husband-and-wife (direction-grouped ನೀವು/ನೀನು — the register point itself is not new; this post's paired format and WALS ಅವರು/ತಾವು/children points are), propose/teddy/chocolate husband Kannada posts, sibling hug-day-wishes-kannada (ರೀ lines; two of its phrasings matched drafts here and were rewritten). ngram: 0 shared 8-word runs.
+
+## Phase 8 rebuild (remediator E, 23 Dec 2026)
+- Dropped WALS ನೀವು/ನೀನು centrepiece (point already in valentines-day-wishes-in-kannada-for-husband-and-wife and propose-day-quotes-husband-kannada; WALS ch. 45 is the Marathi sibling's source).
+- New centrepiece: where the hug lands — Kittel ಎದೆ p.283, ಹೆಗಲು p.1753 (ಹೆಗಲುಬಡಿಕ), ಬೆನ್ನು p.1208 (ಬೆನ್ನಾಸರೆ "support, help"; ಬೆನ್ನು ಕೊಡು "to retreat, to flee"), ತೋಳು p.806 (ತೋಳ "a wolf" same page). All fetched 23 Dec 2026; none cited in earlier Kannada posts.
+- Scholarly OA: Jayalalitha 2020, IRJT 2(4) 16–23, doi:10.34256/irjt2043, CC BY 4.0 (abstract read): Kannada folk song of a man asking permission to lean on a girl's shoulder. Findpapers/Europe PMC/Crossref queries for Kannada spousal affection found nothing else usable.
+- 12 wishes rewritten into 4×3 by body part; wishes changed to avoid cluster overlap (Gujarati cooking back-hug and airport lines, Marathi door line).

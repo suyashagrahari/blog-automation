@@ -38,3 +38,9 @@ Rejected: Samsad অভিমান (cited in 2 earlier posts), সংসার/
 
 ## Overlap check
 priorOverlap read: hug-day-quotes-wife (b1 seasons of marriage), hug-day-quotes-bengali (b1 hug words + Tagore), hug-day-messages-wife (b1 comfort after a hard week — this post's trigger is a quarrel with the husband, not her week). Also kiss/teddy/promise wife Bengali posts and sibling hug-day-wishes-bangla / hug-day-shayari-bengali. One earlier caption ("hold me once and every sulk ends", valentines-day-captions-in-bengali) touches the idea that a hug ends অভিমান; this post deliberately reverses it — apology first, hug only if offered and accepted. ngram: 0 shared 8-word runs.
+
+## Phase 8 (remediator E, 23 Dec 2026)
+- Removed Bag & Dash 2024 (IJIP): abstract calls abhiman "an Odia word"; no Bengali mention (fails subject test); IJIP venue doubtful. Replaced with Tagore, যোগাযোগ (1929) ch. 28, bn.wikisource (verified quote: "যতবড়ো রাজাই হন না, মাইনে করে লোক রেখে রানীর মান ভাঙাতে পারবেন না— মানের বোঝা নিজেকেই মাথায় করে নামাতে হবে।"). Not cited in any earlier post (grep).
+- OA scholarly item now failed (structural); queries: findpapers "Bengali abhiman emotion", "Bengali married women affection husband"; Europe PMC abhiman/abhimaan+Bengali, Kolkata marital, Bangladesh husbands affection; Crossref "abhiman Bengali", "Radha mana…", "manbhanjan Radha"; DOAJ "abhiman", "Radha mana".
+- Drik Panchang 2027 re-verified: Vasant Panchami Thu 11 Feb 2027, tithi 03:04 11 Feb – 03:18 12 Feb (New Delhi).
+- Wish fixes: no bare হাগ (day name in Latin), wish 5 now asks instead of "a hug is owed", wish 11 replaced (shoulder idea owned by Kannada sibling).
