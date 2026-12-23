@@ -30,3 +30,8 @@ Rejected: NHS allergies/rhinitis pages (no soft-toy text now); asthmaandlung.org
 
 ## Checks
 ngram 0 · capcheck clean · jcheck no journal at 3+ · verify-batch: only factsUsed 0 (expected) + a by-hand "₹5" flag, which is the EST physical-bear price column, not a SubhSandesh price.
+
+## Phase 8 remediation (23 Dec 2026)
+- BIS Toys (Quality Control) Order 2020 + 2020 amendment were already used by teddy-bear-gift-box (b3), teddy-day-gifts-online and teddy-bear-gift-ideas (b1), teddy-bear-gift-sister (b2) for the generic under-14/ISI point. Section cut to the mom-specific point (IS 9873 Part 2 flammability, verified in the order's table via pdftotext; bear near a diya or stove); amendment link (Toys-Extension.pdf) removed. Outbound links now 3.
+- Allergy UK factsheet re-fetched: 60°C wash, stuffed toys as bedding, freezer 12 h monthly — confirmed. Family Process 2025 study re-read: 5 surveys/day 9am–9pm for up to 5 days (most 4), Detroit 2018–2020, 32% male.
+- Removed "free" from a template FAQ.

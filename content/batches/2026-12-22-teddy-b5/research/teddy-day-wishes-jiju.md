@@ -31,3 +31,9 @@ Not used (rose-b4 jiju already used): Platts जीजा/बहनोई, Wikti
 
 ## Overlap
 Compared with rose-day-wishes-jiju (rose-b4: registers by sender incl. family group, meaning section, "let didi send one"), rakhi jiju (Aug 2026), rose-day-wishes-bhabhi. Groups here are by tease topic; table has teasing scale; closing is 4 pre-send checks. ngram: 0.
+
+## Phase 8 remediation (23 Dec 2026)
+- Removed Radcliffe-Brown (archive.org structurefunctio00radc): the Aug 2026 rakhi jiju post used the joking-relationship essay for the same point; sali-ji / rose & chocolate jiju posts cover the framing too.
+- Replaced with two 2024 Wiley papers on family WhatsApp groups, both abstract-only (Wiley 403s scripts): Alkobi & Khvorostianov, Family Relations, doi 10.1111/fare.13023 (43 interviews, Israel; rules: avoid problematic discourse, exaggerated writing style; enforcement by temporary exclusion or ignoring) and Tawodzera, Global Networks, doi 10.1111/glob.12504 (CC BY; 3 UK–Zimbabwe family constellations; groups reinforce asymmetrical family power relationships). Abstracts read via Crossref records; OA status via OpenAlex.
+- Queries tried (findpapers): 'playful teasing family relationships', 'in-law relationships marital quality', 'affiliative humor teasing siblings in-laws', 'brother-in-law kinship India', 'sibling-in-law relationships', 'relationships with in-laws husband wife's family', 'son-in-law India wife's natal family', 'gratitude extended family kin', 'family WhatsApp groups', 'WhatsApp family group intergenerational'. One WebSearch (Vatuk, Kinship and Urbanization) found nothing quotable.
+- H3 4 renamed (was near-identical to the rakhi post's H3); template H2 renamed.

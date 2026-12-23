@@ -30,3 +30,9 @@ Rejected: PMC9734782 (teacher trait gratitude; used in new-year teacher post), P
 
 ## Checks
 ngram 0 · capcheck clean · jcheck no journal at 3+ · verify-batch: factsUsed 0 (expected); "₹5" by-hand flag is the Rule 13 ₹5,000 figure, not a SubhSandesh price.
+
+## Phase 8 remediation (23 Dec 2026)
+- Removed KVS Education Code Article 59 PDF and DoPT/CSB Rule 13 memorandum: the Oct 2026 diwali-wishes-for-teachers post used both for the same teacher-gift point. The Rule 13 table column was replaced with "What the children add".
+- Replaced with Delhi School Education Rules 1973, Chapter IX (https://www.edudel.nic.in/act_and_rules/rules9.pdf, Directorate of Education scan, pp. 69–71 read visually): rule 122 (all recognised schools, aided or not), rule 123(1)(a)(xi) collections, (xiii) no gifts from student/parent, Explanation (b) Rs 25 customary-occasion allowance. Cross-checked against Indian Kanoon's text of Section 123 (not cited).
+- Added Apte's Practical Sanskrit-English Dictionary entry gurudakṣiṇā (Cologne, cap-exempt) for timing: 'fee given to a spiritual preceptor; upāttavidyo gurudakṣiṇārthī R. 5.1'.
+- One WebSearch used ('circular teachers shall not accept gifts from students or parents directorate of education India pdf'). Odisha 'No Gift Policy' (govt spending, not acceptance) and CBSE circular 4 of 2016 (teacher duties) read and rejected as off-point. PMC12106001 (thank-you gift psychology) rejected: used in 10+ earlier posts.

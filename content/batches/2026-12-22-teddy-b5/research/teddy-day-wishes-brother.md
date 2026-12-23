@@ -30,3 +30,6 @@ findpapers / Europe PMC queries (see structuralLimitations). Rejected: PMC949490
 
 ## Overlap
 Compared with rose-day-wishes-brother (rose-b4: reaction types, bhai/bhaiya usage, Finnish study), teddy-day-wishes-sister (b2: bear jobs, PNAS teasing study), hug-day-quotes-funny (sibling block). Structure, table and sources differ. ngram: 0.
+
+## Phase 8 remediation (23 Dec 2026)
+- Comparison table rebuilt (openers / brother it suits / where-when / if he goes quiet) and moved ahead of the research sections, so layout no longer mirrors teddy-day-quotes-son. Replaced duplicate ideas shared with the son/jiju posts (remote joke, first-teddy photo, married-sibling case). Fixed template FAQ inaccuracy. Henry V line re-checked (Gutenberg #1521).

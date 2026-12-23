@@ -34,3 +34,6 @@ Rejected: Frontiers and BMC Psychology hits (banned / over-used); healthychildre
 
 ## Overlap checks
 Read H2s/FAQs/tables of teddy-day-quotes-daughter (b3), rose-day-wishes-papa/-mother/-brother (rose-b4), teddy-bear-quotes-for-kids (teddy-b4). Table design differs (risk + hand-over + bear? columns vs daughter's lines/ages/where). ngram.mjs: 0 shared 8-grams after rewrite.
+
+## Phase 8 remediation (23 Dec 2026)
+- Re-verified Dougan et al. 2026 (bonding scale items, daughters = sons) in Europe PMC full text; Kipling final lines and 13 'If' lines against Gutenberg #556. Fixed a one-sentence lead-in; softened "the best-known poem" to "one of". Body trimmed to 1,797 words.
