@@ -36,3 +36,8 @@ Angle: only checked page giving a boyfriend letter a shape traceable to a peer-r
 Searches tried: Europe PMC "expressive writing" + romantic/couple/partner; "affectionate writing"; "love letter"; "letter writing" + relationship; findpapers "love letters courtship correspondence history", "handwritten letter recipient appreciation underestimate". Rejected: Floyd et al. 2007 HCR (closed, no abstract), Affect Sci PMC11904024 (11 prior posts), Psychological Science / PSPR (SAGE, banned).
 
 Overlap: rose-b3 rose-day-letter-girlfriend, propose-b4 propose-day-letter-boyfriend, chocolate-b4 chocolate-day-letter-girlfriend, teddy-b4 teddy-day-love-letter, rose-b1 quotes/wishes for boyfriend, rose-b2 rose-day-for-boyfriend — H2s, table columns and sources all differ. ngram.mjs: 0 after rewrites.
+
+## Phase 8 remediation (2026-12-23)
+- PMC12294133 is in ~10 earlier posts; valentine-b4 valentines-card-for-boyfriend uses its 20-minute Sunday sessions as drafting advice and valentine-b2's Hindi letter quotes prompt 1. Reframed: 20-minute timing removed from H1, intro, method paragraph and FAQ; the post now uses only the three prompts' wording and the "write to him" instruction (re-read in full text 23 Dec 2026).
+- Replacement search (Europe PMC, OA): gratitude-to-partner, thank-you expression, love letters, expressive writing + romantic, handwritten letters. Candidates PMC10917096 (6 posts), PMC13582724 (10), PMC12106001 (14), PMC7618787 (2, incl. propose-b2), PMC12678730 (SAGE, banned) — none usable.
+- Re-verified Browning letter 8 Aug 1845 text (#16182) word for word; corrected order (she asks why "without one single word" before thanking). V&A O131863 re-read via API.

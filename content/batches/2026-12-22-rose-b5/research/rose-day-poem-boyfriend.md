@@ -34,3 +34,8 @@ Angle: only checked page with original boyfriend Rose Day poems sorted by where 
 Searches: Europe PMC TITLE:poetry + emotion/chills/love; TITLE:poems + aesthetic; TITLE:rhyme. Rejected: SCAN 2017 "emotional power of poetry" PMC5597896 (9 earlier posts incl. valentine poems), Frontiers papers (banned), J Eye Mov Res papers (used by chocolate/teddy poems).
 
 Poems: six originals; counts computed by script (25, 43, 44, 51, 124, 39 words). ngram: only the PD couplet remains shared.
+
+## Phase 8 remediation (2026-12-23)
+- Cut the 1810 "roses are red" section (Gutenberg #34601): valentine-b5 valentines-poems-for-kids already quotes the same couplet for the same origin point (ngram 10 hits).
+- Replaced with poem 1's abcb rhyme, sourced to Tom Hood, A Practical Guide to English Versification (1877), Gutenberg #51873 ("a practice which cannot be too strongly condemned") and Paull F. Baum, The Principles of English Versification (Harvard, 1922), Gutenberg #21342 (ballad stanza a4b3c4b3 / Common Measure). Both plain texts read 23 Dec 2026; neither in any earlier post. poetryfoundation.org glossary returned 403.
+- Re-verified: Dickinson "The Lovers" stanzas (#12242, Second Series) word for word; Liu et al. 2015 PMC4581594 full text (27 analysed, 14/13; revision instruction; craft criteria).
