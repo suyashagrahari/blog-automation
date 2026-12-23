@@ -1,0 +1,339 @@
+{
+  "kind": "blog-automation/batch-blog",
+  "version": 1,
+  "article": {
+    "title": "Hug Day Images Tamil: 7 Lines and How Wide Tamil Text Runs on a Photo",
+    "slug": "hug-day-images-tamil",
+    "excerpt": "7 original Tamil lines short enough for a Hug Day photo, romanised and glossed, plus our measurement of how much wider Tamil runs than English in 5 open-licence fonts and where to break a long line.",
+    "metaTitle": "Hug Day Images Tamil: 7 Lines and Their Widths in 5 Fonts",
+    "metaDescription": "Hug day images Tamil: 7 new lines that fit a photo, plus our width test of 5 open-licence fonts, where Tamil ran 1.6 to 1.9 times wider than English text.",
+    "keywords": "hug day images tamil, hug day images in tamil, tamil hug day photo, ஹக் டே வாழ்த்துகள் images, tamil font width",
+    "canonicalURL": "https://subhsandesh.in/blog/hug-day-images-tamil",
+    "ogType": "article",
+    "tags": [
+      "hug day",
+      "tamil",
+      "images",
+      "valentine week",
+      "typography"
+    ],
+    "keyTakeaways": [
+      "Hug Day 2027 falls on Friday 12 February, inside an eight-day Valentine Week (7–14 February).",
+      "In our HarfBuzz test of 5 open-licence fonts, a Tamil sentence ran 1.57 to 1.87 times the width of its English meaning at the same size.",
+      "Breaking a long Tamil line in two let the letters grow from about 30 pixels to 50–59 pixels on a 1,080-pixel-wide image.",
+      "A 2020 study of 2,969 Tamil memes notes that text fused into images is hard to process, so type your line in the message as well.",
+      "All 7 lines are original, checked against the Tamil Lexicon, and one is a line for asking before a hug."
+    ],
+    "faqs": [
+      {
+        "question": "How do I write Happy Hug Day in Tamil on an image?",
+        "answer": "Write இனிய ஹக் டே (Iniya Hug Day): இனிய means sweet or pleasant and is the usual opener for Tamil greetings. For a partner add என் அன்பே (en anbe, \"my love\")."
+      },
+      {
+        "question": "When is Hug Day in 2027?",
+        "answer": "On 12 February 2027, a Friday. Offices and colleges will be open, so make the picture on Thursday evening and post it before work."
+      },
+      {
+        "question": "Why does my Tamil text look so small on a Hug Day picture?",
+        "answer": "Tamil runs wide. In our measurements a Tamil sentence took 1.6 to 1.9 times the width of the same idea in English, so a one-line layout forces small letters; break the line in two and the size can almost double."
+      },
+      {
+        "question": "Which Tamil font is best for a Hug Day image?",
+        "answer": "Of the five open-licence fonts we measured, Mukta Malar and Meera Inimai were the narrowest, so they allow the biggest letters on a phone-width image. Noto Sans Tamil and Hind Madurai are wider but very plain and readable."
+      },
+      {
+        "question": "Should I write the Tamil line in Tamil script or in English letters?",
+        "answer": "Pick one per image. A Tamil-script line suits family who read it; Roman letters suit friends abroad who do not. Mixing both in one frame makes the image busier and harder to read."
+      },
+      {
+        "question": "Why should I type the line in the message too?",
+        "answer": "Words painted onto a picture are locked inside it. Researchers studying 2,969 Tamil memes noted that fused image and text is hard to process, so screen readers, search and translation apps may miss it; the typed copy fixes that."
+      },
+      {
+        "question": "What is a short Tamil Hug Day line for my grandmother?",
+        "answer": "Try பாட்டி, உங்கள் அணைப்பில் இன்னும் அதே புடவை வாசனை (Paatti, ungal anaippil innum adhe pudavai vaasanai), \"Paatti, your hug still carries the smell of the same saree.\""
+      },
+      {
+        "question": "Is it okay to send a hug picture to a colleague?",
+        "answer": "Keep it light and skip the hug itself unless they clearly want one. A picture of two people hugging also needs both of them to agree before anyone posts it."
+      },
+      {
+        "question": "Can I copy Hug Day images from news websites?",
+        "answer": "The galleries we read did not state a licence, so assume the pictures belong to someone else. Your own photo with your own Tamil line avoids that question."
+      },
+      {
+        "question": "Does SubhSandesh make Tamil Hug Day images?",
+        "answer": "No, it makes Hug Day pages rather than images: a café design, the Hug Passport and Fold the Map. You type your own words, so a Tamil line can go inside, but they are designed for couples, not family groups."
+      }
+    ],
+    "coverImageQuery": "tamil couple umbrella hug",
+    "coverImagePrompt": "A photorealistic image of a young Tamil couple sharing one umbrella and hugging at a Chennai bus stop in soft evening light, a city bus blurred in the background, a calm dark band of sky at the top left clear for a text overlay. Natural colours, no text in the image.",
+    "contentMarkdown": "# Hug Day Images Tamil: 7 Lines and How Wide Tamil Text Runs on a Photo\n\nFor hug day images Tamil readers will enjoy on Friday 12 February 2027, keep the line short, break it by hand, and set it in a Unicode Tamil font. Tamil text runs wide: in our measurement of five open-licence fonts, a Tamil sentence took 1.6 to 1.9 times the width of its English meaning at the same size. Below are 7 original Tamil lines written to fit a photo, and every one is printed three ways so you can copy, pronounce and understand it.\n\nThe width numbers come first because they decide everything else, from how big the letters can be to where the line must break. After the lines comes one research finding about text baked into social images, and why it means you should also type your line in the message.\n\n## Tamil takes 1.6 to 1.9 times the width of English: 5 fonts measured\n\nOn 23 December 2026 we shaped one Tamil line and its English meaning with HarfBuzz 15.2, using five typefaces taken from the [open-source repository behind Google Fonts](https://github.com/google/fonts/tree/main/ofl). The metadata for all five lists the SIL Open Font License, and the Tamil sentence was பிரியும் முன் பேருந்து நிறுத்தத்தில் ஒரு இறுக்கமான அணைப்பு (\"a tight hug at the bus stop before we part\").\n\n| Font (designer) | Tamil line width | English meaning width | Tamil ÷ English | Largest size on one line, 920 px wide | Largest size split into 2 lines |\n|---|---|---|---|---|---|\n| Noto Sans Tamil (Google) | 33.3 em | 19.9 em | 1.67 | 27 px | 50 px |\n| Mukta Malar (Ek Type) | 28.6 em | 18.3 em | 1.57 | 32 px | 59 px |\n| Catamaran (Pria Ravichandran) | 31.1 em | 16.6 em | 1.87 | 29 px | 54 px |\n| Hind Madurai (Indian Type Foundry) | 32.6 em | 18.3 em | 1.78 | 28 px | 51 px |\n| Meera Inimai (SMC) | 29.3 em | 18.6 em | 1.58 | 31 px | 59 px |\n\nWidths are in multiples of the font size; 920 pixels is a 1,080-pixel-wide image minus 80 pixels of margin each side. Kept on one line, the sentence shrinks to about 30 pixels, too small for a phone thumbnail. Split after நிறுத்தத்தில், it holds 50 to 59 pixels, so the break buys you almost double the letter size.\n\nThe ratio is lower for short lines. \"Happy Hug Day, my love!\" against இனிய ஹக் டே, என் அன்பே! came out between 1.24 (Mukta Malar) and 1.42 (Catamaran), which is why the lines below are kept to four or five words wherever possible.\n\n## 7 Tamil lines short enough for one frame\n\nEach line is given in Tamil letters, then a Roman spelling to say it aloud, then the English meaning. The nouns were looked up in the Tamil Lexicon that the University of Madras published between 1924 and 1936, now online at Digital Dictionaries of South Asia.\n\n### 1. For a partner: 3 lines\n\n- **இனிய ஹக் டே, என் அன்பே!** *Iniya Hug Day, en anbe!* \"Happy Hug Day, my love!\"\n- **ஒரே குடைக்குள் ஒரு அணைப்பு.** *Ore kudaikkul oru anaippu.* \"One hug under one umbrella.\"\n- **பிரியும் முன் பேருந்து நிறுத்தத்தில் ஒரு இறுக்கமான அணைப்பு.** *Piriyum mun perundhu niruththaththil oru irukkamaana anaippu.* \"A tight hug at the bus stop before we part.\"\n\n### 2. For family: 2 lines\n\n- **அம்மா, சமையலறை வாசலில் ஒரு அவசர அணைப்பு; அதுவே போதும்.** *Ammaa, samaiyalarai vaasalil oru avasara anaippu; adhuve podhum.* \"Amma, one quick hug at the kitchen door; that is all I need.\"\n- **பாட்டி, உங்கள் அணைப்பில் இன்னும் அதே புடவை வாசனை.** *Paatti, ungal anaippil innum adhe pudavai vaasanai.* \"Paatti, your hug still carries the smell of the same saree.\"\n\n### 3. For a friend, and for asking first: 2 lines\n\n- **தோழி, நம் ஸ்கூட்டி பயணங்களுக்கு ஒரு பெரிய அணைப்பு.** *Thozhi, nam scooty payanangalukku oru periya anaippu.* \"Thozhi, one big hug for all our scooty rides.\"\n- **அணைக்கலாமா என்று முதலில் கேட்கிறேன்; உன் பதில்தான் முக்கியம்.** *Anaikkalaamaa endru mudhalil ketkiren; un badhilthaan mukkiyam.* \"I'm asking first if I may hug you; your answer is what counts.\"\n\nThe umbrella line uses [குடை](https://dsal.uchicago.edu/cgi-bin/app/tamil-lex_query.py?qs=%E0%AE%95%E0%AF%81%E0%AE%9F%E0%AF%88&searchhws=yes&matchtype=exact), \"umbrella, parasol, canopy\" in the Lexicon, and the bus-stop line uses [இறுக்கம்](https://dsal.uchicago.edu/cgi-bin/app/tamil-lex_query.py?qs=%E0%AE%87%E0%AE%B1%E0%AF%81%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AE%AE%E0%AF%8D&searchhws=yes&matchtype=exact), \"tightness, compactness\", in its adjective form. The friend line has a literary echo: the Lexicon's [தோழி](https://dsal.uchicago.edu/cgi-bin/app/tamil-lex_query.py?qs=%E0%AE%A4%E0%AF%8B%E0%AE%B4%E0%AE%BF&searchhws=yes&matchtype=exact) entry records the classical sense of the heroine's confidante, so a thozhi was the friend who knew the love story first.\n\nThe last line is there for a reason. Nobody owes anyone an embrace, and a picture of one involves two people, so ask before the hug and again before the photo goes on a status; with colleagues, a warm word usually does the job better than an arm round the shoulder.\n\n## Where to break a long Tamil line: the bus-stop example\n\nMost phone editors wrap at the edge of the text box, wherever that falls, and a Tamil line can end up with one lonely word on its last row. Break it yourself with a line return, at the point where the meaning pauses.\n\nFor the bus-stop line, the natural pause is after நிறுத்தத்தில் (\"at the bus stop\"). In Noto Sans Tamil the two halves measure 18.1 em and 14.9 em, close enough in width to look balanced, and at 50 pixels the longer half still fits a 920-pixel band. Splitting after முன் instead leaves a three-word first row and a stubby second one.\n\nTwo more habits help on a tall 1,080 × 1,920 status frame. Keep the words well away from the top and bottom edges, where status screens lay names and reply boxes over the picture; and use a light line on a dark part of the photo, or a soft dark band behind the words, because thin Tamil strokes vanish over busy backgrounds.\n\n## 2,969 memes and a lesson about text inside pictures\n\nThe closest research on Tamil words in shared images comes from memes. In [a 2020 paper at the WILDRE-5 workshop](https://aclanthology.org/2020.wildre-1.2/), Shardul Suryawanshi, Bharathi Raja Chakravarthi and colleagues collected 2,969 Tamil memes that sixteen volunteers had received on WhatsApp, Facebook, Instagram and Pinterest. Most were images with text embedded on them.\n\nTwo observations from the paper matter for a Hug Day picture. The authors note that text in Indian memes may be English, the native language in its own script or a foreign one, or a mix, and that the fused image-text form makes the content hard to process. They used images only in their experiments and planned to add optical character recognition followed by manual checking to get the text out.\n\nIn plain terms, a line painted onto a photo is locked inside it. Search, translation tools and screen readers cannot be relied on to read it, so type the same Tamil line in the message or caption under the image, and choose one script per image instead of mixing Tamil and Roman letters in a single frame.\n\n## What the top 10 offered for this search on 23 December 2026\n\nThe India-region parser we normally use returned nothing for \"hug day images tamil\", so we ran one WebSearch (a US index) and read the five editorial results in full. None of the 10 was in Tamil: two Asianet Newsable galleries from 2025 and 2026, DT Next on hug benefits (first published 2023), The Hans India on hug types (2025) and Social Samosa's 2024 round-up of brand creatives, plus a gift listing, a calendar page, two more Asianet pages and an India TV gallery.\n\nThey rank on domain strength and broad \"Hug Day\" titles, not on Tamil. Two of the five mention oxytocin without linking a study, three carry a year in their titles, and none offers a Tamil line, a font or any advice on making an image.\n\n## A page instead of a picture: SubhSandesh's 3 Hug Day designs\n\nFor Amma or Paatti, the picture you made is the better gift, and it travels well through a family group. For a partner there are three Hug Day pages on SubhSandesh, each designed for couples, where a Tamil line can sit among photos and other moments.\n\n- [Hug Day](https://subhsandesh.in/happy-hug-day) sets the scene in a cosy café: the Hug Menu, a squishy first hug, and coupons your partner can tear off for hugs later.\n- [Hug Day ✦ Premium — The Hug Passport](https://subhsandesh.in/happy-hug-day-premium) turns hugs into stamps to collect, so a bear hug earns a stamp, so does a twirl or a pat-pat or a back or long-distance hug, and your pictures fill the stamps, one apiece. At the end they read your letter, hear your voice, redeem hug coupons and answer yes while the closing stamp settles on your song.\n- [Hug Day ✦ Ultra — Fold the Map](https://subhsandesh.in/happy-hug-day-ultra) is a hand-drawn map with one pin for you, one for them and the kilometres written in; they read your postcards along the route, then keep folding the sheet; when the pins finally touch, you and they hug on the crease.\n\nThe umbrella and bus-stop lines suit the Passport, which already runs on your photos. If you are in Chennai and they are in Singapore or Toronto, Fold the Map is built around the distance, though no page replaces the hug you owe them on your next visit.\n\n## 3 things this Tamil guide leaves open\n\n- No first-language Tamil speaker has reviewed the 7 lines; the nouns were checked in the Tamil Lexicon, which predates much of today's spoken Tamil, and words like ஸ்கூட்டி are everyday borrowings it does not list.\n- Our widths are measurements of shapes in five fonts, not reading tests, and we did not check how WhatsApp or Instagram compress images.\n- The meme study looked at troll and non-troll memes, not greetings, and it did not measure how often each script appears; its lesson about embedded text is general.\n",
+    "readingTime": 8,
+    "structuredData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "@id": "https://subhsandesh.in/blog/hug-day-images-tamil#post",
+        "inLanguage": [
+          "en",
+          "ta"
+        ],
+        "about": [
+          {
+            "@type": "Language",
+            "name": "Tamil",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Tamil_language",
+              "https://www.wikidata.org/wiki/Q5885"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Tamil script",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Tamil_script",
+              "https://www.wikidata.org/wiki/Q26803"
+            ]
+          }
+        ],
+        "mentions": [
+          {
+            "@type": "Thing",
+            "name": "Hug",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Hug",
+              "https://www.wikidata.org/wiki/Q328703"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Typeface",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Typeface",
+              "https://www.wikidata.org/wiki/Q17451"
+            ]
+          },
+          {
+            "@type": "SoftwareApplication",
+            "name": "HarfBuzz",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/HarfBuzz",
+              "https://www.wikidata.org/wiki/Q4119352"
+            ]
+          }
+        ],
+        "citation": [
+          {
+            "@type": "CreativeWork",
+            "name": "Suryawanshi S, Chakravarthi BR, Verma P, Arcan M, McCrae JP, Buitelaar P. A Dataset for Troll Classification of TamilMemes. Proceedings of WILDRE-5 (LREC 2020 workshop).",
+            "url": "https://aclanthology.org/2020.wildre-1.2/",
+            "datePublished": "2020-05",
+            "publisher": {
+              "@type": "Organization",
+              "name": "European Language Resources Association (ACL Anthology)"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "குடை — Tamil Lexicon (University of Madras, 1924–1936), p. 975",
+            "url": "https://dsal.uchicago.edu/cgi-bin/app/tamil-lex_query.py?qs=%E0%AE%95%E0%AF%81%E0%AE%9F%E0%AF%88&searchhws=yes&matchtype=exact",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Digital Dictionaries of South Asia, University of Chicago"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "இறுக்கம் — Tamil Lexicon, p. 363",
+            "url": "https://dsal.uchicago.edu/cgi-bin/app/tamil-lex_query.py?qs=%E0%AE%87%E0%AE%B1%E0%AF%81%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AE%AE%E0%AF%8D&searchhws=yes&matchtype=exact",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Digital Dictionaries of South Asia, University of Chicago"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "தோழி — Tamil Lexicon, p. 2115",
+            "url": "https://dsal.uchicago.edu/cgi-bin/app/tamil-lex_query.py?qs=%E0%AE%A4%E0%AF%8B%E0%AE%B4%E0%AE%BF&searchhws=yes&matchtype=exact",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Digital Dictionaries of South Asia, University of Chicago"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Google Fonts repository, ofl/ directory (METADATA.pb for notosanstamil, muktamalar, catamaran, hindmadurai, meerainimai)",
+            "url": "https://github.com/google/fonts/tree/main/ofl",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Google Fonts"
+            }
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "name": "7 Tamil lines for a Hug Day image, by recipient",
+        "numberOfItems": 3,
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "For a partner: 3 lines"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "For family: 2 lines"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "For a friend, and for asking first: 2 lines"
+          }
+        ]
+      }
+    ]
+  },
+  "batchMeta": {
+    "keyword": "hug day images tamil",
+    "anchorKeyword": "hug day images tamil",
+    "angle": "Wins by being the only post that measures how much wider Tamil text runs than English on an image (5 open-licence fonts, our own HarfBuzz runs) and turns it into line-break and size advice, with 7 original Tamil lines and the TamilMemes (WILDRE 2020) finding that text fused into images is hard to process.",
+    "categorySlug": "valentines-day",
+    "templateUrls": [
+      "https://subhsandesh.in/happy-hug-day",
+      "https://subhsandesh.in/happy-hug-day-premium",
+      "https://subhsandesh.in/happy-hug-day-ultra"
+    ],
+    "factsUsed": [],
+    "sources": [
+      {
+        "url": "https://aclanthology.org/2020.wildre-1.2/",
+        "stat": "Full PDF read 23 Dec 2026. 2,969 memes from 16 volunteers who received them on WhatsApp, Facebook, Instagram and Pinterest; most are images with embedded text; text in Indian memes may be English, native language in native or foreign script, or a mix; fused image-text representation makes content obscure; experiments used images only (ResNet, MobileNet); authors plan OCR followed by manual evaluation to extract text.",
+        "publishedDate": "2020-05"
+      },
+      {
+        "url": "https://dsal.uchicago.edu/cgi-bin/app/tamil-lex_query.py?qs=%E0%AE%95%E0%AF%81%E0%AE%9F%E0%AF%88&searchhws=yes&matchtype=exact",
+        "stat": "குடை: \"Umbrella, parasol, canopy\" (sense 1, p. 975). Dictionary — word verification, not the scholarly item."
+      },
+      {
+        "url": "https://dsal.uchicago.edu/cgi-bin/app/tamil-lex_query.py?qs=%E0%AE%87%E0%AE%B1%E0%AF%81%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AE%AE%E0%AF%8D&searchhws=yes&matchtype=exact",
+        "stat": "இறுக்கம்: \"Tightness, compactness\" (sense 1); \"closeness\" (sense 2), p. 363."
+      },
+      {
+        "url": "https://dsal.uchicago.edu/cgi-bin/app/tamil-lex_query.py?qs=%E0%AE%A4%E0%AF%8B%E0%AE%B4%E0%AE%BF&searchhws=yes&matchtype=exact",
+        "stat": "தோழி: fem. of தோழன்; sense 2 (Erot.) \"Heroine's confidante, being the daughter of her fostermother\", citing Tolkāppiyam, p. 2115."
+      },
+      {
+        "url": "https://github.com/google/fonts/tree/main/ofl",
+        "stat": "Fonts downloaded 23 Dec 2026; METADATA lists license OFL for all five; designers Google, Ek Type, Pria Ravichandran, Indian Type Foundry, SMC. Widths measured by us with HarfBuzz 15.2 at 1,000 units per em."
+      }
+    ],
+    "serp": {
+      "date": "2026-12-23",
+      "method": "scripts/serp-ddg.mjs \"hug day images tamil\" --region in-en returned \"no results parsed\" (not retried). One WebSearch \"hug day images tamil India\" (US index, not an Indian SERP). Five editorial pages profiled in full with a fetch script. Firecrawl not used.",
+      "top10": [
+        "giftstoindia24x7.com Mamallapuram hug-day gift listing",
+        "newsable.asianetnews.com 2025 \"7 ways to make Hug Day memorable\" gallery",
+        "dtnext.in 5 benefits of hugging (2023, updated 2025)",
+        "wincalendar.com Hugging Day calendar page",
+        "newsable.asianetnews.com Hug Day 2026 why we celebrate",
+        "thehansindia.com 2025 types of hugs",
+        "socialsamosa.com 2024 brands Hug Day creatives",
+        "newsable.asianetnews.com 2022 quotes/SMS",
+        "newsable.asianetnews.com National Hugging Day 2026 benefits",
+        "indiatvnews.com 2025 wishes/images"
+      ],
+      "readInFull": [
+        "asianet 2025 (~1,200 words incl. chrome, 45 img tags; 7 date ideas; no Tamil, no image-making advice)",
+        "dtnext 2023/2025 (~420 words; 5 benefits of hugging, oxytocin claim without a study link)",
+        "asianet 2026 (~1,160 words, 47 img tags; why Hug Day is celebrated, oxytocin; no sources)",
+        "hansindia 2025 (~800 words, 27 img tags; types of hugs and meanings; no Tamil)",
+        "socialsamosa 2024 (~615 words, 9 img tags; brand creatives from Netflix India, Spotify India, Myntra, Swiggy Instamart etc.; useful as visual examples but no Tamil, no how-to)"
+      ],
+      "weakCount": "10 of 10: none is in Tamil or gives a Tamil line; 3 are off-intent (gift listing, calendar page, National Hugging Day); 3 of the 5 read carry a year in the title",
+      "whyTheyRank": "Domain authority and broad \"Hug Day\" / \"images\" titles; the US-index result set has no Tamil-language page at all, so nothing matches the Tamil part of the query",
+      "gaps": [
+        "no Tamil script, transliteration or gloss",
+        "no font or width/line-break advice",
+        "no licence statement on galleries",
+        "no consent note",
+        "no advice to type the line in the message for accessibility",
+        "health claims without studies"
+      ]
+    },
+    "structuralLimitations": [
+      "SERP came from one US-index WebSearch (serp-ddg parsed nothing); no Tamil-language page appeared, so the top 3 language is English and the body is English with Tamil lines in script + Roman + gloss.",
+      "No first-language Tamil speaker reviewed the 7 lines; nouns checked in the Tamil Lexicon via DSAL (dictionary = verification only). Native review is owed.",
+      "Scholarly source is a peer-reviewed LREC 2020 workshop paper about troll memes, not greetings; the post uses only its general observations on embedded text and mixed scripts and says so. findpapers/Europe PMC/Crossref queries tried: \"Tamil script reading visual complexity\", \"Tamil orthography reading children akshara\", TITLE_ABS \"Tamil script\" OA, \"Tamil memes troll dataset\". The Akshara handbook Tamil chapter (Springer 2019) is not open access.",
+      "Width measurements are our own HarfBuzz 15.2 runs on 23 Dec 2026 (shapes, not reading tests); WhatsApp/Instagram compression and status overlays were not tested.",
+      "No SubhSandesh Hug Day or Tamil usage data exists; factsUsed is empty rather than forced."
+    ],
+    "auditReport": {
+      "passed": [
+        "The post contains at least one claim none of the top 5 pages make",
+        "The angle statement is honestly answerable: \"wins by being the only post that ___\"",
+        "No section closely mirrors a competitor page's structure or framing",
+        "Direct answer in the first 150 words, before any context-setting",
+        "Every H2 section answerable standalone in 2–3 sentences",
+        "Paragraphs 2–3 sentences throughout",
+        "At least one specific number, date, price or named source per H2 section",
+        "One comparison table with real values, 3–5 rows",
+        "FAQ with 8–12 naturally phrased questions",
+        "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
+        "H2s map to the fan-out sub-queries identified in Phase 2",
+        "Target keyword in H1, metaTitle, slug, and first 100 words",
+        "metaTitle 50–60 characters, exact keyword in the first five words (hard cap 70)",
+        "metaTitle differs from the H1, uses one separator, and carries a differentiator no competitor could claim",
+        "No banned booster in metaTitle (Best, Top, Ultimate, Complete Guide, Everything You Need to Know)",
+        "No year-stamp on an evergreen title; no brand suffix; one keyword only",
+        "metaDescription 150–160 characters (hard cap 170)",
+        "metaDescription leads with the answer, carries the keyword near the start and at least one number, and has no CTA cliché",
+        "excerpt under 300 characters",
+        "Exactly one H1; no skipped heading levels",
+        "1,500–1,800 words in contentMarkdown excluding FAQs, no padding",
+        "Slug short, hyphenated, lowercase, no stop words",
+        "Slug is not already taken in Strapi",
+        "3–6 outbound links, all fetched and verified to contain the cited fact",
+        "Every outbound fact passes the \"would it stay without the link\" test",
+        "Zero competitor links",
+        "Wikipedia links: 0–2, entities only",
+        "2–4 internal links with descriptive anchor text, placed after value is established",
+        "Every internal link is a real URL from TEMPLATE_LINKS",
+        "At least 2 sources pass the **subject test** — about siblings / ritual / distance / the language / the platform behaviour, not merely about India or the internet",
+        "At least 1 of those is peer-reviewed or scholarly, and open-access",
+        "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
+        "At most 1 generic context statistic (PIB / TRAI / Census / MEA)",
+        "No source URL appears in more than 2 posts in this batch; no domain in more than 3. **One exception: the date/festival reference** (e.g. a panchang for the festival date and muhurat). Every post in a festival batch may verify the same date — that is a fact-check, not a citation, and it has no cap. It only earns a place in `citation` where the post actually states the time; a post that merely mentions the date keeps it out of `sources` and `citation` entirely.",
+        "Any paywalled citation records that only the abstract was read",
+        "No figure, chart, table or substantial passage reproduced from a source",
+        "Sources list with publication dates, omitted where the source publishes none",
+        "At least one section naming a downside, limit, or case where SubhSandesh loses",
+        "keyTakeaways present, 3–5 bullets, each standalone with a number where possible",
+        "structuredData contains no type the renderer already builds, except an @id-matched enrichment block on <canonicalURL>#post",
+        "The enrichment block carries citation mirroring batchMeta.sources one-to-one, plus about and mentions",
+        "Every sameAs in about/mentions verified against the Wikipedia API with its Wikidata QID paired",
+        "An ItemList is present if the body ranks or numbers things, mirroring the H3s in the same order",
+        "No AggregateRating, Review or HowTo anywhere in structuredData",
+        "article.faqs drives the FAQPage the renderer builds, and matches it exactly",
+        "categorySlug matches a real Strapi category slug",
+        "templateUrls all exist in TEMPLATE_LINKS",
+        "Batch JSON validates against references/article-json-schema.md"
+      ],
+      "failed": [
+        {
+          "item": "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
+          "why": "Structural: facts.md has no Hug Day, Valentine-week or language data and no platform line answers how to size Tamil text on an image; none was forced. The post relies on first-hand width measurements instead. Closes when a Hug Day 2027 segment is measured after 12 Feb 2027."
+        },
+        {
+          "item": "At least one table column uses first-party data",
+          "why": "Structural under the strict reading: the table is our own HarfBuzz measurement (first-hand), not facts.md platform data; SubhSandesh holds no per-language usage figures. Closes if language-level usage data is recorded."
+        }
+      ],
+      "honestAssessment": "An answer engine has a reason to cite this page: none of the 10 results we saw on 23 Dec 2026 was in Tamil, and this post gives measured Tamil-vs-English width ratios for 5 open-licence fonts, concrete line-break sizes, 7 original Tamil lines in three forms and a peer-reviewed note on text locked inside images. It cannot match news domains on authority, and a native review of the lines is still owed."
+    },
+    "generatedAt": "2026-12-23T06:46:22.445Z"
+  }
+}

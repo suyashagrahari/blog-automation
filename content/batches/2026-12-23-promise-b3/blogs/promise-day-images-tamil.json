@@ -1,0 +1,361 @@
+{
+  "kind": "blog-automation/batch-blog",
+  "version": 1,
+  "article": {
+    "title": "Promise Day Images Tamil: 1978 Letter Shapes, Hand-Made Line Breaks and 7 New Lines",
+    "slug": "promise-day-images-tamil",
+    "excerpt": "Tamil text on a Promise Day image can quietly switch to pre-1978 letter shapes or wrap badly, because no browser hyphenates Tamil. Seven new lines with Roman spelling and English, the reform behind ணை and லை, and five open-licence Tamil fonts.",
+    "metaTitle": "Promise Day Images Tamil: Letter Shapes, Fonts, 7 Lines",
+    "metaDescription": "Promise Day images in Tamil: 7 new lines with Roman and English, the 1978 letter reform your font may undo, line-break rules and 5 open-licence Tamil fonts.",
+    "keywords": "promise day images tamil, promise day tamil image, tamil promise day photo, tamil font for image, tamil script reform 1978, பிராமிஸ் டே",
+    "canonicalURL": "https://subhsandesh.in/blog/promise-day-images-tamil",
+    "ogType": "article",
+    "tags": [
+      "promise day",
+      "tamil",
+      "images",
+      "fonts",
+      "valentine week"
+    ],
+    "keyTakeaways": [
+      "Promise Day 2027 is Thursday 11 February; the 7 Tamil lines here come with Roman spelling and English.",
+      "Government Order No. 1875 of 19 October 1978 regularised Tamil syllables like ணா, லை and னை; in a January 1979 survey of almost 2,000 adults, about 55% had not heard of it (Kučera 2026).",
+      "Unicode stores traditional and reformed Tamil shapes identically, so whichever font you load picks the shape your reader sees.",
+      "The W3C's May 2025 Tamil Gap Analysis says no major browser hyphenates Tamil, so break image lines by hand.",
+      "Kavivanar, Arima, Mukta Malar, Catamaran and Noto Sans Tamil are all SIL Open Font License per Google Fonts' metadata."
+    ],
+    "faqs": [
+      {
+        "question": "When is Promise Day 2027?",
+        "answer": "Promise Day 2027 is a Thursday, 11 Feb. Valentine Week covers eight dates, the 7th through the 14th, and the promise falls fifth."
+      },
+      {
+        "question": "Why does லை or னை look different in some Tamil fonts?",
+        "answer": "Tamil Nadu's Government Order No. 1875 of 19 October 1978 replaced the old ligatures for these syllables, but Unicode stores both styles the same way, so a traditional-style font still draws the older shapes."
+      },
+      {
+        "question": "What was the 1978 Tamil script reform?",
+        "answer": "A government order issued on 19 October 1978 that made syllables with long ā and ai, such as ணா, னா, லை and ளை, follow a regular pattern. Kučera's 2026 paper traces the push for it back to the 1930s."
+      },
+      {
+        "question": "Why does Tamil text wrap badly on my image?",
+        "answer": "Tamil words are long and, as the W3C's Tamil Gap Analysis notes, no major browser hyphenates Tamil out of the box. Break lines yourself between words and give a long word its own line."
+      },
+      {
+        "question": "Which free Tamil font is good for a Promise Day image?",
+        "answer": "Kavivanar for a handwritten feel, Mukta Malar or Catamaran for a clear two-line promise, Arima for a display header, and Noto Sans Tamil as a fallback; Google Fonts' metadata lists all five as OFL."
+      },
+      {
+        "question": "Do Sri Lankan Tamil readers expect different letter shapes?",
+        "answer": "For some. The Unicode Standard notes Sri Lanka specifies a changed form of ர in ligatures with i and ī, while Malaysia and Singapore mostly use the unchanged form and school textbooks use the basic shape."
+      },
+      {
+        "question": "How do I say Happy Promise Day in Tamil on an image?",
+        "answer": "இனிய பிராமிஸ் டே (Iniya Promis De) is a gentle header; the English loan words are how most Tamil chats name the day."
+      },
+      {
+        "question": "Should I save a Tamil text image as PNG or JPEG?",
+        "answer": "PNG. It keeps every small puḷḷi dot and the separate ை sign crisp; zoom to 100% before exporting to check them."
+      },
+      {
+        "question": "Can I send a Tamil promise on a SubhSandesh page instead?",
+        "answer": "Yes, all three accept text you write, though Tamil display on them is untested by us, so try a single sentence and check it on your handset first. They suit a partner, not family."
+      },
+      {
+        "question": "What does வாக்கு கொடுத்தேன், காப்பேன் mean?",
+        "answer": "Roughly, 'my word is given, and I will guard it'; காப்பேன் carries a sense of protecting, not just keeping. It is one of the shortest lines in this guide's set of seven."
+      }
+    ],
+    "coverImageQuery": "jasmine string doorway evening light",
+    "coverImagePrompt": "A warm, photorealistic evening scene: a string of fresh jasmine hanging on a wooden doorframe in a South Indian home, a small folded card with one line of Tamil script tucked behind it. Golden lamp light, shallow depth of field, clean negative space at the top for a title overlay, 16:9. No other text except a small subtle \"subhsandesh.in\" watermark bottom-right.",
+    "contentMarkdown": "# Promise Day Images Tamil: 1978 Letter Shapes, Hand-Made Line Breaks and 7 New Lines\n\nFor promise day images tamil families will read without squinting on Thursday 11 February 2027, type one short original line in Unicode Tamil, choose a font whose letter shapes match your reader, and break the lines yourself before exporting a PNG. Two things trip people up: a font can redraw ணை or லை in the pre-1978 style, and image tools, like browsers, cannot hyphenate Tamil.\n\nBelow are seven new lines with Roman spelling and English, the history behind those letter shapes from a 2026 study of Tamil orthography reform, and five Tamil fonts with open licences. Our search on 23 December 2026 found no Tamil-script Promise Day image page in the top 10, so the lines here are made from scratch.\n\n## 19 October 1978: the government order that redrew Tamil letters\n\nJan Kučera's paper [\"Tamil Orthography Reforms\"](https://www.fluxus-editions.fr/gla12-kuce.php), published by Fluxus Editions in 2026 in the Grapholinguistics and Its Applications series, traces the change to Government Order No. 1875, issued in Tamil Nadu on 19 October 1978. It made syllables with long ā and ai follow one regular pattern, so ணா, றா, னா, ணை, லை, ளை and னை stopped using their special old ligatures.\n\nThe reform was not instant. Kučera reports that a government order of 15 January 1979 again allowed the old diphthong spellings, and that in a January 1979 survey of almost 2,000 adults about 55% had not heard of the changes. Singapore moved its schools to the new forms from January 1984.\n\nThe Unicode Standard explains why this still matters on a phone. Its [chapter 12, section 12.6.3](https://www.unicode.org/versions/Unicode17.0.0/core-spec/chapter-12/), describes \"traditional Tamil orthography\" ligatures for ā with ண, ன and ற and for ai with ண, ன, ல and ள. Both looks come from identical stored characters, so whichever font you load picks the shape your reader gets.\n\n## Which shape your reader sees: 4 Tamil letters that vary by font or region\n\nThe table pulls together what the two sources record. Each row is something to look at in the exported image before you send it.\n\n| What to check | Letters | What the source records | Why it matters on an image |\n|---|---|---|---|\n| Long ā syllables | ணா, றா, னா | Unified by Government Order 1875, 19 Oct 1978 (Kučera 2026) | A traditional-style font may show the older ligature |\n| ai syllables | ணை, லை, ளை, னை | Same 1978 order; Unicode lists the traditional ai ligatures separately | Words like இல்லை and மாலை change look with the font |\n| ra with i or ī | ரி, ரீ | Unicode: school textbooks use the basic ர shape; Malaysia and Singapore mostly unchanged; Sri Lanka specifies the changed form | A Sri Lankan Tamil reader may expect a different ர |\n| The shri ligature | ஸ்ரீ | Unicode 4.1 (2005) added ஶ; both old and new spellings are widespread | Text pasted from an old file can render differently |\n\nNone of these shapes is wrong. A grandparent who learned before 1978 may read the traditional forms comfortably, while a student raised on the reformed textbooks expects the new ones, so match the font to the reader.\n\n## 7 original Tamil lines for a Promise Day image\n\nNothing below is borrowed; we drafted all seven for this guide. Each one pledges an everyday act, a trip home for Pongal, a book cover, turning up on time, since small proof beats a grand \"forever\".\n\n- **இனிய பிராமிஸ் டே**\n  *Iniya Promis De.* Happy Promise Day. (A header line; இனிய means sweet or pleasant.)\n- **பொங்கலுக்கு உன் ஊருக்கு நானும் துணை வருவேன்.**\n  *Pongalukku un oorukku naanum thunai varuven.* For Pongal, I will come with you to your hometown.\n- **உன் புத்தகங்களுக்கு நான் அட்டை போடுவேன்.**\n  *Un puththagangalukku naan attai poduven.* I will put covers on your books.\n- **வாக்கு கொடுத்தேன், காப்பேன்.**\n  *Vaakku koduthen, kaappen.* My word is given, and I will guard it.\n- **தாமதம் இனி இல்லை; ஏழு மணி என்றால் ஏழு மணி.**\n  *Thaamadham ini illai; ezhu mani endraal ezhu mani.* No more being late; seven o'clock means seven o'clock.\n- **உன் பாட்டியின் கதைகளை நானும் கேட்பேன்.**\n  *Un paattiyin kadhaigalai naanum ketpen.* I will listen to your grandmother's stories too.\n- **உன் கை, என் கை, ஒரே திசை.**\n  *Un kai, en kai, ore thisai.* Your hand, my hand, one direction.\n\nThree of them double as a shape test: துணை carries ணை, இல்லை carries லை, and கதைகளை carries ளை. No native Tamil speaker reviewed these lines before publication, so read each aloud and change whatever sounds unlike the way your people talk.\n\n## Line breaks: the W3C says no major browser hyphenates Tamil\n\nTamil words grow long as suffixes join them. The W3C's [Tamil Gap Analysis](https://www.w3.org/TR/taml-gap/) (issue #79, in the Group Draft Note of 31 May 2025) states that \"none of the major browsers support Tamil hyphenation out of the box\", notes that Tamil words tend to be long, and adds that Tamil wraps without a visible hyphen mark.\n\nImage editors that auto-wrap text inside a box can split a word at an odd point or push one long word onto a line by itself. Press Enter yourself between words, and give a long word like புத்தகங்களுக்கு its own line rather than shrinking the font.\n\nThe same note observes that modern Tamil rarely uses conjuncts, and the Unicode chapter agrees that many words are written with a visible puḷḷi, the dot that cancels a vowel. Those dots are small, so keep the line large enough that every puḷḷi on கொடுத்தேன் stays visible after export.\n\n## 5 open-licence Tamil fonts, from Google Fonts' metadata\n\nGoogle Fonts' public repository lists each font's designer, category and licence in a METADATA file, which we read on 23 December 2026. The [Kavivanar file](https://github.com/google/fonts/blob/main/ofl/kavivanar/METADATA.pb), for instance, names Tharique Azeez as designer and lists the OFL licence and the Tamil subset.\n\n- **Kavivanar** (handwriting, Tharique Azeez, added 20 June 2016): a warm hand-lettered look for a one-line promise.\n- **Arima** (display, Natanael Gama, Joana Correia and Rosalie Wagner, added 25 May 2022): carries both Tamil and Malayalam, useful for a bilingual family.\n- **Mukta Malar** (sans serif, Ek Type, added 13 February 2017): a clear choice for the two-line promise over a photo.\n- **Catamaran** (sans serif, Pria Ravichandran, added 8 July 2015): a variable weight axis in the metadata, so the header can be bold and the line lighter.\n- **Noto Sans Tamil** (sans serif, Google, added 19 November 2020): a dependable fallback.\n\nThat metadata gives the SIL Open Font License for every one of the five. We did not check whether any of them draws the traditional ā and ai ligatures, so type மாலை and உன்னை in each and look.\n\n## Size and export for a status, a chat and a print\n\nMake the image at the size it will be seen, so the app does not shrink fine Tamil strokes. A 1080 × 1920 canvas fills a phone status, a 1080 × 1080 square suits a chat or a feed, and a postcard print wants at least 1200 × 1800.\n\n| Where it goes | Canvas | Tamil text size, roughly | Lines that fit |\n|---|---|---|---|\n| Phone status | 1080 × 1920 | a ninth of the width per letter height | the header plus one promise |\n| Chat or feed square | 1080 × 1080 | a twelfth of the width | one promise, two lines at most |\n| Printed postcard | 1200 × 1800 or larger | as for the status | two promises |\n\nTreat these as rule-of-thumb starting points, not a published standard or a measured test. Before exporting, zoom to 100% and check that the puḷḷi on every consonant and the separate ை sign are still clearly visible, then save as PNG.\n\n## When one picture is not enough: a page to play through\n\nA picture is looked at once; a page can be played with. SubhSandesh has three Promise Day designs, each sent as a single link and written in a couple's language, so keep them for a partner.\n\n- Simplest is the [Promise Day page](https://subhsandesh.in/happy-promise-day): little fingers lock in a pinky swear, they tip a jar of promises open, and your love letter ends in a stamp-paper contract for them to sign.\n- [Promise Day ✦ Premium — The Pinky Promise Club](https://subhsandesh.in/happy-promise-day-premium) enrols them as a member. After the pinky hook come folded paper stars, each a promise, lifted from a jar; then club rules awaiting a signature, beads that turn into a bracelet, then your diary pages. Your song plays underneath; at its chorus a padlock of love snaps closed and the promises rise as glowing lanterns.\n- [Promise Day ✦ Ultra — The Promise Garden](https://subhsandesh.in/happy-promise-day-ultra) turns promises into seeds. They plant each packet in a window box and water it, pluck out worries, then drag the sun across a full year of seasons until a final blossom opens and they hear your voice.\n\n## Untested, and one question to ask first\n\nWe did not test Tamil rendering in any image app or in the three SubhSandesh pages, so type a line and preview it before relying on either. We also did not sort the five fonts by traditional or reformed letter shapes.\n\nNobody whose first language is Tamil checked the seven lines, and SubhSandesh holds no Promise Day or Tamil figures of its own. If the image is going to Sri Lanka, Malaysia or Singapore, ask the recipient which ரி shape looks normal to them before you pick a font.\n",
+    "readingTime": 8,
+    "structuredData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "@id": "https://subhsandesh.in/blog/promise-day-images-tamil#post",
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Valentine's Day",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Valentine's_Day",
+              "https://www.wikidata.org/wiki/Q37587"
+            ]
+          }
+        ],
+        "mentions": [
+          {
+            "@type": "Thing",
+            "name": "Tamil script",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Tamil_script",
+              "https://www.wikidata.org/wiki/Q26803"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Unicode",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Unicode",
+              "https://www.wikidata.org/wiki/Q8819"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Typeface",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Typeface",
+              "https://www.wikidata.org/wiki/Q17451"
+            ]
+          }
+        ],
+        "citation": [
+          {
+            "@type": "CreativeWork",
+            "name": "Kučera, J. Tamil Orthography Reforms. Grapholinguistics and Its Applications vol. 12 (Fluxus Editions, 2026), pp. 417–441",
+            "url": "https://www.fluxus-editions.fr/gla12-kuce.php",
+            "datePublished": "2026",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Fluxus Editions"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "The Unicode Standard 17.0, chapter 12, section 12.6 Tamil",
+            "url": "https://www.unicode.org/versions/Unicode17.0.0/core-spec/chapter-12/",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Unicode Consortium"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Tamil Gap Analysis (W3C Group Draft Note, 31 May 2025)",
+            "url": "https://www.w3.org/TR/taml-gap/",
+            "datePublished": "2025-05-31",
+            "publisher": {
+              "@type": "Organization",
+              "name": "World Wide Web Consortium"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Google Fonts repository, METADATA.pb for Kavivanar (and the same files for Arima, Mukta Malar, Catamaran, Noto Sans Tamil)",
+            "url": "https://github.com/google/fonts/blob/main/ofl/kavivanar/METADATA.pb",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Google Fonts"
+            }
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "name": "7 original Tamil lines for a Promise Day image",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "இனிய பிராமிஸ் டே"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "பொங்கலுக்கு உன் ஊருக்கு நானும் துணை வருவேன்."
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "உன் புத்தகங்களுக்கு நான் அட்டை போடுவேன்."
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "வாக்கு கொடுத்தேன், காப்பேன்."
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "name": "தாமதம் இனி இல்லை; ஏழு மணி என்றால் ஏழு மணி."
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "name": "உன் பாட்டியின் கதைகளை நானும் கேட்பேன்."
+          },
+          {
+            "@type": "ListItem",
+            "position": 7,
+            "name": "உன் கை, என் கை, ஒரே திசை."
+          }
+        ]
+      }
+    ]
+  },
+  "batchMeta": {
+    "keyword": "promise day images tamil",
+    "anchorKeyword": "promise day images tamil",
+    "angle": "Wins by being the only promise day images tamil page that explains why Tamil text on an image changes shape (the 1978 Government Order, per Kučera 2026, and Unicode's traditional ligatures) or wraps badly (W3C #79), with seven original Tamil lines that double as a shape test and five OFL fonts read from Google Fonts' metadata; the top 10 on 23 Dec 2026 had no Tamil Promise Day page.",
+    "categorySlug": "valentines-day",
+    "templateUrls": [
+      "https://subhsandesh.in/happy-promise-day",
+      "https://subhsandesh.in/happy-promise-day-premium",
+      "https://subhsandesh.in/happy-promise-day-ultra"
+    ],
+    "factsUsed": [],
+    "sources": [
+      {
+        "url": "https://www.fluxus-editions.fr/gla12-kuce.php",
+        "stat": "Full text read: government order No. 1875 of 19 Oct 1978 implemented the reform unifying syllables with ā and ai (ணா, றா, னா, ணை, லை, ளை, னை); order of 15 Jan 1979 allowed old diphthong spelling; survey of almost 2,000 adults, end of Jan 1979: 55% had not heard of the changes; Singapore implemented for education from Jan 1984.",
+        "publishedDate": "2026"
+      },
+      {
+        "url": "https://www.unicode.org/versions/Unicode17.0.0/core-spec/chapter-12/",
+        "stat": "12.6.3: traditional Tamil orthography ligatures of aa with ண ன ற and of ai with ண ன ல ள; governmental bodies mandate basic ர shape in ligatures, Malaysia/Singapore mostly unchanged, Sri Lanka specifies changed forms; Unicode 4.1 (2005) added ஶ and both shri sequences are widespread. 12.6.1: Tamil avoids conjunct forms."
+      },
+      {
+        "url": "https://www.w3.org/TR/taml-gap/",
+        "stat": "#79: 'None of the major browsers support Tamil hyphenation out of the box... Tamil words tend to be long... Tamil also needs to hyphenate without adding a visual marker'; #70: in modern Tamil conjuncts are rarely used.",
+        "publishedDate": "2025-05-31"
+      },
+      {
+        "url": "https://github.com/google/fonts/blob/main/ofl/kavivanar/METADATA.pb",
+        "stat": "Read 23 Dec 2026: Kavivanar, Tharique Azeez, OFL, HANDWRITING, 2016-06-20, tamil subset; Arima (Gama, Correia, Wagner, DISPLAY, 2022-05-25, tamil+malayalam); Mukta Malar (Ek Type, 2017-02-13); Catamaran (Pria Ravichandran, 2015-07-08); Noto Sans Tamil (Google, 2020-11-19); all OFL."
+      }
+    ],
+    "serp": {
+      "measuredOn": "2026-12-23",
+      "query": "promise day images tamil India",
+      "searchesUsed": 1,
+      "method": "serp-ddg.mjs timed out (connect timeout); ONE WebSearch (US index). Only 2 results were on the Promise Day topic (gift listings); the rest were Tamil Nadu election-promise news. On-intent image pages were therefore read from the sibling Gujarati/Malayalam SERPs (India TV 2025/2026, Quint 2024) and said so.",
+      "top10": [
+        "https://www.giftstoindia24x7.com/l/mamallapuram/promise-day",
+        "https://www.giftstoindia24x7.com/l/idaikaatur/promise-day",
+        "https://newswav.com/article/tamil-nadu-polls-aiadmk-s-palaniswami-unveils-10-additional-poll-promises-o-A2604_eV4Fc7",
+        "https://www.latestly.com/agency-news/india-news-tamil-nadu-polls-aiadmks-palaniswami-unveils-10-additional-poll-promises-on-last-day-of-campaign-7401826.html",
+        "https://theprint.in/india/long-live-tamil-nadu-state-govts-message-on-tableau-at-republic-day-event/1336691/",
+        "https://nrtamils.tn.gov.in/nrtday/",
+        "https://schooledn.py.gov.in/ssarmsa/pdf/Panch Pran pledge - English & Tamil.pdf",
+        "https://www.lokmattimes.com/national/tamil-nadu-polls-aiadmks-palaniswami-unveils-10-additional-poll-promises-on-last-day-of-campaign/amp/",
+        "https://ibbi.gov.in/uploads/auction_notice_liquidation/1ff718300913243e9b8ada33105e427c.pdf",
+        "https://www.dnaindia.com/india/report-dmdk-s-vijaykanth-promises-one-week-pongal-holiday-in-his-poll-manifesto-2192008/amp"
+      ],
+      "pages": [
+        {
+          "url": "https://www.giftstoindia24x7.com/l/mamallapuram/promise-day",
+          "mainPoints": "Promise Day is the fifth day of Valentine week, 11 Feb; make new promises; gift listing.",
+          "form": "Product listing",
+          "whyRanks": "Tamil Nadu town name in a templated location page.",
+          "misses": "No images, no Tamil script."
+        },
+        {
+          "url": "https://www.giftstoindia24x7.com/l/idaikaatur/promise-day",
+          "mainPoints": "Same template, another town.",
+          "form": "Product listing",
+          "whyRanks": "Location page.",
+          "misses": "Same."
+        },
+        {
+          "url": "https://www.indiatvnews.com/lifestyle/events/happy-promise-day-2026-quotes-wishes-messages-status-images-in-hindi-and-english-for-girlfriend-wife-2026-02-11-1029830",
+          "mainPoints": "Image cards (Freepik), Hinglish/English lines (from sibling SERP).",
+          "form": "Listicle",
+          "whyRanks": "Authority, freshness.",
+          "misses": "No Tamil."
+        },
+        {
+          "url": "https://www.indiatvnews.com/lifestyle/news/happy-promise-day-2025-wishes-messages-images-whatsapp-and-facebook-status-to-share-with-your-love-of-life-2025-02-11-975647",
+          "mainPoints": "Five English wishes + images (from sibling SERP).",
+          "form": "Listicle",
+          "whyRanks": "Wording.",
+          "misses": "2025 stamp, English."
+        },
+        {
+          "url": "https://www.thequint.com/amp/story/lifestyle/promise-day-2024-wishes-messages-images-for-whatsapp-facebook-status",
+          "mainPoints": "Wishes, quotes, iStock images (from sibling SERP).",
+          "form": "Listicle",
+          "whyRanks": "Brand.",
+          "misses": "Unsourced quotes, 2024."
+        }
+      ],
+      "weakCount": 10,
+      "observation": "0 of 10 on-intent: 2 gift listings, 8 election/government pages about 'promises' in Tamil Nadu."
+    },
+    "structuralLimitations": [
+      "SERP: one WebSearch (US index) returned no on-intent image page; table stakes taken from the image roundups in the sibling Gujarati/Malayalam SERPs (India TV, Quint) and declared as such.",
+      "Kučera 2026 (Fluxus Editions, Grapholinguistics and Its Applications 12) read in full via PDF; the volume is dated 2026 though the conference was 2024.",
+      "Font facts from Google Fonts METADATA files read 23 Dec 2026; we did not check which fonts draw traditional ligatures.",
+      "No native Tamil speaker reviewed the seven lines; ரசிகன்/ரசிகை gender note given in the body.",
+      "Sibling promise-day-tamil-meaning (this batch) covers the grantha ஸ and vocabulary; this post does not explain the word பிராமிஸ் or வாக்கு beyond a gloss.",
+      "The writer's one facts.md line (platform-wide phone share) was cut in review as not answering the reader; factsUsed is 0 (structural).",
+      "Not tested: Tamil rendering in image apps or in the three SubhSandesh pages."
+    ],
+    "auditReport": {
+      "passed": [
+        "The post contains at least one claim none of the top 5 pages make",
+        "The angle statement is honestly answerable: \"wins by being the only post that ___\"",
+        "No section closely mirrors a competitor page's structure or framing",
+        "Direct answer in the first 150 words, before any context-setting",
+        "Every H2 section answerable standalone in 2–3 sentences",
+        "Paragraphs 2–3 sentences throughout",
+        "At least one specific number, date, price or named source per H2 section",
+        "One comparison table with real values, 3–5 rows",
+        "FAQ with 8–12 naturally phrased questions",
+        "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
+        "H2s map to the fan-out sub-queries identified in Phase 2",
+        "Target keyword in H1, metaTitle, slug, and first 100 words",
+        "metaTitle 50–60 characters, exact keyword in the first five words (hard cap 70)",
+        "metaTitle differs from the H1, uses one separator, and carries a differentiator no competitor could claim",
+        "No banned booster in metaTitle (Best, Top, Ultimate, Complete Guide, Everything You Need to Know)",
+        "No year-stamp on an evergreen title; no brand suffix; one keyword only",
+        "metaDescription 150–160 characters (hard cap 170)",
+        "metaDescription leads with the answer, carries the keyword near the start and at least one number, and has no CTA cliché",
+        "excerpt under 300 characters",
+        "Exactly one H1; no skipped heading levels",
+        "1,500–1,800 words in contentMarkdown excluding FAQs, no padding",
+        "Slug short, hyphenated, lowercase, no stop words",
+        "Slug is not already taken in Strapi",
+        "3–6 outbound links, all fetched and verified to contain the cited fact",
+        "Every outbound fact passes the \"would it stay without the link\" test",
+        "Zero competitor links",
+        "Wikipedia links: 0–2, entities only",
+        "2–4 internal links with descriptive anchor text, placed after value is established",
+        "Every internal link is a real URL from TEMPLATE_LINKS",
+        "At least 2 sources pass the **subject test** — about siblings / ritual / distance / the language / the platform behaviour, not merely about India or the internet",
+        "At least 1 of those is peer-reviewed or scholarly, and open-access",
+        "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
+        "At most 1 generic context statistic (PIB / TRAI / Census / MEA)",
+        "No source URL appears in more than 2 posts in this batch; no domain in more than 3. **One exception: the date/festival reference** (e.g. a panchang for the festival date and muhurat). Every post in a festival batch may verify the same date — that is a fact-check, not a citation, and it has no cap. It only earns a place in `citation` where the post actually states the time; a post that merely mentions the date keeps it out of `sources` and `citation` entirely.",
+        "Any paywalled citation records that only the abstract was read",
+        "No figure, chart, table or substantial passage reproduced from a source",
+        "Sources list with publication dates, omitted where the source publishes none",
+        "At least one section naming a downside, limit, or case where SubhSandesh loses",
+        "keyTakeaways present, 3–5 bullets, each standalone with a number where possible",
+        "structuredData contains no type the renderer already builds, except an @id-matched enrichment block on <canonicalURL>#post",
+        "The enrichment block carries citation mirroring batchMeta.sources one-to-one, plus about and mentions",
+        "Every sameAs in about/mentions verified against the Wikipedia API with its Wikidata QID paired",
+        "An ItemList is present if the body ranks or numbers things, mirroring the H3s in the same order",
+        "No AggregateRating, Review or HowTo anywhere in structuredData",
+        "article.faqs drives the FAQPage the renderer builds, and matches it exactly",
+        "categorySlug matches a real Strapi category slug",
+        "templateUrls all exist in TEMPLATE_LINKS",
+        "Batch JSON validates against references/article-json-schema.md"
+      ],
+      "failed": [
+        {
+          "item": "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
+          "why": "Structural: the writer's one facts.md line (48.3% phone share, platform-wide) was cut in review because it did not answer this reader's question; facts.md (measured 2026-09-24) has no Promise Day, language or image data. factsUsed is 0. Closes if SubhSandesh records page language or a Promise Day 2027 cohort after 14 Feb 2027."
+        },
+        {
+          "item": "At least one table column uses first-party data",
+          "why": "Structural: the table combines Kučera 2026 and Unicode 17.0; SubhSandesh holds no script or font data."
+        }
+      ],
+      "honestAssessment": "Ties Tamil image problems to their cause: the 1978 Government Order 1875 (Kučera 2026, figures re-checked against the PDF), Unicode's traditional ligatures and the ra-with-i regional split, and the W3C note that no browser hyphenates Tamil. Four of seven lines were rewritten in review (window seat, jasmine, decision-without-you and dream-fan ideas overlapped sibling and earlier posts); the 48.3% phone line and the shared handwritten-card closing were cut. No first-party data, no native review, no rendering test; it should outdo the off-intent top 10 for Tamil-script searches but not news-site authority."
+    },
+    "generatedAt": "2026-12-23T05:48:27.000Z"
+  }
+}

@@ -1,0 +1,344 @@
+{
+  "kind": "blog-automation/batch-blog",
+  "version": 1,
+  "article": {
+    "title": "Hug Day Images Bengali: 6 Lines and a Stroke-Weight Test in 5 Fonts",
+    "slug": "hug-day-images-bengali",
+    "excerpt": "Six new Bengali lines, each in script, Roman letters and an English gloss, plus our pixel test showing Bengali strokes run thinner than English in 5 fonts, so pick a heavier weight.",
+    "metaTitle": "Hug Day Images Bengali: 6 Lines and a Stroke Test in 5 Fonts",
+    "metaDescription": "Hug day images Bengali: 6 new lines for your photo, plus our stroke test of 5 open-licence fonts, where Bengali ran 3% to 16% thinner than English text.",
+    "keywords": "hug day images bengali, bengali hug day images, hug day bangla picture, bengali font weight, আলিঙ্গন দিবসের শুভেচ্ছা",
+    "canonicalURL": "https://subhsandesh.in/blog/hug-day-images-bengali",
+    "ogType": "article",
+    "tags": [
+      "hug day",
+      "bengali",
+      "images",
+      "valentine week",
+      "typography"
+    ],
+    "keyTakeaways": [
+      "In 5 open-licence fonts we measured on 23 December 2026, the median Bengali stroke was 0.84 to 0.97 times the same font's English stroke.",
+      "Moving Noto Sans Bengali, Anek Bangla and Baloo Da 2 from weight 400 to 600 thickened their thinnest Bengali strokes by 36% to 52%.",
+      "An Indian Journal of Ophthalmology study (2018) names minimal stroke width in Bengali as a reason letters are harder to recognise than English.",
+      "Hug Day 2027 is Friday 12 February, the sixth day of the eight-day Valentine Week (7–14 February).",
+      "All 6 Bengali lines are original, and one is a reminder to ask before a hug or a hug photo."
+    ],
+    "faqs": [
+      {
+        "question": "What font weight should I use for a Bengali Hug Day image?",
+        "answer": "SemiBold or Bold. In our test, Bengali strokes were thinner than English in all 5 fonts at Regular, and weight 600 thickened the thinnest Bengali strokes by 36% to 52%."
+      },
+      {
+        "question": "How big should Bengali text be on a Hug Day image?",
+        "answer": "Use a font size of 60 pixels or more on a standard 1,080-pixel status frame, and go bigger if parents or grandparents will read it on an older phone."
+      },
+      {
+        "question": "When is Hug Day in 2027?",
+        "answer": "Friday 12 February 2027. Counting from Rose Day on the 7th it is the sixth of the eight days, two days before Valentine's Day."
+      },
+      {
+        "question": "How do you write Hug Day greetings in Bengali?",
+        "answer": "আলিঙ্গন দিবসের শুভেচ্ছা (Alingan diboser shubhechchha) works as a formal greeting. Many people simply write \"Happy Hug Day\" in English above a Bengali line of their own."
+      },
+      {
+        "question": "What is a short Bengali Hug Day line for my partner?",
+        "answer": "এক চাদর, দুই কাপ চা, আর তোমার কাঁধ (Ek chador, dui kap cha, ar tomar kandh), \"One shawl, two cups of tea, and your shoulder.\""
+      },
+      {
+        "question": "What is a Bengali Hug Day line for my mother?",
+        "answer": "মা, তোমার আঁচলের উষ্ণতা আজও খুঁজি (Ma, tomar ancholer ushnota ajo khunji), \"Ma, I still go looking for the warmth of your sari's end.\""
+      },
+      {
+        "question": "Which free Bengali fonts did you test?",
+        "answer": "Noto Sans Bengali, Anek Bangla, Baloo Da 2, Mina and Atma, all under the SIL Open Font License on Google Fonts. Atma and Baloo Da 2 had the thinnest Regular strokes, so use their heavier weights."
+      },
+      {
+        "question": "Why do thin Bengali strokes matter on an image?",
+        "answer": "A 2018 study that built Indian-language eye charts says the minimal stroke width in Bengali reduces the critical detail in a letter compared with English fonts, making letters harder to recognise."
+      },
+      {
+        "question": "Should I post a hug photo on Hug Day?",
+        "answer": "Only after the other person agrees to that photo being shared. The line আগে জিজ্ঞেস করি, তারপর কাছে আসি, \"I ask first, then I come close\", says it in Bengali."
+      },
+      {
+        "question": "Does SubhSandesh have Bengali Hug Day pages?",
+        "answer": "Its three Hug Day pages accept a Bengali line as typed text and are designed for couples. For a mother or friend, a Bengali image is the better fit."
+      }
+    ],
+    "coverImageQuery": "bengali couple hug kolkata winter",
+    "coverImagePrompt": "A photorealistic image of a young Bengali couple hugging under one shawl on a Kolkata rooftop on a cool February evening, two clay tea cups on the parapet, warm string lights, soft focus city behind, plain dark sky at the top for a text overlay. Natural colours, no text in the image.",
+    "contentMarkdown": "# Hug Day Images Bengali: 6 Lines and a Stroke-Weight Test in 5 Fonts\n\nFor hug day images Bengali readers can actually read on a small screen, set your Bengali line one weight heavier than you would set English. On 23 December 2026 we measured the strokes of a Bengali greeting in five open-licence fonts, and in every one the Bengali strokes came out thinner than the same font's English, by 3% to 16% at the median.\n\nThat matters for a picture shared on Friday 12 February 2027, Hug Day, because the thinnest strokes carry the least ink when a photo is scaled down. Below are 6 original Bengali lines with Roman spelling and English meaning, the measurements, an eye-clinic study that points the same way, and the three SubhSandesh Hug Day pages for couples.\n\n## 0.84 to 0.97: Bengali stroke against English stroke in 5 fonts\n\nWe rendered আলিঙ্গন দিবসের শুভেচ্ছা (*Alingan diboser shubhechchha*, \"Hug Day greetings\") and \"Happy Hug Day\" at 400 pixels with HarfBuzz 15.2, then took every inked pixel's shorter run, across or down, as its local stroke thickness. All five fonts came from Google Fonts under the SIL Open Font License; we list the median and the thinnest tenth as a share of the font size.\n\n| Font (designer) | Bengali median stroke, Regular | English median, same font | Bengali ÷ English | Thinnest Bengali tenth: Regular → SemiBold |\n|---|---|---|---|---|\n| [Noto Sans Bengali](https://fonts.google.com/specimen/Noto+Sans+Bengali) (Google) | 7.8% | 9.0% | 0.86 | 7.0% → 9.5% |\n| Anek Bangla (Ek Type) | 7.8% | 8.3% | 0.94 | 6.3% → 9.5% |\n| Baloo Da 2 (Ek Type) | 7.0% | 8.3% | 0.85 | 6.0% → 8.5% |\n| Mina (Suman Bhandary, Natanael Gama, Mooniak) | 7.3% | 7.5% | 0.97 | 6.3%, Regular file only |\n| Atma (Black Foundry) | 6.5% | 7.8% | 0.84 | 5.5%, Regular file only |\n\nMoving the three variable fonts from weight 400 to 600 thickened their thinnest Bengali strokes by 36% to 52%. On a 1,080-pixel status with a 60-pixel Bengali line, that is the difference between hairlines of about 3.3 to 4.2 pixels and strokes of about 5.1 to 5.7 pixels.\n\nAtma and Baloo Da 2 have the friendliest, roundest shapes for a hug picture, and also the thinnest Regular strokes in our test. If you like their look, take the SemiBold or Bold.\n\nMany Bengali Hug Day pictures stack \"Happy Hug Day\" in English over a Bengali line. Set both in one family so they look related, and expect the gap to differ by font: Mina's two scripts were almost matched at 0.97, while Atma's Bengali ran 16% lighter, so in Atma give the Bengali line one step more weight than the English.\n\n## An eye-clinic finding that points the same way\n\nIn 2018, Kalpa Negiloni and colleagues at Sankara Nethralaya in Chennai and Sri Sankardeva Nethralaya in Guwahati built logMAR vision charts in seven Indian languages, Bengali among them, for the [Indian Journal of Ophthalmology](https://pmc.ncbi.nlm.nih.gov/articles/PMC5939153/). Their discussion names thin strokes as a reason the Indian-script charts read differently from English ones.\n\nIn their words, \"The minimal stroke width in Urdu, Bengali, and Assamese decrease the critical detail in a letter leading to difficulty in recognizing the font as compared to fonts in English.\" That is the clearest published statement we found linking Bengali letterforms to stroke thickness. Their charts held isolated letters for an eye test, which is a long way from a greeting on a status, and the sentence is an explanation they offer rather than a measured result.\n\nOur pixel test and their chart finding agree on that direction. A Bengali line that looks fine to you at full size can lose its thin joins on a grandparent's older phone, which is why weight is the first setting to change, before colour or size.\n\n## 6 Bengali lines for a Hug Day picture\n\nEach line is new, written for this post, and short enough for one band of a photo. You get Bengali script, a Roman spelling for anyone who speaks Bangla but reads it slowly, and an English gloss; none is a translation of a line from another of our Hug Day posts.\n\n### For a partner: 2 lines\n\n- **এক চাদর, দুই কাপ চা, আর তোমার কাঁধ।** *Ek chador, dui kap cha, ar tomar kandh.* \"One shawl, two cups of tea, and your shoulder.\"\n- **ফেব্রুয়ারির শেষ শীতটুকু তোমার দুই হাতের মাঝে কাটুক।** *Februarir shesh sheetotuku tomar dui hater majhe katuk.* \"Let the last of February's chill pass between your two arms.\"\n\n### For Ma and a friend: 2 lines\n\n- **মা, তোমার আঁচলের উষ্ণতা আজও খুঁজি।** *Ma, tomar ancholer ushnota ajo khunji.* \"Ma, I still go looking for the warmth of your sari's end.\"\n- **আড্ডা শেষে কাঁধে রাখা তোর হাতটাই আমার ভরসা।** *Adda sheshe kandhe rakha tor hatotai amar bhorosha.* \"That hand of yours on my shoulder after adda is what I lean on.\"\n\n### For far away, and for asking: 2 lines\n\n- **দূর যতই হোক, উষ্ণতাটুকু ঠিক পৌঁছে যাবে।** *Dur jotoi hok, ushnotatuku thik pounchhe jabe.* \"However far it is, that little warmth will get there.\"\n- **আগে জিজ্ঞেস করি, তারপর কাছে আসি।** *Age jiggesh kori, tarpor kachhe ashi.* \"I ask first, then I come close.\"\n\nThe Biswas Bengali-English dictionary on DSAL defines [চাদর](https://dsal.uchicago.edu/cgi-bin/app/biswas-bengali_query.py?qs=%E0%A6%9A%E0%A6%BE%E0%A6%A6%E0%A6%B0&searchhws=yes&matchtype=exact) as \"a sheet of cloth worn over the body\", [আঁচল](https://dsal.uchicago.edu/cgi-bin/app/biswas-bengali_query.py?qs=%E0%A6%86%E0%A6%81%E0%A6%9A%E0%A6%B2&searchhws=yes&matchtype=exact) as the loose end of a sari, and [আড্ডা](https://dsal.uchicago.edu/cgi-bin/app/biswas-bengali_query.py?qs=%E0%A6%86%E0%A6%A1%E0%A7%8D%E0%A6%A1%E0%A6%BE&searchhws=yes&matchtype=exact) as \"a company of informal and friendly talkers\". উষ্ণতা appears there as a derived form under উষ্ণ, \"heat, warmth\".\n\nThe last line belongs on any hug picture with two people in it. A hug needs a yes, and so does a photo of one before it goes on your status.\n\n## 4 settings for a sharp Bengali image on Friday 12 February\n\n1. **Weight first.** Pick SemiBold or Bold for the Bengali line; keep Regular for an English line if you add one.\n2. **Size second.** On a standard 1,080-pixel status frame, give the Bengali line a font size of 60 pixels or more, and more again for Ma, Baba or grandparents.\n3. **Plain ground.** Put the line on sky, a wall or a dark band, not across faces or a patterned sari, so thin joins do not vanish into the background.\n4. **Send the original.** Share your own saved file with each person rather than forwarding a copy you received back, so everyone gets the version you checked.\n\nCount the days from Rose Day on the 7th and Hug Day comes sixth, two days before Valentine's Day closes the eight-day week on the 14th. Since the 12th is a Friday, make the image on Thursday evening while the light for a fresh photo is still good.\n\n## 9 results for \"hug day images bengali\", checked on 23 December 2026\n\nWe tried our India-region DuckDuckGo scraper first; it parsed no results, and a single WebSearch query, which draws on a US index, filled in. Four of the nine links were Pinterest pins; the rest were Bengalimasti's SMS page, Crafty Art's image gallery, WishUtsav's wish maker, an AI photo-prompt page and Wikipedia's National Hugging Day article.\n\nBengalimasti carries Bengali SMS and pictures under a 2026 title, while its body still mentions 2021 and 2024. Crafty Art lists about 38 image tags of mostly English designs, and none of the five we read says anything about font weight, size or the other person's consent.\n\n## For a partner: 3 Hug Day pages on SubhSandesh\n\nAn image works for family groups and statuses. For two people in a relationship, SubhSandesh offers three Hug Day pages that take a Bengali line as typed text, so stroke weight on a compressed photo stops being your problem; for Ma or a friend from adda, stay with the image.\n\n- [Hug Day](https://subhsandesh.in/happy-hug-day): inside a cosy café, the squishy first hug comes before anything else, then your partner reads down the Hug Menu and keeps the tear-off hug coupons.\n- [Hug Day ✦ Premium — The Hug Passport](https://subhsandesh.in/happy-hug-day-premium): your partner earns one stamp per kind of hug, from the bear and the twirl to the back hug, the pat-pat and the one sent across a distance, and every stamp shows one of your photos. After that they open your letter, hear your voice, use their coupons, and the final stamp lands on your song as they say yes.\n- [Hug Day ✦ Ultra — Fold the Map](https://subhsandesh.in/happy-hug-day-ultra): a hand-sketched map pins your city and theirs, counts the kilometres, leads them through your postcards, and lets them fold it until the two pins meet for a hug at the crease.\n\nThe map one suits a Kolkata-Bengaluru or Dhaka-Toronto couple best. None of the three replaces arms around someone on the day.\n\n## Where this test stops: 3 limits\n\n- No first-language Bengali reader has reviewed the 6 lines yet; words were checked in the Biswas dictionary, and the Roman spellings follow Kolkata speech.\n- Our stroke figures compare a Bengali greeting with a short English phrase, rendered once at 400 pixels; diagonal strokes read slightly thick by this method, and we did not test any phone app's compression.\n- Negiloni and colleagues measured letter recognition on clinic charts, not greeting images, and Mina and Atma were tested in their Regular files only.\n",
+    "readingTime": 7,
+    "structuredData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "@id": "https://subhsandesh.in/blog/hug-day-images-bengali#post",
+        "inLanguage": [
+          "en",
+          "bn"
+        ],
+        "about": [
+          {
+            "@type": "Language",
+            "name": "Bengali",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Bengali_language",
+              "https://www.wikidata.org/wiki/Q9610"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Bengali alphabet",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Bengali_alphabet",
+              "https://www.wikidata.org/wiki/Q756802"
+            ]
+          }
+        ],
+        "mentions": [
+          {
+            "@type": "Thing",
+            "name": "Hug",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Hug",
+              "https://www.wikidata.org/wiki/Q328703"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Typeface",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Typeface",
+              "https://www.wikidata.org/wiki/Q17451"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Visual acuity",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Visual_acuity",
+              "https://www.wikidata.org/wiki/Q555066"
+            ]
+          },
+          {
+            "@type": "Place",
+            "name": "Kolkata",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Kolkata",
+              "https://www.wikidata.org/wiki/Q1348"
+            ]
+          }
+        ],
+        "citation": [
+          {
+            "@type": "CreativeWork",
+            "name": "Negiloni K, Ramani KK, et al. Construction and validation of logMAR visual acuity charts in seven Indian languages. Indian J Ophthalmol 2018;66(5):641–646. doi:10.4103/ijo.IJO_1165_17",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5939153/",
+            "datePublished": "2018-05",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Wolters Kluwer Medknow (Indian Journal of Ophthalmology)"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Noto Sans Bengali — Google Fonts specimen",
+            "url": "https://fonts.google.com/specimen/Noto+Sans+Bengali",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Google Fonts"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "চাদর — Biswas, Samsad Bengali-English Dictionary, p. 355 (DSAL)",
+            "url": "https://dsal.uchicago.edu/cgi-bin/app/biswas-bengali_query.py?qs=%E0%A6%9A%E0%A6%BE%E0%A6%A6%E0%A6%B0&searchhws=yes&matchtype=exact",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Digital Dictionaries of South Asia, University of Chicago"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "আঁচল — Biswas, p. 97 (DSAL)",
+            "url": "https://dsal.uchicago.edu/cgi-bin/app/biswas-bengali_query.py?qs=%E0%A6%86%E0%A6%81%E0%A6%9A%E0%A6%B2&searchhws=yes&matchtype=exact",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Digital Dictionaries of South Asia, University of Chicago"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "আড্ডা — Biswas, p. 107 (DSAL)",
+            "url": "https://dsal.uchicago.edu/cgi-bin/app/biswas-bengali_query.py?qs=%E0%A6%86%E0%A6%A1%E0%A7%8D%E0%A6%A1%E0%A6%BE&searchhws=yes&matchtype=exact",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Digital Dictionaries of South Asia, University of Chicago"
+            }
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "name": "6 Bengali lines for Hug Day images, by recipient",
+        "numberOfItems": 3,
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "For a partner: 2 lines"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "For Ma and a friend: 2 lines"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "For far away, and for asking: 2 lines"
+          }
+        ]
+      }
+    ]
+  },
+  "batchMeta": {
+    "keyword": "hug day images bengali",
+    "anchorKeyword": "hug day images bengali",
+    "angle": "Wins by being the only post that measures stroke thickness of Bengali text against English in 5 open-licence fonts and turns it into a weight setting, with 6 original Bengali lines and a peer-reviewed eye-chart study on Bengali stroke width.",
+    "categorySlug": "valentines-day",
+    "templateUrls": [
+      "https://subhsandesh.in/happy-hug-day",
+      "https://subhsandesh.in/happy-hug-day-premium",
+      "https://subhsandesh.in/happy-hug-day-ultra"
+    ],
+    "factsUsed": [],
+    "sources": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5939153/",
+        "stat": "Full text read 23 Dec 2026. Discussion: \"The minimal stroke width in Urdu, Bengali, and Assamese decrease the critical detail in a letter leading to difficulty in recognizing the font as compared to fonts in English.\" Charts in Hindi, Bengali, Telugu, Urdu, Kannada, Malayalam, Assamese. Used here ONLY for the stroke-width point; hug-day-images-telugu in this batch uses the same paper for the Telugu 0.14 logMAR point (different URL form, different point).",
+        "publishedDate": "2018-05"
+      },
+      {
+        "url": "https://fonts.google.com/specimen/Noto+Sans+Bengali",
+        "stat": "OFL. Fonts downloaded from google/fonts repo 23 Dec 2026 (notosansbengali added 2020-11-19; anekbangla Ek Type 2022-02-09; balooda2 Ek Type 2016-01-20; mina Suman Bhandary, Natanael Gama, Mooniak 2017-02-20; atma Black Foundry 2017-05-09; all OFL per METADATA). github.com is at domain cap 3 in this batch, so the specimen page is linked instead."
+      },
+      {
+        "url": "https://dsal.uchicago.edu/cgi-bin/app/biswas-bengali_query.py?qs=%E0%A6%9A%E0%A6%BE%E0%A6%A6%E0%A6%B0&searchhws=yes&matchtype=exact",
+        "stat": "\"a sheet of cloth worn over the body; a cover made of cloth; a bedsheet\". Dictionary — verification only."
+      },
+      {
+        "url": "https://dsal.uchicago.edu/cgi-bin/app/biswas-bengali_query.py?qs=%E0%A6%86%E0%A6%81%E0%A6%9A%E0%A6%B2&searchhws=yes&matchtype=exact",
+        "stat": "\"an expanse of a part or an end of a loin-cloth (esp. one worn by women)\". Dictionary — verification only."
+      },
+      {
+        "url": "https://dsal.uchicago.edu/cgi-bin/app/biswas-bengali_query.py?qs=%E0%A6%86%E0%A6%A1%E0%A7%8D%E0%A6%A1%E0%A6%BE&searchhws=yes&matchtype=exact",
+        "stat": "\"a company of informal and friendly talkers, their meeting-place\". Also checked (not linked): উষ্ণ p.173 (~তা \"heat, warmth\"), ভরসা p.807, দূর p.511."
+      }
+    ],
+    "serp": {
+      "date": "2026-12-23",
+      "method": "scripts/serp-ddg.mjs \"hug day images bengali\" --region in-en parsed nothing (not retried). One WebSearch \"hug day images bengali India\" (US index, 9 links). Five pages profiled with a fetch script. Firecrawl not used.",
+      "top10": [
+        "kr.pinterest.com pin: hug day wishes for wife",
+        "in.pinterest.com pin: romantic hug day wishes",
+        "in.pinterest.com pin: Bengali romantic message ideas",
+        "pinterest.com pin: Hug Day shayari images in Hindi",
+        "craftyartapp.com 99+ Hug Day images",
+        "bengalimasti.com 2026 Bangla hug day SMS, status, pic",
+        "wishutsav.com Hug Day wishes",
+        "en.wikipedia.org National Hugging Day",
+        "instantcopypaste.com Hug Day AI photo editing"
+      ],
+      "readInFull": [
+        "bengalimasti (~1,340 words, 14 img; Bengali SMS/status/quotes; 2026 title, body mentions 2021 and 2024)",
+        "craftyartapp (~4,890 words, 38 img; English designs/templates; \"Free\" image claims)",
+        "wishutsav (~620 words, 0 img tags; wish/poster generator, 2027 date)",
+        "instantcopypaste (~435 words; page now home decor, prompts gone)",
+        "in.pinterest Bengali romantic message pin (~120 words, 3 img)"
+      ],
+      "weakCount": "9 of 9: 4 Pinterest pins with no text, 1 off-intent encyclopedia, 1 dead/redirected page; the 2 Bengali-relevant pages give no font, size or consent advice",
+      "whyTheyRank": "Pinterest image authority and exact \"hug day images\" titles; Bengalimasti on Bangla SMS long-tail; Crafty Art on image volume",
+      "gaps": [
+        "no font weight or size advice for Bengali",
+        "no original lines with Roman and gloss",
+        "no consent note",
+        "year-stamped or dated content"
+      ]
+    },
+    "structuralLimitations": [
+      "SERP from one US-index WebSearch (serp-ddg parsed nothing; 9 results).",
+      "No first-language Bengali reviewer for the 6 lines; words checked in Biswas (DSAL) — dictionaries are verification only. ওম (warmth) was considered but dropped: not in Biswas, and en.wiktionary lists modern ওম as an alternative spelling of ওঁ (warmth sense is Middle Bengali).",
+      "Stroke test is our own: hb-view (HarfBuzz 15.2) PNG at 400 px, pure-Python PNG decode, per-ink-pixel min(horizontal run, vertical run); Bengali greeting vs \"Happy Hug Day\" are different strings; Mina and Atma Regular files only; phone-app compression not tested.",
+      "Negiloni et al. 2018 measured letter recognition on clinic charts, not images.",
+      "No SubhSandesh Hug Day or Bengali usage data; factsUsed empty rather than forced."
+    ],
+    "auditReport": {
+      "passed": [
+        "The post contains at least one claim none of the top 5 pages make",
+        "The angle statement is honestly answerable: \"wins by being the only post that ___\"",
+        "No section closely mirrors a competitor page's structure or framing",
+        "Direct answer in the first 150 words, before any context-setting",
+        "Every H2 section answerable standalone in 2–3 sentences",
+        "Paragraphs 2–3 sentences throughout",
+        "At least one specific number, date, price or named source per H2 section",
+        "One comparison table with real values, 3–5 rows",
+        "FAQ with 8–12 naturally phrased questions",
+        "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
+        "H2s map to the fan-out sub-queries identified in Phase 2",
+        "Target keyword in H1, metaTitle, slug, and first 100 words",
+        "metaTitle 50–60 characters, exact keyword in the first five words (hard cap 70)",
+        "metaTitle differs from the H1, uses one separator, and carries a differentiator no competitor could claim",
+        "No banned booster in metaTitle (Best, Top, Ultimate, Complete Guide, Everything You Need to Know)",
+        "No year-stamp on an evergreen title; no brand suffix; one keyword only",
+        "metaDescription 150–160 characters (hard cap 170)",
+        "metaDescription leads with the answer, carries the keyword near the start and at least one number, and has no CTA cliché",
+        "excerpt under 300 characters",
+        "Exactly one H1; no skipped heading levels",
+        "1,500–1,800 words in contentMarkdown excluding FAQs, no padding",
+        "Slug short, hyphenated, lowercase, no stop words",
+        "Slug is not already taken in Strapi",
+        "3–6 outbound links, all fetched and verified to contain the cited fact",
+        "Every outbound fact passes the \"would it stay without the link\" test",
+        "Zero competitor links",
+        "Wikipedia links: 0–2, entities only",
+        "2–4 internal links with descriptive anchor text, placed after value is established",
+        "Every internal link is a real URL from TEMPLATE_LINKS",
+        "At least 2 sources pass the **subject test** — about siblings / ritual / distance / the language / the platform behaviour, not merely about India or the internet",
+        "At least 1 of those is peer-reviewed or scholarly, and open-access",
+        "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
+        "At most 1 generic context statistic (PIB / TRAI / Census / MEA)",
+        "No source URL appears in more than 2 posts in this batch; no domain in more than 3. **One exception: the date/festival reference** (e.g. a panchang for the festival date and muhurat). Every post in a festival batch may verify the same date — that is a fact-check, not a citation, and it has no cap. It only earns a place in `citation` where the post actually states the time; a post that merely mentions the date keeps it out of `sources` and `citation` entirely.",
+        "Any paywalled citation records that only the abstract was read",
+        "No figure, chart, table or substantial passage reproduced from a source",
+        "Sources list with publication dates, omitted where the source publishes none",
+        "At least one section naming a downside, limit, or case where SubhSandesh loses",
+        "keyTakeaways present, 3–5 bullets, each standalone with a number where possible",
+        "structuredData contains no type the renderer already builds, except an @id-matched enrichment block on <canonicalURL>#post",
+        "The enrichment block carries citation mirroring batchMeta.sources one-to-one, plus about and mentions",
+        "Every sameAs in about/mentions verified against the Wikipedia API with its Wikidata QID paired",
+        "An ItemList is present if the body ranks or numbers things, mirroring the H3s in the same order",
+        "No AggregateRating, Review or HowTo anywhere in structuredData",
+        "article.faqs drives the FAQPage the renderer builds, and matches it exactly",
+        "categorySlug matches a real Strapi category slug",
+        "templateUrls all exist in TEMPLATE_LINKS",
+        "Batch JSON validates against references/article-json-schema.md"
+      ],
+      "failed": [
+        {
+          "item": "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
+          "why": "Structural: facts.md has no Hug Day, Valentine-week or language data and no platform line answers how to make a Bengali image; none was forced. First-hand stroke measurements stand in. Closes when a Hug Day 2027 segment is measured after 12 Feb 2027."
+        },
+        {
+          "item": "At least one table column uses first-party data",
+          "why": "Structural under the strict reading: the table is our own font measurement (first-hand), not facts.md platform data; SubhSandesh holds no per-language usage figures. Closes if language-level usage data is recorded."
+        }
+      ],
+      "honestAssessment": "An answer engine has a reason to cite this page: none of the 9 results on 23 Dec 2026 says anything about how Bengali text should be set on an image, and this post adds a first-hand stroke measurement in 5 open-licence fonts, a peer-reviewed eye-chart finding on Bengali stroke width, and 6 original lines with Roman and gloss. It will not beat Pinterest on image volume, and native review of the lines is still owed."
+    },
+    "generatedAt": "2026-12-23T06:53:08.455Z"
+  }
+}

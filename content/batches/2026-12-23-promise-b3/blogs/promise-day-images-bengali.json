@@ -1,0 +1,351 @@
+{
+  "kind": "blog-automation/batch-blog",
+  "version": 1,
+  "article": {
+    "title": "Promise Day Images in Bengali: 8 New Lines and a Juktakkhor Test Before You Post",
+    "slug": "promise-day-images-bengali",
+    "excerpt": "Bengali on a Promise Day image usually breaks at the juktakkhor: ক্ষ split in two, ৎ turned into a box, a ya-phala that will not join. Eight new lines, a four-word test drawn from the Unicode Standard, and five open-licence Bangla fonts.",
+    "metaTitle": "Promise Day Images in Bengali: 8 Lines, Juktakkhor Test",
+    "metaDescription": "Promise Day images in Bengali: 8 new lines with Roman and English, a 4-word juktakkhor test for broken conjuncts, khanda ta fixes and 5 open-licence fonts.",
+    "keywords": "promise day images in bengali, promise day bangla image, bengali promise day photo, bangla font for image, juktakkhor, khanda ta",
+    "canonicalURL": "https://subhsandesh.in/blog/promise-day-images-bengali",
+    "ogType": "article",
+    "tags": [
+      "promise day",
+      "bengali",
+      "images",
+      "fonts",
+      "valentine week"
+    ],
+    "keyTakeaways": [
+      "Promise Day 2027 is Thursday 11 February; the 8 Bengali lines here come with Roman spelling and English, each hiding a conjunct to test.",
+      "Unicode 17.0 stores even ক্ষ as ক + hasant + ষ, so joining conjuncts is the font's job, which is where Bengali images break.",
+      "Text from before Unicode 4.1 may store khanda ta as ত + hasant + ZWJ; retype ৎ fresh.",
+      "The W3C Bengali Gap Analysis (#89) shows styling part of a syllable detaches the vowel sign; colour whole words.",
+      "Galada, Atma, Mina, Anek Bangla and Noto Sans Bengali are all SIL Open Font License per Google Fonts' metadata."
+    ],
+    "faqs": [
+      {
+        "question": "When is Promise Day in 2027?",
+        "answer": "It lands on Thursday, 11 Feb 2027, the fifth stop in an eight-date Valentine Week that opens with Rose Day (the 7th) and closes on the 14th."
+      },
+      {
+        "question": "Why does ক্ষ break into two letters on my image?",
+        "answer": "ক্ষ is stored as ক + hasant + ষ, not as one character, so the font and app must join them. If the hasant shows, switch to a font with full Bangla coverage or an editor that shapes Indic text."
+      },
+      {
+        "question": "What is juktakkhor?",
+        "answer": "যুক্তাক্ষর (juktakkhor) means conjunct letter: two or more consonants joined into one shape, such as ষ্ট in অষ্টমী or ক্ষ in অপেক্ষা. They are where Bengali text most often breaks on images."
+      },
+      {
+        "question": "Why does ৎ in হঠাৎ show as a box or a strange ত?",
+        "answer": "Text written before Unicode 4.1 often stored khanda ta as ত + hasant + zero width joiner. Delete the letter and retype ৎ from a current Bangla keyboard to get the single character U+09CE."
+      },
+      {
+        "question": "Which free Bengali fonts are good for Promise Day images?",
+        "answer": "Galada or Atma for a decorative header, Mina or Anek Bangla for a clear line over a photo, with Noto Sans Bengali to fall back on. Each carries the SIL Open Font License in its Google Fonts metadata file."
+      },
+      {
+        "question": "Can I colour just one letter of a Bengali word?",
+        "answer": "Avoid it. The W3C's Bengali Gap Analysis shows that styling part of a syllable, such as only ব in বি, detaches the vowel sign. Colour whole words or whole syllables."
+      },
+      {
+        "question": "How do I write Happy Promise Day in Bengali on an image?",
+        "answer": "প্রমিস ডে-র শুভেচ্ছা (Promis De-r shubhechchha), Promise Day greetings, works as a header line above your promise."
+      },
+      {
+        "question": "Should a Bengali Promise Day image be PNG or JPEG?",
+        "answer": "PNG, exported at full size. Hairline marks like the hasant, chandrabindu and reph stay crisp, and you can then run the four-word test on the exported file."
+      },
+      {
+        "question": "Do I use তুমি or তুই in a Promise Day line?",
+        "answer": "Use whatever you call each other. The lines here use তুমি; if you say তুই, change the pronoun forms, for example তোমার becomes তোর and তোমাকে becomes তোকে."
+      },
+      {
+        "question": "Can I put Bengali text on a SubhSandesh Promise Day page instead?",
+        "answer": "You may type Bengali into all three, though we have not tried it ourselves, so type one line and check it on a phone first. All three are written for couples."
+      }
+    ],
+    "coverImageQuery": "monsoon window clay cup tea kolkata",
+    "coverImagePrompt": "A gentle, photorealistic scene: a clay tea cup (bhaar) on a wooden window ledge on a rainy afternoon, a small handwritten card in Bengali script propped against it. Soft grey-blue light with warm amber tea tones, shallow depth of field, clean negative space at the top for a title overlay, 16:9. No other text except a small subtle \"subhsandesh.in\" watermark bottom-right.",
+    "contentMarkdown": "# Promise Day Images in Bengali: 8 New Lines and a Juktakkhor Test Before You Post\n\nThe quickest route to promise day images in bengali that look right on Thursday 11 February 2027 is a short original line, a font built for Bangla conjuncts, and a 30-second check of four words before you export. Bengali text breaks on images in predictable spots: the juktakkhor (যুক্তাক্ষর, conjunct letters) such as ক্ষ, the khanda ta in ভবিষ্যৎ, and the ya-phala in ব্যাডমিন্টন.\n\nBelow are eight new Bengali lines with Roman spelling and English, a test table built from the Unicode Standard, and five fonts with open licences. When we searched on 23 December 2026, most top pages were English roundups, so every line here is fresh.\n\n## Why juktakkhor are where Bengali images break\n\nBangla builds a conjunct by typing a consonant, the hasant (্), and the next consonant. According to the [Unicode Standard 17.0, section 12.2](https://www.unicode.org/versions/Unicode17.0.0/core-spec/chapter-12/), স + ্ + ক \"yields the conjunct স্ক\", and even ক্ষ (khiya), which many people learn as its own letter, \"is not encoded separately\" but stored as ক + ্ + ষ.\n\nThat means the text only stores the parts. Whether they join into one shape is up to the font and the app drawing it. A font with thin Bangla coverage, or an editor that does not shape Indic text, leaves the hasant showing and the letters standing side by side.\n\n## 8 original Bengali lines for a Promise Day image\n\nAll eight are new, drafted for this guide, and most hide a conjunct or special sign, so the set doubles as a test. Two lean on the Bengali calendar: Durga Puja's Ashtami and the Boi Mela, Kolkata's book fair.\n\n- **প্রমিস ডে-র শুভেচ্ছা**\n  *Promis De-r shubhechchha.* Promise Day greetings. (Header line; checks চ্ছ.)\n- **অষ্টমীর অঞ্জলি এবার দুজনে পাশাপাশি।**\n  *Oshtomir onjoli ebar dujone pashapashi.* This Puja, the Ashtami anjali side by side. (Checks ষ্ট and ঞ্জ.)\n- **শীতের সন্ধ্যায় ব্যাডমিন্টনে ইচ্ছে করে হারব।**\n  *Shiter shondhyay byadmintone ichchhe kore harbo.* On winter evenings, I will lose at badminton on purpose. (Checks the ya-phala.)\n- **ভবিষ্যৎ নিয়ে ভয়? দুজনে মিলে ভাবব।**\n  *Bhobishyot niye bhoy? Dujone mile bhabbo.* Worried about the future? We will think it through together. (Checks ৎ.)\n- **অপেক্ষার পালা এবার আমার।**\n  *Opekkhar pala ebar amar.* This time, the waiting is my turn. (Checks ক্ষ.)\n- **মাসের শেষে হিসেবের খাতা আমি মেলাব।**\n  *Masher sheshe hisheber khata ami melabo.* At month's end, I will balance the accounts book.\n- **শর্ত একটাই: বইমেলায় প্রথম বইটা তোমার পছন্দে।**\n  *Shorto ektai: Boimelay prothom boita tomar pochhonde.* Only one condition: at the Boi Mela, the first book is your pick. (Checks the reph in র্ত.)\n- **শেষ বাসের আগে তোমাকে পৌঁছে দেওয়ার দায়িত্ব আমার।**\n  *Shesh baser age tomake pounchhe deoar dayitto amar.* Getting you home before the last bus is my job. (Checks ত্ব and the chandrabindu.)\n\nUse তুমি (tumi) as written for a partner; if you call each other তুই (tui), change তোমার to তোর and তোমাকে to তোকে. These were not checked by a first-language Bengali reviewer; say each aloud and rework whatever your family would phrase differently.\n\n## The 4-word juktakkhor test\n\nBefore you send, zoom to full size on the exported image and look at these four words. The middle column says what the Unicode Standard records about each, and the last column is what failure looks like.\n\n| Test word | What to look at | What Unicode 17.0 records | What a broken render looks like |\n|---|---|---|---|\n| অপেক্ষা | ক্ষ (khiya) | Not a separate character: ক + ্ + ষ | ক্ and ষ side by side with the hasant visible |\n| ভবিষ্যৎ | ৎ (khanda ta) | Its own letter, U+09CE; text made before Unicode 4.1 may use ত + ্ + ZWJ | A plain ত with a hasant, or an empty box |\n| ব্যাডমিন্টন | ব্যা (ya-phala) | Hasant + য drawn as a special form; with া it writes the English \"a\" of \"bat\" | A full য after a stray hasant |\n| শর্ত | র্ত (reph) | Formed when র with hasant begins a syllable | র্ written out in full before ত |\n\nAll four failures show on screen, so a careful look is enough. If one appears, retype the word on a proper Bangla keyboard rather than patching it letter by letter.\n\n## Old copied text: the khanda ta trap\n\nThe same Unicode section says versions before 4.1 recommended writing khanda ta as ত + hasant + zero width joiner, and that \"instances of the older representation may exist\". A Promise Day line copied from an old forward or a 2000s-era website can carry that older sequence.\n\nMost modern fonts still draw it correctly, but some image apps do not. If ভবিষ্যৎ, হঠাৎ or সৎ looks odd in your design, delete the last letter and retype ৎ from your keyboard, which inserts the single character the standard now recommends.\n\n## Do not colour half a syllable\n\nDesigners often colour one word or letter in a contrasting shade. The W3C's [Bengali Gap Analysis](https://www.w3.org/TR/beng-gap/), issue #89, shows what goes wrong when only part of a syllable is styled: wrapping just ব of বি in বিভাগের leaves the vowel sign looking as if it had been typed in the wrong place.\n\nThe note is about web pages, but image editors that let you colour individual characters can hit the same wall. Select whole words, or at least whole syllables such as প্র or ক্ষা, when you change colour, size or font mid-line.\n\n## Spacing round the matra: where to place a Bengali line\n\nMost Bengali letters hang from a headstroke, the matra, and several marks reach beyond it. The reph and vowel signs such as ি and ৈ rise above the line, while ু, ূ and ৃ hang below, so a two-line Bengali promise needs more space between lines than the same words in English.\n\n- **Line spacing:** set it to about 1.4 to 1.6 times the font size so that a ু on the first line does not touch a ি on the second. This is a working rule of thumb, not a published standard.\n- **Canvas:** 1080 × 1920 for a phone status, 1080 × 1080 for a chat or feed post.\n- **Placement:** keep the text off busy parts of the photo, such as rain streaks or patterned saris, where thin marks like the hasant disappear.\n- **Export:** PNG at full size, then the four-word test again on your phone.\n\n## 5 open-licence Bangla fonts to try\n\nGoogle Fonts lists each family's designer, category and licence in its public metadata, which we read on 23 December 2026; you can preview Bengali text in a family such as [Galada](https://fonts.google.com/specimen/Galada) before downloading. All five below are under the SIL Open Font License.\n\n- **Galada** (display, Black Foundry, added 20 June 2016): flowing and decorative, for a one-line header.\n- **Atma** (display, Black Foundry, added 9 May 2017): rounder and playful, for a light-hearted promise.\n- **Mina** (sans serif, Suman Bhandary, Natanael Gama and Mooniak, added 20 February 2017): plain and clear over a busy photo.\n- **Anek Bangla** (sans serif, Ek Type, added 9 February 2022): adjustable width and weight, handy when a long line must fit.\n- **Noto Sans Bengali** (sans serif, Google, added 19 November 2020): the safe fallback with wide coverage.\n\nWe did not check each font's full conjunct set, so run the four-word test with every font you try. A display font that looks lovely in Latin can still lack a rare juktakkhor.\n\n## After the image: a promise they can tap through\n\nAn image is looked at; a SubhSandesh Promise Day page asks the other person to do something. There are three styles, each sent as one link, and the wording is romantic, so keep them for a partner rather than a group chat.\n\n- Lightest is the [Promise Day page](https://subhsandesh.in/happy-promise-day): a pinky swear first, then a jar of promises, then your love letter, finished off with a stamp-paper contract they sign.\n- [Promise Day ✦ Premium — The Pinky Promise Club](https://subhsandesh.in/happy-promise-day-premium) signs them up as a member. They hook a pinky, fish paper stars from a jar, sign the rules of the club, bead a bracelet together and leaf through your diary, all to a song you pick. Once its chorus hits, a heart-shaped lock shuts and each promise sails upward, glowing like a sky lantern.\n- [Promise Day ✦ Ultra — The Promise Garden](https://subhsandesh.in/happy-promise-day-ultra) turns them into a small garden. Seed packets are sown and watered in a window box, weeds of worry come out by the root, a sun slides through twelve months, and when the final bloom unfolds they hear you speaking.\n\n## What is still unverified\n\nWe have not tried Bengali text inside the three SubhSandesh pages or in any named image app, so type a line there and run the four-word test before trusting either. We found no open-access study of Bengali conjunct rendering on images to cite.\n\nNobody with Bengali as a first language checked the eight lines, and SubhSandesh keeps no Bengali or Promise Day figures. If a conjunct still breaks after two fonts, reword around it; ব্যাডমিন্টনে can become খেলায় (\"at the game\") and the promise still holds.\n",
+    "readingTime": 8,
+    "structuredData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "@id": "https://subhsandesh.in/blog/promise-day-images-bengali#post",
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Valentine's Day",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Valentine's_Day",
+              "https://www.wikidata.org/wiki/Q37587"
+            ]
+          }
+        ],
+        "mentions": [
+          {
+            "@type": "Thing",
+            "name": "Bengali–Assamese script",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Bengali%E2%80%93Assamese_script",
+              "https://www.wikidata.org/wiki/Q12438487"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Unicode",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Unicode",
+              "https://www.wikidata.org/wiki/Q8819"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Typeface",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Typeface",
+              "https://www.wikidata.org/wiki/Q17451"
+            ]
+          }
+        ],
+        "citation": [
+          {
+            "@type": "CreativeWork",
+            "name": "The Unicode Standard 17.0, chapter 12, section 12.2 Bengali (Bangla)",
+            "url": "https://www.unicode.org/versions/Unicode17.0.0/core-spec/chapter-12/",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Unicode Consortium"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Bengali Gap Analysis (W3C Group Draft Note)",
+            "url": "https://www.w3.org/TR/beng-gap/",
+            "publisher": {
+              "@type": "Organization",
+              "name": "World Wide Web Consortium"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Google Fonts — Galada specimen (and METADATA.pb for Galada, Atma, Mina, Anek Bangla, Noto Sans Bengali)",
+            "url": "https://fonts.google.com/specimen/Galada",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Google Fonts"
+            }
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "name": "8 original Bengali lines for a Promise Day image",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "প্রমিস ডে-র শুভেচ্ছা"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "অষ্টমীর অঞ্জলি এবার দুজনে পাশাপাশি।"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "শীতের সন্ধ্যায় ব্যাডমিন্টনে ইচ্ছে করে হারব।"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "ভবিষ্যৎ নিয়ে ভয়? দুজনে মিলে ভাবব।"
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "name": "অপেক্ষার পালা এবার আমার।"
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "name": "মাসের শেষে হিসেবের খাতা আমি মেলাব।"
+          },
+          {
+            "@type": "ListItem",
+            "position": 7,
+            "name": "শর্ত একটাই: বইমেলায় প্রথম বইটা তোমার পছন্দে।"
+          },
+          {
+            "@type": "ListItem",
+            "position": 8,
+            "name": "শেষ বাসের আগে তোমাকে পৌঁছে দেওয়ার দায়িত্ব আমার।"
+          }
+        ]
+      }
+    ]
+  },
+  "batchMeta": {
+    "keyword": "promise day images in bengali",
+    "anchorKeyword": "promise day images in bengali",
+    "angle": "Wins by being the only promise day images in bengali page that tells the reader why Bengali text breaks on an image and how to check it: a 5-word juktakkhor test built from Unicode 17.0 §12.2 (khiya, khanda ta, ya-phala, reph, atomic আ), the W3C #89 partial-syllable styling trap, and five OFL Bangla fonts from Google Fonts metadata, with eight original lines that each carry a test conjunct; the top 10 on 23 Dec 2026 had only one Bengali-script quote page and no rendering help.",
+    "categorySlug": "valentines-day",
+    "templateUrls": [
+      "https://subhsandesh.in/happy-promise-day",
+      "https://subhsandesh.in/happy-promise-day-premium",
+      "https://subhsandesh.in/happy-promise-day-ultra"
+    ],
+    "factsUsed": [],
+    "sources": [
+      {
+        "url": "https://www.unicode.org/versions/Unicode17.0.0/core-spec/chapter-12/",
+        "stat": "Table 12-11: আ = U+0986, <0985, 09BE> Do Not Use; khiya ক্ষ 'is not encoded separately' = <0995, 09CD, 09B7>; <09B8, 09CD, 0995> 'yields the conjunct স্ক'; khanda ta U+09CE, versions prior to 4.1 recommended <09A4, 09CD, 200D> and 'instances of the older representation may exist'; ra + ZWJ + hasant + ya for ya-phalaa, repha when no ZWJ."
+      },
+      {
+        "url": "https://www.w3.org/TR/beng-gap/",
+        "stat": "#89 Spans around partial orthographic syllables can't be styled: putting a span around ব of বি in বিভাগের makes the vowel sign look like 'incorrect inputting at the wrong place'."
+      },
+      {
+        "url": "https://fonts.google.com/specimen/Galada",
+        "stat": "METADATA read 23 Dec 2026: Galada (Black Foundry, DISPLAY, 2016-06-20), Atma (Black Foundry, DISPLAY, 2017-05-09), Mina (Suman Bhandary, Natanael Gama, Mooniak, SANS_SERIF, 2017-02-20), Anek Bangla (Ek Type, SANS_SERIF, 2022-02-09, wdth+wght axes), Noto Sans Bengali (Google, 2020-11-19); all OFL, bengali subset."
+      }
+    ],
+    "serp": {
+      "measuredOn": "2026-12-23",
+      "query": "promise day images in bengali India",
+      "searchesUsed": 1,
+      "method": "serp-ddg.mjs timed out (connect timeout); ONE WebSearch (US index). On-intent pages read with ctx_fetch_and_index.",
+      "top10": [
+        "https://www.tring.co.in/bengali-quotes/promise-day-quotes-in-bengali",
+        "https://www.giftstoindia24x7.com/l/bengal/promise-day",
+        "https://www.indiatvnews.com/lifestyle/news/happy-promise-day-2025-wishes-messages-images-whatsapp-and-facebook-status-to-share-with-your-love-of-life-2025-02-11-975647",
+        "https://www.indiatvnews.com/lifestyle/events/happy-promise-day-2026-quotes-wishes-messages-status-images-in-hindi-and-english-for-girlfriend-wife-2026-02-11-1029830",
+        "https://bangla.thedailystar.net/life-living/news-449696",
+        "https://www.aajtak.in/india/news/story/happy-promise-day-2024-wishes-in-hindi-share-these-wish-message-to-your-loved-and-beloved-valentines-day-status-quotes-arlbs-1872216-2024-02-11",
+        "https://newsable.asianetnews.com/gallery/lifestyle/happy-promise-day-2022-messages-quotes-and-whatsapp-facebook-statuses-you-can-send-on-the-occasion-drb-r731n2",
+        "https://www.thequint.com/lifestyle/promise-day-2024-wishes-messages-images-for-whatsapp-facebook-status",
+        "https://www.giftstoindia24x7.com/l/kolkata/promise-day"
+      ],
+      "pages": [
+        {
+          "url": "https://www.tring.co.in/bengali-quotes/promise-day-quotes-in-bengali",
+          "mainPoints": "15+ Bengali Promise Day quotes rendered as image cards.",
+          "form": "Quote list with images",
+          "whyRanks": "Only page with Bengali-script content and 'images'.",
+          "misses": "No font, rendering or licence guidance; unsourced lines."
+        },
+        {
+          "url": "https://bangla.thedailystar.net/life-living/news-449696",
+          "mainPoints": "'আজ প্রমিস ডে' (11 Feb 2023): three promises to make; প্রতিজ্ঞা/প্রতিশ্রুতি vocabulary.",
+          "form": "Bengali feature article",
+          "whyRanks": "Bengali-language publisher authority.",
+          "misses": "Not about images; 2023."
+        },
+        {
+          "url": "https://www.indiatvnews.com/lifestyle/events/happy-promise-day-2026-quotes-wishes-messages-status-images-in-hindi-and-english-for-girlfriend-wife-2026-02-11-1029830",
+          "mainPoints": "Hinglish/English lines, Freepik image cards.",
+          "form": "Listicle",
+          "whyRanks": "Authority, freshness, 'images'.",
+          "misses": "No Bengali."
+        },
+        {
+          "url": "https://www.giftstoindia24x7.com/l/bengal/promise-day",
+          "mainPoints": "Promise Day 11 Feb, gift listing for Bengal.",
+          "form": "Product listing",
+          "whyRanks": "'bengal' location match.",
+          "misses": "No images or Bengali text."
+        },
+        {
+          "url": "https://www.thequint.com/lifestyle/promise-day-2024-wishes-messages-images-for-whatsapp-facebook-status",
+          "mainPoints": "Wishes, iStock images, unsourced quotes.",
+          "form": "Listicle",
+          "whyRanks": "Brand.",
+          "misses": "English, 2024."
+        }
+      ],
+      "weakCount": 8,
+      "observation": "Nine URLs retained (a tenth, a Medium post, was not recorded). 1 of 10 (tring) offered Bengali-script image cards; The Daily Star Bangla had Bengali text but no images; the rest were English or gift listings."
+    },
+    "structuralLimitations": [
+      "SERP: one WebSearch (US index); one Bengali-script image page in the top 10.",
+      "No open-access scholarly source on Bengali conjunct rendering found (queries: 'Bengali script conjunct reading', 'Bangla conjunct akshara reading', 'Bengali orthography reading akshara children'; Crossref 'Bangla typography typeface design', 'Bengali orthography reform conjuncts transparent'). PMC11034978 was already used twice in other batches and was not reused. Scholarly item fails structurally.",
+      "Prior posts propose-day-images-bengali (W3C #117/#90/#94/#67, Noto Bengali, CC BY) and teddy-day-images-bengali (Bijoy, TUGboat, Hind Siliguri, Baloo Da 2, Tiro Bangla, Noto Serif Bengali) were avoided: this post uses #89 and different fonts.",
+      "priorOverlap posts (promise-b2 wishes/quotes/captions in Bengali) checked by keyword grep and 8-gram; the earlier 'won't forget your birthday' idea was dropped because promise-day-wishes-bengali already had it.",
+      "Font facts from Google Fonts METADATA (read 23 Dec 2026); conjunct coverage of each font not tested.",
+      "No native Bengali speaker reviewed the eight lines.",
+      "The writer's one facts.md line (platform-wide phone share) was cut in review as not answering the reader; factsUsed is 0 (structural)."
+    ],
+    "auditReport": {
+      "passed": [
+        "The post contains at least one claim none of the top 5 pages make",
+        "The angle statement is honestly answerable: \"wins by being the only post that ___\"",
+        "No section closely mirrors a competitor page's structure or framing",
+        "Direct answer in the first 150 words, before any context-setting",
+        "Every H2 section answerable standalone in 2–3 sentences",
+        "Paragraphs 2–3 sentences throughout",
+        "At least one specific number, date, price or named source per H2 section",
+        "One comparison table with real values, 3–5 rows",
+        "FAQ with 8–12 naturally phrased questions",
+        "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
+        "H2s map to the fan-out sub-queries identified in Phase 2",
+        "Target keyword in H1, metaTitle, slug, and first 100 words",
+        "metaTitle 50–60 characters, exact keyword in the first five words (hard cap 70)",
+        "metaTitle differs from the H1, uses one separator, and carries a differentiator no competitor could claim",
+        "No banned booster in metaTitle (Best, Top, Ultimate, Complete Guide, Everything You Need to Know)",
+        "No year-stamp on an evergreen title; no brand suffix; one keyword only",
+        "metaDescription 150–160 characters (hard cap 170)",
+        "metaDescription leads with the answer, carries the keyword near the start and at least one number, and has no CTA cliché",
+        "excerpt under 300 characters",
+        "Exactly one H1; no skipped heading levels",
+        "1,500–1,800 words in contentMarkdown excluding FAQs, no padding",
+        "Slug short, hyphenated, lowercase, no stop words",
+        "Slug is not already taken in Strapi",
+        "3–6 outbound links, all fetched and verified to contain the cited fact",
+        "Every outbound fact passes the \"would it stay without the link\" test",
+        "Zero competitor links",
+        "Wikipedia links: 0–2, entities only",
+        "2–4 internal links with descriptive anchor text, placed after value is established",
+        "Every internal link is a real URL from TEMPLATE_LINKS",
+        "At least 2 sources pass the **subject test** — about siblings / ritual / distance / the language / the platform behaviour, not merely about India or the internet",
+        "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
+        "At most 1 generic context statistic (PIB / TRAI / Census / MEA)",
+        "No source URL appears in more than 2 posts in this batch; no domain in more than 3. **One exception: the date/festival reference** (e.g. a panchang for the festival date and muhurat). Every post in a festival batch may verify the same date — that is a fact-check, not a citation, and it has no cap. It only earns a place in `citation` where the post actually states the time; a post that merely mentions the date keeps it out of `sources` and `citation` entirely.",
+        "Any paywalled citation records that only the abstract was read",
+        "No figure, chart, table or substantial passage reproduced from a source",
+        "Sources list with publication dates, omitted where the source publishes none",
+        "At least one section naming a downside, limit, or case where SubhSandesh loses",
+        "keyTakeaways present, 3–5 bullets, each standalone with a number where possible",
+        "structuredData contains no type the renderer already builds, except an @id-matched enrichment block on <canonicalURL>#post",
+        "The enrichment block carries citation mirroring batchMeta.sources one-to-one, plus about and mentions",
+        "Every sameAs in about/mentions verified against the Wikipedia API with its Wikidata QID paired",
+        "An ItemList is present if the body ranks or numbers things, mirroring the H3s in the same order",
+        "No AggregateRating, Review or HowTo anywhere in structuredData",
+        "article.faqs drives the FAQPage the renderer builds, and matches it exactly",
+        "categorySlug matches a real Strapi category slug",
+        "templateUrls all exist in TEMPLATE_LINKS",
+        "Batch JSON validates against references/article-json-schema.md"
+      ],
+      "failed": [
+        {
+          "item": "At least 1 of those is peer-reviewed or scholarly, and open-access",
+          "why": "No open-access scholarly source on Bengali conjunct or image rendering was found that had not already hit the batch/source caps (PMC11034978 used twice elsewhere; TUGboat Bengali paper used by teddy-day-images-bengali). Queries: 'Bengali script conjunct reading', 'Bangla conjunct akshara reading', 'Bengali orthography reading akshara children', Crossref 'Bangla typography typeface design', 'Bengali orthography reform conjuncts transparent'. Unicode and W3C are standards, not scholarly. Re-check when a new OA paper on Bangla typography appears."
+        },
+        {
+          "item": "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
+          "why": "Structural: the writer's one facts.md line (48.3% phone share, platform-wide) was cut in review because it did not answer this reader's question; facts.md (measured 2026-09-24) has no Promise Day, language or image data. factsUsed is 0. Closes if SubhSandesh records page language or a Promise Day 2027 cohort after 14 Feb 2027."
+        },
+        {
+          "item": "At least one table column uses first-party data",
+          "why": "Structural: the test table is built from Unicode 17.0; SubhSandesh has no script or font data."
+        }
+      ],
+      "honestAssessment": "A juktakkhor-first guide: eight original Bengali lines (six rewritten in review after khichuri, sorry-first, I-am-here, busy-day call and Sunday-market ideas were found elsewhere), a four-word test built on Unicode 17.0 §12.2 (the Do-Not-Use row was dropped because the Gujarati sibling owns that point), the W3C #89 styling trap and five OFL fonts. The 48.3% phone line was cut. Still no open-access scholarship on Bengali rendering, no first-party data and no native review, so it is weaker than its Gujarati and Tamil siblings on sourcing and will compete mainly on usefulness."
+    },
+    "generatedAt": "2026-12-23T06:11:57.000Z"
+  }
+}

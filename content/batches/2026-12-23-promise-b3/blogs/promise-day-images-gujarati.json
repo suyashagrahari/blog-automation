@@ -1,0 +1,356 @@
+{
+  "kind": "blog-automation/batch-blog",
+  "version": 1,
+  "article": {
+    "title": "Promise Day Images Gujarati: 6 New Lines, 5 Fonts and the Settings That Keep Gujarati Script Intact",
+    "slug": "promise-day-images-gujarati",
+    "excerpt": "Make a Promise Day image in Gujarati script that survives a phone screen: six original lines with Roman and English, five open-licence Gujarati fonts from Google Fonts' own metadata, frame sizes, and the two rendering traps the W3C records for Gujarati.",
+    "metaTitle": "Promise Day Images Gujarati: Lines, Fonts and Safe Sizes",
+    "metaDescription": "Promise Day images in Gujarati: 6 original lines in script, Roman and English, 5 open-licence Gujarati fonts, and 2 W3C-recorded rendering traps to avoid.",
+    "keywords": "promise day images gujarati, promise day image in gujarati, gujarati promise day photo, gujarati font for image, happy promise day gujarati, વચન",
+    "canonicalURL": "https://subhsandesh.in/blog/promise-day-images-gujarati",
+    "ogType": "article",
+    "tags": [
+      "promise day",
+      "gujarati",
+      "images",
+      "fonts",
+      "valentine week"
+    ],
+    "keyTakeaways": [
+      "Promise Day 2027 is Thursday 11 February; on 23 December 2026 none of the 10 search results we checked offered a Gujarati-script Promise Day image.",
+      "All 5 Gujarati fonts compared here (Shrikhand, Farsan, Hind Vadodara, Mukta Vaani, Noto Sans Gujarati) are SIL Open Font License per Google Fonts' metadata.",
+      "The W3C's May 2025 Gujarati Gap Analysis records 2 traps for decorated text: an enlarged first letter that is hard to align (#84) and underlines that clash with vowel signs (#90).",
+      "Unicode 17.0 lists આ as one character (U+0A86); building it from અ + ા is marked 'Do Not Use' and can break in another font.",
+      "A 1080 × 1920 PNG with two short Gujarati lines in the middle third survives a phone status better than a long caption."
+    ],
+    "faqs": [
+      {
+        "question": "When is Promise Day 2027?",
+        "answer": "Mark Thursday, 11 Feb 2027. Promise Day is date number five in a Valentine Week of eight dates, 7 to 14 Feb."
+      },
+      {
+        "question": "What is the Gujarati word for promise?",
+        "answer": "વચન (vachan) is the everyday Gujarati word for a promise. A phrase like નાનું વચન, પાકું વચન (a small promise, a firm promise) uses it twice and fits neatly on an image."
+      },
+      {
+        "question": "Which free Gujarati font should I use on a Promise Day image?",
+        "answer": "For a short headline, Shrikhand or Farsan; for the promise itself, Hind Vadodara or Mukta Vaani. Google Fonts' metadata lists all four under the SIL Open Font License, read on 23 December 2026."
+      },
+      {
+        "question": "Can I make the first Gujarati letter big, like a drop cap?",
+        "answer": "Enlarge the whole first word instead. The W3C's Gujarati Gap Analysis (issue #84) records that aligning an enlarged initial needs CSS that only Safari supports, and a lone big letter can leave its vowel sign stranded."
+      },
+      {
+        "question": "Can I underline a Gujarati line on an image?",
+        "answer": "Better not. Gujarati matras can rise over or dip under a word, and the W3C notes underlines have to clear them and that browsers handle this unevenly. Use size or colour for emphasis."
+      },
+      {
+        "question": "What size should a Promise Day image be for a phone status?",
+        "answer": "1080 × 1920 pixels, a 9:16 frame that matches an upright phone screen. Keep the Gujarati line to two short lines in the middle third so on-screen bars do not cover it."
+      },
+      {
+        "question": "Should I add English or Roman letters under the Gujarati?",
+        "answer": "Only if the image is going to relatives who grew up reading English. Gnanadesikan's 2021 paper argues readers are drawn to their first script anyway, so keep the Roman line small and the Gujarati line large."
+      },
+      {
+        "question": "Is PNG or JPEG better for a Gujarati text image?",
+        "answer": "PNG. It keeps thin vowel signs and conjunct edges sharp, and once exported the shapes no longer depend on the recipient's phone fonts."
+      },
+      {
+        "question": "Can I use photos from news-site Promise Day galleries?",
+        "answer": "Not safely. Several image pages in this keyword's results credit their pictures to stock agencies, which license them for a fee. Your own photo is the safe choice."
+      },
+      {
+        "question": "Is there a Gujarati Promise Day page I can send instead of an image?",
+        "answer": "SubhSandesh's three Promise Day pages take your own words, but we have not tested how each renders Gujarati script, so type a line and preview it on a phone before sending."
+      }
+    ],
+    "coverImageQuery": "handwritten gujarati note tea cup",
+    "coverImagePrompt": "A warm, photorealistic close-up of a small cream card propped against a steel cup of masala tea on a wooden table, with a short handwritten line in Gujarati script on the card. Soft morning window light, shallow depth of field, clean negative space at the top for a title overlay, 16:9. No other text except a small subtle \"subhsandesh.in\" watermark bottom-right.",
+    "contentMarkdown": "# Promise Day Images Gujarati: 6 New Lines, 5 Fonts and the Settings That Keep Gujarati Script Intact\n\nWith Promise Day 2027 on a Thursday, 11 February, the best promise day images gujarati readers will get are ones you make yourself: one short original line typed in Unicode Gujarati, set in an open-licence Gujarati font, laid over your own photo and exported as a PNG. Below are six new lines with Roman spelling and English, five fonts checked against Google Fonts' own metadata, and the two rendering traps the W3C records for the script.\n\nReady-made picture galleries for the day are almost all in English or Hindi. A Gujarati line has to be made, so this guide covers making it well.\n\n## What the search results showed on 23 December 2026: no Gujarati-script image page\n\nWe ran one search for this keyword on 23 December 2026 (a US-index web search, because our India-region tool timed out). Of the 10 results we checked, none carried a Promise Day line in Gujarati script. Five were English roundups from news sites, four were gift-delivery listings for Gujarat towns, and one was a stock-photo page.\n\nThe roundups do some things well: a date in the first paragraph, a batch of picture cards, and lines short enough for a status. They also share gaps. Each image is credited to a stock agency rather than made, several pages still carry a 2024 or 2025 year in the title, and none explains what to do if your Gujarati text comes out broken.\n\n## 6 original Gujarati lines for a Promise Day image\n\nEach of these six was drafted fresh for this guide and kept short enough for one or two lines on a phone frame. Each promises something small and keepable rather than \"forever\", because a promise someone can watch you keep lands better than one they can only hope about.\n\n- **પ્રોમિસ ડે મુબારક**\n  *Promis De mubarak.* Happy Promise Day. (Use as the top line; મુબારક is the same greeting word as in the New Year wish સાલ મુબારક.)\n- **મુસાફરીમાં થેપલાનો ડબ્બો હું ભરીશ.**\n  *Musafarima theplano dabbo hu bharish.* On every trip, I will pack the thepla tin.\n- **તારાં ચશ્માં ખોવાય તો હું શોધી આપીશ.**\n  *Taraa chashmaa khovay to hu shodhi aapish.* If your glasses go missing, I will find them.\n- **નાનું વચન, પાકું વચન.**\n  *Nanu vachan, paku vachan.* A small promise, a firm promise.\n- **નવરાત્રિમાં છેલ્લો ગરબો તારી સાથે.**\n  *Navratrima chhello garbo tari saathe.* At Navratri, the last garba is with you.\n- **તારી સાથે, રોજ થોડું થોડું.**\n  *Tari saathe, roj thodu thodu.* With you, a little every day.\n\nવચન (vachan) is the plain Gujarati word for a promise; પાકું (paku) means ripe and, in everyday speech, firm or settled, which is why it pairs well with it. These lines were not checked by a first-language Gujarati reviewer, so read them aloud once and adjust the wording to the way your family actually talks.\n\n## 5 open-licence fonts with Gujarati glyphs, from Google Fonts' own metadata\n\nA font for an image needs two things: Gujarati glyphs and a licence that lets you use it. Each of the five below carries the SIL Open Font License (OFL), according to the METADATA files in Google Fonts' public repository, which we read on 23 December 2026 (for example, the [Shrikhand metadata file](https://github.com/google/fonts/blob/main/ofl/shrikhand/METADATA.pb) lists its designer, OFL licence and the Gujarati subset).\n\n| Font | Google Fonts category | Designer | Added to Google Fonts | Where it suits on an image |\n|---|---|---|---|---|\n| Shrikhand | Display | Jonny Pinhorn | 20 June 2016 | The 3-word top line, large |\n| Farsan | Display | Pooja Saxena | 20 June 2016 | A playful line on a plain background |\n| Hind Vadodara | Sans serif | Indian Type Foundry | 9 September 2015 | The main promise line over a busy photo |\n| Mukta Vaani | Sans serif | Ek Type | 15 June 2016 | Two-line promises that must stay readable small |\n| Noto Sans Gujarati | Sans serif | Google | 19 November 2020 | A plain fallback when an app offers nothing else |\n\nPair one display font with one sans serif and stop there. Shrikhand's heavy strokes look good at headline size but close up when shrunk, so keep the longer promise line in Hind Vadodara or Mukta Vaani.\n\n## 2 rendering traps the W3C records for Gujarati\n\nThe W3C's [Gujarati Gap Analysis](https://www.w3.org/TR/gujr-gap/), published by the W3C on 31 May 2025 as a draft note, lists where Gujarati text still breaks in browsers and e-books. Two of its issues apply directly to anyone decorating a line.\n\nIssue #84 is about the big decorative first letter, the drop cap. The note says lining an enlarged initial up with the lines beside it needs dedicated CSS properties that only Safari supports, behind a prefix, and that the rules for Indian scripts are not yet clear. On an image, enlarge the whole first word, such as પ્રોમિસ, rather than a single letter with its vowel sign left hanging.\n\nIssue #90 is about underlines. Gujarati vowel signs can sit above or below the main body of the letters, and an underline has to clear them; the note records browsers handling this differently. On an image, skip underlines entirely and use size or colour for emphasis instead.\n\n## Typing it right: Unicode 17.0 says આ is one character, not અ + ા\n\nSome Gujarati vowel letters look like two pieces stuck together. The [Unicode Standard 17.0, chapter 12, section 12.4](https://www.unicode.org/versions/Unicode17.0.0/core-spec/chapter-12/) is explicit that they are single characters: આ is U+0A86, and the sequence અ followed by the ા sign is listed under \"Do Not Use\", as are look-alike pairs for એ, ઐ, ઓ and ઔ.\n\nText built the wrong way can look fine in one font and break in another, which matters when you paste a line from a chat into an image editor. Type the line yourself on a phone's Gujarati keyboard, then paste it straight into the editor in one go.\n\n## Gujarati first, Roman second: what a grapholinguistics paper says about the eye\n\nMany Gujarati families now span Ahmedabad and Leicester or New Jersey, and cousins raised abroad often read Roman letters more easily than Gujarati. Amalia Gnanadesikan's paper [\"S1: The Native Script Effect\"](https://www.fluxus-editions.fr/gla4-gnan.php) (Grapholinguistics and Its Applications, vol. 4, 2021) argues that the first script a person learns behaves like a first language: it reads itself, while a later-learned script has to be read on purpose.\n\nHer worked examples show the eye of a Roman-script reader being pulled to the Romanised line even when the native-script text beside it is larger. For a mixed family that suggests a practical split: make the Gujarati line the big one for Gujarati readers, and add a small Roman line underneath only if the image is going to relatives who grew up reading English. The Roman line will be found either way, so it never needs to be large.\n\n## Frame sizes: 1080 × 1920, 1080 × 1350 or 1080 × 1080\n\nPick the frame before the font size, because the frame decides how many Gujarati words fit on a line. These three pixel sizes match an upright phone screen (9:16), a tall feed post (4:5) and a square (1:1).\n\n- **1080 × 1920 (9:16):** a status or story. Keep the promise to two lines of no more than four words each, centred in the middle third so the top bar and reply box do not cover it.\n- **1080 × 1350 (4:5):** a feed post. Room for the header, one promise and a small Roman line.\n- **1080 × 1080 (1:1):** a family-group forward. One line only, because group chats show a cropped preview first.\n\nExport as PNG rather than JPEG. PNG keeps the edges of thin Gujarati vowel signs crisp, and once exported the shapes are frozen, so the recipient's phone fonts no longer matter.\n\n## Backgrounds: your own photo first\n\nThe safest background is one you took: two cups of tea, a hand holding a pinky out, a window at dusk. You own it, and it says more than a stock heart ever will.\n\nIf you use someone else's photo, read the licence on the page where you found it, not a copy on a gallery site. Several image pages in this keyword's results credit their pictures to paid stock agencies, which are not free to reuse.\n\n## Pinky, stars or seeds: a Promise Day page that unfolds in steps\n\nA picture holds a single line. If you want the promise to unfold in steps, SubhSandesh has three Promise Day designs, each opened from one shared link. Their wording assumes a romantic partner, so keep them for that person rather than the family group.\n\n- Quickest to open is the [Promise Day page](https://subhsandesh.in/happy-promise-day): pinkies lock, promises tumble out of a jar, and a love letter from you that ends with their signature, stamp-paper style, as if it were a contract.\n- [Promise Day ✦ Premium — The Pinky Promise Club](https://subhsandesh.in/happy-promise-day-premium) gives them more to do: a pinky hook with you, paper stars fished out of a jar, each folded around a promise, a set of club rules that need their signature, beads to string into a bracelet, then the pages of your diary. The finale is timed to music you choose: on its chorus a love lock fastens, then every promise floats off, lit like a lantern.\n- [Promise Day ✦ Ultra — The Promise Garden](https://subhsandesh.in/happy-promise-day-ultra) hands them one seed packet per promise; they sow and water a windowsill planter, tug out the worry-weeds, pull the sun across a whole year, and your voice is waiting inside the final bloom.\n## What this guide could not check\n\nWe did not test how any image app or any of the three SubhSandesh pages renders Gujarati script, so type one line into each and look before you rely on it. The font table covers licence and style only; we did not measure how small each font stays readable.\n\nThe six lines had no native-speaker review, and there is no Promise Day usage data in SubhSandesh's own figures. If your recipient reads Gujarati best on paper, a handwritten card photographed in daylight beats every font here.\n",
+    "readingTime": 8,
+    "structuredData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "@id": "https://subhsandesh.in/blog/promise-day-images-gujarati#post",
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Valentine's Day",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Valentine's_Day",
+              "https://www.wikidata.org/wiki/Q37587"
+            ]
+          }
+        ],
+        "mentions": [
+          {
+            "@type": "Thing",
+            "name": "Gujarati script",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Gujarati_script",
+              "https://www.wikidata.org/wiki/Q733944"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Unicode",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Unicode",
+              "https://www.wikidata.org/wiki/Q8819"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Typeface",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Typeface",
+              "https://www.wikidata.org/wiki/Q17451"
+            ]
+          }
+        ],
+        "citation": [
+          {
+            "@type": "CreativeWork",
+            "name": "Gujarati Gap Analysis (W3C Group Draft Note, 31 May 2025)",
+            "url": "https://www.w3.org/TR/gujr-gap/",
+            "datePublished": "2025-05-31",
+            "publisher": {
+              "@type": "Organization",
+              "name": "World Wide Web Consortium"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "The Unicode Standard 17.0, chapter 12, section 12.4 Gujarati",
+            "url": "https://www.unicode.org/versions/Unicode17.0.0/core-spec/chapter-12/",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Unicode Consortium"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Google Fonts repository, METADATA.pb for Shrikhand (and the same files for Farsan, Hind Vadodara, Mukta Vaani, Noto Sans Gujarati)",
+            "url": "https://github.com/google/fonts/blob/main/ofl/shrikhand/METADATA.pb",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Google Fonts"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Gnanadesikan, A. E. S1: The Native Script Effect. Grapholinguistics and Its Applications vol. 4 (Fluxus Editions, 2021), pp. 103–123",
+            "url": "https://www.fluxus-editions.fr/gla4-gnan.php",
+            "datePublished": "2021",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Fluxus Editions"
+            }
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "name": "6 original Gujarati lines for a Promise Day image",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "પ્રોમિસ ડે મુબારક"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "મુસાફરીમાં થેપલાનો ડબ્બો હું ભરીશ."
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "તારાં ચશ્માં ખોવાય તો હું શોધી આપીશ."
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "નાનું વચન, પાકું વચન."
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "name": "નવરાત્રિમાં છેલ્લો ગરબો તારી સાથે."
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "name": "તારી સાથે, રોજ થોડું થોડું."
+          }
+        ]
+      }
+    ]
+  },
+  "batchMeta": {
+    "keyword": "promise day images gujarati",
+    "anchorKeyword": "promise day images gujarati",
+    "angle": "Wins by being the only promise day images gujarati page that gives original Gujarati-script lines plus the rendering rules (W3C #89/#90, Unicode 12.4 atomic vowels), five OFL Gujarati fonts read from Google Fonts' metadata, and a native-script-first layout grounded in Gnanadesikan 2021; the top 10 on 23 Dec 2026 had no Gujarati-script page at all.",
+    "categorySlug": "valentines-day",
+    "templateUrls": [
+      "https://subhsandesh.in/happy-promise-day",
+      "https://subhsandesh.in/happy-promise-day-premium",
+      "https://subhsandesh.in/happy-promise-day-ultra"
+    ],
+    "factsUsed": [],
+    "sources": [
+      {
+        "url": "https://www.w3.org/TR/gujr-gap/",
+        "stat": "Group Draft Note 31 May 2025. #84: initial-letter positioning not widely available; dedicated CSS properties supported only by Safari with -webkit prefix; requirements for Indic initials not yet clear. #90: underline/overline must clear matras above the shirorekha or below the baseline; browsers differ.",
+        "publishedDate": "2025-05-31"
+      },
+      {
+        "url": "https://www.unicode.org/versions/Unicode17.0.0/core-spec/chapter-12/",
+        "stat": "Table 12-20: for આ use U+0A86 GUJARATI LETTER AA, do not use <0A85 અ, 0ABE ◌ા>; same 'Do Not Use' pattern for એ, ઐ, ઓ, ઔ."
+      },
+      {
+        "url": "https://github.com/google/fonts/blob/main/ofl/shrikhand/METADATA.pb",
+        "stat": "Read 23 Dec 2026: Shrikhand, designer Jonny Pinhorn, license OFL, category DISPLAY, date_added 2016-06-20, subsets include gujarati; Farsan (Pooja Saxena, 2016-06-20), Hind Vadodara (Indian Type Foundry, 2015-09-09), Mukta Vaani (Ek Type, 2016-06-15), Noto Sans Gujarati (Google, 2020-11-19), all OFL."
+      },
+      {
+        "url": "https://www.fluxus-editions.fr/gla4-gnan.php",
+        "stat": "Full text read: argues the first-learned script (S1) behaves like a native language; in Figure 2 the eye of an S1 Roman-script reader is drawn to the Pinyin despite the Hanzi characters being larger; an S2 reader 'must choose to read' a text.",
+        "publishedDate": "2021"
+      }
+    ],
+    "serp": {
+      "measuredOn": "2026-12-23",
+      "query": "promise day images gujarati India",
+      "searchesUsed": 1,
+      "method": "serp-ddg.mjs timed out (connect timeout to html.duckduckgo.com); ONE WebSearch used, which serves a US index. Top on-intent pages fetched with ctx_fetch_and_index; LatestLY 2026 returned HTTP 502.",
+      "top10": [
+        "https://thequint.com/amp/story/lifestyle/happy-promise-day-quotes-images-wishes",
+        "https://www.giftstoindia24x7.com/l/saputara/promise-day",
+        "https://www.thequint.com/lifestyle/happy-promise-day-quotes-images-wishes",
+        "https://www.giftstoindia24x7.com/l/dholera/promise-day",
+        "https://www.giftstoindia24x7.com/l/palitana/promise-day",
+        "https://www.thequint.com/lifestyle/happy-promise-day-wishes-images-quotes-greetings-whatsapp-status-and-pictures",
+        "https://www.giftstoindia24x7.com/l/champaner/promise-day",
+        "https://www.indiatvnews.com/lifestyle/news/happy-promise-day-2025-wishes-messages-images-whatsapp-and-facebook-status-to-share-with-your-love-of-life-2025-02-11-975647",
+        "https://www.thequint.com/lifestyle/promise-day-2024-wishes-messages-images-for-whatsapp-facebook-status",
+        "https://stock.adobe.com/in/images/old-paper-scroll-with-seal-engraved-promise-text-vintage-love-happy-promise-day-2025-sentimental-gift-romantic-gesture-forever-together-commitment-symbol-promise-day-keepsake/1226803315"
+      ],
+      "pages": [
+        {
+          "url": "https://www.indiatvnews.com/lifestyle/events/happy-promise-day-2026-quotes-wishes-messages-status-images-in-hindi-and-english-for-girlfriend-wife-2026-02-11-1029830",
+          "mainPoints": "Date (11 Feb) up top, Hinglish and English promise lines, image cards credited to Freepik.",
+          "form": "News listicle, H2 per language/format",
+          "whyRanks": "News-domain authority, fresh 2026 date, 'images' in title.",
+          "misses": "No Gujarati; images are stock; no font or rendering advice; absolute 'never leave' promises."
+        },
+        {
+          "url": "https://www.indiatvnews.com/lifestyle/news/happy-promise-day-2025-wishes-messages-images-whatsapp-and-facebook-status-to-share-with-your-love-of-life-2025-02-11-975647",
+          "mainPoints": "Valentine Week context, 5 English wishes, image section.",
+          "form": "Short listicle",
+          "whyRanks": "Exact 'images' + 'WhatsApp status' phrasing, domain authority.",
+          "misses": "2025 year-stamp; English only; images from 'Social'; no sizes."
+        },
+        {
+          "url": "https://www.thequint.com/amp/story/lifestyle/promise-day-2024-wishes-messages-images-for-whatsapp-facebook-status",
+          "mainPoints": "Fifth day of Valentine's Week, English wishes, famous quotes, iStock images.",
+          "form": "Listicle with quote block",
+          "whyRanks": "Brand authority, several URL variants of the same page in the top 10.",
+          "misses": "2024 stamp; quotes include unsourced 'famous' attributions; no regional script."
+        },
+        {
+          "url": "https://www.giftstoindia24x7.com/l/palitana/promise-day",
+          "mainPoints": "Gift listing for a Gujarat town; Promise Day is 11 Feb, make new promises.",
+          "form": "Product listing (off-intent, counted as weak)",
+          "whyRanks": "Town-name location pages match 'gujarati' loosely.",
+          "misses": "No images or lines at all."
+        },
+        {
+          "url": "https://www.thequint.com/lifestyle/happy-promise-day-quotes-images-wishes",
+          "mainPoints": "2021 roundup of quotes, images and wishes, a Hindi section.",
+          "form": "Listicle",
+          "whyRanks": "Age and backlinks.",
+          "misses": "2021 content; English/Hindi only; stock images."
+        }
+      ],
+      "weakCount": 5,
+      "observation": "0 of 10 carried Gujarati script; 5 English news roundups (2021-2025 year stamps on 4), 4 gift listings, 1 stock-photo page."
+    },
+    "structuralLimitations": [
+      "SERP: serp-ddg timed out; one WebSearch (US index) used; no Gujarati-script page existed in the top 10, so table stakes were inferred from English image roundups.",
+      "No native Gujarati speaker reviewed the six lines; three (thepla tin, glasses, last garba) were rewritten in review to avoid ideas already used in sibling and earlier Valentine-week posts, and their verb forms were not dictionary-checked.",
+      "Font facts come from Google Fonts METADATA.pb files read 23 Dec 2026; legibility at small sizes was not measured.",
+      "We did not test Gujarati rendering inside any image app or inside the three SubhSandesh Promise Day pages; said so in the body.",
+      "The writer's one facts.md line (platform-wide phone share) was cut in review as not answering the reader; factsUsed is 0 (structural).",
+      "Gnanadesikan 2021 is a theoretical grapholinguistics paper with illustrative examples, not an experiment on Gujarati readers; framed as an argument in the body.",
+      "Instagram/WhatsApp size limits deliberately not stated: platform help pages were not read; frame sizes are given as aspect ratios of phone screens."
+    ],
+    "auditReport": {
+      "passed": [
+        "The post contains at least one claim none of the top 5 pages make",
+        "The angle statement is honestly answerable: \"wins by being the only post that ___\"",
+        "No section closely mirrors a competitor page's structure or framing",
+        "Direct answer in the first 150 words, before any context-setting",
+        "Every H2 section answerable standalone in 2–3 sentences",
+        "Paragraphs 2–3 sentences throughout",
+        "At least one specific number, date, price or named source per H2 section",
+        "One comparison table with real values, 3–5 rows",
+        "FAQ with 8–12 naturally phrased questions",
+        "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
+        "H2s map to the fan-out sub-queries identified in Phase 2",
+        "Target keyword in H1, metaTitle, slug, and first 100 words",
+        "metaTitle 50–60 characters, exact keyword in the first five words (hard cap 70)",
+        "metaTitle differs from the H1, uses one separator, and carries a differentiator no competitor could claim",
+        "No banned booster in metaTitle (Best, Top, Ultimate, Complete Guide, Everything You Need to Know)",
+        "No year-stamp on an evergreen title; no brand suffix; one keyword only",
+        "metaDescription 150–160 characters (hard cap 170)",
+        "metaDescription leads with the answer, carries the keyword near the start and at least one number, and has no CTA cliché",
+        "excerpt under 300 characters",
+        "Exactly one H1; no skipped heading levels",
+        "1,500–1,800 words in contentMarkdown excluding FAQs, no padding",
+        "Slug short, hyphenated, lowercase, no stop words",
+        "Slug is not already taken in Strapi",
+        "3–6 outbound links, all fetched and verified to contain the cited fact",
+        "Every outbound fact passes the \"would it stay without the link\" test",
+        "Zero competitor links",
+        "Wikipedia links: 0–2, entities only",
+        "2–4 internal links with descriptive anchor text, placed after value is established",
+        "Every internal link is a real URL from TEMPLATE_LINKS",
+        "At least 2 sources pass the **subject test** — about siblings / ritual / distance / the language / the platform behaviour, not merely about India or the internet",
+        "At least 1 of those is peer-reviewed or scholarly, and open-access",
+        "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
+        "At most 1 generic context statistic (PIB / TRAI / Census / MEA)",
+        "No source URL appears in more than 2 posts in this batch; no domain in more than 3. **One exception: the date/festival reference** (e.g. a panchang for the festival date and muhurat). Every post in a festival batch may verify the same date — that is a fact-check, not a citation, and it has no cap. It only earns a place in `citation` where the post actually states the time; a post that merely mentions the date keeps it out of `sources` and `citation` entirely.",
+        "Any paywalled citation records that only the abstract was read",
+        "No figure, chart, table or substantial passage reproduced from a source",
+        "Sources list with publication dates, omitted where the source publishes none",
+        "At least one section naming a downside, limit, or case where SubhSandesh loses",
+        "keyTakeaways present, 3–5 bullets, each standalone with a number where possible",
+        "structuredData contains no type the renderer already builds, except an @id-matched enrichment block on <canonicalURL>#post",
+        "The enrichment block carries citation mirroring batchMeta.sources one-to-one, plus about and mentions",
+        "Every sameAs in about/mentions verified against the Wikipedia API with its Wikidata QID paired",
+        "An ItemList is present if the body ranks or numbers things, mirroring the H3s in the same order",
+        "No AggregateRating, Review or HowTo anywhere in structuredData",
+        "article.faqs drives the FAQPage the renderer builds, and matches it exactly",
+        "categorySlug matches a real Strapi category slug",
+        "templateUrls all exist in TEMPLATE_LINKS",
+        "Batch JSON validates against references/article-json-schema.md"
+      ],
+      "failed": [
+        {
+          "item": "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
+          "why": "Structural: the writer's one facts.md line (48.3% phone share, platform-wide) was cut in review because it did not answer this reader's question; facts.md (measured 2026-09-24) has no Promise Day, language or image data. factsUsed is 0. Closes if SubhSandesh records page language or a Promise Day 2027 cohort after 14 Feb 2027."
+        },
+        {
+          "item": "At least one table column uses first-party data",
+          "why": "Structural: the font table is built from Google Fonts metadata; SubhSandesh has no font or language data to add a first-party column."
+        }
+      ],
+      "honestAssessment": "The only page we found that sets a Promise Day line in Gujarati script and explains how to keep it intact: six original lines (three rewritten in review to avoid ideas used in sibling posts), five OFL fonts from Google Fonts metadata, two W3C-recorded traps (#84 drop caps, #90 underlines), the Unicode Do-Not-Use rule and Gnanadesikan's native-script paper, verified against its PDF. The forced 48.3% phone figure was cut, so it carries no first-party data. No native-speaker review and no rendering test in any app; against news-site roundups with stronger domains it may win the script-specific long tail, not the head term."
+    },
+    "generatedAt": "2026-12-23T05:41:52.000Z"
+  }
+}
