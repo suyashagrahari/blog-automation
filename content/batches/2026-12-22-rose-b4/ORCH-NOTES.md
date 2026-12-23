@@ -105,3 +105,5 @@ Request (owner, 2026-12-22): "now create rose day choclate day and teddy day cre
 - REVIEW teddy-b4 H done: kidult date + Yap&Grisham facets corrected; sleep trial wording accurate; name-ideas author affiliation fixed (York, not Macquarie).
 - REVIEW rose-b4 I done: kaise-wish-kare rebuilt (was copying rose-b5 how-to-wish structure); 48.3% + Floyd 2018 cut; cluster section order varied.
 - REVIEW teddy-b4 I done: 48.3% cut; GIF89a/ACL/PMC7538578/IG resolution same-point reframed or replaced (ICOMACS 2018); false 'under 15 chars' claim fixed. OWNER FOLLOW-UP adds WhatsApp/IG help-page claims in teddy status/dp/story posts (script-rendered, unverifiable by fetch).
+- REVIEW chocolate-b4 I done: 48.3% cut; Groggel 2023 same-point cut; tables/pairs dedup'd; invented 'lift the cloche'/'advent box' removed.
+- REVIEW rose-b4 J done: ROSE-B4 ALL REVIEWED. 48.3% cut (nepal, uae); Zonta yellow rose sourced; UK Alexandra Rose date claim removed; House rule claim corrected per CRS R44431.
