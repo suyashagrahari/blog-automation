@@ -23,3 +23,10 @@ Table stakes: singles jokes, rose-seller prices, family/parents, roz pun. Gaps: 
 
 ## Overlap check
 teddy-b5 teddy-day-memes: different organisation (by audience; Reddit study; UK IPO). Ours: by make-it-yourself format, laughter study, Platts, CC0. "Expectation vs reality" renamed "the plan and the outcome" after ngram hit.
+
+## Phase 8 remediation (23 Dec 2026)
+- CUT Farley, Carson & Hughes 2022 (PMC9247916): valentine-b1 cheesy-valentines-day-pick-up-lines-for-him uses the same 57% friend-vs-partner laughter finding (same point). chocolate-b4 chocolate-day-games had already cut it for the same reason.
+- CUT Platts روز roz: rose-b4 rose-day-wishes-urdu makes the same "Rose Day reads as day-day" point from the same entry. The roz-day meme was removed.
+- ADDED Sawicki 2025, Journal of Imaging 11(5):132 (MDPI), PMC12112496 — full text read via Europe PMC XML; >1.5M r/memes posts Jan 2021–Jul 2024, 1,000 template clusters; top 1% not tied to template; hits well timed; successful templates use simple idea, comparison or emotional scaling. Not used in any batch. findpapers queries: "internet memes humor sharing relationships", "meme sharing romantic partners", "internet memes emotion well-being", "humor appreciation memes image text".
+- ADDED Wiktionary "meme" (cap-exempt): coined by Richard Dawkins, The Selfish Gene (1976), from "mimeme"; examples tunes, catch-phrases, clothes fashions.
+- Section order rebuilt (how-to first, SERP gap late); closing replaced by a crush consent section; 4 memes rewritten to avoid echoing rose-day-funny-captions jokes (no-gifts couple, pet eats rose, Mummy's vase, Dadi).

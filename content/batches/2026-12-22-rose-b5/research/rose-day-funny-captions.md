@@ -22,3 +22,9 @@ Dropped: Gammer Gurton's Garland 'The Valentine' (rose-day-poem-boyfriend in thi
 
 ## Lengths
 Character averages by script (Python len): you+rose 57, couple 69, friends 64, family 55, no rose 59.
+
+## Phase 8 remediation (23 Dec 2026)
+- CUT Minich, Kerr & Moreno 2025 (PMC12052294): used for the same emoji-is-contextual/sarcastic point in hug-b2 virtual-hug-and-kiss, chocolate-b5 how-to-wish-chocolate-day, chocolate-b4 chocolate-day-emoji, propose-b4/b5 posts.
+- ADDED Jach, Lenart, Kocur & Wardawy-Dudziak 2026, Current Issues in Personality Psychology 14(2):116-125 (Termedia, CC BY-NC-SA), PMC13392671 — full text read via NCBI BioC; 225 Polish adults 20-35; self-liking/self-competence correlate negatively with funniness and relatedness of problem memes; self-defeating and aggressive humour styles predict relatedness. Used before only in Halloween posts (not Valentine week).
+- Queries tried: "humor social media posts engagement likes", "sarcasm detection written text misunderstanding", "humorous self-presentation Instagram", "self-deprecating humor perception", "humor styles social networking sites", "jokes inside jokes in-group humor", "joke target offensiveness funniness ratings", "puns funniness ratings" (Behav Sci and Sci Rep candidates rejected: journal caps full; Frontiers/SAGE banned; Turing Jest PMC12093450 over-used).
+- Table rebuilt around 5 single captions (chars, target, detail to swap) so it no longer mirrors the per-category tables in sibling posts; SERP section moved after the caption list.
