@@ -31,3 +31,7 @@ Angle: only page with original Bengali couplets built on Hafez's sweeter-than-su
 - Other PD candidates checked and not used: Satyendranath "সুধা" (ফুলের ফসল) — about a first kiss bringing nectar; kept for a future post. Ishwar Gupta works exist only as scan indexes on bn.wikisource.
 
 No native-speaker review.
+
+## Phase 8 remediation (23 Dec 2026)
+- Re-verified on bn.wikisource: the Hafez couplet and the closing হাফেজ line match exactly. Luminos chapter page is JS-rendered and its PDF download returned 403, so the Shulman quotes were not re-opened.
+- Couplet 7 rewritten (who-calls-first fight) because the old one mirrored captions-bengali caption 10. "recorded voice" changed to "your voice" (template-spec wording).

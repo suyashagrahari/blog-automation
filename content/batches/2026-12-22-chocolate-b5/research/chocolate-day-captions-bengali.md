@@ -32,3 +32,8 @@ Fan-out: what to write under a chocolate photo in Bengali; Happy Chocolate Day i
 
 ## Notes
 No native-speaker review. Captions word counts are our whitespace counts.
+
+## Phase 8 remediation (23 Dec 2026)
+- Added Das & Gambäck 2014, ICON (aclanthology.org/W14-5152), full PDF read via pdftotext: Jadavpur University Facebook groups; Bengali typed in Romanised/phonetic form; social text shows creative spellings and phonetic typing. aclanthology.org now at its 3-post cap.
+- findpapers "Bengali English code-mixed social media romanized": Data in Brief hits are Elsevier (banned).
+- Cluster overlap: sibling lines echoing captions 9, 10 and 15 were rewritten in the sibling posts.

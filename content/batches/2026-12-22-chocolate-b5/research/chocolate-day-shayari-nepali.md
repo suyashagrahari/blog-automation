@@ -31,3 +31,8 @@ Angle: only page with an original Nepali gajal (refrain चकलेटसँग
 - Peer-reviewed: Kanya Journal 2022 (Nepali gajal, OA) already used in valentine-day-poem-in-nepali for the same point → not reused; SSRN 'The Ghazal Genre in Nepali Music' not fetched. Structural.
 
 No native-speaker review.
+
+## Phase 8 remediation (23 Dec 2026)
+- Motiram gajal re-verified on wikisource.org (raw): all quoted lines exact; {{PD-old}}. Wikipedia: introduced ghazal to Nepali literature; first private press c.1888.
+- Crossref "muktak"/"मुक्तक" → Pokharel 2025, Educational Journal (nepjol ej/86178), bilingual abstract read: muktak = chatushpadi, AABA; Nepali muktak writing began with Shaktiballabh Arjyal's तनहूँ भकुण्डो. Added.
+- Rewrote gajal couplet 3 and muktaks 2, 4, 5 (overlap with kiss-day-nepali-shayari first-touch muktak, Punjabi video-call verse, Bengali caption 15). Doha and night-shift ideas avoided (already used in Valentine-week posts).

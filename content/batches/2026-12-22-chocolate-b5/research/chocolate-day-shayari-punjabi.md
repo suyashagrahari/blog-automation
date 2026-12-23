@@ -31,3 +31,8 @@ Angle: only page with original Gurmukhi Chocolate Day verses built on Puran Sing
 - Overlap check vs Punjabi posts (rose-b4 Chatrik sawal-jawab; propose Shah Hussain; kiss Waris Shah; teddy boli + 1905 book; quotes gur/shakkar/misri, tappa/boli, Heer 1895): none of those texts, forms or words reused.
 
 No native-speaker review.
+
+## Phase 8 remediation (23 Dec 2026)
+- Wikisource quotes re-verified exactly (parse API). Wikisource header dates the scanned edition 1935; en.wikipedia lists Khulle Lekh as 1929, so the post now says "1935 edition". Wikipedia free-verse claim verified (cites Atamjit Singh 1996).
+- Added Asghar 2021, University of Chitral JLL (CC BY 4.0, via DOAJ search "Punjabi poetry"), abstract read. Crossref "Puran Singh poetry": Routledge/T&F chapters; Literary Voice 2025 skipped (unvetted venue).
+- Dropped the ਮਿਠਾਸ dictionary entry to keep 6 outbound links. Couplets 1 and 3 rewritten for cluster overlap.
