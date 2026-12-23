@@ -17,3 +17,8 @@ Keyword: chocolate day wishes in telugu · phenomenon: Telugu romantic address �
 
 ## Overlap
 Avoided బావ/మరదలు/శ్రీమతి (propose-b3), ఏమండీ/చిట్టి/పసుపు (rose-b4), తీపి/చక్కెర/Vemana (chocolate-b1), Varavikrayamu. Table design (choice pair → what each answer tells you) differs from propose-b3's address-word/dictionary table. ngram.mjs: 0.
+
+## Phase 8 remediation (2026-12-23)
+- Wish 8 rewritten (smile idea shared with Tamil sibling); date section refocused on a voice message; closing section rebuilt.
+- OA retry via findpapers: Telugu address terms, Telugu honorifics, Telugu pronouns nuvvu meeru, Telugu dialects, Telugu kinship terms, Telugu love poetry: nothing allowed. Structural.
+- Re-verified Apparao stanzas on te.wikisource (Geethamulu 1934).

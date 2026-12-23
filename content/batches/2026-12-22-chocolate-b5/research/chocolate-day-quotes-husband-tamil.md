@@ -19,3 +19,8 @@ Five thoughts × two registers (ங்க / நீ) + a 4-swap table — distinc
 - Template note: template-spec Premium copy addresses "her"; post tells wives to preview it for a husband.
 
 ngram.mjs: 0.
+
+## Phase 8 remediation (2026-12-23)
+- Pairs 1, 3 and pair 4 rewritten (thank-you / doctor-sugar / fridge ideas in chocolate-b1 quotes-husband, chocolate-b3 wishes-kannada; "box will wait" in wife sibling). Premium "recording" -> "your voice". ItemList and swap table updated.
+- OA retry: Tamil diglossia found IruMozhi (NAACL Findings 2024) but propose-30c propose-day-quotes-in-tamil already uses it for the same point; other hits banned/off-topic. Structural.
+- Re-verified Lexicon kelvan p.1096 (Silappatikaram 18.33), manalan p.3040 (Tiruvasagam 4.135).

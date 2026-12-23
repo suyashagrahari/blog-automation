@@ -18,3 +18,8 @@ Couplets in the kural venba's 4 + 3 outline (Tamil Lexicon குறள்வெ
 - findpapers (Tamil address terms) — nothing OA on spousal address.
 
 ngram.mjs: 0 shared 8-grams.
+
+## Phase 8 remediation (2026-12-23)
+- Office-bag couplet, ten-years couplet and last-piece worked example replaced (ideas in chocolate-b1 wishes-wife/quotes-wife, Kannada sibling); table page column -> register column; H2s renamed.
+- OA retry: Tamil prosody venba meter, Tirukkural couplet, spouse/address terms India: only IJSR (predatory), Shanlax, off-topic. Structural.
+- Re-verified Lexicon kizhatti p.935 (Tolkappiyam Porul 118 example).

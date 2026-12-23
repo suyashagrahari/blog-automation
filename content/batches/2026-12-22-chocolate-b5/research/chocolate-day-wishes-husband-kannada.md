@@ -38,3 +38,8 @@
 - capcheck: none at cap.
 - jcheck: no journal at 3+ posts.
 - verify-batch: only "factsUsed has 0", which is the expected structural fail.
+
+## Phase 8 remediation (2026-12-23)
+- OA closed: Smirnitskaya A. A. 2022, Rhema no. 1 pp. 57-85 (diamond OA, DOAJ, CC BY), full PDF read at rhema-journal.com/Rema_2022_1_Smirnitskaya.pdf. Used for husband-lover (iniya, nalla, kanta) vs lord/owner (pati, yajamana) split; earlier posts used it for other points (ganda=strong, putaani).
+- Wishes 8 and 9 rewritten (office-bag and piece-set-aside ideas in chocolate-b1 wishes-husband/quotes-husband). Premium "voice note" -> "your voice". New FAQ on nalla.
+- Re-verified Kittel holige p.1780 proverbs and obbattu p.326 ("a blow").

@@ -19,3 +19,8 @@ Tamil-script wishes with Roman + English; three sweet endearments explained from
 
 ## Overlap checks
 Avoided endearments used before: அன்பே/கண்மணி/தங்கம் (propose-b3), செல்லம்/உயிரே/கண்ணா/டா/மாமா (rose-b3), இனிமை + Kamattuppal kurals (chocolate-b3 quotes-tamil), Kural ch.6 (rose-b4). Grep: no earlier post uses அமுதே, கற்கண்டு, கரும்பே or the Avvaiyar verse. ngram.mjs: 0 shared 8-grams.
+
+## Phase 8 remediation (2026-12-23)
+- Wishes 2, 3, 4, 10, 12 rewritten (ideas repeated chocolate-b3 quotes-tamil, chocolate-b1 quotes-telugu/quotes-wife or cluster siblings); table, spoken-forms, template and closing H2s renamed.
+- OA retry via findpapers: Tamil honorific address pronoun, terms of endearment, pet names romantic couples, Tamil diglossia, Tamil spoken written variety, Tamil kinship terms semantic. IruMozhi (ACL 2024) found but already used in propose-30c for the diglossia point. OA item stays structural.
+- Re-verified: Tamil Wikisource Agaval page (Avvaiyar, 14th c., verse exact); Lexicon amutu p.107, karumpu p.761 (Kural 1078).
