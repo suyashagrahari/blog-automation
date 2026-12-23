@@ -37,3 +37,8 @@ Only checked page with sad Rose Day captions in Bengali script, gentle not bitte
 
 ## facts.md
 None relevant; factsUsed empty (BRIEF §3).
+
+## Phase 8 remediation (2026-12-23)
+- Tele MANAS verified on the official site (telemanas.mohfw.gov.in; SPA bundle text): "toll-free number 14416", phoneNumber "1-800 891 4416", "24x7", "available in 20 Indian languages". PIB PRID=2177389 (World Mental Health Day 2025, i.e. 10 Oct 2025): app in 10 regional languages incl. Bengali. PIB page itself does not print the numbers.
+- PMC12798429 re-checked via Europe PMC API (529, 27.3/52.2/20.5%, PLOS Ment Health, e-pub 2025-08-20). Tagore line exact on bn.wikisource.
+- Help-section opener rewritten (it paraphrased rose-b3 rose-day-status-sad's "usually eases" line); closing "3 ways" section cut (same design as the funny sibling's); table rebuilt without average-word column.

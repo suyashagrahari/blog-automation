@@ -92,3 +92,6 @@ Request (owner, 2026-12-22): "now create rose day choclate day and teddy day cre
 - REVIEW rose-b4 D done: 38.5% cut (malayalam); same-point reuse cleared (ഇഷ്ടം, PMC9041283, chillu, हुरहुर, ਸੱਜਣ); consent lines; H2s varied.
 - REVIEW teddy-b4 D done: 96.3% cut; Saskatoon/Tehran/Milne same-point reuse cleared; Premium wording aligned to spec ('squeeze him to hear your letter'); cost mismatch fixed.
 - REVIEW rose-b4 E done: FR/ES cross-translated wishes rewritten; Ngram/Sant Jordi/giri-choco/Unicode same-point cut; Patience 2018 added (ES). FINAL SWEEP (consistency): rose-day-wishes-hindi + -sanskrit count a DICTIONARY (McGregor/Monier-Williams) as the 'peer-reviewed OA' item = passed — every other post treats dictionaries as NOT satisfying it. Move back to failed (structural) in final pass.
+- REVIEW chocolate-b4 E done: 48.3% cut; coloring/makeup same-point vs teddy/rose siblings cleared, tables rebuilt; unsupported claims cut.
+- REVIEW rose-b4 F done: Tele MANAS 14416 / 1-800-891-4416 VERIFIED (telemanas.mohfw.gov.in); Kural 53 quote corrected to Wikisource text; Marathi grammar note fixed; tamil/telugu wife cross-dup rewritten.
+- REVIEW teddy-b4 E done: 48.3% cut; decoration/game/cake tables rebuilt (dup chocolate); Dunbar replaced; metaTitle overclaim fixed.

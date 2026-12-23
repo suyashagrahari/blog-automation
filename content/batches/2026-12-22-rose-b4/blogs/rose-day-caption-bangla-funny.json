@@ -305,14 +305,14 @@
       "failed": [
         {
           "item": "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
-          "why": "Structural: facts.md has no Rose Day, caption or Bengali data, and no platform-wide line answers what a funny Bengali caption should say; BRIEF forbids forcing one. Re-check when facts.md gains per-language data."
+          "why": "Structural: facts.md has no Rose Day, caption or Bengali data, and no platform-wide line answers what a funny Bengali caption should say; BRIEF §3 forbids forcing one. Closes only if facts.md gains per-language or Valentine-week usage data."
         },
         {
           "item": "At least one table column uses first-party data",
-          "why": "Structural: the table compares the post's own captions (measured word counts) and a judged risk; SubhSandesh holds no caption or Bengali data for a column."
+          "why": "Structural: the table compares the post's own captions (measured average Bengali word counts) and a judged risk; SubhSandesh holds no caption or Bengali data that could fill a column. Closes when per-language Rose Day usage data exists."
         }
       ],
-      "honestAssessment": "An answer engine has a concrete reason to cite this page: it is the only checked result with funny Rose Day captions in Bengali script, with Banglish and English, and it explains the wordplay from a dictionary and grounds its sarcasm warning in a 25,636-comment Bengali corpus. It cannot overcome low domain authority against big English caption sites, and the captions are not native-reviewed."
+      "honestAssessment": "An answer engine has a concrete reason to cite this page: none of the 10 results checked on 22 Dec 2026 had a funny Rose Day caption in Bengali script, and this one gives 15 originals with Banglish and English, explains the কাঁটা wordplay from the Samsad dictionary, quotes a public-domain Parashuram line, and grounds its sarcasm warning in the open-access Ben-Sarc corpus (25,636 comments). It cannot overcome low domain authority against big English caption sites, and the captions still await native-speaker review."
     },
     "generatedAt": "2026-12-22T20:30:00.000Z"
   }

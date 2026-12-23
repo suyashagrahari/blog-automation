@@ -36,3 +36,6 @@ Only checked page with funny Rose Day captions in Bengali script, grouped by jok
 
 ## facts.md
 None relevant; factsUsed empty (BRIEF §3).
+
+## Phase 8 remediation (2026-12-23)
+- All sources re-fetched: Parashuram line exact (bn.wikisource, 1939); Samsad কাঁটা p.216, রঙ্গ p.901; Ben-Sarc (Cambridge NLP, CC BY-NC-SA, 25,636 comments, 75.05%, emojis removed, future-work emoji line). No body change needed; sad sibling's overlapping closing section was cut there instead.

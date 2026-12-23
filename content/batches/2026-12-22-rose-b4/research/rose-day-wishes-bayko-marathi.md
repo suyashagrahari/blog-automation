@@ -40,3 +40,8 @@ This post wins by being the only page in the checked top 10 with Rose Day wishes
 
 ## facts.md
 No line answers this keyword; factsUsed empty (BRIEF §3). Prices in table are labelled writer estimates.
+
+## Phase 8 remediation (2026-12-23)
+- Wishes 9–10 rewritten: "sending words instead of the rose" is the same idea other Valentine-week posts use; a video-call replacement was also dropped (propose-b2 wife-marathi has it).
+- Verb-gender note corrected: perfect transitive forms (आणलाय, निवडला) agree with the object (गुलाब), not the speaker; only आलो (wish 9) and देतो (wish 10) follow the speaker.
+- PMC9766436 re-checked (Innov Aging 6 suppl 1, 2022, abstract; "highly diverse socioeconomic backgrounds"). DSAL pages re-fetched.

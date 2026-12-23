@@ -30,3 +30,8 @@ Tamil Lexicon headwords already cited corpus-wide include கணவன், அ�
 
 ## facts.md
 None relevant; factsUsed empty (BRIEF §3).
+
+## Phase 8 remediation (2026-12-23)
+- Kural 53 blockquote replaced with the exact word-separated form the Wikisource page prints (raw wikitext checked); the earlier form was not on the page. "2,000-year-old" dropped (dating disputed).
+- Cluster overlap with rose-day-quotes-wife-telugu: template-section framing ("husband away"), Tamil-script closer and the நீ/literal-translation avoid item rebuilt; table rebuilt without the average-word column shared with three siblings.
+- findpapers queries: "spousal appreciation marital satisfaction India"; "Tamil married couples marital quality" — hits: PMC12255064 (Tamil DAS, BMC Psychology — over-used journal), PMC13669244 (narrative review); neither on appreciation. Tamil Lexicon kept as the scholarly OA source.

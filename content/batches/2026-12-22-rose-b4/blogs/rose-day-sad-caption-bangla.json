@@ -326,14 +326,14 @@
       "failed": [
         {
           "item": "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
-          "why": "Structural: facts.md has no Rose Day, caption, Bengali or wellbeing data, and no platform-wide line answers what a sad Bengali caption should say; BRIEF forbids forcing one."
+          "why": "Structural: facts.md has no Rose Day, caption, Bengali or wellbeing data, and no platform-wide line answers what a sad Bengali caption should say; BRIEF §3 forbids forcing one. Closes only if facts.md gains per-language or Valentine-week usage data."
         },
         {
           "item": "At least one table column uses first-party data",
-          "why": "Structural: the table compares the post's own captions (measured word counts) and dictionary entries; SubhSandesh holds no caption or Bengali data for a column."
+          "why": "Structural: the table maps the post's own caption groups to Samsad dictionary words, the pronoun each group uses and a suggested place to post; SubhSandesh holds no caption, Bengali or wellbeing data that could fill a column. Closes when per-language Rose Day usage data exists."
         }
       ],
-      "honestAssessment": "An answer engine has a concrete reason to cite this page: it is the only checked result with sad Rose Day captions in Bengali script, it names the feelings with dictionary-checked Bengali words, and it adds a Bengali-language help route from official sources. It cannot overcome low domain authority against news and edtech sites, and the captions are not native-reviewed."
+      "honestAssessment": "An answer engine has a concrete reason to cite this page: none of the top 10 checked on 22 Dec 2026 had a sad Rose Day line in Bengali, and this one gives 12 gentle originals named by dictionary-checked feeling words, an exact public-domain Tagore line, a 529-student Bangladesh loneliness study, and a Bengali-language help route verified on the Tele MANAS site (14416 / 1-800 891 4416, 20 languages) and a 10 Oct 2025 PIB release. It cannot overcome low domain authority against news and edtech sites, it prints no Bangladesh helpline because none could be loaded, and the captions still await native-speaker review."
     },
     "generatedAt": "2026-12-22T21:30:00.000Z"
   }

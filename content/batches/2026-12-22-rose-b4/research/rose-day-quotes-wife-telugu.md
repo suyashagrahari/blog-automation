@@ -34,3 +34,8 @@ Rejected: gratitude-in-marriage studies over-used (PMC10990800 16 posts, PMC8053
 
 ## facts.md
 None relevant; factsUsed empty (BRIEF §3).
+
+## Phase 8 remediation (2026-12-23)
+- All 6 DSAL/Wikisource citations re-fetched and confirmed (pages 927, 140, 34, 542, 137; Varavikrayamu Act 3 lines exact).
+- Quotes 4 and 6 rewritten: they repeated the Tamil sibling's ideas (house-becomes-home; "today the cooking is mine"). Table rebuilt (average-word column removed), unsourced "thank-you beats a compliment" claim reworded as a suggestion, template/closing sections differentiated from the Tamil sibling.
+- findpapers query "spousal appreciation marital satisfaction India": no allowed OA paper on the phenomenon.
