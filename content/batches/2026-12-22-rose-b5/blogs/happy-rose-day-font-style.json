@@ -1,0 +1,356 @@
+{
+  "kind": "blog-automation/batch-blog",
+  "version": 1,
+  "article": {
+    "title": "Happy Rose Day Font Style: 5 Open Fonts, a Script-Where-It-Counts Rule and the Copy-Paste Catch",
+    "slug": "happy-rose-day-font-style",
+    "excerpt": "Pair one script font for the words that carry feeling with one plain face for the rest. 5 open-licence fonts checked in Google's metadata (3 with Hindi), a 1,309-text study on script fonts, and why copy-paste fancy text is Unicode maths, not a font.",
+    "metaTitle": "Happy Rose Day Font Style: 5 Open Fonts and a Script Rule",
+    "metaDescription": "Happy rose day font style: pair 1 script with 1 plain face. 5 open-licence fonts with Hindi support, and why copy-paste fancy text is not a font at all.",
+    "keywords": "happy rose day font style, rose day font, rose day fancy text, rose day calligraphy font, hindi font for rose day",
+    "canonicalURL": "https://subhsandesh.in/blog/happy-rose-day-font-style",
+    "ogType": "article",
+    "tags": [
+      "rose day",
+      "fonts",
+      "typography",
+      "valentine week",
+      "unicode"
+    ],
+    "keyTakeaways": [
+      "Use 2 fonts: a script for the 2 or 3 words that carry feeling, and a plain face for everything else.",
+      "In a 1,309-text ACL 2020 study, script fonts were chosen for emotional texts yet ranked among the 3 least chosen of 10 overall.",
+      "Amita, Yatra One and Rozha One cover Devanagari; Red Rose and Great Vibes do not, so Hindi lines need one of the first three.",
+      "Copy-paste 'fancy fonts' are Unicode maths letters; Unicode's report of 13 November 2026 says they are not meant for non-technical text.",
+      "RNIB warns screen readers may announce 'bold' or 'italic' between styled letters or skip the words, so keep names and wishes in plain text."
+    ],
+    "faqs": [
+      {
+        "question": "What is the best font style for Happy Rose Day?",
+        "answer": "A pairing works better than any single font: a flowing script such as Great Vibes or Amita for the name or the words \"Rose Day\", and a plain face such as Red Rose capitals or Rozha One for everything else. Keep it to two fonts and three lines."
+      },
+      {
+        "question": "Which fonts work for a Rose Day design in Hindi and English?",
+        "answer": "Amita, Yatra One and Rozha One each cover both Devanagari and Latin in Google's font metadata, checked on 23 December 2026. Red Rose and Great Vibes have no Devanagari, so a Hindi word beside them falls back to another font."
+      },
+      {
+        "question": "Can I use Great Vibes or Red Rose on a Rose Day card I sell?",
+        "answer": "Both are under the SIL Open Font License. Its FAQ (version 1.1-update8, November 2026) says you stay the author and copyright holder of artwork made with an OFL font and need no acknowledgement; what the licence controls is redistributing or modifying the font files themselves."
+      },
+      {
+        "question": "Is copy-paste fancy text a real font?",
+        "answer": "No. A generator replaces each ordinary letter with a look-alike maths letter from Unicode. Unicode Technical Report #25 says those letters belong in mathematical or technical notation, not in everyday writing such as a wish."
+      },
+      {
+        "question": "Why do some letters in my fancy Rose Day text look different from the rest?",
+        "answer": "The plain script alphabet has gaps because some letters were encoded earlier in Unicode's Letterlike Symbols block. In script \"Happy Rose Day\", H, R, o and e come from that other block, so a phone may draw them in a mismatched font. Bold script has no gaps."
+      },
+      {
+        "question": "Can screen readers read fancy text?",
+        "answer": "Often badly. The Royal National Institute of Blind People says screen readers may announce \"bold\" or \"italic\" before or between each letter, and some skip such words entirely. Keep names, dates and the wish itself in plain text."
+      },
+      {
+        "question": "Is a demo font okay for a Rose Day post?",
+        "answer": "Only for personal use if its licence says so. One demo font in the top results on 23 December 2026 was marked free for personal use only, with a paid licence for commercial work, so a shop or club offer post needs an open-licence font such as the five in the table."
+      },
+      {
+        "question": "Do script fonts really feel more romantic?",
+        "answer": "In the 2020 ACL study of 1,309 short texts, crowd workers picked the two script fonts for more emotional texts, and those scripts correlated most with heart and love. They were also among the least chosen overall, which is why a script works best on a few words."
+      },
+      {
+        "question": "How many fonts should one Rose Day image use?",
+        "answer": "Two. Each image idea in this guide pairs one script or display face for the feeling with one plain face for the rest, on no more than three lines, so the image stays readable at thumbnail size."
+      },
+      {
+        "question": "Can I pick a font on SubhSandesh's Rose Day pages?",
+        "answer": "The published descriptions of the three Rose Day pages mention no font picker, so do not count on one. Choose a page for what the person does on it, such as growing a rose or pressing one in a journal, and keep your custom lettering for an image."
+      }
+    ],
+    "coverImageQuery": "rose card hand lettering font",
+    "coverImagePrompt": "A flat-lay of a cream card on a pale pink table showing the words Happy Rose Day in an elegant script above a plain serif line, with a single red rose and a fountain pen beside it. Soft window daylight, minimal styling, generous negative space at the top for a title overlay, 16:9. No other text except a small subtle \"subhsandesh.in\" watermark bottom-right.",
+    "contentMarkdown": "# Happy Rose Day Font Style: 5 Open Fonts, a Script-Where-It-Counts Rule and the Copy-Paste Catch\n\nA happy rose day font style comes in two kinds, and each needs its own rule. Copy-paste \"fonts\" such as \"𝓗𝓪𝓹𝓹𝔂 𝓡𝓸𝓼𝓮 𝓓𝓪𝔂\" are really Unicode maths letters, which the Unicode Consortium says are not meant for ordinary text and which the Royal National Institute of Blind People warns screen readers trip over, so style one word at most. Real fonts belong inside an image, where a 2020 study of 1,309 crowd-rated short texts by Adobe Research and the University of Houston supports spending a flowing script only on the words that carry the feeling.\n\nJust 2 of the ten leading results for this phrase on 23 December 2026 dealt with fonts at all, and none said when to use a real font and when to type plainly. Below are the four ways to style the phrase side by side, five open-licence fonts checked in Google's own metadata, and the place each kind of styling belongs, in time for Rose Day 2027, a Sunday (7 February).\n\n## 4 ways to style \"Happy Rose Day\", compared byte by byte\n\nThe byte counts are our own, worked out with Python's Unicode 17.0 character data, and they show how much heavier styled text is than the plain phrase. The screen-reader column follows the RNIB guide quoted further down.\n\n| Method | What you are really sending | UTF-8 bytes for \"Happy Rose Day\" | What a screen reader gets | Where it works |\n|---|---|---|---|---|\n| Plain typing | 14 ordinary Latin characters | 14 | The words, read normally | Anywhere |\n| Script copy-paste (ℋ𝒶𝓅𝓅𝓎 ℛℴ𝓈ℯ 𝒟𝒶𝓎) | 8 maths letters plus 4 from the Letterlike Symbols block | 46 | \"Bold\" or \"italic\" spoken between letters, or the word skipped | Bios, captions and chats, with uneven letters on some phones |\n| Bold-script copy-paste (𝓗𝓪𝓹𝓹𝔂 𝓡𝓸𝓼𝓮 𝓓𝓪𝔂) | 12 maths letters with no gaps | 50 | The same problem as script | Bios, captions and chats |\n| An open-licence font inside an image | Pixels, not characters | None, it is a picture | Only the image description you write | A status, story, card or print |\n\nOnly the last row keeps the styling and the readable words apart. RNIB's guide says image descriptions, also called alt text, are what make a picture accessible to blind and partially sighted people, so write one whenever the app offers a field for it.\n\n## 5 open-licence fonts, grouped by whether they can set Hindi\n\nEach font below sits in Google's public fonts repository, where a metadata file records the designer, the date it joined Google Fonts, its licence and the scripts it covers ([Red Rose's METADATA.pb, for example](https://github.com/google/fonts/blob/main/ofl/redrose/METADATA.pb)). All five carry the SIL Open Font License, and the [OFL FAQ, version 1.1-update8 of November 2026](https://openfontlicense.org/ofl-faq/), says you remain the author and copyright holder of artwork made with such a font, with no acknowledgement of the font required.\n\n**Latin only, so a Hindi word beside them falls back to whatever font the app picks:**\n- Red Rose, a display face by Jaikishan Patel that joined Google Fonts on 2 July 2020, at its best as \"ROSE DAY\" in capitals.\n- Great Vibes, a handwriting script by Robert Leuschke added on 29 March 2012, for a name or the two words \"Rose Day\".\n\n**Devanagari and Latin in one family, so an English and Hindi design stays consistent:**\n- Amita, a handwriting face by Eduardo Tunni and Brian Bonislawsky, added on 20 May 2015.\n- Yatra One, a display face by Catherine Leigh Schmidt, added on 20 June 2016, built for one big Hindi word.\n- Rozha One, a serif from the Indian Type Foundry, added on 13 August 2014, for dates and short supporting lines.\n\nA demo font labelled \"personal use only\" is a different deal. It is fine for a card you print for your partner, but not for a flower stall's Rose Day offer post, so read the licence line before a shop or college club uses it.\n\n## What 1,309 short texts say about script fonts and feeling\n\nIn a paper presented at ACL 2020, the main annual meeting of computational linguists, researchers from the University of Houston and Adobe Research collected 1,309 short texts from Adobe Spark: posters, flyers, motivational quotes and adverts ([Shirani et al., 2020](https://aclanthology.org/2020.acl-main.762.pdf)). Crowd workers read each text and picked their top three of 10 display fonts, with nine workers per text and anyone who chose the same font more than 90% of the time removed.\n\nThe fonts picked for the more emotional texts included both script faces in the set, and those two scripts were the ones most correlated with \"heart\" and \"love\" in an emoji-prediction model's reading of each text. Yet across the whole collection they were among the three least chosen fonts, behind plainer and more playful faces.\n\nFor a Rose Day card that is a tidy rule of thumb. Spend the script on the words that hold the feeling, keep the rest plain, and the design reads as both affectionate and legible.\n\n## Bio, chat, status or print: which kind of \"font\" each one takes\n\nWhere the words will be read decides the method, so match the styling to the destination rather than to taste. None of the four cases below uses more than two fonts, and none styles a name or a date with copy-paste letters.\n\n- **A bio or caption:** plain text, with at most one copy-paste word such as \"𝓡𝓸𝓼𝓮\" before an ordinary \"Day\". Anything longer becomes a string of maths letters for anyone listening rather than looking.\n- **A chat message:** type the wish plainly. The words are the gift here, and a plain line copies, searches and translates without trouble.\n- **A status or story image:** set their name in Great Vibes at about twice the height of a \"HAPPY ROSE DAY\" line in Red Rose capitals, and leave the bottom third for a rose photo. For a Hindi version, put गुलाब (gulāb, rose) large in Yatra One with \"Happy Rose Day\" small beneath it in Rozha One; [Wiktionary traces गुलाब](https://en.wiktionary.org/wiki/%E0%A4%97%E0%A5%81%E0%A4%B2%E0%A4%BE%E0%A4%AC) to Persian, from gul (\"rose\") and āb (\"water\"), a nice detail for the caption.\n- **A printed card:** write two lines of your own in Amita, for example \"One rose, one reason: you.\" above \"Happy Rose Day\", then add \"Sunday, 7 February 2027\" in Rozha One at a smaller size so the date reads instantly.\n\n## The copy-paste catch: Unicode's report of 13 November 2026\n\nGenerator sites make their \"fonts\" by trading every letter for a look-alike from Unicode's maths letters, which live between code points U+1D400 and U+1D7FF. Unicode Technical Report #25, revised on 13 November 2026, says those characters are intended for mathematical or technical notation and not for non-technical text, and its security section notes that people use them on social media as a playful stand-in for styling, sometimes to slip past keyword filters ([UTR #25](https://www.unicode.org/reports/tr25/)).\n\nThe same report explains a glitch you may have noticed. The plain script alphabet has gaps because some letters were encoded earlier in the Letterlike Symbols block, so by our count 4 of the 12 letters in \"ℋ𝒶𝓅𝓅𝓎 ℛℴ𝓈ℯ 𝒟𝒶𝓎\" (H, R, o and e) come from a different block and can render in a mismatched font on some phones.\n\nThe bold script set, as in \"𝓗𝓪𝓹𝓹𝔂 𝓡𝓸𝓼𝓮 𝓓𝓪𝔂\", has no gaps, which is why it usually looks more even. It is still the heaviest option in the table above, at 50 bytes against the plain phrase's 14, since each styled letter needs 4 bytes.\n\nSection 6 of the report adds one more reason for caution. Unicode's security profile shuts these characters out of identifiers such as domain names, because a styled word can pass for an ordinary one.\n\n## Who cannot read fancy text: RNIB's advice\n\nThe Royal National Institute of Blind People's guide to accessible social media warns that text from fancy font generators is hard to read and inaccessible to screen reader users ([RNIB](https://www.rnib.org.uk/living-with-sight-loss/assistive-aids-and-technology/tv-audio-and-gaming/guide-to-accessible-social-media/)). Its guide says screen readers often announce \"bold\" or \"italic\" before or between letters, and some skip those words altogether.\n\nIf a grandparent or friend uses a screen reader or large-text settings, send the plain sentence first and the designed image after it, with a one-line description of the picture. Styled letters inside the wish itself would undo both kindnesses.\n\n## Lettering versus interaction: the Rose Day, Premium and Ultra pages\n\nA styled image is something they glance at for a second. SubhSandesh's three Rose Day pages are something they take part in, and their published descriptions mention no font picker, so choose a page for the interaction rather than the typography.\n\n- [Rose Day](https://subhsandesh.in/happy-rose-day): a long press coaxes a rose into bloom in the colour you chose, its petals settle the loves-me-not question one by one, and a wax seal is all that stands between them and your letter.\n- [Rose Day ✦ Premium — The Rose Garden](https://subhsandesh.in/happy-rose-day-premium) starts from a packet of seeds with their name on it. They tear it, water what sprouts, settle its colour, play the petal game, untie your letter and hear your voice, then bunch your photos into a bouquet and give their yes as the garden blooms over your song.\n- [Rose Day ✦ Ultra — Seven Stems, Pressed for Keeps](https://subhsandesh.in/happy-rose-day-ultra) sets the scene at a hand-drawn rose seller's stall early in the morning. Seven stems wait there with a sentence of yours on every tag; they gather and wrap them, open your letter, play your voice, and press the favourite flat inside a journal to keep.\n\nEvery one of these pages is made with a partner in mind. A friend, a sibling or your parents will get more from the status or printed-card styling above.\n\n## 3 places a font image falls short\n\nText inside a picture cannot be searched, copied or translated, so a long wish belongs in the message, not on the image. An image also has no sound, so if your voice is the point, a still card loses to a page that carries it.\n\nAnd a font cannot fix vague words. A plain \"I picked this rose because it is your colour\" in an everyday typeface will land better than a generic line set in the most beautiful script on Google Fonts.\n",
+    "readingTime": 8,
+    "structuredData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "@id": "https://subhsandesh.in/blog/happy-rose-day-font-style#post",
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Typeface",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Typeface",
+              "https://www.wikidata.org/wiki/Q17451"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Rose",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Rose",
+              "https://www.wikidata.org/wiki/Q34687"
+            ]
+          }
+        ],
+        "mentions": [
+          {
+            "@type": "Thing",
+            "name": "Unicode",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Unicode",
+              "https://www.wikidata.org/wiki/Q8819"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Mathematical Alphanumeric Symbols",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Mathematical_Alphanumeric_Symbols",
+              "https://www.wikidata.org/wiki/Q1421761"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "SIL Open Font License",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/SIL_Open_Font_License",
+              "https://www.wikidata.org/wiki/Q1150837"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Google Fonts",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Google_Fonts",
+              "https://www.wikidata.org/wiki/Q14799884"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Royal National Institute of Blind People",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Royal_National_Institute_of_Blind_People",
+              "https://www.wikidata.org/wiki/Q7374516"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Devanagari",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Devanagari",
+              "https://www.wikidata.org/wiki/Q38592"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Valentine's Day",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Valentine's_Day",
+              "https://www.wikidata.org/wiki/Q37587"
+            ]
+          }
+        ],
+        "citation": [
+          {
+            "@type": "ScholarlyArticle",
+            "name": "Let Me Choose: From Verbal Context to Font Selection (Shirani, Dernoncourt, Echevarria, Asente, Lipka & Solorio, ACL 2020)",
+            "url": "https://aclanthology.org/2020.acl-main.762.pdf",
+            "datePublished": "2020-07-05",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Association for Computational Linguistics"
+            }
+          },
+          {
+            "@type": "TechArticle",
+            "name": "Unicode Technical Report #25: Unicode Support for Mathematics (revision 17)",
+            "url": "https://www.unicode.org/reports/tr25/",
+            "datePublished": "2026-11-13",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Unicode Consortium"
+            }
+          },
+          {
+            "@type": "WebPage",
+            "name": "How to make your social media accessible (RNIB)",
+            "url": "https://www.rnib.org.uk/living-with-sight-loss/assistive-aids-and-technology/tv-audio-and-gaming/guide-to-accessible-social-media/",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Royal National Institute of Blind People"
+            }
+          },
+          {
+            "@type": "WebPage",
+            "name": "OFL-FAQ version 1.1-update8 (SIL Global)",
+            "url": "https://openfontlicense.org/ofl-faq/",
+            "datePublished": "2026-11",
+            "publisher": {
+              "@type": "Organization",
+              "name": "SIL Global"
+            }
+          },
+          {
+            "@type": "WebPage",
+            "name": "Red Rose METADATA.pb (google/fonts repository)",
+            "url": "https://github.com/google/fonts/blob/main/ofl/redrose/METADATA.pb",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Google Fonts"
+            }
+          },
+          {
+            "@type": "WebPage",
+            "name": "गुलाब (Wiktionary)",
+            "url": "https://en.wiktionary.org/wiki/%E0%A4%97%E0%A5%81%E0%A4%B2%E0%A4%BE%E0%A4%AC",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Wiktionary"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "batchMeta": {
+    "keyword": "happy rose day font style",
+    "anchorKeyword": "happy rose day font style",
+    "angle": "Wins by being the only happy rose day font style page that names 5 open-licence fonts checked in Google's own metadata (with Devanagari coverage), grounds a script-for-feeling rule in a 1,309-text ACL 2020 study, and explains the copy-paste 'font' catch from Unicode's November 2026 report and RNIB's screen-reader guidance.",
+    "categorySlug": "valentines-day",
+    "templateUrls": [
+      "https://subhsandesh.in/happy-rose-day",
+      "https://subhsandesh.in/happy-rose-day-premium",
+      "https://subhsandesh.in/happy-rose-day-ultra"
+    ],
+    "language": "en",
+    "factsUsed": [],
+    "sources": [
+      {
+        "url": "https://aclanthology.org/2020.acl-main.762.pdf",
+        "stat": "Full text read 23 Dec 2026. Short Text Font Dataset: 1,309 Adobe Spark texts (posters, flyers, quotes, ads); MTurk workers ranked top 3 of 10 display fonts; 9 annotators per text, workers choosing the same font >90% of the time removed (6-8 annotations kept). F4, F8, F9 preferred for more emotional contexts and are the least popular overall; script fonts F4 (Bickham Script Pro 3) and F9 (Pauline) highly correlated with 'Heart' and 'Love' emojis (DeepMoji-based Emoji model).",
+        "publishedDate": "2020-07-05"
+      },
+      {
+        "url": "https://www.unicode.org/reports/tr25/",
+        "stat": "Mathematical Alphanumeric Symbols block U+1D400..U+1D7FF 'intended for use only in mathematical or technical notation; they are not intended for use in non-technical text'; §6: these characters are excluded by the General Security Profile for Identifiers (UTS #39), e.g. domain names; can be confused with styled text, used 'as a workaround or playful element' on social media and to get around keyword filtering; 24 letters unified with Letterlike Symbols leave holes; basic set = Latin digits, Latin letters, Greek.",
+        "publishedDate": "2026-11-13"
+      },
+      {
+        "url": "https://www.rnib.org.uk/living-with-sight-loss/assistive-aids-and-technology/tv-audio-and-gaming/guide-to-accessible-social-media/",
+        "stat": "Read 23 Dec 2026 (no date shown). 'Fancy fonts': generator text is difficult to read and inaccessible for screen reader users; screen readers often say 'bold' or 'italic' before or in between each letter; some skip words altogether; stick to standard fonts."
+      },
+      {
+        "url": "https://openfontlicense.org/ofl-faq/",
+        "stat": "Q1.1.1: you remain the author and copyright holder of a graphic made with an OFL font; conditions apply only when redistributing, bundling or modifying the font. Q1.1.2: no acknowledgement is required.",
+        "publishedDate": "2026-11"
+      },
+      {
+        "url": "https://github.com/google/fonts/blob/main/ofl/redrose/METADATA.pb",
+        "stat": "Read via raw file 23 Dec 2026: designer Jaikishan Patel, license OFL, category DISPLAY, date_added 2020-07-02, subsets latin, latin-ext, vietnamese. The same file type was read for Great Vibes (Robert Leuschke, HANDWRITING, 2012-03-29, no Devanagari), Amita (Eduardo Tunni, Brian Bonislawsky, HANDWRITING, 2015-05-20, devanagari), Yatra One (Catherine Leigh Schmidt, DISPLAY, 2016-06-20, devanagari), Rozha One (Indian Type Foundry, SERIF, 2014-08-13, devanagari)."
+      },
+      {
+        "url": "https://en.wiktionary.org/wiki/%E0%A4%97%E0%A5%81%E0%A4%B2%E0%A4%BE%E0%A4%AC",
+        "stat": "Hindi noun गुलाब 'rose'; borrowed from Classical Persian گلاب, surface analysis गुल 'rose' + आब 'water'."
+      }
+    ],
+    "serp": {
+      "method": "scripts/serp-ddg.mjs tried once 23 Dec 2026 (connect timeout to html.duckduckgo.com). One WebSearch 'happy rose day font style India', 23 Dec 2026, US index.",
+      "top10": [
+        "indiacsr.in happy-rose-day-messages (2025 wishes)",
+        "indiacsr.in ?p=142127 (duplicate)",
+        "freepressjournal.in Rose Day 2023 wishes",
+        "fonts.google.com/specimen/Red+Rose/about",
+        "befonts.com valentine-rose-font",
+        "igp.com blog ?p=6272 (retailer, competitor)",
+        "indiatvnews.com rose day 2026 gift ideas",
+        "oneindia.com rose day wishes 2025",
+        "apps.apple.com app id1549369819",
+        "floweraura.com bouquet blog (retailer, competitor)"
+      ],
+      "readInFull": [
+        "indiacsr.in: ~2,300-word 2025 wishes list with stock images; says Rose Day 'falls on February 7 every year'; no font advice, no licence or accessibility note (stale year).",
+        "freepressjournal.in: 2023 wishes, short; no fonts (stale year).",
+        "fonts.google.com Red Rose: specimen page renders by script; judged from its METADATA.pb (display, Jaikishan Patel, 2020, Latin only). Ranks on the exact words 'Red Rose'; not a Rose Day page.",
+        "befonts.com Valentine Rose: demo display font, 'free for personal use only', commercial licence sold elsewhere; 208 glyphs; no usage advice, no Hindi.",
+        "igp.com blog: retailer Valentine listicle (competitor, read only for gaps): no font content."
+      ],
+      "weakCount": "8 of 10 off-intent or weak (wishes lists, retailer blogs, an app listing); the 2 font results are single-font download/specimen pages with no pairing, Hindi, licence-scope or fancy-text guidance."
+    },
+    "structuralLimitations": [
+      "No Rose Day or typography data in facts.md; factsUsed empty and the 3-fact gate fails honestly (no platform-wide line answers a font question).",
+      "Google Fonts specimen pages render by script; font facts come from each family's METADATA.pb in github.com/google/fonts, read 23 Dec 2026.",
+      "Teddy-b4 teddy-day-font-styles cites Unicode 16.0 chapter 22 and Kalam's OFL.txt; this post uses UTR #25 (Nov 2026) and the OFL FAQ for different points (copyright of artwork, no credit needed), plus different fonts.",
+      "The 4-of-12 Letterlike and 14-vs-50-byte figures are our own computation with Python's unicodedata (Unicode 17.0.0), not quoted from UTR #25.",
+      "Shirani et al. used 10 commercial display fonts, not the Google Fonts named here; the post applies their finding as a rule of thumb, not a measured result for these fonts.",
+      "RNIB's guide carries no publication date.",
+      "Phase 8 (23 Dec 2026): the 5-font table, the font-plus-job column and the '3 layouts' H3 sequence mirrored teddy-b4 teddy-day-font-styles; rebuilt as a 4-method byte/screen-reader table (our UTF-8 counts: 14 / 46 / 50) plus a Hindi-coverage font list and a destination section; the ItemList was removed with the H3s; the SERP section and 4-step image how-to were cut (text-png owns export steps).",
+      "RNIB alt-text line verified on the same RNIB page 23 Dec 2026; UTR #25 (dated 2026-11-13) and OFL FAQ 1.1-update8 (Nov 2026) re-fetched and confirmed.",
+      "गुलाब and its etymology are from Wiktionary only; no native-speaker review."
+    ],
+    "auditReport": {
+      "passed": [
+        "The post contains at least one claim none of the top 5 pages make",
+        "The angle statement is honestly answerable: \"wins by being the only post that ___\"",
+        "No section closely mirrors a competitor page's structure or framing",
+        "Direct answer in the first 150 words, before any context-setting",
+        "Every H2 section answerable standalone in 2–3 sentences",
+        "Paragraphs 2–3 sentences throughout",
+        "At least one specific number, date, price or named source per H2 section",
+        "One comparison table with real values, 3–5 rows",
+        "FAQ with 8–12 naturally phrased questions",
+        "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
+        "H2s map to the fan-out sub-queries identified in Phase 2",
+        "Target keyword in H1, metaTitle, slug, and first 100 words",
+        "metaTitle 50–60 characters, exact keyword in the first five words (hard cap 70)",
+        "metaTitle differs from the H1, uses one separator, and carries a differentiator no competitor could claim",
+        "No banned booster in metaTitle (Best, Top, Ultimate, Complete Guide, Everything You Need to Know)",
+        "No year-stamp on an evergreen title; no brand suffix; one keyword only",
+        "metaDescription 150–160 characters (hard cap 170)",
+        "metaDescription leads with the answer, carries the keyword near the start and at least one number, and has no CTA cliché",
+        "excerpt under 300 characters",
+        "Exactly one H1; no skipped heading levels",
+        "1,500–1,800 words in contentMarkdown excluding FAQs, no padding",
+        "Slug short, hyphenated, lowercase, no stop words",
+        "Slug is not already taken in Strapi",
+        "3–6 outbound links, all fetched and verified to contain the cited fact",
+        "Every outbound fact passes the \"would it stay without the link\" test",
+        "Zero competitor links",
+        "Wikipedia links: 0–2, entities only",
+        "2–4 internal links with descriptive anchor text, placed after value is established",
+        "Every internal link is a real URL from TEMPLATE_LINKS",
+        "At least 2 sources pass the **subject test** — about siblings / ritual / distance / the language / the platform behaviour, not merely about India or the internet",
+        "At most 1 generic context statistic (PIB / TRAI / Census / MEA)",
+        "No source URL appears in more than 2 posts in this batch; no domain in more than 3. **One exception: the date/festival reference** (e.g. a panchang for the festival date and muhurat). Every post in a festival batch may verify the same date — that is a fact-check, not a citation, and it has no cap. It only earns a place in `citation` where the post actually states the time; a post that merely mentions the date keeps it out of `sources` and `citation` entirely.",
+        "Any paywalled citation records that only the abstract was read",
+        "No figure, chart, table or substantial passage reproduced from a source",
+        "Sources list with publication dates, omitted where the source publishes none",
+        "At least one section naming a downside, limit, or case where SubhSandesh loses",
+        "keyTakeaways present, 3–5 bullets, each standalone with a number where possible",
+        "structuredData contains no type the renderer already builds, except an @id-matched enrichment block on <canonicalURL>#post",
+        "The enrichment block carries citation mirroring batchMeta.sources one-to-one, plus about and mentions",
+        "Every sameAs in about/mentions verified against the Wikipedia API with its Wikidata QID paired",
+        "An ItemList is present if the body ranks or numbers things, mirroring the H3s in the same order",
+        "No AggregateRating, Review or HowTo anywhere in structuredData",
+        "article.faqs drives the FAQPage the renderer builds, and matches it exactly",
+        "categorySlug matches a real Strapi category slug",
+        "templateUrls all exist in TEMPLATE_LINKS",
+        "Batch JSON validates against references/article-json-schema.md",
+        "At least 1 of those is peer-reviewed or scholarly, and open-access",
+        "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch"
+      ],
+      "failed": [
+        {
+          "item": "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
+          "why": "Structural: facts.md has no Rose Day or typography data, and the platform-wide lines (phone share, password share, edit gap, Raksha Bandhan lead times) do not answer this reader, so forcing them is barred by BRIEF; factsUsed is 0. Closes when SubhSandesh logs Rose Day page usage (re-query the prod DB after Rose Day 7 Feb 2027)."
+        },
+        {
+          "item": "At least one table column uses first-party data",
+          "why": "Structural: the table is built from public specifications or our own measurement/analysis, not SubhSandesh data, and no first-party measure exists for these rows. Closes only if Rose Day usage data is logged and a column can measure the rows themselves."
+        }
+      ],
+      "honestAssessment": "The ranking pages are wishes lists and single-font download pages; after remediation this is the only one that compares plain, script and bold-script copy-paste text with an image font on bytes and screen-reader behaviour, groups five open-licence fonts by Devanagari coverage from Google's metadata, and backs a script-sparingly rule with a peer-reviewed ACL 2020 study. It has no first-party data, a young domain and no backlinks, so it is likelier to be quoted for the fancy-text and Hindi-font points than to outrank the incumbents soon."
+    },
+    "generatedAt": "2026-12-22T21:03:38.000Z"
+  }
+}

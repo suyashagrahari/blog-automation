@@ -1,0 +1,307 @@
+{
+  "kind": "blog-automation/batch-blog",
+  "version": 1,
+  "article": {
+    "title": "Teddy Day Images Bengali: Make One That Doesn't Break, With 10 Lines",
+    "slug": "teddy-day-images-bengali",
+    "excerpt": "Make Teddy Day images in Bengali that do not break: 10 original lines by position, 4 OFL Bengali fonts compared, 3 phone layouts and the Bijoy vs Unicode fix.",
+    "metaTitle": "Teddy Day Images Bengali, Typed in Unicode With 4 Open Fonts",
+    "metaDescription": "Teddy day images bengali: 10 original lines by where they sit, 4 OFL Bengali fonts compared, 3 phone layouts, and the Bijoy encoding mistake that breaks কো.",
+    "keywords": "teddy day images bengali, teddy day bengali image, শুভ টেডি দিবস ছবি, bengali teddy day photo, bangla font teddy day image",
+    "canonicalURL": "https://subhsandesh.in/blog/teddy-day-images-bengali",
+    "ogType": "article",
+    "tags": [
+      "Teddy Day",
+      "Bengali",
+      "Images",
+      "Valentine Week",
+      "Teddy Day 2027"
+    ],
+    "keyTakeaways": [
+      "Teddy Day 2027 is Wednesday 10 February; this guide has 10 original Bengali image lines: 3 headlines, 3 heart patches, 4 bottom strips.",
+      "Bijoy, first released 16 December 1988, stores Bengali in its own ASCII-based encoding; Unicode stores কো as ক + ো (U+09CB) and lets the software place the two halves.",
+      "Type Bengali for images with a Unicode keyboard such as Avro or your phone's Bengali layout to avoid scrambled vowel signs.",
+      "Hind Siliguri, Baloo Da 2, Tiro Bangla and Noto Serif Bengali are all OFL-licensed in the Google Fonts repository.",
+      "A 2-word line handwritten on a paper heart avoids both encoding and font problems."
+    ],
+    "faqs": [
+      {
+        "question": "How do I make a Teddy Day image in Bengali?",
+        "answer": "Photograph a teddy against a plain background, type a short Bengali line with a Unicode keyboard, and set it in a Bengali font such as Hind Siliguri. Keep the line under one sentence."
+      },
+      {
+        "question": "Why does my Bengali text look broken on an image?",
+        "answer": "A classic cause is text typed in Bijoy's older encoding, where vowel signs like ে are typed before the consonant; Unicode stores the consonant first. Retype the line with a Unicode keyboard."
+      },
+      {
+        "question": "What is a good Bengali line for a Teddy Day picture?",
+        "answer": "For a short headline, try নরম ভালুক, নরম মন। (Soft bear, soft heart.) For a bottom strip, দূরে আছি, তাই তুলোর একটা আমি পাঠালাম। works for long distance."
+      },
+      {
+        "question": "Which Bengali font is free to use on an image?",
+        "answer": "Hind Siliguri, Baloo Da 2, Tiro Bangla and Noto Serif Bengali are all listed under the OFL licence in the Google Fonts repository."
+      },
+      {
+        "question": "How do I write Happy Teddy Day in Bengali on an image?",
+        "answer": "শুভ টেডি দিবস (Shubho Teddy Dibos). It fits a top headline in any of the four fonts in the table."
+      },
+      {
+        "question": "Is Avro better than Bijoy for typing Bengali?",
+        "answer": "For images and phones, a Unicode keyboard is safer. Bangla Wikipedia describes Avro as Unicode-based and Bijoy as using its own ASCII/ANSI encoding, though Bijoy has Unicode versions too."
+      },
+      {
+        "question": "Can I download ready-made Bengali Teddy Day images?",
+        "answer": "Most downloadable pictures do not say who made them or under what licence. A photo of your own teddy with your own line has no such question."
+      },
+      {
+        "question": "Should I use Bengali or English numerals for the date?",
+        "answer": "Either is fine. Line 10 uses ১০ and ২০২৭; use 10 and 2027 instead for anyone more used to those digits."
+      },
+      {
+        "question": "What size should Bengali text be on a phone image?",
+        "answer": "Big enough that a 2-word heart patch reads without zooming. Bengali vowel signs sit above and below the letters, so leave extra space between lines."
+      },
+      {
+        "question": "Can I send a Bengali letter instead of an image?",
+        "answer": "Yes. Two SubhSandesh Teddy Day pages, the claw machine and The Teddy House, carry a full letter in your words inside a teddy story, while an image holds one line."
+      }
+    ],
+    "coverImageQuery": "teddy bear paper heart bengali",
+    "coverImagePrompt": "A cream teddy bear sitting on a plain teal wall background with a small handmade red paper heart pinned to its tummy, space at the bottom for a Bengali text strip, soft daylight, no text rendered.",
+    "contentMarkdown": "# Teddy Day Images Bengali: Make One That Doesn't Break, With 10 Lines\n\nTo make teddy day images bengali friends can actually read, type your line with a Unicode Bengali keyboard, set it in an openly licensed Bengali font, and keep it short. This page gives 10 original Bengali lines grouped by their spot on the picture (top, teddy, bottom), 4 free-licence Bengali fonts compared, 3 phone layouts, and the one encoding mistake that turns কো into broken letters. Your target date is Wednesday 10 February 2027, when Teddy Day comes round again.\n\nIf Bengali on a greeting image breaks, look first at how the line was typed, not at the image app. Text from an older, non-Unicode system pasted into an app that expects Unicode is the classic cause.\n\n## Bijoy vs Unicode: the encoding check behind broken Bengali images\n\n[Bijoy](https://bn.wikipedia.org/wiki/%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A6%AF%E0%A6%BC_%E0%A6%95%E0%A6%BF%E0%A6%AC%E0%A7%8B%E0%A6%B0%E0%A7%8D%E0%A6%A1), the Bengali keyboard and font system first released on 16 December 1988, predates Unicode and stores text in its own ASCII-based encoding, with vowel signs like ে and ি typed before the consonant. Unicode works the other way: as the Unicode Standard's Bengali chapter describes, ো (U+09CB) is one vowel sign whose two halves are drawn on either side of the consonant, so কো is stored as ক + ো and the software places the halves.\n\nSo when a line typed in Bijoy's classic encoding is pasted into a phone image app that expects Unicode, the letters can come out in the wrong order or as gibberish. A [2019 TUGboat article by Md Qutub Uddin Sajib](https://tug.org/TUGboat/tb40-3/tb126sajib-bangla.pdf) on typesetting Bangla in Unicode names Avro and the Probhat layout as keyboards that input Unicode Bangla, and any Unicode Bengali keyboard, including the Bengali option on most phone keyboards, avoids the problem.\n\nUnicode alone does not guarantee a clean picture, as the same article shows. Sajib found that a Bangla text he had typeset in 2012 came out with a few conjuncts and ligatures wrongly rendered when compiled again with TeX Live 2019, and that the same vowel signs were drawn differently, sometimes with a stray dotted circle, depending on which of four TeX engines did the work; that is why the check further down is done on the finished image.\n\n## 10 Bengali lines for Teddy Day images, sorted by where they sit\n\nA line on an image has less room than a message, and where it sits decides how long it can be. These are grouped as a top headline, a 2-word heart patch on the teddy and a bottom strip, with Roman spelling and English.\n\n**Top headline (2 to 4 words)**\n\n- শুভ টেডি দিবস\n  *Shubho Teddy Dibos.* Happy Teddy Day.\n- নরম ভালুক, নরম মন।\n  *Norom bhaluk, norom mon.* Soft bear, soft heart.\n- আজ টেডির দিন, কাল আমার?\n  *Aaj teddir din, kal amar?* Today is the teddy's day; is tomorrow mine?\n\n**Heart patch on the teddy (2 words)**\n\n- তোমার টেডি\n  *Tomar teddy.* Your teddy.\n- শুধু তোমার\n  *Shudhu tomar.* Only yours.\n- কোলে নাও\n  *Kole nao.* Hold me close.\n\n**Bottom strip (one short sentence)**\n\n- মন খারাপ হলে ভালুকটাকে জড়িয়ে ধোরো।\n  *Mon kharap hole bhalukṭake joriye dhoro.* When you feel low, hug the bear.\n- দূরে আছি, তাই তুলোর একটা আমি পাঠালাম।\n  *Dure achhi, tai tulor ekṭa ami pathalam.* I am far away, so I sent a cotton version of me.\n- টেডিটা চুপচাপ, কিন্তু ও সব জানে।\n  *Teddy-ta chupchap, kintu o sob jane.* The teddy is quiet, but he knows everything.\n- ১০ ফেব্রুয়ারি ২০২৭: একটা টেডি, অনেকটা আদর।\n  *10 February 2027: ekṭa teddy, onekṭa adar.* 10 February 2027: one teddy, a lot of affection.\n\nThree of these are also your test lines. কোলে নাও contains ো and ে, তোমার contains ো, and ফেব্রুয়ারি has a conjunct plus য়; if all three look right on your image, the rest will too.\n\n## 4 free-licence Bengali fonts on Google Fonts, compared\n\nAll four families below are listed under the OFL licence in the Google Fonts repository, which allows use on an image you share. The values come from each family's METADATA.pb file, read on 23 December 2026.\n\n| Font | Designer (per METADATA) | Added to Google Fonts | Styles in the repository | Suits on an image |\n|---|---|---|---|---|\n| [Hind Siliguri](https://github.com/google/fonts/blob/main/ofl/hindsiliguri/METADATA.pb) | Indian Type Foundry | 9 September 2015 | 5 static weights, 300 to 700 | A clean headline on a busy photo |\n| [Baloo Da 2](https://github.com/google/fonts/blob/main/ofl/balooda2/METADATA.pb) | Ek Type | 20 January 2016 | Variable weight, 400 to 800 | A rounded, playful heart patch |\n| [Tiro Bangla](https://github.com/google/fonts/blob/main/ofl/tirobangla/METADATA.pb) | Tiro Typeworks, John Hudson, Fiona Ross, Neelakash Kshetrimayum | 30 March 2022 | Regular and italic | A bookish bottom strip |\n| [Noto Serif Bengali](https://github.com/google/fonts/blob/main/ofl/notoserifbengali/METADATA.pb) | Google | 19 November 2020 | Variable width 62.5 to 100 and weight 100 to 900 | Long lines that need narrowing |\n\nFor a heart patch, a heavy rounded face like Baloo Da 2 stays readable at small size. For a bottom strip with a full sentence, Noto Serif Bengali's narrow widths fit more words without shrinking the letters. Use one family per image, because two Bengali fonts on one small picture put the vowel signs at slightly different heights.\n\n## 3 phone layouts for a Teddy Day image\n\nYou do not need a drawn illustration or a stock picture; a teddy you own and a phone are enough, and your own photo has no licence question. Each layout below matches one group of lines.\n\n**Layout 1, the headline.** Shoot the teddy low in the frame against a plain wall and put a headline line across the top third. Daylight from a window, not the flash, keeps the fur soft and the wall even, and line 2 or 3 works best here.\n\n**Layout 2, the heart patch.** Cut a paper heart, write a 2-word line on it by hand, and pin it to the teddy's tummy before you photograph it. Handwriting sidesteps encoding and fonts entirely.\n\n**Layout 3, the strip.** Leave a band of plain colour along the bottom of the photo and set one sentence in it. Lines 7 to 10 fit here, and a manual line break before the last word keeps a conjunct from splitting.\n\n## A 4-step check before the image goes to the family group\n\nThese 4 checks take about a minute. Run them on the finished picture, not on the text box.\n\n1. **Retype, do not paste.** If the line came from an old document or a forwarded message, type it again with a Unicode keyboard so the vowel signs are stored in the right order.\n2. **Look at the three test words.** Make sure ো in তোমার is one joined shape and the conjunct in ফেব্রুয়ারি has not fallen apart.\n3. **Break the line yourself.** If the app wraps your sentence, move the break so no word is split and the । does not sit alone on a new line.\n4. **View it at phone size.** Shrink the image to the size it will appear in WhatsApp and check that the vowel signs above and below the letters still read clearly.\n\nIf any check fails, start with the first step again. Retyping in Unicode is the quickest thing to try, before you go hunting for a new font.\n\n## From picture to page: a whole Bengali letter in a SubhSandesh teddy story\n\nAn image is the right thing for a family group or a status. For one person, a SubhSandesh Teddy Day page can carry a whole Bengali letter, not just one line, inside a teddy story they open from a link.\n\n[Teddy Day](https://subhsandesh.in/happy-teddy-day) is the short version: they steer a claw that cannot miss, and up comes the bear you named and dressed, your letter in his paws. Line 9 about the quiet teddy who knows everything reads well there.\n\n[Teddy Day ✦ Premium — The Teddy House](https://subhsandesh.in/happy-teddy-day-premium) is the cosy one. A teddy shows up boxed, moves into a pastel house and needs a heart to wake; after a name, an outfit, a squeeze for your letter, supper and bedtime, the chorus of your song makes teddies pour down and form a heart, your photo at its centre.\n\n[Teddy Day ✦ Ultra — Stuffed With You](https://subhsandesh.in/happy-teddy-day-ultra) asks them to sew. He starts life empty and flat beside the tailor's scissors; filling, a heart and the closing stitch are their part, and your song's chorus is when he wakes. Afterwards comes a hug, then naming, then a signed certificate making the adoption official, which suits line 8 about the cotton version of you.\n\n## What this guide cannot check before you send 20 copies\n\nThese 10 lines are unreviewed by any native Bengali speaker, so ask someone to look over your pick before you share it widely. The Roman spellings follow Kolkata speech and are only a reading aid.\n\nBijoy's details come from its Bangla Wikipedia entry, not from its maker, and the same entry says Unicode versions of Bijoy have existed since 2011. Sajib's 2019 tests ran in TeX, not in phone image apps, so they show that rendering varies, not how any particular app behaves.\n\nThe font table reports what each METADATA file says; it does not test the fonts in any particular image app. Try your chosen line in your own app before you send 20 copies to the family group.\n",
+    "readingTime": 7,
+    "structuredData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "@id": "https://subhsandesh.in/blog/teddy-day-images-bengali#post",
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Teddy bear",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Teddy_bear",
+              "https://www.wikidata.org/wiki/Q213477"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Bengali alphabet",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Bengali_alphabet",
+              "https://www.wikidata.org/wiki/Q756802"
+            ]
+          }
+        ],
+        "mentions": [
+          {
+            "@type": "Thing",
+            "name": "Avro Keyboard",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Avro_Keyboard",
+              "https://www.wikidata.org/wiki/Q4829493"
+            ]
+          }
+        ],
+        "citation": [
+          {
+            "@type": "CreativeWork",
+            "name": "বিজয় কিবোর্ড — Bangla Wikipedia",
+            "url": "https://bn.wikipedia.org/wiki/%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A6%AF%E0%A6%BC_%E0%A6%95%E0%A6%BF%E0%A6%AC%E0%A7%8B%E0%A6%B0%E0%A7%8D%E0%A6%A1",
+            "datePublished": "2016-09-11",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Wikimedia Foundation"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Google Fonts — Hind Siliguri METADATA.pb",
+            "url": "https://github.com/google/fonts/blob/main/ofl/hindsiliguri/METADATA.pb",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Google Fonts (GitHub)"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Google Fonts — Baloo Da 2 METADATA.pb",
+            "url": "https://github.com/google/fonts/blob/main/ofl/balooda2/METADATA.pb",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Google Fonts (GitHub)"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Google Fonts — Tiro Bangla METADATA.pb",
+            "url": "https://github.com/google/fonts/blob/main/ofl/tirobangla/METADATA.pb",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Google Fonts (GitHub)"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Google Fonts — Noto Serif Bengali METADATA.pb",
+            "url": "https://github.com/google/fonts/blob/main/ofl/notoserifbengali/METADATA.pb",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Google Fonts (GitHub)"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Sajib (2019), Typesetting the Bangla script in Unicode TeX engines — experiences and insights, TUGboat 40(3)",
+            "url": "https://tug.org/TUGboat/tb40-3/tb126sajib-bangla.pdf",
+            "datePublished": "2019",
+            "publisher": {
+              "@type": "Organization",
+              "name": "TeX Users Group"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "batchMeta": {
+    "keyword": "teddy day images bengali",
+    "anchorKeyword": "teddy day images bengali",
+    "angle": "This post wins by being the only page for 'teddy day images bengali' that explains why Bengali text breaks on images (Bijoy's ASCII/ANSI encoding vs Unicode, from Bangla Wikipedia), compares 4 OFL Bengali fonts with values from their Google Fonts METADATA, and gives 10 original lines sorted by where they sit on the picture.",
+    "categorySlug": "valentines-day",
+    "templateUrls": [
+      "https://subhsandesh.in/happy-teddy-day",
+      "https://subhsandesh.in/happy-teddy-day-premium",
+      "https://subhsandesh.in/happy-teddy-day-ultra"
+    ],
+    "factsUsed": [],
+    "sources": [
+      {
+        "url": "https://bn.wikipedia.org/wiki/%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A6%AF%E0%A6%BC_%E0%A6%95%E0%A6%BF%E0%A6%AC%E0%A7%8B%E0%A6%B0%E0%A7%8D%E0%A6%A1",
+        "stat": "Bijoy first released 16 December 1988; uses an ASCII/ANSI \"Bijoy encoding\"; ে and ি typed before the consonant whereas Unicode places vowel signs after; কো = ে + ক + া in Bijoy vs ক + ো (U+09CB) in Unicode; chandrabindu handled differently; Avro (Unicode-based) named as main rival; second edition 2011 for Unicode.",
+        "publishedDate": "2016-09-11"
+      },
+      {
+        "url": "https://github.com/google/fonts/blob/main/ofl/hindsiliguri/METADATA.pb",
+        "stat": "designer \"Indian Type Foundry\"; license OFL; date_added 2015-09-09; weights 300, 400, 500, 600, 700; subsets bengali, latin, latin-ext."
+      },
+      {
+        "url": "https://github.com/google/fonts/blob/main/ofl/balooda2/METADATA.pb",
+        "stat": "designer \"Ek Type\"; license OFL; date_added 2016-01-20; axis wght 400–800; subsets include bengali."
+      },
+      {
+        "url": "https://github.com/google/fonts/blob/main/ofl/tirobangla/METADATA.pb",
+        "stat": "designer \"Tiro Typeworks, John Hudson, Fiona Ross, Neelakash Kshetrimayum\"; license OFL; date_added 2022-03-30; Regular and Italic."
+      },
+      {
+        "url": "https://github.com/google/fonts/blob/main/ofl/notoserifbengali/METADATA.pb",
+        "stat": "designer \"Google\"; license OFL; date_added 2020-11-19; axes wdth 62.5–100 and wght 100–900."
+      },
+      {
+        "url": "https://tug.org/TUGboat/tb40-3/tb126sajib-bangla.pdf",
+        "stat": "Md Qutub Uddin Sajib, 'Typesetting the Bangla script in Unicode TeX engines — experiences and insights', TUGboat 40(3), 2019, pp. 263ff., full PDF read: names the Probhat layout and the Avro Keyboard as ways to input Unicode Bangla; text typeset in 2012 (MiKTeX 2.8) showed a few conjunct characters and ligatures incorrectly rendered when compiled with xelatex in TeX Live 2019; vowel signs typeset in four engines (XeTeX, LuaTeX, HarfTeX, LuaHBTeX) with three fonts (Free Serif, Noto Serif Bengali, Lohit Bengali) rendered differently, XeTeX adding an unwanted dotted circle.",
+        "publishedDate": "2019"
+      }
+    ],
+    "serp": {
+      "searchedOn": "2026-12-23",
+      "method": "serp-ddg.mjs skipped per BRIEF live cap note. One WebSearch 'teddy day images bengali India' — a US index, not a Google India SERP. Top pages fetched by script and measured for Bengali characters, headings, word count and years.",
+      "top10": [
+        "https://www.giftstoindia24x7.com/l/hampi/teddy-day",
+        "https://www.giftstoindia24x7.com/a/teddy-day-history-celebration",
+        "https://viewsbangladesh.com/teddy-day-today-celebrating-love-and-care-in-colours",
+        "https://apnlive.com/?p=519346",
+        "https://sundayguardianlive.com/?p=169484",
+        "https://www.giftstoindia24x7.com/l/narnaul/teddy-day",
+        "https://www.giftstoindia24x7.com/g/teddy-day",
+        "https://cherishx.com/experiences/across-india/teddy-day",
+        "https://www.amarujala.com/photo-gallery/lifestyle/relationship/teddy-day-status-quotes-sms-wallpapers-images-and-shayari-in-hindi-for-your-loved-ones",
+        "https://telanganatoday.com/gitanjali-devashray-fun-filled-day-with-teddy-buddies"
+      ],
+      "readInFull": [
+        "giftstoindia24x7 listing (#1): product listing, no editorial text (off-intent; counted weak, skipped to next).",
+        "giftstoindia24x7 history article (#2, ~4,213 words): English Valentine-week gift guide with rose-colour H3s; 0 Bengali; gift retailer (competitor, not cited).",
+        "viewsbangladesh (#3, ~584 words): English news piece on Teddy Day in Bangladesh; 30 Bengali characters; no images guidance.",
+        "apnlive (#4): 403 to fetch; judged from snippet (date/history); weak.",
+        "sundayguardianlive 2026 (#5, ~2,425 words): English wishes, history, Delhi cafes; 0 Bengali; 2026 dates.",
+        "amarujala gallery (#9, ~1,076 words): Hindi shayari over uncredited teddy images; 0 Bengali."
+      ],
+      "weakCount": 10,
+      "weakNote": "All 10 results checked on 23 Dec 2026 lack Bengali-text images or guidance; 5 are gift listings or experience pages, 1 is a 403, and none credits an image or names a font."
+    },
+    "structuralLimitations": [
+      "facts.md (current block, 2026-09-24) has no Teddy Day, image or Bengali data; factsUsed is empty and both first-party items fail honestly.",
+      "No native Bengali speaker has reviewed the 10 lines; Roman spellings follow Kolkata speech.",
+      "Wikipedia: 1 link (bn.wikipedia, Bijoy keyboard), within 0–2; bn.wikipedia domain also used by teddy-day-meaning-bangla in this batch (2 posts).",
+      "github.com: 4 METADATA URLs in this post plus 1 in teddy-day-images-marathi (2 posts in batch).",
+      "Overlap: propose-day-images-bengali used W3C's Bengali gap analysis, notofonts/bengali and CC BY 4.0, with a 4-font comparison; this post uses none of those sources, compares 4 different families by METADATA values, and centres on Bijoy vs Unicode. Sibling teddy-day-images-marathi (same writer) uses photo ideas + W3C deva-gap; this post uses layouts by text position + encoding.",
+      "No ready-made or PD image is supplied (Wikimedia Commons search returned \"too busy\" on 23 Dec 2026); the post gives original layouts instead.",
+      "Phase 8 (23 Dec 2026): scholarly open-access source added — Sajib, TUGboat 40(3) 2019 (TeX Users Group journal, free PDF at tug.org), full text read; found via findpapers 'Bijoy Unicode Bangla'. It is a practitioner's journal article, not a lab study, and covers TeX, not phone apps; the post says so. Other Phase 8 queries: 'Bengali script Unicode', 'Bengali optical character font', 'Bengali Unicode legacy encoding' (IEEE/IJCA, not OA or predatory-adjacent).",
+      "Phase 8 Wikipedia fix: the bn.wikipedia link now only identifies Bijoy and states what it is (release date, own ASCII-based encoding, pre-base vowel typing); the Unicode side of the কো example was re-verified in the Unicode Standard 16.0 core spec chapter 12 (two-part vowel U+09CB drawn on both sides of the consonant), named in the text but not linked to keep outbound links at 6. Unsupported 'most broken images' / 'still in circulation' claims removed. metaTitle 'Free Fonts' changed to 'Open Fonts' to keep price-like wording out of the title."
+    ],
+    "auditReport": {
+      "passed": [
+        "The post contains at least one claim none of the top 5 pages make",
+        "The angle statement is honestly answerable: \"wins by being the only post that ___\"",
+        "No section closely mirrors a competitor page's structure or framing",
+        "Direct answer in the first 150 words, before any context-setting",
+        "Every H2 section answerable standalone in 2–3 sentences",
+        "Paragraphs 2–3 sentences throughout",
+        "At least one specific number, date, price or named source per H2 section",
+        "One comparison table with real values, 3–5 rows",
+        "FAQ with 8–12 naturally phrased questions",
+        "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
+        "H2s map to the fan-out sub-queries identified in Phase 2",
+        "Target keyword in H1, metaTitle, slug, and first 100 words",
+        "metaTitle 50–60 characters, exact keyword in the first five words (hard cap 70)",
+        "metaTitle differs from the H1, uses one separator, and carries a differentiator no competitor could claim",
+        "No banned booster in metaTitle (Best, Top, Ultimate, Complete Guide, Everything You Need to Know)",
+        "No year-stamp on an evergreen title; no brand suffix; one keyword only",
+        "metaDescription 150–160 characters (hard cap 170)",
+        "metaDescription leads with the answer, carries the keyword near the start and at least one number, and has no CTA cliché",
+        "excerpt under 300 characters",
+        "Exactly one H1; no skipped heading levels",
+        "1,500–1,800 words in contentMarkdown excluding FAQs, no padding",
+        "Slug short, hyphenated, lowercase, no stop words",
+        "Slug is not already taken in Strapi",
+        "3–6 outbound links, all fetched and verified to contain the cited fact",
+        "Every outbound fact passes the \"would it stay without the link\" test",
+        "Zero competitor links",
+        "2–4 internal links with descriptive anchor text, placed after value is established",
+        "Every internal link is a real URL from TEMPLATE_LINKS",
+        "At least 2 sources pass the **subject test** — about siblings / ritual / distance / the language / the platform behaviour, not merely about India or the internet",
+        "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
+        "At most 1 generic context statistic (PIB / TRAI / Census / MEA)",
+        "No source URL appears in more than 2 posts in this batch; no domain in more than 3. **One exception: the date/festival reference** (e.g. a panchang for the festival date and muhurat). Every post in a festival batch may verify the same date — that is a fact-check, not a citation, and it has no cap. It only earns a place in `citation` where the post actually states the time; a post that merely mentions the date keeps it out of `sources` and `citation` entirely.",
+        "Any paywalled citation records that only the abstract was read",
+        "No figure, chart, table or substantial passage reproduced from a source",
+        "Sources list with publication dates, omitted where the source publishes none",
+        "At least one section naming a downside, limit, or case where SubhSandesh loses",
+        "keyTakeaways present, 3–5 bullets, each standalone with a number where possible",
+        "structuredData contains no type the renderer already builds, except an @id-matched enrichment block on <canonicalURL>#post",
+        "The enrichment block carries citation mirroring batchMeta.sources one-to-one, plus about and mentions",
+        "Every sameAs in about/mentions verified against the Wikipedia API with its Wikidata QID paired",
+        "An ItemList is present if the body ranks or numbers things, mirroring the H3s in the same order",
+        "No AggregateRating, Review or HowTo anywhere in structuredData",
+        "article.faqs drives the FAQPage the renderer builds, and matches it exactly",
+        "categorySlug matches a real Strapi category slug",
+        "templateUrls all exist in TEMPLATE_LINKS",
+        "Batch JSON validates against references/article-json-schema.md",
+        "At least 1 of those is peer-reviewed or scholarly, and open-access",
+        "Wikipedia links: 0–2, entities only"
+      ],
+      "failed": [
+        {
+          "item": "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
+          "why": "Structural: 0 first-party facts. facts.md (2026-09-24) has no Teddy Day, image or Bengali data. Closes when SubhSandesh records shares by language or format."
+        },
+        {
+          "item": "At least one table column uses first-party data",
+          "why": "Structural: SubhSandesh has no font or image measurement; a platform figure beside font rows would not measure them."
+        }
+      ],
+      "honestAssessment": "None of the 10 results checked has Bengali text on an image or explains why it breaks, so an answer engine gets a checkable cause (Bijoy's pre-Unicode encoding vs Unicode's ো), a 2019 TUGboat study showing Unicode Bangla still renders differently across software, 4 fonts with their METADATA values and 10 original lines. It offers no downloadable pictures, which many searchers want, has no first-party data, and the Bijoy history still rests on a Wikipedia entity page."
+    },
+    "generatedAt": "2026-12-22T23:07:57.254Z"
+  }
+}
