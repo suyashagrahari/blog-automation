@@ -72,3 +72,5 @@
 - promise-b4 E done (21–25).
 - REVIEWED kiss-b3 H: swapped reused/abstract sources (brother, sister, father, grandparents); shared structure de-mirrored.
 - promise-b4 C done (11–15).
+- REVIEWED kiss-b3 I: Meier/Bruno/Hill reused sources swapped; gay-couples de-mirrored from hug same-sex post; Navtej quotes verified.
+- REVIEWED kiss-b3 J — kiss-b3 ALL 50 REVIEWED.

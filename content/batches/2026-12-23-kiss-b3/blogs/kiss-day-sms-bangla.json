@@ -1,0 +1,372 @@
+{
+  "kind": "blog-automation/batch-blog",
+  "version": 1,
+  "article": {
+    "title": "Kiss Day SMS Bangla: 12 Texts That Fit One Message, Counted Unit by Unit",
+    "excerpt": "12 Bangla Kiss Day SMS for Saturday 13 February 2027, sorted by length: 30 to 61 of the 70 units one Unicode text holds, with Banglish twins and what each character costs.",
+    "metaTitle": "Kiss Day SMS Bangla: 12 Lines Under 70 Units, Each Counted",
+    "metaDescription": "Kiss day SMS Bangla: 12 Bengali texts sorted by length, 30 to 61 of the 70 units one SMS holds, with Banglish versions and what each character really costs.",
+    "keywords": "kiss day sms bangla, kiss day sms in bengali, bangla kiss day message, kiss day bangla text, bengali sms character limit",
+    "tags": [
+      "kiss day",
+      "bangla",
+      "sms",
+      "bengali",
+      "valentine week"
+    ],
+    "keyTakeaways": [
+      "All 12 Bengali-script Kiss Day texts run 30 to 61 UTF-16 units, inside the 70 that one Unicode SMS holds.",
+      "চুমু is stored as 4 characters because each Bengali vowel sign is its own code point.",
+      "A 😘 costs 2 units; the 37-character Kiss Day link pushes a 50-unit text to 88 units and 2 parts.",
+      "3GPP TS 23.040 allows 67 UCS2 characters per part once a long text is split.",
+      "The Bengali tables in 3GPP TS 23.038 leave out the danda । and charge 2 places for capitals and Bengali digits."
+    ],
+    "faqs": [
+      {
+        "question": "How many Bengali characters fit in one SMS?",
+        "answer": "One Unicode SMS holds 70 UTF-16 units, and Bengali is almost always sent as Unicode. Each vowel sign counts as its own unit, so a line that looks like 30 letters can use 45 or more."
+      },
+      {
+        "question": "What is the shortest Kiss Day SMS in Bangla here?",
+        "answer": "আজ কিস ডে, গালটা বাড়িয়ে দাও! (Aaj Kiss Day, galta bariye dao!), meaning \"It's Kiss Day, hold out your cheek!\" It uses 30 of 70 units, leaving room for an emoji or a second line."
+      },
+      {
+        "question": "Is Banglish or Bengali script better for an SMS?",
+        "answer": "Banglish travels in the plain 7-bit alphabet, so it gets 160 characters and shows on any phone. Bengali script feels warmer but gets 70 units; send both if the other phone is old."
+      },
+      {
+        "question": "Why did my Bangla SMS split into two messages?",
+        "answer": "It probably passed 70 units, often because of an emoji, a link or a long line. Once split, each part carries 67 UCS2 characters under 3GPP TS 23.040."
+      },
+      {
+        "question": "How much space does 😘 take in a Bangla SMS?",
+        "answer": "Two UTF-16 units, because it lies outside the Basic Multilingual Plane; with a space before it, three. A line of 67 units or less still fits in one text with it."
+      },
+      {
+        "question": "Should I end a Bangla SMS with a দাঁড়ি (।)?",
+        "answer": "It is correct Bengali and costs one unit in a normal Unicode SMS. The Bengali tables in 3GPP TS 23.038 leave it out, so on the rare network that used them a ! or ? would be the safer ending."
+      },
+      {
+        "question": "Do Bengali digits cost more in an SMS?",
+        "answer": "Not in a normal Unicode text, where ১৩ is two units like any two characters. In the 3GPP Bengali 7-bit tables they sit in the single-shift set and cost two places each."
+      },
+      {
+        "question": "Can I add a SubhSandesh link to a Bangla SMS?",
+        "answer": "Send it separately. The Kiss Day page link is 37 characters, and pasted after a 50-unit Bengali wish with a space it makes 88 units and two parts."
+      },
+      {
+        "question": "Which of these texts ask before a kiss?",
+        "answer": "Texts 11 and 12 ask first, and text 7 tells the other person that silence is an acceptable answer. Keep them for someone who already welcomes your messages."
+      }
+    ],
+    "coverImageQuery": "old mobile phone bengali text",
+    "coverImagePrompt": "A warm, photorealistic close-up of a hand holding a phone showing a short Bengali text message bubble, a cup of tea and a marigold on a wooden table beside it, Saturday morning light through a window. Shallow depth of field, clean space at the top for a title, 16:9. No readable text except a small subtle \"subhsandesh.in\" watermark bottom-right.",
+    "contentMarkdown": "# Kiss Day SMS Bangla: 12 Texts That Fit One Message, Counted Unit by Unit\n\nThe kiss day sms bangla lines below each fit inside a single text message: written in Bengali script, every one runs between 30 and 61 of the 70 units that one Unicode SMS can carry, and its Banglish (Roman) version uses between 31 and 69 of the 160 characters a plain-alphabet text allows. We counted every line with a script on 23 December 2026, punctuation included.\n\nKiss Day 2027 is Saturday 13 February. All 12 messages stay gentle, a forehead, a cheek, a kiss left somewhere to be found, so they are safe on a phone that sits on the family table.\n\n## 12 Kiss Day SMS in Bangla, sorted by how much room they leave\n\nThe texts are grouped by length, because length decides what else fits: an emoji, a second line, or nothing at all. The number in brackets is the Bengali line's UTF-16 count, then the Banglish line's character count.\n\n### Under 40 units: room left for an emoji or a second line\n\n1. আজ কিস ডে, গালটা বাড়িয়ে দাও! (30 / 31)\n   *Aaj Kiss Day, galta bariye dao!*\n   It's Kiss Day, hold out your cheek!\n2. লোডশেডিং হলেও এই চুমুটা জ্বলবে। (31 / 37)\n   *Load-shedding holeo ei chumuta jolbe.*\n   Even if the power goes, this kiss will keep glowing.\n3. চশমাটা খুলে রাখো, কপালে চুমু আসছে। (34 / 44)\n   *Choshmata khule rakho, kopale chumu ashchhe.*\n   Take your glasses off; a forehead kiss is on its way.\n4. এই মেসেজে একটা চুমু আছে, আস্তে খুলো। (36 / 42)\n   *Ei message-e ekta chumu achhe, aste khulo.*\n   There's a kiss inside this message, so open it gently.\n\n### 50 to 53 units: a full thought, still with space to spare\n\n5. ছাদে কাপড় তুলতে গেলে দেখবে, তারে একটা চুমু ঝুলছে। (50 / 57)\n   *Chhade kapor tulte gele dekhbe, tare ekta chumu jhulchhe.*\n   When you go up to the roof for the washing, you'll find a kiss pegged on the line.\n6. শীতের শেষ লেপটা তুলে রাখার আগে একটা চুমু নিয়ে নাও। (51 / 55)\n   *Shiter shesh lepta tule rakhar age ekta chumu niye nao.*\n   Before the last winter quilt is packed away, take one kiss.\n7. উত্তরের তাড়া নেই; চুপ থাকলে সেটাকেই উত্তর ধরে নেব। (51 / 55)\n   *Uttorer tara nei; chup thakle setakei uttor dhore nebo.*\n   No hurry to reply; if you stay quiet, I'll take that as your answer.\n8. পুরনো চিঠির শুকনো গোলাপটার পাশে আজ একটা চুমু রাখলাম। (52 / 60)\n   *Puronu chithir shukno golaptar pashe aaj ekta chumu rakhlam.*\n   Beside the dried rose in your old letter, I've laid a kiss today.\n9. ঝালমুড়ির ঠোঙাটা এখনও রেখেছি; আজ তার ভাঁজে একটা চুমু। (53 / 63)\n   *Jhalmurir thongata ekhono rekhechhi; aaj tar bhanje ekta chumu.*\n   I still keep that jhalmuri paper cone; today a kiss goes in its fold.\n\n### 60 to 61 units: the whole message, nothing else\n\n10. রান্নাঘরে ইলিশ ভাজার গন্ধ, আর তোমার জন্য একটা চুমু তোলা আছে। (60 / 69)\n    *Rannaghore ilish bhajar gondho, ar tomar jonno ekta chumu tola achhe.*\n    The kitchen smells of frying hilsa, and a kiss is set aside for you.\n11. আগে জিজ্ঞেস করে নিই: দেখা হলে গালে একটা চুমু দিলে আপত্তি আছে? (61 / 67)\n    *Age jiggesh kore nii: dekha hole gale ekta chumu dile apotti achhe?*\n    Let me ask first: would you mind a kiss on the cheek when we meet?\n12. তোমার 'না'-টাও আমার কাছে দামি; শুধু জানিয়ো, চুমু চলবে কি না। (61 / 67)\n    *Tomar 'na'-tao amar kachhe dami; shudhu janiyo, chumu cholbe ki na.*\n    Your \"no\" matters to me as much; just tell me whether a kiss is all right.\n\nTexts 11 and 12 ask before anything happens, and text 7 is the follow-up that makes silence an acceptable answer. Texts 5 and 10 suit a spouse; 2, 6 and 9 lean on Kolkata and Dhaka habits that any Bengali reader will place at once.\n\n## Why চুমু costs 4 units, not 2: what the Unicode 18.0 chart shows\n\nOn screen চুমু looks like two letters with marks. Stored, it is four characters: চ, the vowel sign ু, ম and ু again, because Bengali writes each vowel sign as a separate code point after its consonant. Every vowel sign, hasanta and chandrabindu in a line therefore counts against the 70.\n\nThe [Unicode 18.0 code chart for Bengali](https://www.unicode.org/charts/PDF/U0980.pdf) adds a less obvious cost. It lists ড়, ঢ় and য় as composition exclusions, so their normalised form is the consonant plus a separate nukta: নয় is three units, not two. The same chart says Bengali has no danda of its own and points to the shared Indic danda U+0964 for the । that ends a sentence.\n\n## The Bengali tables in 3GPP TS 23.038, and why 70 is still the number to plan for\n\nThe SMS alphabet standard, [3GPP TS 23.038 in its Release 18 edition published by ETSI in May 2024](https://www.etsi.org/deliver/etsi_ts/123000_123099/123038/18.00.00_60/ts_123038v180000p.pdf), gives Bengali national-language identifier 4. It defines a Bengali \"locking shift\" table that replaces the default 7-bit alphabet for a whole message, plus a \"single shift\" table for extra characters reached through an escape, so in principle Bengali could travel at 7 bits a character instead of 16.\n\nThe same clause recommends encoding a message in UCS-2 when it mixes languages that need different tables. We found nothing showing an Indian or Bangladeshi network sending Bengali through these tables, so treat 70 Unicode units as the real ceiling and the tables as a curiosity that explains a few odd costs.\n\n## What each character costs: Unicode against the Bengali 7-bit table\n\nWe read the two Bengali tables in TS 23.038 cell by cell. The table below sets their cost beside the Unicode cost for five things a Kiss Day text tends to contain.\n\n| Character | Example | Units in a Unicode SMS (limit 70) | Places in the 3GPP Bengali tables |\n|---|---|---|---|\n| Bengali letter or vowel sign | চ, ু | 1 each | 1 each (locking table) |\n| Danda | । | 1 | In neither Bengali table, so the text must go as Unicode |\n| Bengali digit | ১৩ (13) | 1 each | 2 each (single-shift table) |\n| Capital Roman letter | K in \"Kiss\" | 1 | 2 (single-shift table); lowercase a–z cost 1 |\n| Kiss emoji | 😘 | 2 | In neither table, so Unicode only |\n\nThe emoji takes two units because it lies outside the Basic Multilingual Plane, which is why every line above stops short of 68 if you want to add one. By our arithmetic, a header naming one Bengali table leaves 155 places in a 140-byte message, and naming both leaves 152.\n\nLinks cost the most. The Kiss Day page address is 37 characters, and in a Unicode text each Roman letter is a full unit, so pasting it after text 5 (50 units) with a space makes 88. [3GPP TS 23.040](https://www.etsi.org/deliver/etsi_ts/123000_123099/123040/18.00.00_60/ts_123040v180000p.pdf) caps a message at 140 bytes and, once the joining header is added, allows 67 UCS2 characters per part ((140 − 6) ÷ 2), so that text arrives as two.\n\n## When Bangla SMS came as a picture: the 2006 BRAC University paper\n\nSending Bengali by SMS was not always possible. A 2006 paper by Tofazzal Rownok, Md. Zahurul Islam and Mumit Khan of BRAC University's [Center for Research on Bangla Language Processing](https://dspace.bracu.ac.bd/items/06eed12e-d0d6-4ade-a887-94ea613b89d2) describes the options then: one operator's service turned a Romanised message into an image that only Nokia handsets displayed, and another required both sender and receiver to install the same Java application.\n\nThe authors built an input method keyed to the Avro layout and a renderer for the script's hard parts, such as vowel signs drawn before the consonant they follow and conjuncts that merge two letters. Rownok's [2005 undergraduate thesis on the same problem](https://dspace.bracu.ac.bd/items/67b538cd-63f1-49a0-8f82-295bfe63b593) put the obstacle bluntly: no Bangladeshi operator offered native Bangla support at the time.\n\nPhones now render Bengali, but the lesson holds for an older feature phone in a parent's hand. If a text might land on one, send the Banglish line underneath; at 31 to 69 of 160 characters it reads anywhere.\n\n## A Saturday text: timing, privacy and the right to say no\n\nWith the 13th on a Saturday, a mid-morning text is less likely to land in a lecture or a meeting. SMS previews show on lock screens, which is the reason every line here stays at a cheek or a forehead.\n\nTexts 7, 11 and 12 exist because a kiss text is a question, and \"no\" or no reply is an answer to respect, not a puzzle to solve. Keep all twelve for someone who already welcomes your messages; Kiss Day is not a reason to start texting a person who has not.\n\n## When the text is not enough: 3 Kiss Day pages on SubhSandesh\n\nAn SMS reaches a phone with no data and no app, and that is where it beats any web page. If your partner is online and you want the line to open inside something they can play with, SubhSandesh offers three Kiss Day designs, made for couples:\n\n- **[Kiss Day page](https://subhsandesh.in/happy-kiss-day)**: a jar that keeps taking kisses until it brims over, a lipstick-sealed letter to open, and coupons that reveal kisses when scratched; your favourite SMS from this list can become the letter.\n- **[Kiss Day ✦ Premium — Mwah Booth](https://subhsandesh.in/happy-kiss-day-premium)**: set up as a cute kissing booth; your partner kisses your photo, leafs through a menu of kisses, decorates the photo strip that holds your couple pictures and catches kisses in the air, and the yes comes when your song's chorus fills the screen with a heart made of lipstick prints.\n- **[Kiss Day ✦ Ultra — Where I'd Kiss You](https://subhsandesh.in/happy-kiss-day-ultra)**: a drawing of your partner's face where the spots you would kiss turn up one at a time (cheek, nose, hand, forehead), followed by your field notes and a Kiss Map that is theirs to keep.\n\nSend the link as its own message. On its own it is plain 7-bit text and fits easily; pasted after a Bengali wish it adds 37 to 45 units plus the space and splits the text in two.\n",
+    "structuredData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "@id": "https://subhsandesh.in/blog/kiss-day-sms-bangla#post",
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Valentine's Day",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Valentine%27s_Day",
+              "https://www.wikidata.org/wiki/Q37587"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "SMS",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/SMS",
+              "https://www.wikidata.org/wiki/Q43024"
+            ]
+          }
+        ],
+        "mentions": [
+          {
+            "@type": "Language",
+            "name": "Bengali language",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Bengali_language",
+              "https://www.wikidata.org/wiki/Q9610"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Bengali alphabet",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Bengali_alphabet",
+              "https://www.wikidata.org/wiki/Q756802"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "GSM 03.38",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/GSM_03.38",
+              "https://www.wikidata.org/wiki/Q1441241"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "UTF-16",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/UTF-16",
+              "https://www.wikidata.org/wiki/Q740701"
+            ]
+          }
+        ],
+        "citation": [
+          {
+            "@type": "CreativeWork",
+            "name": "3GPP TS 23.038 version 18.0.0: Alphabets and language-specific information (ETSI TS 123 038 V18.0.0)",
+            "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123038/18.00.00_60/ts_123038v180000p.pdf",
+            "datePublished": "2024-05",
+            "publisher": {
+              "@type": "Organization",
+              "name": "ETSI"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "3GPP TS 23.040 version 18.0.0: Technical realization of the Short Message Service (ETSI TS 123 040 V18.0.0)",
+            "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123040/18.00.00_60/ts_123040v180000p.pdf",
+            "datePublished": "2024-05",
+            "publisher": {
+              "@type": "Organization",
+              "name": "ETSI"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "The Unicode Standard 18.0, code chart: Bengali (U+0980-09FF)",
+            "url": "https://www.unicode.org/charts/PDF/U0980.pdf",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Unicode Consortium"
+            }
+          },
+          {
+            "@type": "ScholarlyArticle",
+            "name": "Rownok T., Islam M.Z., Khan M. Bangla Text Input and Rendering Support for Short Message Service on Mobile Devices",
+            "url": "https://dspace.bracu.ac.bd/items/06eed12e-d0d6-4ade-a887-94ea613b89d2",
+            "datePublished": "2006",
+            "publisher": {
+              "@type": "Organization",
+              "name": "BRAC University, Center for Research on Bangla Language Processing"
+            }
+          },
+          {
+            "@type": "Thesis",
+            "name": "Rownok T. Mobile messaging using Bangla (BSc thesis)",
+            "url": "https://dspace.bracu.ac.bd/items/67b538cd-63f1-49a0-8f82-295bfe63b593",
+            "datePublished": "2005-12",
+            "publisher": {
+              "@type": "Organization",
+              "name": "BRAC University"
+            }
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "name": "3 length bands of Kiss Day SMS in Bangla",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Under 40 units: room left for an emoji or a second line"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "50 to 53 units: a full thought, still with space to spare"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "60 to 61 units: the whole message, nothing else"
+          }
+        ]
+      }
+    ],
+    "slug": "kiss-day-sms-bangla",
+    "canonicalURL": "https://subhsandesh.in/blog/kiss-day-sms-bangla",
+    "ogType": "article",
+    "readingTime": 7
+  },
+  "batchMeta": {
+    "keyword": "kiss day sms bangla",
+    "anchorKeyword": "kiss day sms bangla",
+    "angle": "Wins by being the only post that gives Bangla Kiss Day SMS with a measured UTF-16 count per line and explains, from 3GPP TS 23.038/23.040 and the Unicode Bengali chart, why vowel signs, emoji, links and the danda change what fits in one text.",
+    "factsUsed": [],
+    "sources": [
+      {
+        "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123038/18.00.00_60/ts_123038v180000p.pdf",
+        "stat": "3GPP TS 23.038 v18.0.0 (ETSI, 2024-05), full PDF read 23 Dec 2026: Table 6.2.1.2.4.1 national language identifier 00000100 = Bengali (A.2.4 single shift, A.3.4 locking shift); locking shift replaces the GSM 7-bit default alphabet for the whole message or segment; mixed-language messages: recommended to encode in UCS-2; Bengali tables contain no U+0964 danda; A–Z, U+09DF and Bengali digits U+09E6–09EF are in the single shift table; a–z in the locking table.",
+        "publishedDate": "2024-05"
+      },
+      {
+        "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123040/18.00.00_60/ts_123040v180000p.pdf",
+        "stat": "3GPP TS 23.040 v18.0.0 (ETSI, 2024-05), full PDF read: short messages carry up to 140 octets; clause 9.2.3.24.1: for concatenated messages the maximum is 153 (160-7) GSM 7-bit characters or 67 ((140-6)/2) UCS2 characters per segment.",
+        "publishedDate": "2024-05"
+      },
+      {
+        "url": "https://www.unicode.org/charts/PDF/U0980.pdf",
+        "stat": "Unicode 18.0 code chart U+0980-09FF: 09DC, 09DD, 09DF are in CompositionExclusions, NFC equals the decomposed sequence (e.g. 09DF = 09AF + 09BC); \"For viram punctuation, use the generic Indic 0964 and 0965\"; 09CD virama = hasant."
+      },
+      {
+        "url": "https://dspace.bracu.ac.bd/items/06eed12e-d0d6-4ade-a887-94ea613b89d2",
+        "stat": "Rownok T., Islam M.Z., Khan M. (2006) Bangla Text Input and Rendering Support for Short Message Service on Mobile Devices, CRBLP, BRAC University; full text read: Citycell 3SM converted Romanised text to an image shown only on Nokia; Aktel service needed the app on both phones; input via key map following Avro; rendering challenges: reordering, two-part vowels, ligatures.",
+        "publishedDate": "2006"
+      },
+      {
+        "url": "https://dspace.bracu.ac.bd/items/67b538cd-63f1-49a0-8f82-295bfe63b593",
+        "stat": "Rownok T. (2005) Mobile messaging using Bangla, BSc thesis, BRAC University; abstract and text read: \"none of the mobile operators in Bangladesh provide native Bangla language support\"; challenges are an input method and a rendering system.",
+        "publishedDate": "2005-12"
+      }
+    ],
+    "serp": {
+      "measuredOn": "2026-12-23",
+      "query": "kiss day sms bangla India",
+      "method": "serp-ddg.mjs timed out once (row 6, same session); one WebSearch (US index). keyword-inventory.csv has no row.",
+      "searchesUsed": 1,
+      "top10": [
+        "https://newsable.asianetnews.com/gallery/lifestyle/happy-kiss-day-2022-check-out-these-quotes-messages-wishes-and-whatsapp-facebook-greetings-drb-r76xtn",
+        "https://www.thehansindia.com/life-style/happy-kiss-day-2025-best-wishes-and-messages-to-share-with-your-loved-one-945199",
+        "https://www.freepressjournal.in/lifestyle/kiss-day-2020-messages-quotes-gifs-to-send-over-whatsapp-or-sms",
+        "https://www.thehansindia.com/life-style/relationship/kiss-day-a-heartfelt-celebration-of-love-and-connection-944111",
+        "https://www.indiatvnews.com/lifestyle/news/happy-kiss-day-2025-wishes-messages-images-whatsapp-and-facebook-status-to-share-with-your-lover-2025-02-13-975997",
+        "https://newsable.asianetnews.com/gallery/lifestyle/happy-kiss-day-2026-50-romantic-wishes-quotes-images-to-share-with-your-partner-atznsew",
+        "https://www.aajtak.in/india/news/story/kiss-day-2024-wishes-messages-quotes-on-valentine-s-week-13-february-special-day-ahlbs-1878502-2024-02-13",
+        "https://www.indiatvnews.com/lifestyle/events/kiss-day-2026-happy-kiss-day-wishes-for-girlfriend-boyfriend-wife-husband-in-english-and-hindi-2026-02-13-1030029",
+        "https://www.giftstoindia24x7.com/l/morni/kiss-day",
+        "https://www.newsx.com/offbeat/happy-kiss-day-2026-check-out-top-wishes-quotes-messages-images-whatsapp-status-to-wish-your-special-someone-165987/"
+      ],
+      "pages": [
+        {
+          "url": "https://newsable.asianetnews.com/gallery/lifestyle/happy-kiss-day-2022-check-out-these-quotes-messages-wishes-and-whatsapp-facebook-greetings-drb-r76xtn",
+          "mainPoints": "Kiss Day intro, celebrity quotes (Billie Holiday, Ingrid Bergman, Beau Taplin, a Paul McCartney lyric), English wishes.",
+          "form": "Image gallery, ~600 words.",
+          "whyRanks": "Domain; \"SMS\"-adjacent title words; Bangla edition in nav.",
+          "lags": "2022; copyrighted modern lines; no Bangla; nothing about SMS length."
+        },
+        {
+          "url": "https://www.thehansindia.com/life-style/happy-kiss-day-2025-best-wishes-and-messages-to-share-with-your-loved-one-945199",
+          "mainPoints": "English wishes and messages, 13 Feb 2025.",
+          "form": "News listicle.",
+          "whyRanks": "Freshness, domain.",
+          "lags": "No Bangla; 2025; no counts."
+        },
+        {
+          "url": "https://www.freepressjournal.in/lifestyle/kiss-day-2020-messages-quotes-gifs-to-send-over-whatsapp-or-sms",
+          "mainPoints": "Numbered English messages and GIFs; flags an Einstein misattribution.",
+          "form": "Short listicle with GIF embeds.",
+          "whyRanks": "\"SMS\" in title.",
+          "lags": "2020; GIFs cannot go by SMS; no Bangla; no length guidance."
+        },
+        {
+          "url": "https://www.thehansindia.com/life-style/relationship/kiss-day-a-heartfelt-celebration-of-love-and-connection-944111",
+          "mainPoints": "Kiss Day explainer (snippet only; page served under an unrelated SMS-news title in results).",
+          "form": "Explainer.",
+          "whyRanks": "Domain.",
+          "lags": "No Bangla SMS."
+        },
+        {
+          "url": "https://www.indiatvnews.com/lifestyle/news/happy-kiss-day-2025-wishes-messages-images-whatsapp-and-facebook-status-to-share-with-your-lover-2025-02-13-975997",
+          "mainPoints": "English wishes; prints the \"trick designed by nature\" line twice in two wordings.",
+          "form": "News listicle with images.",
+          "whyRanks": "Domain.",
+          "lags": "Duplicate line; no Bangla; nothing on SMS."
+        }
+      ],
+      "weakCount": "10 of 10: none has Bangla SMS text or any character count; #9 is a gift-delivery listing (competitor)."
+    },
+    "structuralLimitations": [
+      "No native Bengali speaker reviewed the 12 lines.",
+      "facts.md has no SMS, Kiss Day or Bengali data; no first-party line answers a character-count question, so factsUsed is 0.",
+      "Whether any Indian or Bangladeshi network or handset sends Bengali with the TS 23.038 national language tables is unverified; the post says to plan for 70 units.",
+      "Counts are UTF-16 code units of NFC text, recomputed by script in Phase 8 on 23 Dec 2026; a keyboard that stores precomposed য় (U+09DF) would count one fewer unit per য়.",
+      "TS 23.038 / 23.040 claims were re-read in the ETSI PDFs in Phase 8: Bengali identifier 00000100; no U+0964 in either Bengali table; A–Z and ০–৯ in single shift; a–z in locking; mixed languages → UCS-2 recommended; 67 UCS2 characters per concatenated part. The 155/152 places with one/two shift headers are our arithmetic.",
+      "Rownok et al. 2006 venue is listed by BRAC University as an article (CRBLP); peer-review status not stated. BRAC DSpace returned 468 to a Phase 8 re-fetch; the writer read both items on 23 Dec 2026.",
+      "SERP was a US-index WebSearch; no Bangla-script page surfaced."
+    ],
+    "auditReport": {
+      "passed": [
+        "The post contains at least one claim none of the top 5 pages make",
+        "The angle statement is honestly answerable: \"wins by being the only post that ___\"",
+        "Direct answer in the first 150 words, before any context-setting",
+        "Every H2 section answerable standalone in 2–3 sentences",
+        "Paragraphs 2–3 sentences throughout",
+        "At least one specific number, date, price or named source per H2 section",
+        "One comparison table with real values, 3–5 rows",
+        "FAQ with 8–12 naturally phrased questions",
+        "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
+        "H2s map to the fan-out sub-queries identified in Phase 2",
+        "Target keyword in H1, metaTitle, slug, and first 100 words",
+        "metaTitle 50–60 characters, exact keyword in the first five words (hard cap 70)",
+        "metaTitle differs from the H1, uses one separator, and carries a differentiator no competitor could claim",
+        "No banned booster in metaTitle (Best, Top, Ultimate, Complete Guide, Everything You Need to Know)",
+        "No year-stamp on an evergreen title; no brand suffix; one keyword only",
+        "metaDescription 150–160 characters (hard cap 170)",
+        "metaDescription leads with the answer, carries the keyword near the start and at least one number, and has no CTA cliché",
+        "excerpt under 300 characters",
+        "Exactly one H1; no skipped heading levels",
+        "1,500–1,800 words in contentMarkdown excluding FAQs, no padding",
+        "Slug short, hyphenated, lowercase, no stop words",
+        "Slug is not already taken in Strapi",
+        "3–6 outbound links, all fetched and verified to contain the cited fact",
+        "Every outbound fact passes the \"would it stay without the link\" test",
+        "Zero competitor links",
+        "Wikipedia links: 0–2, entities only",
+        "2–4 internal links with descriptive anchor text, placed after value is established",
+        "Every internal link is a real URL from TEMPLATE_LINKS",
+        "At least 2 sources pass the **subject test** — about siblings / ritual / distance / the language / the platform behaviour, not merely about India or the internet",
+        "At least 1 of those is peer-reviewed or scholarly, and open-access",
+        "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
+        "At most 1 generic context statistic (PIB / TRAI / Census / MEA)",
+        "No source URL appears in more than 2 posts in this batch; no domain in more than 3. **One exception: the date/festival reference** (e.g. a panchang for the festival date and muhurat). Every post in a festival batch may verify the same date — that is a fact-check, not a citation, and it has no cap. It only earns a place in `citation` where the post actually states the time; a post that merely mentions the date keeps it out of `sources` and `citation` entirely.",
+        "Any paywalled citation records that only the abstract was read",
+        "No figure, chart, table or substantial passage reproduced from a source",
+        "Sources list with publication dates, omitted where the source publishes none",
+        "At least one section naming a downside, limit, or case where SubhSandesh loses",
+        "keyTakeaways present, 3–5 bullets, each standalone with a number where possible",
+        "structuredData contains no type the renderer already builds, except an @id-matched enrichment block on <canonicalURL>#post",
+        "The enrichment block carries citation mirroring batchMeta.sources one-to-one, plus about and mentions",
+        "Every sameAs in about/mentions verified against the Wikipedia API with its Wikidata QID paired",
+        "An ItemList is present if the body ranks or numbers things, mirroring the H3s in the same order",
+        "No AggregateRating, Review or HowTo anywhere in structuredData",
+        "article.faqs drives the FAQPage the renderer builds, and matches it exactly",
+        "categorySlug matches a real Strapi category slug",
+        "templateUrls all exist in TEMPLATE_LINKS",
+        "Batch JSON validates against references/article-json-schema.md"
+      ],
+      "failed": [
+        {
+          "item": "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
+          "why": "Structural: facts.md (2026-09-24) has nothing on SMS, character counts, Kiss Day or Bengali; no SubhSandesh figure answers this query, so none is forced (factsUsed 0). Closes if a language or channel segment is measured."
+        },
+        {
+          "item": "At least one table column uses first-party data",
+          "why": "Structural: the comparison table sets Unicode costs beside the 3GPP Bengali 7-bit table costs, read from the standard; it holds no SubhSandesh usage data. Closes only if send-channel data is measured."
+        },
+        {
+          "item": "No section closely mirrors a competitor page's structure or framing",
+          "why": "Unverifiable rather than failed: no on-intent Bangla SMS competitor surfaced in the US-index top 10, so structure could not be diffed against one. Phase 8 rebuilt the wish groups (by length band) and the table (per-character cost) because the draft shared its group design with three cluster siblings and its \"one wish, N versions\" table with propose-b4/propose-day-sms. Re-check on a Google India SERP."
+        }
+      ],
+      "honestAssessment": "It is the only page we saw that gives Bangla Kiss Day texts sorted by how much of a single SMS they use, with a per-line count and a per-character cost read from the 3GPP and Unicode documents. The incumbents are high-authority English listicles, and this post has no first-party data or native review, so any gain will be slow and limited to the long tail."
+    },
+    "categorySlug": "valentines-day",
+    "templateUrls": [
+      "https://subhsandesh.in/happy-kiss-day",
+      "https://subhsandesh.in/happy-kiss-day-premium",
+      "https://subhsandesh.in/happy-kiss-day-ultra"
+    ],
+    "generatedAt": "2026-12-23T07:56:44.000Z"
+  }
+}
