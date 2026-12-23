@@ -31,3 +31,8 @@ Weak: 10/10 — no page has a jiju/brother-in-law line, Hindi script, or teasing
 
 ## Overlap
 rose-b4 jiju: sender registers + Hong Kong family-chat survey; teddy-b5 jiju: tease topics + Radcliffe-Brown. This post: chocolate-deal sets, jiju-type table with price bands, timing, Didi-sends-page. ngram 0.
+
+## Phase 8 reviewer note (2026-12-23)
+- Laumer et al. 2024 (PMC10864999) REMOVED from the post: chocolate-b1 chocolate-day-wishes-boyfriend used it for the same teasing-checks point; sibling sali also used it.
+- Added Karve, Kinship Organisation in India (1953), https://archive.org/details/dli.ernet.53810 — full djvu text read. p. 112: elder sister's husband = Bahanoi / Jija (masculine of Jiji) / Pāhuna (Skt praghurṇaka, a guest); younger sister's husband = Bahin-jamāi ("son-in-law through the sister").
+- findpapers queries tried for an OA in-law joking paper: "joking relationship kinship", "sister-in-law relationship India", "brother-in-law India family", "affinal kin North India marriage" — none allowed/on-topic.

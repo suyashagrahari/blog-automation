@@ -22,3 +22,8 @@ Keyword: happy chocolate day sali ji · language hi · sender: jiju · phenomeno
 - No sexual or "half-wife" content in any line. The trope is named once, only to explain why it is left out.
 - The Hindi lines are original and use the आप form throughout. No native review.
 - ngram 0.
+
+## Phase 8 reviewer note (2026-12-23)
+- Laumer et al. 2024 (PMC10864999) REMOVED (cross-batch same-point reuse with chocolate-b1 boyfriend; also in sibling jiju; ape study failed the swap test).
+- Added Monier-Williams (1899) p. 1273 स्यालिका "the younger sister of a wife", स्याली "a wife's sister": https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=syAlikA (fetched).
+- Scholarly-source search: findpapers "joking relationship kinship", "sister-in-law relationship India", "brother-in-law India family", "affinal kin North India marriage"; archive.org: Kapadia, Hindu Kinship (1947) has no sali material; Mayer, Caste and Kinship in Central India (1960) is Routledge (banned publisher family); Karve 1953 sali-joking point owned by teddy-b5 sali-ji and URL at 2-post batch cap (bhabhi, jiju). Peer-reviewed item left failed (structural).

@@ -34,3 +34,6 @@ Weak in top 10: 10/10 (none addresses a bhabhi). Shared-URL overlap with sibling
 
 ## Overlap check
 rose-b4 rose-day-wishes-bhabhi (sender-based sets, tone-boundaries table, Mysuru study), birthday-30 sister-in-law (nanad/jethani/devrani). This post: name-based sets, dictionary/etymology table, aap/tum, budget bands. ngram.mjs: 0 shared 8-grams.
+
+## Phase 8 reviewer note (2026-12-23)
+- Dictionaries and the Census do not satisfy the scholarly item; added Karve, Kinship Organisation in India (1953), https://archive.org/details/dli.ernet.53810 (full djvu text read). p. 112: (a man's) elder brother's wife = Bhābhī or Bhaujī; younger brother's wife = Bhayahu, "like a daughter-in-law". p. 169: in Maharashtra both are called Vahini; the elder/younger distinction "has vanished in Maharashtra".

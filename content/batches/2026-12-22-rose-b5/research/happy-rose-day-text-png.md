@@ -73,3 +73,8 @@ Print: 1080 px at 300 dpi is 9.1 cm. An A5 width of 148 mm needs about 1,748 px.
 
 ## Overlap
 rose-b1 rose-day-images cites copyright.gov, Creative Commons, PMC3234435 and Instagram help. This post uses none of them. The ngram check found 0 shared 8-grams.
+
+
+## Phase 8 remediation (23 Dec 2026)
+- Open-access scholarly source added: Jović, Žiljak Stanimirović, Mikota & Mandić (2026), "Design recommendations and future prospects for text legibility in augmented reality", Journal of Graphic Engineering and Design 17(3), University of Novi Sad (diamond OA, CC BY). https://jged.uns.ac.rs/index.php/jged/article/view/2719 — full PDF read. PRISMA review of 25 studies (20 HMD, 5 screen); most record legibility gains when text is separated from the background by a billboard or outline/drop shadow.
+- Queries tried (findpapers.mjs + OpenAlex OA filter): "text legibility background complexity", "text readability over images", "text outline halo legibility", "greeting card design", "text legibility textured background", "legibility of text over photographs". Rejected: PMC13398171 (over-used), Gabbard et al. 2006 PRESENCE (MIT Press page 403), IEEE Access 2022 non-text images (off-topic), Heliyon/Frontiers hits (banned publishers).
