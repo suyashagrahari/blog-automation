@@ -32,3 +32,6 @@ Dropped: 36 U.S.C. § 303 / Proclamation 5574 (rose as US floral emblem) — ros
 
 ## Overlap
 chocolate-b4 board-decoration-school / chart / border, teddy-b4 board-decoration outlines read. Different themes, table (adds "how it stays friendly"), and sources. ngram.mjs: 0 shared 8-grams.
+
+## Phase 8 (2026-12-23)
+Rose-hip card reframed as a label fact (no orange comparison, no health claim); FDC API re-read: 426 mg vitamin C per 100 g (SR Legacy 168998).

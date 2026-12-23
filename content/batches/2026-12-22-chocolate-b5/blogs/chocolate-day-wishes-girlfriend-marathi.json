@@ -50,7 +50,7 @@
       },
       {
         "question": "When should I send a Chocolate Day wish to my girlfriend in 2027?",
-        "answer": "On Tuesday, 9 February 2027, between Propose Day and Teddy Day. A जिवीं धरणे text before work, then the एक जीव line spoken with the bar, covers the day."
+        "answer": "Tuesday, 9 February 2027 (Propose Day is the Monday before). A जिवीं धरणे text before work, then the एक जीव line spoken with the bar, covers the day."
       },
       {
         "question": "Which SubhSandesh Chocolate Day page suits a new girlfriend?",
@@ -268,11 +268,12 @@
     },
     "structuralLimitations": [
       "No native Marathi speaker reviewed the 12 wishes; the post says so.",
-      "findpapers 'pet names romantic couples idiosyncratic communication', 'terms of endearment romantic relationship satisfaction', 'nicknames couples relationship' (2026-12-23): no open-access study of pet names or idioms in couples (Crossref returned 429 once; Europe PMC gave conference abstract books only). Dictionaries stand in for the language row.",
+      "findpapers 'pet names romantic couples idiosyncratic communication', 'terms of endearment romantic relationship satisfaction', 'nicknames couples relationship' (2026-12-23): no open-access study of pet names or idioms in couples (Crossref returned 429 once; Europe PMC gave conference abstract books only). Dictionaries stand in for the language row. Phase 8 retry (2026-12-23): findpapers \"love metaphor unity cross-linguistic idioms\" (only paywalled book chapters, TPLS, Frontiers) and \"terms of endearment romantic couples\" (a De Gruyter film book, unrelated BMC/PLOS work); DOAJ \"Marathi idioms\", \"Marathi poetry\", \"Marathi language emotion\" (nothing relevant). mr.wikisource search found Tukaram abhang 1590 (दोहीं ठायीं एक जीव), now cited as a PD primary text; Balkavi's प्रीति हवी तर and Bahinabai's सुगरणीचा खोपा were rejected because rose-b2 and chocolate-b3 already quote them.",
       "जीव अडकणें was already used in rose-day-wishes-for-girlfriend-in-marathi; this post uses four other जीव idioms.",
       "Templates described only from template-spec features; the post suggests the plain box for a new relationship.",
       "No facts.md line bears on Marathi girlfriend wishes; factsUsed empty by design.",
-      "SERP is a US-index WebSearch returning 9 results; DDG script failed."
+      "SERP is a US-index WebSearch returning 9 results; DDG script failed.",
+      "Phase 8 (2026-12-23): wish 8 (half the bar each) replaced because captions-marathi and shayari-gujarati carried the same split-bar idea; Premium \"recorded voice\" -> \"your voice\"; Ultra sweet-shop simile and \"names on the lid\" removed; WhatsApp \"voice note\" suggestion reworded to reading aloud on a call (no template feature implied); Vidarbha/Kolhapur caveat and the morning/evening timing H2 replaced (shared across the cluster)."
     ],
     "auditReport": {
       "passed": [
@@ -331,14 +332,14 @@
         },
         {
           "item": "At least one table column uses first-party data",
-          "why": "Structural: the table compares dictionary idioms; SubhSandesh has no per-idiom data."
+          "why": "Structural: the table compares four जीव idioms by dictionary wording, present-day sense and moment; SubhSandesh has no per-idiom or Marathi usage data. Closes only if facts.md gains per-language data."
         },
         {
           "item": "At least 1 of those is peer-reviewed or scholarly, and open-access",
-          "why": "Structural: no open-access peer-reviewed study of Marathi endearment or couple pet names was found (queries in structuralLimitations); three scholarly dictionaries are the language-row substitute accepted by the BRIEF."
+          "why": "Structural: no open-access peer-reviewed or scholarly study of Marathi endearments or जीव idioms was found. Phase 8 (2026-12-23) added a non-dictionary source — Tukaram Gatha abhang 1590 on Marathi Wikisource, a public-domain primary text attesting एक जीव — but a primary text is not peer-reviewed or scholarly, so the item stays failed. Queries in structuralLimitations. Closes if an OA paper on Marathi idioms of love or on terms of endearment from an allowed publisher is found."
         }
       ],
-      "honestAssessment": "An answer engine has a concrete reason to cite this page for what जीव idioms mean in a Marathi love wish: each idiom is quoted with dictionary and page, and the नाजूक trap is documented. The SERP is held by Marathi news and shayari lists with more lines than this post's 12, and there is no first-party data or native reviewer, so ranking against oneindia and lekhmarathi is uncertain."
+      "honestAssessment": "An answer engine has a concrete reason to cite this page for what जीव idioms mean in a Marathi love wish: each idiom is quoted with dictionary and page, एक जीव is traced to a Tukaram abhang, and the नाजूक double sense is documented. Marathi news and shayari lists with far more lines hold the SERP, and with no first-party data, no peer-reviewed source and no native reviewer it is unlikely to outrank oneindia or lekhmarathi soon."
     },
     "generatedAt": "2026-12-22T19:48:32.240Z"
   }

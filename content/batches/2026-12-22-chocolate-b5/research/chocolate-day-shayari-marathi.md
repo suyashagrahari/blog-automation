@@ -36,3 +36,8 @@ Only checked page with Marathi Chocolate Day verse as question-and-reply charoli
 
 ## Overlap checks
 priorOverlap: chocolate-day-wishes-marathi, chocolate-day-quotes-marathi, chocolate-day-wishes-wife-marathi. Also read H2s/tables of hug/kiss/teddy/propose/rose Marathi shayari posts — avoided word-grouped charolis, nut pun, form-comparison table, PD-poet framing. ngram.mjs: 0.
+
+## Phase 8 remediation (2026-12-23)
+- Added Tara Bhawalkar, लोकसाहित्याच्या अभ्यासदिशा (2009), ch. "नाट्यात्मक लोकाविष्कारांचे काही प्रकार" (mr.wikisource, rendered text read): कलगी-तुरा फडातील सवाल-जबाब held to root in Vedic ब्रह्मोद्य riddle Q&A; folk philosophy on माया-ब्रह्म; form fading today. Different chapter and point from propose-b3 ukhane's use of the same book.
+- Retried OA search: findpapers "antiphonal call and response singing courtship", "poetic duel verbal dueling song"; DOAJ lavani / tamasha Maharashtra / kalgi tura / shahir Marathi / Marathi folk song / duet folk song India — nothing allowed and relevant.
+- Duet 5 reply rewritten (split-bar idea overlapped shayari-gujarati sher 8).

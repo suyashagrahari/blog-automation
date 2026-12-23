@@ -33,3 +33,9 @@ Weak 6 (two 404s, wiki film, tring general, maravani no Devanagari served, marat
 
 ## Overlap
 priorOverlap chocolate-b1 wishes-marathi (by relation + तीळगूळ), wishes-girlfriend (five time slots + Pew), quotes-marathi (गोड/गूळ). Also checked kiss-b2 (stages + प्रिय/सप्रेम), teddy-b3 (फुलपाखरू/मोती/खार), propose-b3 (जुलमी/चंद्रकोर/धीट; Keshavsut), rose-b1 (साजणी/लाडकी/काळीज/प्रेयसी/पिल्लू), rose-b2 (Balkavi/Keshavsut). This post: four idioms of one word, distinct from all and from my rows 1–3 (puns, duets, address forms). ngram.mjs: 0.
+
+## Phase 8 remediation (2026-12-23)
+- Added Tukaram Gatha abhang 1590 (mr.wikisource "तुकाराम गाथा/गाथा १५०१ ते १८००", read): "दोहीं ठायीं एक जीव । माझी कींव त्या अंगीं" — devotional, attests एक जीव. Page unused in any batch (valentine-b2 used the 3301–3600 page).
+- Rejected: Balkavi प्रीति हवी तर (rose-b2), Bahinabai सुगरणीचा खोपा (chocolate-b3).
+- OA retry: findpapers "love metaphor unity cross-linguistic idioms", "terms of endearment romantic couples"; DOAJ Marathi idioms / Marathi poetry / Marathi language emotion — none allowed and relevant. OA item stays failed.
+- Wish 8 replaced (split-bar idea shared with captions-marathi and shayari-gujarati).

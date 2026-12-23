@@ -29,3 +29,6 @@ Rejected for prior same-point use: Lyu 2025 HSSC (s41599-025-06093-z), MED/22774
 
 ## Overlap
 rose-b1 gifts-that-last (lifespan table, drying review), propose-b1 handmade (10 projects, risk table), rose-b2 gift-for-men, rose-b3 gift-message outlines read. Different structure/table/sources. ngram.mjs: 0 shared 8-grams.
+
+## Phase 8 (2026-12-23)
+Barkai 2026 (PMC13679482) removed: teddy-b2 teddy-day-gifts-her makes the same keepsake-memory point with it. Replaced by Kozlov et al. 2021 Annals of Botany (PMC8225282, abstract read). Rejected: Bobei 2026 odor memory (in rose-b5 memories-quotes + valentine-b3), Elsevier/MDPI rose-drying papers, SAGE/Frontiers possession papers.
