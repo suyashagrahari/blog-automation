@@ -318,14 +318,14 @@
       "failed": [
         {
           "item": "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
-          "why": "Structural: facts.md holds no Teddy Day, gift, sleep or soft-toy data, and no platform-wide line (phone share, password rate, edit gap) answers whether an adult wants a teddy, so none is forced in (BRIEF lesson). Closes only if SubhSandesh measures Teddy Day usage."
+          "why": "Structural: facts.md has no storage, home or soft-toy data, and no platform-wide line answers how to store teddies; none forced in. Re-check when facts.md carries Teddy Day usage data."
         },
         {
           "item": "At least one table column uses first-party data",
-          "why": "Structural: the table compares bear sizes, estimated prices and fit; SubhSandesh holds no data on physical teddies, so no first-party column is possible."
+          "why": "Structural: the table compares DIY builds (time, EST cost, airflow, dust); SubhSandesh has no data on physical storage. No first-party measure exists."
         }
       ],
-      "honestAssessment": "Against a top 10 we saw on 22 Dec 2026 made entirely of UK/US children's-room lists and retailers, this page is the only one aimed at adults storing gifted bears, with a sort-first rule from a clutter study, Indian cost estimates, and damp and moth advice backed by the US EPA and the Canadian Conservation Institute. It has no first-party data and the build ideas overlap with common lists, so its edge is the climate and pest guidance rather than novel builds."
+      "honestAssessment": "Remediated 23 Dec 2026. Distinct from the display post (stored, not shown) and from craft listicles by grounding builds in the EPA 60% humidity line, the Canadian Conservation Institute freezer method and a 227-adult clutter study (IJERPH 2023, US sample of organiser clients). Build times and costs are our estimates, not tested builds, there are no photos, and Pinterest/YouTube DIY content holds the visual intent; no first-party data."
     },
     "generatedAt": "2026-12-22T18:54:39.000Z"
   }

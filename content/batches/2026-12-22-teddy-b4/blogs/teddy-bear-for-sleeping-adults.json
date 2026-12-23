@@ -274,7 +274,8 @@
       "Infant line sourced to the AAP (healthychildren.org) because the NHS SIDS page and NICHD were already used for the same point in earlier Valentine-week posts.",
       "Prices are estimates from common Indian listings, December 2026.",
       "SERP was a US-index WebSearch dominated by listings; one Indian editorial result is a toy brand and was not cited.",
-      "The Teddy Day templates are written for a romantic partner; the post frames them that way."
+      "The Teddy Day templates are written for a romantic partner; the post frames them that way.",
+      "Phase 8 (23 Dec 2026): the weighted-blanket paper (Healthcare, MDPI) was read at abstract level only; the body now says so. The REST trial year claim ('2025') was removed because the paper read does not state it."
     ],
     "auditReport": {
       "passed": [
@@ -329,18 +330,18 @@
       "failed": [
         {
           "item": "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
-          "why": "Structural: facts.md holds no Teddy Day, gift, sleep or soft-toy data, and no platform-wide line (phone share, password rate, edit gap) answers whether an adult wants a teddy, so none is forced in (BRIEF lesson). Closes only if SubhSandesh measures Teddy Day usage."
+          "why": "Structural: facts.md has no sleep, soft-toy or Teddy Day data, and platform-wide lines (phone share, password rate, edit gap) do not answer whether an adult should sleep with a teddy; none forced in. Re-check when facts.md carries Teddy Day usage data."
         },
         {
           "item": "At least one table column uses first-party data",
-          "why": "Structural: the table compares bear sizes, estimated prices and fit; SubhSandesh holds no data on physical teddies, so no first-party column is possible."
+          "why": "Structural: the table compares physical sleep-bear types (size, weight, washing, EST price); SubhSandesh has no data on physical bears. Closes only with a first-party measure of bear use, which the product does not collect."
         },
         {
           "item": "Slug short, hyphenated, lowercase, no stop words",
           "why": "Structural: the PLAN-fixed slug keeps 'for' (teddy-bear-for-sleeping-adults). Changing it is outside the writer's remit."
         }
       ],
-      "honestAssessment": "The top results we saw on 22 Dec 2026 were listings, a brand-quoted news post with unsourced hormone claims and an affiliate guide; this page is the only one reporting what the trials found (no effect in 139 children, no reliable effect of weighted blankets in 40 adults) alongside practical bed-bear checks, washing guidance and the infant rule. It has no first-party data and the evidence is mostly absence of evidence, so its edge is honesty and usefulness rather than new findings."
+      "honestAssessment": "Remediated 23 Dec 2026. Its edge is honesty about thin evidence: the only randomised comfort-item trial we found (139 children, JMIR 2026, null on impairment) and a weighted-blanket crossover study (abstract only), plus AAFA washing guidance and the AAP infant-sleep warning that ranking product pages omit. There is no adult trial and no first-party data, so the post cannot claim a sleep benefit, and mattress/pillow brands and listicles hold most of the SERP; expect citations on 'is it normal / does it help' questions rather than product rankings."
     },
     "generatedAt": "2026-12-22T18:48:24.000Z"
   }
