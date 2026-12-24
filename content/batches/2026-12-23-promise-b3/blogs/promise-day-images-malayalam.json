@@ -1,0 +1,350 @@
+{
+  "kind": "blog-automation/batch-blog",
+  "version": 1,
+  "article": {
+    "title": "Promise Day Images Malayalam: Old Script or New, Chillu That Survives, and 7 Fresh Lines",
+    "slug": "promise-day-images-malayalam",
+    "excerpt": "A Malayalam line on a Promise Day image breaks in two predictable places: the old-versus-reformed script choice and chillu letters pasted from old text. Seven original lines, a three-word test, and the font sources SMC and the Rachana Institute publish.",
+    "metaTitle": "Promise Day Images Malayalam: Chillu, Lipi and 7 Lines",
+    "metaDescription": "Promise Day images in Malayalam: 7 new lines with Roman spelling and English, plus old vs reformed lipi, chillu letters that break, and free fonts to use.",
+    "keywords": "promise day images malayalam, promise day malayalam image, malayalam promise day photo, malayalam font for image, chillu letters, pazhaya lipi",
+    "canonicalURL": "https://subhsandesh.in/blog/promise-day-images-malayalam",
+    "ogType": "article",
+    "tags": [
+      "promise day",
+      "malayalam",
+      "images",
+      "fonts",
+      "valentine week"
+    ],
+    "keyTakeaways": [
+      "Promise Day 2027 is Thursday 11 February; the 7 Malayalam lines here come with Roman spelling and English.",
+      "Unicode 17.0 dates Malayalam's orthographic reform to the 1970s and 1980s and shows 22 u/ū syllables drawn both ways; the same characters render in either style, so the font decides.",
+      "Chillu letters had a 'problematic' encoding before Unicode 5.1, and ൻ്റ has three representations in wide use, so retype old lines rather than pasting them.",
+      "The Rachana Institute says it has released 10 Open Font License families to restore the traditional script (TUGboat 44(2), 2023).",
+      "A 3-word check on the exported PNG (ഞാൻ, നിന്റെ, കുട) catches most broken Malayalam images."
+    ],
+    "faqs": [
+      {
+        "question": "What date is Promise Day in 2027?",
+        "answer": "It falls on a Thursday: 11 Feb 2027. Count from Rose Day on Sunday the 7th and Promise Day is day five of an eight-day week."
+      },
+      {
+        "question": "What is pazhaya lipi in Malayalam?",
+        "answer": "Pazhaya lipi means the old script: the traditional Malayalam style with many fused conjuncts and u-signs drawn beneath the consonant, as it was before the reform Unicode dates to the 1970s and 1980s."
+      },
+      {
+        "question": "Why does my Malayalam text look different in another font?",
+        "answer": "Because the old and reformed styles share the same characters. Unicode stores കു the same way in both, so the font decides whether the u-sign is fused below or written after."
+      },
+      {
+        "question": "Why do chillu letters like ൻ break when I paste them?",
+        "answer": "Unicode 17.0 says chillu representation was problematic before version 5.1 and older text uses a different encoding. Retype the line on a current Malayalam keyboard instead of pasting it from an old forward."
+      },
+      {
+        "question": "Which free Malayalam fonts can I use on an image?",
+        "answer": "Swathanthra Malayalam Computing's fonts page lists the freely licensed fonts it maintains, plus Noto Sans and Serif Malayalam, Baloo Chettan 2, Anek Malayalam and the Rachana Institute's families."
+      },
+      {
+        "question": "How do I check a Malayalam image before posting?",
+        "answer": "Zoom in on three words in the exported image: ഞാൻ for the chillu, നിന്റെ for the ൻ്റ cluster, and കുട for the u-sign style. If any looks broken, retype and try another font."
+      },
+      {
+        "question": "Should a Malayalam Promise Day image be PNG or JPEG?",
+        "answer": "PNG. JPEG compression smears the thin loops of Malayalam letters at status size, and the three-word check is easier on a clean export."
+      },
+      {
+        "question": "Is the old Malayalam script still used?",
+        "answer": "Yes. The Rachana Institute of Typography, a not-for-profit foundry in Kerala, says it has released ten Open Font License families aimed at the traditional script, per its typographers' 2023 TUGboat paper."
+      },
+      {
+        "question": "Can I send a Malayalam promise as a SubhSandesh page instead?",
+        "answer": "You can write your own promises into each of the three pages; their Malayalam display is untested by us, so type one line and preview it on a phone first. They are written for couples."
+      },
+      {
+        "question": "What does ഒരു വാക്ക്, ഒരായിരം ദിവസം mean?",
+        "answer": "One promise, a thousand days. It is one of the seven original lines on this page, short enough for a status image."
+      }
+    ],
+    "coverImageQuery": "kerala window potted plants note",
+    "coverImagePrompt": "A soft, photorealistic scene of a row of potted plants on a wooden window ledge in a Kerala home during light monsoon rain, a folded note with a short Malayalam line tucked beside a small brass watering can. Muted green and grey tones, shallow depth of field, clean negative space at the top for a title overlay, 16:9. No other text except a small subtle \"subhsandesh.in\" watermark bottom-right.",
+    "contentMarkdown": "# Promise Day Images Malayalam: Old Script or New, Chillu That Survives, and 7 Fresh Lines\n\nGood promise day images malayalam readers will enjoy on Thursday, 11 Feb 2027 come down to two choices most guides skip. First, decide whether your line should look like the old script (pazhaya lipi) or the reformed one, because the font, not the text, makes that call. Second, type the line fresh on a current Malayalam keyboard, so chillu letters such as ൻ and ൽ do not arrive in an outdated encoding.\n\nBelow are seven new Malayalam lines with Roman spelling and English, a three-word test to run before posting, and where to find fonts in either style. The Unicode Standard, a 2023 TUGboat paper by the Rachana Institute's typographers and two font directories are the sources.\n\n## The 1970s reform that still splits Malayalam fonts\n\nMalayalam lives with two drawing styles at once. The [Unicode Standard 17.0, section 12.9.1](https://www.unicode.org/versions/Unicode17.0.0/core-spec/chapter-12/) records that \"in the 1970s and 1980s, Malayalam underwent orthographic reform due to printing difficulties\". The vowel signs for u and ū, once fused beneath the consonant, became separate signs written after it, and the standard's Table 12-36 shows 22 syllables, such as കു and ഭൂ, drawn both ways.\n\nThe detail that matters for an image is that both styles use exactly the same characters. കു is stored identically whether it shows the older fused shape or the reformed one, so the font you choose decides which look your recipient sees.\n\nConjuncts follow the same pattern. In [TUGboat 44(2), 2023](https://tug.org/TUGboat/tb44-2/tb137radhakrishnan-malayalam.pdf), C. V. Radhakrishnan, K. V. Rajeesh and K. H. Hussain write that the Rachana Institute of Typography exists partly to \"resurrect the original script of Malayalam\", which they say lost hundreds of conjuncts and ligatures when the Kerala government introduced the reformed script to fit typewriter keyboards. The institute, a not-for-profit digital foundry in Kerala, says it has released ten font families under the Open Font License.\n\n| Feature | What the source records | What to do on your image |\n|---|---|---|\n| u and ū signs (കു, ഭൂ) | Unicode Table 12-36: 22 syllables shown in older and reformed shapes | Pick the font by the look your reader grew up with |\n| Conjuncts and ligatures | TUGboat 2023: hundreds were dropped from the reformed script | Use a traditional-style font for a classic look, a reformed one for a modern feel |\n| Chillu letters (ൻ, ൽ, ർ, ൾ, ൺ) | Unicode 17.0: representation was \"problematic\" before version 5.1, and older data uses a different encoding | Retype any line copied from an old forward |\n| The cluster ൻ്റ in നിന്റെ | Unicode 17.0: three different representations are \"widespread\" | Check നിന്റെ on the finished image every time |\n\nNeither style is wrong. Ask yourself who will read the picture, a grandparent who learned from older print or a cousin who learned on a phone, and preview both looks if you are unsure.\n\n## Chillu letters: why pasted Malayalam breaks\n\nChillus are the pure-consonant letters at the end of words such as ഞാൻ (njan, I) and അരികിൽ (arikil, beside). According to the same Unicode chapter, their representation \"was problematic, and not clearly described\" before Unicode 5.1, and \"older data will use different representation for chillu forms\".\n\nThe conjunct ൻ്റ, which appears in the everyday word നിന്റെ (ninte, your), is worse off. Unicode 17.0 lists three representations, says all three are widespread \"because implementations have been slow to adopt the recommended representation\", and asks software to accept the old ones. An image app may not.\n\nSo a Promise Day line copied from a forward that has been circulating for years, or from an old blog, can carry these legacy sequences. Typed fresh on a current Malayalam keyboard, the same line comes out in the form the standard recommends.\n\n## 7 original Malayalam lines for a Promise Day image\n\nEvery line is written for this page and is short enough for a phone frame. Several lean on Kerala itself, from the Pooram crowd to the boat-race bank, so they read as Malayali rather than translated.\n\n- **പ്രോമിസ് ഡേ ആശംസകൾ**\n  *Promis De aashamsakal.* Promise Day greetings. (A header line; ആശംസകൾ is the usual Malayalam word for wishes.)\n- **പൂരത്തിരക്കിൽ നിന്റെ കൈ ഞാൻ വിടില്ല.**\n  *Poorathirakkil ninte kai njan vidilla.* In the Pooram crowd, I will not let go of your hand.\n- **അടുത്ത വള്ളംകളിക്ക് കരയിൽ നമ്മൾ ഒരുമിച്ച്.**\n  *Adutha vallamkalikku karayil nammal orumichu.* At the next boat race, the two of us together on the bank.\n- **പുതിയ സിനിമ ആദ്യം നിന്നോടൊപ്പം മാത്രം.**\n  *Puthiya cinema aadyam ninnodoppam maathram.* Every new film, first with you and no one else.\n- **ഒരു വാക്ക്, ഒരായിരം ദിവസം.**\n  *Oru vaakku, oraayiram divasam.* One promise, a thousand days.\n- **നീ ദൂരെയാണെങ്കിൽ നിന്റെ ചെടികൾക്ക് ഞാൻ വെള്ളമൊഴിക്കും.**\n  *Nee dooreyaanenkil ninte chedikalkku njan vellamozhikkum.* When you are away, I will water your plants.\n- **ഞാൻ ഇവിടെ, നിന്റെ അരികിൽ.**\n  *Njan ivide, ninte arikil.* I am here, beside you.\n\nFive of the seven contain a chillu (ൻ, ൽ or ൾ) and three contain നിന്റെ, so they double as a rendering test. No native Malayalam speaker reviewed these lines before this page went up; say each one out loud and swap in the words your own household uses.\n\n## Where to find Malayalam fonts in either style\n\nSwathanthra Malayalam Computing keeps a [fonts page](https://smc.org.in/fonts/) of the freely licensed Malayalam fonts it maintains, filterable as Text, Display, Handwriting or Educational. A handwriting font suits a single short promise; a text font suits a two-line one.\n\nThe same page lists other projects' freely licensed fonts: Noto Sans and Noto Serif Malayalam from Google, Baloo Chettan 2 and Anek Malayalam from Ek Type, and the Rachana Institute's Sundar, TNJoy, Ezhuthu, Panmana and Karuna. We did not check which of these follow traditional or reformed orthography, so type കു and a conjunct-heavy word into each before you settle.\n\nFor the older look, the [Rachana Institute of Typography's own site](https://rachana.org.in/) is the place to start, given its stated aim of reviving the original script. Its font list, read on 23 December 2026, runs from RIT Rachana and RIT Meera New, both credited to designer Hussain K. H., to display faces such as RIT Keraleeyam and RIT Uroob, each with a specimen page you can check before downloading.\n\n## Long words, short lines: fitting Malayalam into a 1080 × 1920 frame\n\nMalayalam glues suffixes onto words, so a single word can carry a whole clause. വെള്ളമൊഴിക്കും (\"I will water\") is one word of 14 Unicode characters, and the seven lines above run from three to six words each.\n\nThat changes how you lay out a 1080 × 1920 status image, the upright 9:16 shape of a phone screen. Break lines only between words, never inside one, and let a long word sit alone on its own line rather than squeezing the font smaller to fit two.\n\n- **Two to three words per line** at status size, kept clear of the top and bottom edges where the app's own bars sit.\n- **Two lines, not a smaller font,** for anything over five words, such as the plant-watering promise above.\n- **Leave a margin** of roughly a tenth of the width on each side, so curved letters at the edges are not clipped when the app crops the preview.\n\n## A 3-word check before you post\n\nRun this on the finished image, not the editor, because the export is what your recipient sees. Zoom to full size on a phone and look at three words.\n\n1. **ഞാൻ** — the chillu ൻ should be one compact letter, with no dotted circle and no stray virama mark beside it.\n2. **നിന്റെ** — the cluster in the middle should read as one unit in your chosen style, not as two letters with a gap.\n3. **കുട** — the u-sign under or after ക should match the style you picked, old or reformed.\n\nIf any of the three looks wrong, retype the line, try a second font and export again. Export as PNG; JPEG compression smears the thin loops of Malayalam letters at status size.\n\n## One person, not the family group: Promise Day pages to play through\n\nA status image goes to everyone who has your number. A SubhSandesh Promise Day page is sent to one person and plays out over several screens; all three designs speak to a sweetheart, which makes them the wrong pick for friends or relatives.\n\n- Start small with the [Promise Day page](https://subhsandesh.in/happy-promise-day): you and they hook little fingers, a jar spills your promises, and your letter closes with a line they sign as if on stamp paper.\n- [Promise Day ✦ Premium — The Pinky Promise Club](https://subhsandesh.in/happy-promise-day-premium) is a members' club for two: a pinky hook, promises pulled out as folded paper stars, club rules to put their name to, beads that become a bracelet, and pages of your diary to turn. Your song plays, and on the chorus a lock closes and the promises lift away as lanterns.\n- [Promise Day ✦ Ultra — The Promise Garden](https://subhsandesh.in/happy-promise-day-ultra) takes longest to play through: every promise comes as seeds to sow in a sill-side planter, worries grow as weeds to pull, the sun crosses a whole year, and the final flower opens with your voice.\n\n## Two things still unsorted\n\nWe have not tested whether the three SubhSandesh pages, or any particular image app, display Malayalam correctly, so type one line in and run the three-word check there too. We also did not sort the listed fonts into traditional and reformed styles, which is the one question a Malayalam reader is most likely to notice.\n\nThe seven lines had no native-speaker review, and SubhSandesh holds no Promise Day or Malayalam usage data. If a font fails the check twice, Noto Sans Malayalam from the SMC list is the plain option to try next.\n",
+    "readingTime": 8,
+    "structuredData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "@id": "https://subhsandesh.in/blog/promise-day-images-malayalam#post",
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Valentine's Day",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Valentine's_Day",
+              "https://www.wikidata.org/wiki/Q37587"
+            ]
+          }
+        ],
+        "mentions": [
+          {
+            "@type": "Thing",
+            "name": "Malayalam script",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Malayalam_script",
+              "https://www.wikidata.org/wiki/Q1164129"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Unicode",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Unicode",
+              "https://www.wikidata.org/wiki/Q8819"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Typeface",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Typeface",
+              "https://www.wikidata.org/wiki/Q17451"
+            ]
+          }
+        ],
+        "citation": [
+          {
+            "@type": "CreativeWork",
+            "name": "The Unicode Standard 17.0, chapter 12, section 12.9 Malayalam",
+            "url": "https://www.unicode.org/versions/Unicode17.0.0/core-spec/chapter-12/",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Unicode Consortium"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Radhakrishnan, Rajeesh & Hussain. METAFONT/METAPOST and a complex Indic script: Malayalam. TUGboat 44(2), 2023, pp. 297–314",
+            "url": "https://tug.org/TUGboat/tb44-2/tb137radhakrishnan-malayalam.pdf",
+            "datePublished": "2023",
+            "publisher": {
+              "@type": "Organization",
+              "name": "TeX Users Group"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Swathanthra Malayalam Computing — Fonts",
+            "url": "https://smc.org.in/fonts/",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Swathanthra Malayalam Computing"
+            }
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "name": "7 original Malayalam lines for a Promise Day image",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "പ്രോമിസ് ഡേ ആശംസകൾ"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "പൂരത്തിരക്കിൽ നിന്റെ കൈ ഞാൻ വിടില്ല."
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "അടുത്ത വള്ളംകളിക്ക് കരയിൽ നമ്മൾ ഒരുമിച്ച്."
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "പുതിയ സിനിമ ആദ്യം നിന്നോടൊപ്പം മാത്രം."
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "name": "ഒരു വാക്ക്, ഒരായിരം ദിവസം."
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "name": "നീ ദൂരെയാണെങ്കിൽ നിന്റെ ചെടികൾക്ക് ഞാൻ വെള്ളമൊഴിക്കും."
+          },
+          {
+            "@type": "ListItem",
+            "position": 7,
+            "name": "ഞാൻ ഇവിടെ, നിന്റെ അരികിൽ."
+          }
+        ]
+      }
+    ]
+  },
+  "batchMeta": {
+    "keyword": "promise day images malayalam",
+    "anchorKeyword": "promise day images malayalam",
+    "angle": "Wins by being the only promise day images malayalam page that explains the two things that actually break a Malayalam image, the old-vs-reformed style living in the font (Unicode 12.9.2, TUGboat 2023) and legacy chillu/ൻ്റ encodings (Unicode 17.0), with seven original lines that double as a rendering test; the top 10 on 23 Dec 2026 had no Malayalam-script page.",
+    "categorySlug": "valentines-day",
+    "templateUrls": [
+      "https://subhsandesh.in/happy-promise-day",
+      "https://subhsandesh.in/happy-promise-day-premium",
+      "https://subhsandesh.in/happy-promise-day-ultra"
+    ],
+    "factsUsed": [],
+    "sources": [
+      {
+        "url": "https://www.unicode.org/versions/Unicode17.0.0/core-spec/chapter-12/",
+        "stat": "12.9.1: 'In the 1970s and 1980s, Malayalam underwent orthographic reform due to printing difficulties'; Table 12-36 lists 22 u/uu syllables in older vs reformed display. 12.9.2: chillu representation 'problematic, and not clearly described' before 5.1, older data uses different representation; three representations of ൻ്റ are 'widespread'."
+      },
+      {
+        "url": "https://tug.org/TUGboat/tb44-2/tb137radhakrishnan-malayalam.pdf",
+        "stat": "Full text read: RIT objective 1 is 'to resurrect the original script of Malayalam, which was diluted by dropping hundreds of conjuncts and ligatures when a reformed script ... was introduced by the government of Kerala to fit the typewriter keyboards'; RIT 'has released ten families of Indic script fonts ... under the terms of the Open Font License'.",
+        "publishedDate": "2023"
+      },
+      {
+        "url": "https://smc.org.in/fonts/",
+        "stat": "Read 23 Dec 2026: categories Text, Display, Handwriting, Educational; 'Other Malayalam fonts' lists Noto Sans/Serif Malayalam (Google), Baloo Chettan 2 (Ek Type, commissioned by Google Fonts), Anek Malayalam (Ek Type), and Sundar, TNJoy, Ezhuthu, Panmana, Karuna (Rachana Institute of Typography), all described as freely licensed."
+      },
+      {
+        "url": "https://rachana.org.in/",
+        "stat": "Read 23 Dec 2026: 'Fonts published by RIT' lists RIT Rachana, RIT Meera New, RIT Panmana, RIT Keraleeyam (design credited to Hussain KH), RIT Uroob, RIT Sundar and others, each with Details, Download and Specimen links."
+      }
+    ],
+    "serp": {
+      "measuredOn": "2026-12-23",
+      "query": "promise day images malayalam India",
+      "searchesUsed": 1,
+      "method": "serp-ddg.mjs timed out on the batch's first row (connect timeout); ONE WebSearch (US index). Top on-intent pages read with ctx_fetch_and_index; LatestLY 2026 returned HTTP 502 (judged from snippet).",
+      "top10": [
+        "https://www.indiatvnews.com/lifestyle/news/happy-promise-day-2025-wishes-messages-images-whatsapp-and-facebook-status-to-share-with-your-love-of-life-2025-02-11-975647",
+        "https://newsable.asianetnews.com/gallery/lifestyle/happy-promise-day-2022-messages-quotes-and-whatsapp-facebook-statuses-you-can-send-on-the-occasion-drb-r731n2",
+        "https://www.thequint.com/lifestyle/promise-day-2024-wishes-messages-images-for-whatsapp-facebook-status",
+        "https://www.thequint.com/lifestyle/happy-promise-day-wishes-images-quotes-greetings-whatsapp-status-and-pictures",
+        "https://apnlive.com/?p=445565",
+        "https://www.thequint.com/amp/story/lifestyle/promise-day-2024-wishes-messages-images-for-whatsapp-facebook-status",
+        "https://www.indiatvnews.com/lifestyle/events/happy-promise-day-2026-quotes-wishes-messages-status-images-in-hindi-and-english-for-girlfriend-wife-2026-02-11-1029830",
+        "https://www.latestly.com/lifestyle/festivals-events/promise-day-2026-wishes-romantic-messages-images-and-whatsapp-status-7308480.html",
+        "https://www.weddingwire.in/wedding-tips/promise-day-quotes--c10641",
+        "https://newsable.asianetnews.com/webstories/lifestyle/happy-promise-day-2025-top-10-wishes-quotes-you-can-send-loved-ones-atg-srhej7"
+      ],
+      "pages": [
+        {
+          "url": "https://www.indiatvnews.com/lifestyle/news/happy-promise-day-2025-wishes-messages-images-whatsapp-and-facebook-status-to-share-with-your-love-of-life-2025-02-11-975647",
+          "mainPoints": "Fifth day of Valentine's Week, 11 Feb, English wishes, image block.",
+          "form": "Short listicle",
+          "whyRanks": "'images' + 'WhatsApp status' wording, domain authority.",
+          "misses": "No Malayalam; 2025 year; images credited to 'Social'."
+        },
+        {
+          "url": "https://newsable.asianetnews.com/gallery/lifestyle/happy-promise-day-2022-messages-quotes-and-whatsapp-facebook-statuses-you-can-send-on-the-occasion-drb-r731n2",
+          "mainPoints": "Gallery of English messages (Asianet is Kerala-linked, likely why it ranks for 'malayalam').",
+          "form": "Slide gallery",
+          "whyRanks": "Brand association with Kerala, gallery format.",
+          "misses": "English only, 2022, no script or font help."
+        },
+        {
+          "url": "https://www.thequint.com/amp/story/lifestyle/promise-day-2024-wishes-messages-images-for-whatsapp-facebook-status",
+          "mainPoints": "Wishes, quotes with attributions, iStock images.",
+          "form": "Listicle",
+          "whyRanks": "Brand, multiple URL variants.",
+          "misses": "Unsourced quote attributions, 2024, no regional script."
+        },
+        {
+          "url": "https://www.indiatvnews.com/lifestyle/events/happy-promise-day-2026-quotes-wishes-messages-status-images-in-hindi-and-english-for-girlfriend-wife-2026-02-11-1029830",
+          "mainPoints": "Hinglish/English lines, Freepik image cards.",
+          "form": "Listicle",
+          "whyRanks": "Freshness, authority.",
+          "misses": "No Malayalam; stock images; absolute 'forever' promises."
+        },
+        {
+          "url": "https://www.latestly.com/lifestyle/festivals-events/promise-day-2026-wishes-romantic-messages-images-and-whatsapp-status-7308480.html",
+          "mainPoints": "Snippet: wishes, WhatsApp status image, wallpaper (page 502, judged from snippet).",
+          "form": "Wish-graphics roundup",
+          "whyRanks": "Exact 'images' + 'WhatsApp status' wording.",
+          "misses": "English graphics; 2026 year; no script guidance."
+        }
+      ],
+      "weakCount": 9,
+      "observation": "0 of 10 carried Malayalam script; 1 Malayalam-English parallel-corpus sample page also surfaced (off-intent)."
+    },
+    "structuralLimitations": [
+      "SERP: one WebSearch (US index); no Malayalam-script page in the top 10; table stakes inferred from English image roundups. 4+ top-10 URLs overlap with the Gujarati/Bengali sibling SERPs (Quint, India TV) because all three searches returned the same generic roundups; sub-intent sharpened to Malayalam-specific rendering.",
+      "TUGboat 2023 was used in propose-day-quotes-in-malayalam (2026-09-23) for the glyph-count/four-consonant point; here it is cited only for the reform/RIT-restoration and OFL-release point.",
+      "Unicode 12.9 was used in that same earlier post for the ZWJ/ZWNJ joiner mechanism; this post uses the orthographic-reform table and the legacy chillu / ൻ്റ representations instead.",
+      "Font list from smc.org.in only; we did not classify fonts as traditional or reformed, and did not test any image app or the SubhSandesh pages with Malayalam text.",
+      "No native Malayalam speaker reviewed the seven lines.",
+      "The writer's one facts.md line (platform-wide phone share) was cut in review as not answering the reader; factsUsed is 0 (structural).",
+      "Brief/source note: Unicode attributes the reform to 'printing difficulties', TUGboat to fitting typewriter keyboards; both are reported, not reconciled."
+    ],
+    "auditReport": {
+      "passed": [
+        "The post contains at least one claim none of the top 5 pages make",
+        "The angle statement is honestly answerable: \"wins by being the only post that ___\"",
+        "No section closely mirrors a competitor page's structure or framing",
+        "Direct answer in the first 150 words, before any context-setting",
+        "Every H2 section answerable standalone in 2–3 sentences",
+        "Paragraphs 2–3 sentences throughout",
+        "At least one specific number, date, price or named source per H2 section",
+        "One comparison table with real values, 3–5 rows",
+        "FAQ with 8–12 naturally phrased questions",
+        "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
+        "H2s map to the fan-out sub-queries identified in Phase 2",
+        "Target keyword in H1, metaTitle, slug, and first 100 words",
+        "metaTitle 50–60 characters, exact keyword in the first five words (hard cap 70)",
+        "metaTitle differs from the H1, uses one separator, and carries a differentiator no competitor could claim",
+        "No banned booster in metaTitle (Best, Top, Ultimate, Complete Guide, Everything You Need to Know)",
+        "No year-stamp on an evergreen title; no brand suffix; one keyword only",
+        "metaDescription 150–160 characters (hard cap 170)",
+        "metaDescription leads with the answer, carries the keyword near the start and at least one number, and has no CTA cliché",
+        "excerpt under 300 characters",
+        "Exactly one H1; no skipped heading levels",
+        "1,500–1,800 words in contentMarkdown excluding FAQs, no padding",
+        "Slug short, hyphenated, lowercase, no stop words",
+        "Slug is not already taken in Strapi",
+        "3–6 outbound links, all fetched and verified to contain the cited fact",
+        "Every outbound fact passes the \"would it stay without the link\" test",
+        "Zero competitor links",
+        "Wikipedia links: 0–2, entities only",
+        "2–4 internal links with descriptive anchor text, placed after value is established",
+        "Every internal link is a real URL from TEMPLATE_LINKS",
+        "At least 2 sources pass the **subject test** — about siblings / ritual / distance / the language / the platform behaviour, not merely about India or the internet",
+        "At least 1 of those is peer-reviewed or scholarly, and open-access",
+        "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
+        "At most 1 generic context statistic (PIB / TRAI / Census / MEA)",
+        "No source URL appears in more than 2 posts in this batch; no domain in more than 3. **One exception: the date/festival reference** (e.g. a panchang for the festival date and muhurat). Every post in a festival batch may verify the same date — that is a fact-check, not a citation, and it has no cap. It only earns a place in `citation` where the post actually states the time; a post that merely mentions the date keeps it out of `sources` and `citation` entirely.",
+        "Any paywalled citation records that only the abstract was read",
+        "No figure, chart, table or substantial passage reproduced from a source",
+        "Sources list with publication dates, omitted where the source publishes none",
+        "At least one section naming a downside, limit, or case where SubhSandesh loses",
+        "keyTakeaways present, 3–5 bullets, each standalone with a number where possible",
+        "structuredData contains no type the renderer already builds, except an @id-matched enrichment block on <canonicalURL>#post",
+        "The enrichment block carries citation mirroring batchMeta.sources one-to-one, plus about and mentions",
+        "Every sameAs in about/mentions verified against the Wikipedia API with its Wikidata QID paired",
+        "An ItemList is present if the body ranks or numbers things, mirroring the H3s in the same order",
+        "No AggregateRating, Review or HowTo anywhere in structuredData",
+        "article.faqs drives the FAQPage the renderer builds, and matches it exactly",
+        "categorySlug matches a real Strapi category slug",
+        "templateUrls all exist in TEMPLATE_LINKS",
+        "Batch JSON validates against references/article-json-schema.md"
+      ],
+      "failed": [
+        {
+          "item": "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
+          "why": "Structural: the writer's one facts.md line (48.3% phone share, platform-wide) was cut in review because it did not answer this reader's question; facts.md (measured 2026-09-24) has no Promise Day, language or image data. factsUsed is 0. Closes if SubhSandesh records page language or a Promise Day 2027 cohort after 14 Feb 2027."
+        },
+        {
+          "item": "At least one table column uses first-party data",
+          "why": "Structural: the comparison table draws on Unicode 17.0 and TUGboat 2023; SubhSandesh has no script or font data to add."
+        }
+      ],
+      "honestAssessment": "Explains the two real reasons Malayalam images break, the font-decided old-or-reformed style (Unicode 17.0 §12.9.1, Table 12-36, corrected in review) and legacy chillu and ൻ്റ encodings (§12.9.2), with a TUGboat 2023 paper and, added in review, the Rachana Institute font list as a fourth source. Lines were rewritten in review around Kerala-specific promises after umbrella, first-ring and quarrel ideas were found in sibling and earlier posts. The 48.3% phone line was cut; no first-party data, no native review, fonts not sorted by style. Likely to rank only on the script-specific long tail."
+    },
+    "generatedAt": "2026-12-23T05:45:21.000Z"
+  }
+}

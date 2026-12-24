@@ -1,0 +1,388 @@
+{
+  "kind": "blog-automation/batch-blog",
+  "version": 1,
+  "article": {
+    "title": "Kiss Day Marathi SMS: 12 Texts That Fit One Message, Devanagari and Roman",
+    "excerpt": "Twelve Marathi texts for Kiss Day, Saturday 13 February 2027, sorted by मुका or पापी and measured at 38 to 62 of the 70 Unicode units, with Romanagari versions.",
+    "metaTitle": "Kiss Day Marathi SMS: 12 Texts Under 70 Units, Each Counted",
+    "metaDescription": "Kiss day Marathi SMS: 12 Devanagari texts sorted by मुका and पापी, each inside one 70-unit message, with Romanagari twins and 5 spelling choices that cost units.",
+    "keywords": "kiss day marathi sms, kiss day sms in marathi, marathi kiss day message, kiss day marathi text, marathi sms character limit",
+    "tags": [
+      "kiss day",
+      "marathi",
+      "sms",
+      "devanagari",
+      "valentine week"
+    ],
+    "keyTakeaways": [
+      "All 12 Devanagari texts use 38 to 62 of the 70 UTF-16 units in one Unicode SMS.",
+      "Molesworth (1857) lists मुका as both \"dumb, mute\" and \"a kiss\"; पापी is the informal word for a peck.",
+      "The clipped विचारतोय is 3 units shorter than विचारतो आहे, and more natural in a text.",
+      "The eyelash ra in पायऱ्यांवर can be typed two ways; the joiner version costs 1 extra unit.",
+      "A pasted 37-letter link turns a 38-unit text into 76 units and 2 messages."
+    ],
+    "faqs": [
+      {
+        "question": "How many Marathi characters fit in one SMS?",
+        "answer": "Devanagari goes out as Unicode, which caps a single text at 70 UTF-16 units. Vowel signs and the virama count separately, so our 12 texts land between 38 and 62."
+      },
+      {
+        "question": "What is a short Kiss Day SMS in Marathi?",
+        "answer": "Try गजरा घेऊन येतोय, बदल्यात फक्त एक पापी. (Gajra gheun yetoy, badlyat phakta ek papi): I'm on my way with a gajra, and all I want in return is one peck. It uses 38 of 70 units."
+      },
+      {
+        "question": "What is the difference between मुका and पापी?",
+        "answer": "Both mean a kiss. Molesworth's 1857 dictionary gives मुका as \"a kiss\", taken with घे, and Wiktionary marks पापी as the informal, feminine word for a peck."
+      },
+      {
+        "question": "Should I write लिहितोय or लिहितो आहे in a text?",
+        "answer": "The clipped लिहितोय is how Marathi is texted and saves units: विचारतोय is 8 units against 11 for विचारतो आहे. Ravishankar's 2017 study found clipped forms far more common in Romanagari."
+      },
+      {
+        "question": "Why did my Marathi SMS split into two?",
+        "answer": "Most likely it went past 70 units; an emoji, a pasted link or a hidden joiner in a word like पायऱ्यांवर are the usual culprits. Once split, every Unicode part carries 67 units."
+      },
+      {
+        "question": "Is there a Marathi table in the SMS standard?",
+        "answer": "No table is named Marathi in 3GPP TS 23.038, but its Hindi table covers the Devanagari letters Marathi uses, including ळ. Whether Indian networks use it is not documented."
+      },
+      {
+        "question": "What is the eyelash ra?",
+        "answer": "A half-form of र seen in ऱ्य clusters, as in text 3. Unicode gives two encodings, and the version built with a ZERO WIDTH JOINER costs an extra unit."
+      },
+      {
+        "question": "How do I change these texts if I am a woman?",
+        "answer": "Swap the verb endings: येतोय becomes येतेय and विचारतोय becomes विचारतेय."
+      },
+      {
+        "question": "Which texts ask before a kiss?",
+        "answer": "Texts 9 to 12. They ask about a hand kiss, leave the choice open, offer a hug instead, or move the day onto messages if meeting will not work."
+      }
+    ],
+    "coverImageQuery": "phone text message chai window",
+    "coverImagePrompt": "A warm, photorealistic close-up of a phone showing a short Marathi text bubble in Devanagari, a cutting-chai glass and a jasmine gajra beside it on a windowsill in Pune morning light. Shallow depth of field, clean space at top for a title, 16:9. No readable text except a small subtle \"subhsandesh.in\" watermark bottom-right.",
+    "contentMarkdown": "# Kiss Day Marathi SMS: 12 Texts That Fit One Message, Devanagari and Roman\n\nThese kiss day marathi sms lines each fit in a single text: in Devanagari they use 38 to 62 of the 70 units one Unicode message allows, and their Roman versions run 42 to 71 of 160 characters. We measured every line by script on 23 December 2026.\n\nThey are written for Kiss Day 2027, which is Saturday 13 February, in the clipped, everyday Marathi people actually text. Nothing below goes further than a forehead, cheek or hand, and the last four texts ask before anything happens.\n\n## मुका, पापी and -तोय: how Marathi gets texted, from Ravishankar's 2017 study\n\nMarathi has two everyday words for a kiss, and the texts below are sorted by which one they use. [Molesworth's 1857 dictionary](https://dsal.uchicago.edu/cgi-bin/app/molesworth_query.py?qs=%E0%A4%AE%E0%A5%81%E0%A4%95%E0%A4%BE&searchhws=yes&matchtype=exact) prints मुका twice on page 654, once as \"dumb, mute\" and once as \"a kiss\", taken with the verb घे; [Wiktionary marks पापी](https://en.wiktionary.org/wiki/%E0%A4%AA%E0%A4%BE%E0%A4%AA%E0%A5%80) as the informal, feminine word, with चुंबन as the formal one.\n\nThe grammar of texting matters as much as the vocabulary. Vinit Ravishankar built a system that converts Roman-letter Marathi, \"Romanagari\", back into Devanagari and reported its errors in [*PBML* issue 108, June 2017](https://ufal.mff.cuni.cz/pbml/108/art-ravishankar.pdf). He found clipped forms of \"is\", as in his example bast=iyē for basat āhē (\"she is sitting\"), far more widespread in Romanagari than the full forms, while most formal grammars do not address them and formal-language corpora rarely use them.\n\nThat is why these texts use -तोय, the form a man writes; a woman writes -तेय (येतेय, विचारतेय). Writing लिहितो आहे in a Kiss Day text reads like a letter to the electricity board.\n\n## 12 Kiss Day Marathi SMS, sorted by the kiss word\n\nThe figure in brackets is the Devanagari line's UTF-16 length, then the Roman line's character count. Anything under 68 still has room for one emoji.\n\n### मुका: 4 texts\n\n1. ऑफिसमधून लवकर ये, आजचा मुका उधार नाही. (38 / 49)\n   *Office madhun lavkar ye, aajcha muka udhaar nahi.*\n   Leave the office early; today's kiss is not on credit.\n2. लोकलच्या गर्दीत मुका शक्य नाही, म्हणून हा मेसेज. (48 / 53)\n   *Localchya gardit muka shakya nahi, mhanun ha message.*\n   No kiss is possible in the crush of the local train, hence this message.\n3. तुझ्या घराच्या पायऱ्यांवर एक मुका ठेवलाय, येताना उचल. (53 / 58)\n   *Tujhya gharachya payryanvar ek muka thevlay, yetana uchal.*\n   I've left a kiss on the steps of your house; pick it up on your way in.\n4. सिंहगड चढताना धरलेला तो हात आठवतोय? आज त्या हातावर एक मुका. (59 / 71)\n   *Sinhagad chadhtana dharlela to haat aathvtoy? Aaj tya haatavar ek muka.*\n   Remember the hand you held climbing Sinhagad? Today, a kiss on that hand.\n\n### पापी: 4 texts\n\n5. गजरा घेऊन येतोय, बदल्यात फक्त एक पापी. (38 / 42)\n   *Gajra gheun yetoy, badlyat phakta ek papi.*\n   I'm on my way with a gajra; all I want in return is one peck.\n6. फोनच्या वॉलपेपरवर आपला फोटो आहे ना? त्याला एक पापी माझ्याकडून. (62 / 70)\n   *Phonechya wallpapervar aapla photo aahe na? Tyala ek papi majhyakadun.*\n   Our photo is still your phone wallpaper, right? Give it a peck from me.\n7. वीस वर्षांनी लग्नाचा अल्बम उघडला; त्यातल्या नवरीला एक पापी. (59 / 63)\n   *Vees varshanni lagnacha album ughadla; tyatlya navrila ek papi.*\n   I opened our wedding album after twenty years; a peck for the bride in it.\n8. भांडण विसरूया? माझ्याकडून एक पापी, तुझ्याकडून एक हसू. (53 / 58)\n   *Bhandan visruya? Majhyakadun ek papi, tujhyakadun ek hasu.*\n   Shall we forget the quarrel? A peck from me, a smile from you.\n\n### Asking first: 4 texts\n\n9. भेटलो की तुझ्या हातावर मुका घेतला तर चालेल का? (46 / 52)\n   *Bhetlo ki tujhya haatavar muka ghetla tar chalel ka?*\n   When we meet, would it be all right if I kissed your hand?\n10. पापी द्यायची की नाही, ते तूच ठरव; मी फक्त विचारतोय. (51 / 58)\n    *Papi dyaychi ki nahi, te tuch tharav; mi phakta vichartoy.*\n    Whether there's a peck or not is your call; I'm only asking.\n11. तुला काय आवडेल, मुका की नुसती मिठी? तू सांग. (44 / 46)\n    *Tula kay aavdel, muka ki nusti mithi? Tu sang.*\n    What would you like, a kiss or just a hug? You tell me.\n12. आज भेटायला जमणार नसेल तर सांग; मेसेजवरच किस डे साजरा करू. (57 / 71)\n    *Aaj bhetayla jamnar nasel tar sang; messagevarach Kiss Day saajra karu.*\n    If meeting today won't work, say so; we'll celebrate Kiss Day over messages.\n\n## पायऱ्यांवर: the eyelash ra that can add a unit\n\nText 3's पायऱ्यांवर (on the steps) contains ऱ्या, written with the half-form of र called the eyelash ra. The [Unicode 18.0 chapter on South Asian scripts](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-12/) allows two encodings for it: rule R5 builds it from ऱ (U+0931) plus the virama, while rule R5a builds it from र, the virama and an invisible ZERO WIDTH JOINER.\n\nBoth look the same on screen, but the second costs one extra unit: पायऱ्यांवर is 10 UTF-16 units one way and 11 the other. Which you get depends on the keyboard, so a line sitting at exactly 70 can tip into a second message for no visible reason.\n\n## The Hindi SMS table in 3GPP TS 23.038, and why Marathi still goes as Unicode\n\nThe May 2024 Release 18 edition of [3GPP TS 23.038](https://www.etsi.org/deliver/etsi_ts/123000_123099/123038/18.00.00_60/ts_123038v180000p.pdf), published by ETSI, defines 7-bit national tables for 13 languages, and Marathi is not one of them. Its Hindi locking-shift table does hold the Devanagari letters Marathi needs, including ळ (U+0933) and ऱ (U+0931), at one place each, while the danda । and the digits ० to ९ sit in the Hindi single-shift table at two places each.\n\nWe found nothing showing Indian operators sending Marathi through those tables, so 70 units is the ceiling to plan for. When a Unicode text runs over, [3GPP TS 23.040](https://www.etsi.org/deliver/etsi_ts/123000_123099/123040/18.00.00_60/ts_123040v180000p.pdf) sets the split: with a 6-byte joining header inside the 140-byte limit, each Unicode part holds 67 units.\n\n## 5 spelling choices that change a Marathi SMS count\n\nEach row compares two ways of writing the same thing. All counts are UTF-16 units, produced by script on 23 December 2026.\n\n| Choice | Option A | Units | Option B | Units |\n|---|---|---|---|---|\n| Eyelash ra in पायऱ्यांवर | ऱ + virama (R5) | 10 | र + virama + joiner (R5a) | 11 |\n| \"I'm asking\" | विचारतोय (clipped) | 8 | विचारतो आहे (full) | 11 |\n| Ending a sentence | full stop . | 1 | danda । | 1 (but 2 places in the Hindi 7-bit table) |\n| Adding an emoji to text 1 | no emoji | 38 | a space and 😘 | 41 |\n| Adding the Kiss Day link to text 1 | link sent separately | 38 | a space and the 37-letter link | 76, so 2 texts |\n\nThe clipped form saves three units and sounds more natural, a rare case where the friendlier spelling is also the cheaper one. 😘 costs two units because its code point lies above U+FFFF and needs a surrogate pair.\n\n## Romanagari traps: when \"varsha\" means rain\n\nPlenty of Marathi gets texted in Roman letters, and Ravishankar's error analysis shows where it goes wrong. A word-final a can stand for a short vowel, a masculine -ā or a neuter ending, so \"varsha\" reads as वर्ष (year) or as वर्षा (rain, or a woman's name); some spellings also drop a letter outright, like his example jevha for जेव्हा.\n\nIn his sample of 100 errors, 29 came from such ambiguous input. If a line matters, send the Devanagari first and the Roman copy second, and spell long vowels where they change the word.\n\n## Saturday 13 February 2027: sending it well\n\nKiss Day 2027 is a Saturday, so many offices and colleges are shut and a text before noon usually gets read in peace. Text 1 assumes a Saturday half-day; drop it if your partner is off all day.\n\nTexts 9 to 12 put the decision with the other person, and a \"no\", a \"not today\" or a silence settles it. Send these only to someone who already enjoys hearing from you, and keep the cheek-and-forehead register if the phone is shared.\n\n## Beyond SMS: SubhSandesh's 3 Kiss Day designs\n\nAn SMS reaches even a phone without data. If your partner is online, a SubhSandesh Kiss Day design built for couples can carry one of these Marathi lines:\n\n- **[Kiss Day page](https://subhsandesh.in/happy-kiss-day)**: tapping fills the kiss jar to overflowing, a lipstick mark seals a letter they open, and coupons give up kisses when scratched. Text 7 suits the letter.\n- **[Kiss Day ✦ Premium — Mwah Booth](https://subhsandesh.in/happy-kiss-day-premium)**: styled as a cute kissing booth: kiss the photo of you, turn the pages of a kiss menu, dress up the photo strip of you both, catch kisses as they fly, and answer yes when your track's chorus brings a lipstick-print heart across the whole screen.\n- **[Kiss Day ✦ Ultra — Where I'd Kiss You](https://subhsandesh.in/happy-kiss-day-ultra)**: an illustrated portrait on which four kiss spots appear in sequence (cheek first, forehead last, nose and hand between), with your field notes underneath and the finished Kiss Map kept for them. Text 4 belongs at the hand.\n\nSend the link as a separate message after the Marathi text, so that neither one splits. On its own the link is plain 7-bit text and fits in one message easily.\n",
+    "structuredData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "@id": "https://subhsandesh.in/blog/kiss-day-marathi-sms#post",
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Valentine's Day",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Valentine%27s_Day",
+              "https://www.wikidata.org/wiki/Q37587"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "SMS",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/SMS",
+              "https://www.wikidata.org/wiki/Q43024"
+            ]
+          }
+        ],
+        "mentions": [
+          {
+            "@type": "Language",
+            "name": "Marathi language",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Marathi_language",
+              "https://www.wikidata.org/wiki/Q1571"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Devanagari",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Devanagari",
+              "https://www.wikidata.org/wiki/Q38592"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "GSM 03.38",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/GSM_03.38",
+              "https://www.wikidata.org/wiki/Q1441241"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "UTF-16",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/UTF-16",
+              "https://www.wikidata.org/wiki/Q740701"
+            ]
+          }
+        ],
+        "citation": [
+          {
+            "@type": "CreativeWork",
+            "name": "3GPP TS 23.038 version 18.0.0: Alphabets and language-specific information",
+            "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123038/18.00.00_60/ts_123038v180000p.pdf",
+            "datePublished": "2024-05",
+            "publisher": {
+              "@type": "Organization",
+              "name": "ETSI"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "3GPP TS 23.040 version 18.0.0: Technical realization of the Short Message Service",
+            "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123040/18.00.00_60/ts_123040v180000p.pdf",
+            "datePublished": "2024-05",
+            "publisher": {
+              "@type": "Organization",
+              "name": "ETSI"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "The Unicode Standard 18.0, Chapter 12: South and Central Asia-I",
+            "url": "https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-12/",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Unicode Consortium"
+            }
+          },
+          {
+            "@type": "ScholarlyArticle",
+            "name": "Finite-State Back-Transliteration for Marathi",
+            "url": "https://ufal.mff.cuni.cz/pbml/108/art-ravishankar.pdf",
+            "author": {
+              "@type": "Person",
+              "name": "Vinit Ravishankar"
+            },
+            "datePublished": "2017-06",
+            "isPartOf": {
+              "@type": "Periodical",
+              "name": "The Prague Bulletin of Mathematical Linguistics"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Molesworth J.T. A Dictionary, Marathi and English: मुका",
+            "url": "https://dsal.uchicago.edu/cgi-bin/app/molesworth_query.py?qs=%E0%A4%AE%E0%A5%81%E0%A4%95%E0%A4%BE&searchhws=yes&matchtype=exact",
+            "datePublished": "1857",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Digital Dictionaries of South Asia, University of Chicago"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Wiktionary: पापी (Marathi)",
+            "url": "https://en.wiktionary.org/wiki/%E0%A4%AA%E0%A4%BE%E0%A4%AA%E0%A5%80",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Wikimedia Foundation"
+            }
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "name": "3 groups of Kiss Day Marathi SMS",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "मुका: 4 texts"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "पापी: 4 texts"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Asking first: 4 texts"
+          }
+        ]
+      }
+    ],
+    "slug": "kiss-day-marathi-sms",
+    "canonicalURL": "https://subhsandesh.in/blog/kiss-day-marathi-sms",
+    "ogType": "article",
+    "readingTime": 7
+  },
+  "batchMeta": {
+    "keyword": "kiss day marathi sms",
+    "anchorKeyword": "kiss day marathi sms",
+    "angle": "Only page with Marathi Kiss Day SMS counted unit by unit, explaining from Unicode 18.0, 3GPP TS 23.038/23.040 and Ravishankar (2017) why the eyelash ra, emoji, links and Roman spellings change what fits and what is understood.",
+    "factsUsed": [],
+    "sources": [
+      {
+        "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123038/18.00.00_60/ts_123038v180000p.pdf",
+        "stat": "3GPP TS 23.038 v18.0.0 (ETSI, 2024-05): Table 6.2.1.2.4.1 lists Hindi (00000110) among 13 national language tables, none named Marathi; Hindi locking shift A.3.6 contains U+0901-0903, 0905-0939 incl. 0931 and 0933, 093C-094D, 0950, 0972 etc.; Hindi single shift A.2.6 holds 0951-0954, 0958-095F, 0960-0971 incl. danda 0964/0965 and digits 0966-096F; U+200D ZWJ in neither.",
+        "publishedDate": "2024-05"
+      },
+      {
+        "url": "https://www.etsi.org/deliver/etsi_ts/123000_123099/123040/18.00.00_60/ts_123040v180000p.pdf",
+        "stat": "3GPP TS 23.040 v18.0.0 (ETSI, 2024-05), full PDF read: short messages carry up to 140 octets; clause 9.2.3.24.1: 67 ((140-6)/2) UCS2 characters per concatenated segment.",
+        "publishedDate": "2024-05"
+      },
+      {
+        "url": "https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-12/",
+        "stat": "Unicode 18.0 core spec ch. 12 (Devanagari): rule R5, RRA + VIRAMA -> eyelash-RA, \"This form of RA is commonly used in writing Marathi and Newari\"; R5a, RA + virama + ZWJ -> eyelash RA; Table 12-8 Marathi allographs for JHA, LA, SHA and digits 5, 8, 9."
+      },
+      {
+        "url": "https://ufal.mff.cuni.cz/pbml/108/art-ravishankar.pdf",
+        "stat": "Ravishankar V., Finite-State Back-Transliteration for Marathi, Prague Bulletin of Mathematical Linguistics 108 (June 2017) 319–329, full PDF re-read in Phase 8: s.6.1 cliticised copula (tī basat āhē vs tī bast=iyē) significantly more widespread in Romanagari; most formal grammars do not address it and formal-language corpora show it extremely infrequently; s.6.2 three-way word-final a ambiguity; Table 5, 100 sampled errors: 29 ambiguous input.",
+        "publishedDate": "2017-06"
+      },
+      {
+        "url": "https://dsal.uchicago.edu/cgi-bin/app/molesworth_query.py?qs=%E0%A4%AE%E0%A5%81%E0%A4%95%E0%A4%BE&searchhws=yes&matchtype=exact",
+        "stat": "Molesworth J.T., A Dictionary, Marathi and English (1857), via DSAL, fetched 23 Dec 2026: मुका, p. 654, two headwords: (1) \"Dumb. 2 Mute or silent\" and (2) \"m A kiss. v घे\".",
+        "publishedDate": "1857"
+      },
+      {
+        "url": "https://en.wiktionary.org/wiki/%E0%A4%AA%E0%A4%BE%E0%A4%AA%E0%A5%80",
+        "stat": "Wiktionary, पापी (Marathi), fetched 23 Dec 2026: noun, feminine, \"kiss\" (informal); formal synonym चुंबन; derived term पापी घेणे \"to kiss\"."
+      }
+    ],
+    "serp": {
+      "measuredOn": "2026-12-23",
+      "query": "kiss day marathi sms India",
+      "method": "serp-ddg.mjs timed out once this session; one WebSearch (US index). No keyword-inventory row.",
+      "searchesUsed": 1,
+      "top10": [
+        "https://newsable.asianetnews.com/gallery/lifestyle/happy-kiss-day-2022-check-out-these-quotes-messages-wishes-and-whatsapp-facebook-greetings-drb-r76xtn",
+        "https://www.thehansindia.com/life-style/happy-kiss-day-2025-best-wishes-and-messages-to-share-with-your-loved-one-945199",
+        "https://www.freepressjournal.in/lifestyle/kiss-day-2020-messages-quotes-gifs-to-send-over-whatsapp-or-sms",
+        "https://www.giftstoindia24x7.com/l/hinganghat/kiss-day",
+        "https://www.thehansindia.com/life-style/relationship/kiss-day-a-heartfelt-celebration-of-love-and-connection-944111",
+        "https://www.indiatvnews.com/lifestyle/news/happy-kiss-day-2025-wishes-messages-images-whatsapp-and-facebook-status-to-share-with-your-lover-2025-02-13-975997",
+        "https://www.giftstoindia24x7.com/l/barshi/kiss-day",
+        "https://www.giftstoindia24x7.com/l/malegaon/kiss-day",
+        "https://www.indiatvnews.com/lifestyle/events/kiss-day-2026-happy-kiss-day-wishes-for-girlfriend-boyfriend-wife-husband-in-english-and-hindi-2026-02-13-1030029",
+        "https://apnlive.com/?p=282958"
+      ],
+      "pages": [
+        {
+          "url": "https://newsable.asianetnews.com/gallery/lifestyle/happy-kiss-day-2022-check-out-these-quotes-messages-wishes-and-whatsapp-facebook-greetings-drb-r76xtn",
+          "mainPoints": "Celebrity quotes and English wishes, 2022.",
+          "form": "Image gallery.",
+          "whyRanks": "Domain.",
+          "lags": "No Marathi; no length guidance."
+        },
+        {
+          "url": "https://www.freepressjournal.in/lifestyle/kiss-day-2020-messages-quotes-gifs-to-send-over-whatsapp-or-sms",
+          "mainPoints": "English messages and GIFs for WhatsApp or SMS; flags an Einstein misattribution.",
+          "form": "Short list.",
+          "whyRanks": "\"SMS\" in title.",
+          "lags": "GIFs cannot go by SMS; 2020; no Marathi."
+        },
+        {
+          "url": "https://www.giftstoindia24x7.com/l/hinganghat/kiss-day",
+          "mainPoints": "Gift-delivery city landing page (Maharashtra town).",
+          "form": "Retail listing.",
+          "whyRanks": "Local city match.",
+          "lags": "Competitor retailer; no SMS text."
+        },
+        {
+          "url": "https://www.indiatvnews.com/lifestyle/news/happy-kiss-day-2025-wishes-messages-images-whatsapp-and-facebook-status-to-share-with-your-lover-2025-02-13-975997",
+          "mainPoints": "English wishes; repeats one line in two wordings.",
+          "form": "News listicle.",
+          "whyRanks": "Domain.",
+          "lags": "No Marathi."
+        },
+        {
+          "url": "https://www.indiatvnews.com/lifestyle/events/kiss-day-2026-happy-kiss-day-wishes-for-girlfriend-boyfriend-wife-husband-in-english-and-hindi-2026-02-13-1030029",
+          "mainPoints": "Wishes by recipient in English and Hindi.",
+          "form": "News listicle.",
+          "whyRanks": "Freshness.",
+          "lags": "No Marathi, no counts."
+        }
+      ],
+      "weakCount": "10 of 10: no Marathi SMS text anywhere; 3 of 10 are retailer city pages (competitor)."
+    },
+    "structuralLimitations": [
+      "No native Marathi speaker reviewed the 12 texts; 11 were newly written in Phase 8.",
+      "facts.md has no SMS, Kiss Day or Marathi data, so factsUsed is 0.",
+      "Whether Indian operators send Marathi through the TS 23.038 Hindi tables is unverified; the post plans for 70 units. Hindi-table cells (ळ, ऱ in locking; । and ०–९ in single shift; no ZWJ) re-checked in the ETSI PDF in Phase 8.",
+      "Counts are UTF-16 code units of NFC text, recomputed by script in Phase 8 on 23 Dec 2026.",
+      "The eyelash-ra point (Unicode chapter 12) also appears in rose-day-status-marathi and promise-day-images-marathi for font rendering; here it is used only for its SMS unit cost, with a different example word (पायऱ्यांवर).",
+      "SERP was a US-index WebSearch; no Marathi SMS page surfaced."
+    ],
+    "auditReport": {
+      "passed": [
+        "The post contains at least one claim none of the top 5 pages make",
+        "The angle statement is honestly answerable: \"wins by being the only post that ___\"",
+        "Direct answer in the first 150 words, before any context-setting",
+        "Every H2 section answerable standalone in 2–3 sentences",
+        "Paragraphs 2–3 sentences throughout",
+        "At least one specific number, date, price or named source per H2 section",
+        "One comparison table with real values, 3–5 rows",
+        "FAQ with 8–12 naturally phrased questions",
+        "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
+        "H2s map to the fan-out sub-queries identified in Phase 2",
+        "Target keyword in H1, metaTitle, slug, and first 100 words",
+        "metaTitle 50–60 characters, exact keyword in the first five words (hard cap 70)",
+        "metaTitle differs from the H1, uses one separator, and carries a differentiator no competitor could claim",
+        "No banned booster in metaTitle (Best, Top, Ultimate, Complete Guide, Everything You Need to Know)",
+        "No year-stamp on an evergreen title; no brand suffix; one keyword only",
+        "metaDescription 150–160 characters (hard cap 170)",
+        "metaDescription leads with the answer, carries the keyword near the start and at least one number, and has no CTA cliché",
+        "excerpt under 300 characters",
+        "Exactly one H1; no skipped heading levels",
+        "1,500–1,800 words in contentMarkdown excluding FAQs, no padding",
+        "Slug short, hyphenated, lowercase, no stop words",
+        "Slug is not already taken in Strapi",
+        "3–6 outbound links, all fetched and verified to contain the cited fact",
+        "Every outbound fact passes the \"would it stay without the link\" test",
+        "Zero competitor links",
+        "Wikipedia links: 0–2, entities only",
+        "2–4 internal links with descriptive anchor text, placed after value is established",
+        "Every internal link is a real URL from TEMPLATE_LINKS",
+        "At least 2 sources pass the **subject test** — about siblings / ritual / distance / the language / the platform behaviour, not merely about India or the internet",
+        "At least 1 of those is peer-reviewed or scholarly, and open-access",
+        "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
+        "At most 1 generic context statistic (PIB / TRAI / Census / MEA)",
+        "No source URL appears in more than 2 posts in this batch; no domain in more than 3. **One exception: the date/festival reference** (e.g. a panchang for the festival date and muhurat). Every post in a festival batch may verify the same date — that is a fact-check, not a citation, and it has no cap. It only earns a place in `citation` where the post actually states the time; a post that merely mentions the date keeps it out of `sources` and `citation` entirely.",
+        "Any paywalled citation records that only the abstract was read",
+        "No figure, chart, table or substantial passage reproduced from a source",
+        "Sources list with publication dates, omitted where the source publishes none",
+        "At least one section naming a downside, limit, or case where SubhSandesh loses",
+        "keyTakeaways present, 3–5 bullets, each standalone with a number where possible",
+        "structuredData contains no type the renderer already builds, except an @id-matched enrichment block on <canonicalURL>#post",
+        "The enrichment block carries citation mirroring batchMeta.sources one-to-one, plus about and mentions",
+        "Every sameAs in about/mentions verified against the Wikipedia API with its Wikidata QID paired",
+        "An ItemList is present if the body ranks or numbers things, mirroring the H3s in the same order",
+        "No AggregateRating, Review or HowTo anywhere in structuredData",
+        "article.faqs drives the FAQPage the renderer builds, and matches it exactly",
+        "categorySlug matches a real Strapi category slug",
+        "templateUrls all exist in TEMPLATE_LINKS",
+        "Batch JSON validates against references/article-json-schema.md"
+      ],
+      "failed": [
+        {
+          "item": "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
+          "why": "Structural: facts.md (2026-09-24) has nothing on SMS, Marathi or Kiss Day; no SubhSandesh figure answers this query, so none is forced (factsUsed 0). Closes if a language or channel segment is measured."
+        },
+        {
+          "item": "At least one table column uses first-party data",
+          "why": "Structural: the table (rebuilt in Phase 8) compares the unit cost of five spelling choices, measured by script; it holds no SubhSandesh usage data."
+        },
+        {
+          "item": "No section closely mirrors a competitor page's structure or framing",
+          "why": "Unverifiable rather than failed: no on-intent Marathi SMS competitor surfaced in the US-index top 10. Phase 8 rebuilt the post because its wish ideas, group design and \"one wish, 5 ways\" table duplicated kiss-day-sms-bangla and propose-b4/propose-day-sms; it now sorts texts by kiss word and tabulates spelling choices. Re-check on a Google India SERP."
+        }
+      ],
+      "honestAssessment": "It is the only page we saw that gives Marathi Kiss Day texts with a per-line unit count, sorted by मुका and पापी and written in the clipped register Ravishankar documents, plus the spelling choices that change a count. It has no first-party data, no native review and low authority against Hindi and English listicles, so it can only win the narrow long tail."
+    },
+    "categorySlug": "valentines-day",
+    "templateUrls": [
+      "https://subhsandesh.in/happy-kiss-day",
+      "https://subhsandesh.in/happy-kiss-day-premium",
+      "https://subhsandesh.in/happy-kiss-day-ultra"
+    ],
+    "generatedAt": "2026-12-23T08:16:26.000Z"
+  }
+}
