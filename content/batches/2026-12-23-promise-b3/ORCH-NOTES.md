@@ -89,3 +89,179 @@
 - REVIEWED promise-b4 C: forced apology facts cut; PLOS MH paper replaced; Verhallen reframed (rumination only).
 - REVIEWED promise-b4 I: BNS s.69 verified against Gazette (Act 45 of 2023); Garcia-Rada re-angled; reused sources swapped.
 - FINAL SWEEP promise-b4 done 2026-12-24; REPORT written. ALL 200 COMPLETE.
+
+## 2026-12-24 — second run: promise-b5, hug-b4/b5, kiss-b4/b5 (250) on branch batch/2026-12-24-promise-hug-kiss-b4-b5 (user request)
+- launched writers: hug-b4 A aeaab7a270f7dd9d0, kiss-b4 A af638b66c8ea20ea8, promise-b5 A a780ad673d714e082, hug-b5 A aa7173ccab4771672, kiss-b5 A ad3457b5a5110ad7c, hug-b4 B a244a8388eca0d1e7
+- kiss-b4 A, hug-b4 A written. PLOS ONE & Sci Rep FULL in hug-b4.
+- launched: rev kiss-b4 A a96c9f4597ebb1ba7; writer kiss-b4 B a428bbc634c5c8a97
+- promise-b5 A written. launched rev hug-b4 A a3705fa6491323d5c
+- hug-b4 B written. launched writer promise-b5 B abd2657a16c4795ad
+- kiss-b5 A written (belated uses Raksha Bandhan facts → flagged MUST CUT). launched rev promise-b5 A a95f094baf8d4652e
+- REVIEWED kiss-b4 A: 48.3/48.4 cut; Kirsch reuse removed; structures de-mirrored.
+- launched writer hug-b5 B a8184fe93c7389770
+- hug-b5 A written. launched rev hug-b4 B a863cb563626b139e
+- REVIEWED hug-b4 A; orchestrator fixed 'city' tier addition in back-hug.
+- launched writer kiss-b5 B a2ed329aec8d1e3ab
+- REVIEWED promise-b5 A (Aktaş reuse swapped; song de-mirrored from rose-day-songs; support.google.com FULL in promise-b5)
+- launched rev kiss-b5 A af70d0dcc2387b331
+- REVIEWED hug-b4 B (voice-note invented feature removed; 48.3 cut; stop-word slug items failed as structural — ruling: PLAN-locked slugs with stop words = structural fail, accept)
+- launched writer hug-b4 C a0a7d7e9d9d4e7928
+- REVIEWED kiss-b5 A (RB facts + apology facts cut; legal claim removed; Kotarba conf abstract added as secondary — Sprecher remains scholarly item)
+- launched rev hug-b5 A ac2abd86c23c4bae8
+- promise-b5 B written — WRITER USED FRONTIERS (banned) in happy-promise-day-template → flagged MUST REMOVE
+- launched writer kiss-b4 C aab83c8705f564ec2; Frontiers reminder sent to 4 running writers + appended to 38 queued tasks
+- kiss-b4 B written
+- launched rev promise-b5 B a4d690af50acc8e05
+- REVIEWED hug-b5 A (invented author Morin removed; apology fact cut; voice-note wording fixed)
+- launched writer promise-b5 C ab9b7de97180880b2
+- hug-b5 B written (archive.org Wayback in gifts-online → flagged)
+- launched rev kiss-b4 B a65d6905272da6fce
+- hug-b4 C written
+- launched writer hug-b5 C ac5573f19f95049ef
+- kiss-b5 B written (Raj 2026 overuse flagged)
+- launched rev hug-b5 B a13884ce56e3e251b
+- REVIEWED promise-b5 B (Frontiers removed → Jakesch PNAS; forced facts trimmed; 1930 verified on i4c.mha.gov.in)
+- launched writer kiss-b5 C aa8897f4a78ec0af7
+- REVIEWED kiss-b4 B (H1 'Phone Voice'→'Mac Voice' accuracy fix; overlap with rose text-png removed). OPEN: calligraphy PNAS 2026 full text not re-fetched — recheck in final sweep
+- launched rev hug-b4 C a54d582096100aef3
+- REVIEWED hug-b4 C (Comtois suicide trial removed; Tele-MANAS from official site; recorded voice→your voice)
+- launched writer hug-b4 D a9e182921d3f2f114
+- kiss-b4 C written
+- launched rev kiss-b5 B ab20d90d20f4c7287
+- REVIEWED hug-b5 B (reused gift sources replaced; prices labelled EST; archive link confirmed absent)
+- launched writer kiss-b4 D a23a0371dd2aa4065
+- promise-b5 C written (Thompson 1906 PD unconfirmed → flagged)
+- launched rev kiss-b4 C a30df62f86c6eedba
+- REVIEWED kiss-b5 B (Vancouver tz claim corrected via IANA 2026b; Okati overuse replaced; miss-you facts cut; Raj removed)
+- launched writer promise-b5 D acc1cb6059d7f4037; grep-before-'unused' rule appended to queued tasks
+- kiss-b5 C written
+- launched rev promise-b5 C a4131b1900d3a7058
+- hug-b5 C written
+- launched writer hug-b5 D a828fd385fa1def2a
+- REVIEWED kiss-b4 C (editorial dropped; CHI authors fixed; capcut de-mirrored)
+- launched rev kiss-b5 C a569884e9fd4898b0
+- REVIEWED promise-b5 C (Thompson 1906 removed → Brown 1921 Gutenberg; Možina reuse replaced; 48.3 cut). NOTE: Zhukova&Herring in 7 posts total — watch in final sweep
+- launched writer kiss-b5 D a00ad033cee046e2c
+- hug-b4 D written
+- launched rev hug-b5 C aa041215928a42871
+- kiss-b4 D written
+- launched writer hug-b4 E a3bd504f278e88cf1
+- REVIEWED kiss-b5 C (wife/husband de-mirrored; reused ideas replaced; Lassen/Millard reuse fixed)
+- launched rev hug-b4 D a073a2531f49699fc
+- promise-b5 D written
+- REVIEWED hug-b5 C (miss-you facts cut from letter post; Mizrahi reuse reframed; OA/subject fails honest)
+- launched writer kiss-b4 E a9ce82a2b6e1dbeda; rev kiss-b4 D aa1636cd42d99a02f
+- hug-b5 D written
+- launched rev promise-b5 D addba357013cea67d (review prioritized to clear backlog)
+- REVIEWED kiss-b4 D (forced facts cut; emoji-test.txt overuse swapped). CHECK in sweep: kiss-day-template-ideas Izvestia not DOAJ → OA item must be failed
+- launched writer promise-b5 E a0fa78d94a97bb449
+- REVIEWED hug-b4 D (Kirsch removed; forced facts cut). CHECK in sweep: quotes-for-him keeps 88-word miss-you fact (in ~244 posts)
+- launched rev hug-b5 D adf18fe0bed6d5ec9
+- kiss-b5 D written
+- launched writer hug-b5 E a1e5e8772edd2f223
+- REVIEWED promise-b5 D (invented co-author 'Tom Foulsham' removed; EU TPO verified; safety line added)
+- launched rev kiss-b5 D a6291b9e413689aa8
+- hug-b4 E written
+- launched writer kiss-b5 E aa579d2b7d3a148d7
+- REVIEWED hug-b5 D (miss-you facts cut; CBSE date verified on official circular; voice-recording wording removed)
+- launched rev hug-b4 E ad8aae313922d8e99
+- kiss-b4 E written
+- launched writer hug-b4 F aba8296ce45089295; miss-you/emoji-test/Kirsch ban appended to queued tasks
+- REVIEWED kiss-b5 D (holidayinsights removed; ginger stat misread fixed; native JA/KO review owed)
+- launched rev kiss-b4 E a9c9b44716865a2a1
+- REVIEWED hug-b4 E (virtual-hug-app: batchMeta.keyword → 'virtual hug app', anchor keeps 'free' — note in REPORT; JMIR misread fixed; reused sources reframed)
+- launched writer kiss-b4 F a821e8c2c0e8b66ea
+- hug-b5 E written
+- launched rev hug-b5 E af98ffd8fb15a27e9
+- kiss-b5 E written
+- launched writer promise-b5 F a9fb82cdd255df2ee
+- REVIEWED kiss-b4 E (88-word fact cut; letter tiers match spec; palliative study reframed + OA failed)
+- launched rev kiss-b5 E a8125104c2fee0fdf
+- promise-b5 E written (archive.org BIS standards → flagged remove)
+- launched writer hug-b5 F af5f8b82e56b5b25d; archive.org rule appended
+- REVIEWED hug-b5 E (1098/112 merger wording fixed; unsourced founder removed). Ruling: calendar-only dates (cat 4 Jun, dog 10 Apr) kept as dated observation, labelled unverified — accept
+- launched rev promise-b5 E a4125ef4f8f6120b4
+- REVIEWED kiss-b5 E (BNS s.296 verbatim; police/court claims cut). CHECK in sweep: kiss-day-usa (JUMP not DOAJ) and types-of-hand-kisses (SNP not DOAJ) — OA item must be failed if those are the only scholarly sources
+- launched writer kiss-b5 F a726da0f7fd8c5dab
+- hug-b4 F written
+- launched rev hug-b4 F ac2b36f737c7a13be
+- REVIEWED hug-b4 F (s.2(ff) 2012 text fixed; neonatal study → OA failed; reused ideas replaced)
+- launched writer hug-b4 G a9303c7fa99484c9f
+- kiss-b4 F written
+- REVIEWED promise-b5 E (BIS archive copies removed; not-legal-contract line added). PLOS ONE 4 in promise-b5 → told writer F to drop it from photo-pose. CHECK in sweep: Instagram Notes limits not re-read
+- launched rev kiss-b4 F ae426f14a8bc7f5a9; writer kiss-b4 G a015627a4ac27b822
+- REVIEWED kiss-b4 F (send-time error fixed; RBI banks-only; Metalingua not DOAJ → Walch is OA item)
+- launched writer promise-b5 G a8ebd1b9ff8e1868a
+- hug-b5 F written
+- launched rev hug-b5 F ac965b1b992809d1e
+- kiss-b5 F written
+- REVIEWED hug-b5 F (photo-poses OA → failed; Birken figure scoped; mirrors fixed)
+- launched writer hug-b5 G a576276f037b0ccb8; rev kiss-b5 F a101cedcb243cdfcf
+- kiss-b4 G written
+- launched rev kiss-b4 G a9690950afe11d030
+- REVIEWED kiss-b5 F (invented author first names fixed; Knob removed; India helplines added from NCW page). Author-name rule appended to queued tasks
+- launched writer kiss-b5 G ae3c543f2169d0073
+- promise-b5 G written
+- launched rev promise-b5 G ac5d03d8f9a6b993d
+- promise-b5 F written (PLOS ONE removed from photo-pose)
+- launched writer hug-b4 H ae8f669beb321e48c
+- hug-b4 G written
+- launched rev promise-b5 F abe33ad95d3172c19
+- REVIEWED kiss-b4 G (Premium-has-letter error fixed; Kurtz reuse replaced; mirrors rebuilt)
+- launched writer kiss-b4 H ab2c1aa48b5c68c17
+- kiss-b5 G written (health cluster)
+- launched rev hug-b4 G a4d069d9a646ed43c
+- REVIEWED promise-b5 F (good-night % error fixed; 48.3 cut; reused lines replaced)
+- launched writer promise-b5 H a68ee0a732890cdfe
+- hug-b5 G written
+- launched rev kiss-b5 G a9d5512cfe6f8631b
+- REVIEWED promise-b5 G (s.52 exact; 11 of 13 fix; film plot errors fixed; reused lines replaced)
+- launched writer hug-b5 H a47118dd421ee7fc1
+- REVIEWED kiss-b5 G (health claims trimmed to sources; calories table/text mismatch fixed)
+- launched rev hug-b5 G ad67270ff57f2421a
+- REVIEWED hug-b4 G (Lutz PD confirmed; 'recorded voice' removed x2; Banks hearsay labelled; png overlap with rose text-png kept — own 58-file measurement)
+- launched writer kiss-b5 H af26fef9e06b3f8c7
+- hug-b4 H written
+- launched rev hug-b4 H a34f76082fe3a95fe
+- REVIEWED hug-b5 G (Blinkit 10-min/stock claims cut; courier timings cut; voice note removed x2)
+- launched writer hug-b4 I afd3cbf4ce8be9c2e
+- kiss-b4 H written (poster SERP unmeasured). RATE LIMIT hit: writers kiss-b5 H af26fef9e06b3f8c7, hug-b4 I afd3cbf4ce8be9c2e, promise-b5 H a68ee0a732890cdfe, hug-b5 H a47118dd421ee7fc1, rev hug-b4 H a34f76082fe3a95fe stopped; resets 2:40 IST
+- 02:40 resumed 5 rate-limited agents via SendMessage; launched rev kiss-b4 H a060dad386a592bd0
+- REVIEWED hug-b4 H (Hamdan non-DOAJ → Apriliyanti carries OA; A-sizes cited via Kuhn ISO 216; recorded voice removed)
+- launched writer kiss-b4 I a18d5b5ddb13acd25
+- promise-b5 H written
+- launched rev promise-b5 H a65ae07a85ec2bc3a
+- REVIEWED kiss-b4 H (poster SERP measured 10/10 weak; mirrored heading patterns rebuilt; FSSAI exact)
+- launched writer promise-b5 I a9e87e056371b2c83
+- hug-b5 H written
+- launched rev hug-b5 H a717aa29c570a2256; office-overlap note added to wtask-hug-b5-I
+- hug-b4 I written (Cow Hug Day ref flagged)
+- launched writer hug-b5 I abce98756f5604190
+- REVIEWED promise-b5 H (Zhukova removed; SCAN removed from gf; Ultra 'recorded message' fixed)
+- launched rev hug-b4 I a2d160bd61041fabe
+- kiss-b5 H written
+- launched writer kiss-b5 I a54cd2a361a11e0a6. REVIEWED hug-b5 H (IntechOpen replaced by IJoC Yang 2023 in bear; abstract-only labels)
+- launched rev kiss-b5 H a9a9f4944050faac3
+- REVIEWED hug-b4 I (invented 'tap' interactions removed; Cow Hug Day neutral; sign counts fixed 9/7)
+- launched writer hug-b4 J a8e2c591782fc0dae
+- kiss-b4 I written
+- launched rev kiss-b4 I a551eb0289f18f723
+- REVIEWED kiss-b5 H (Yang thesis replaced in gf by Nakagawa PLOS ONE; husband/wife OA → failed structural; invented features removed)
+- launched writer kiss-b4 J ac2ccf8f5d33af7f4
+- promise-b5 I written
+- launched rev promise-b5 I a841bde19b77c0024
+- REVIEWED kiss-b4 I (redeem removed; invented jar/card details cut; dress colour section cut)
+- launched writer promise-b5 J af143418e321ef822
+- REVIEWED promise-b5 I (Hindi gender error fixed; parodies not on poet; subject-test pass on shayari accepted — on-subject sources, OA item still failed)
+- launched writer hug-b5 J aa2b760582659ac8e
+- kiss-b5 I written
+- launched writer kiss-b5 J a9c9b4e83fd3d4a70 (last). kiss-b4 J written (kiss-b4 50/50). NOTE for report: live posts kiss-day-quotes-boyfriend (kiss-b1) and valentines-day-words (valentine-b5) claim White 1763 first X-as-kiss; Holt 2025 disputes — owner correction
+- launched rev kiss-b5 I a52164af76ca2c8cd
+- hug-b4 J written (hug-b4 50/50)
+- launched rev kiss-b4 J ad5bd5fefa3630f6d
+- REVIEWED kiss-b4 J (4 BBFC runtimes fixed; White run paraphrased). kiss-b4 50/50 reviewed
+- launched rev hug-b4 J a51b2a9a750eeb78e
+- promise-b5 J written (promise-b5 50/50)
+- launched rev promise-b5 J abf389a6c0ac97555; kiss-b4 sweep: fixed 'tap' template mechanics in 12 posts
+- hug-b5 I written
+- launched rev hug-b5 I a881ccdf75e456f4f

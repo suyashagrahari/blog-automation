@@ -1,0 +1,287 @@
+{
+  "kind": "blog-automation/batch-blog",
+  "version": 1,
+  "article": {
+    "title": "Happy Kiss Day Font Style: We Timed a Mac Voice Reading 12 Fancy Styles",
+    "slug": "happy-kiss-day-font-style",
+    "excerpt": "Two meanings of a happy kiss day font style, and a timing test of 12 copy-paste styles in two Mac text-to-speech voices: which read like plain words, which shrank to initials, which went silent, and why Hindi has none.",
+    "metaTitle": "Happy Kiss Day Font Style: 12 Fancy Styles, Read Aloud",
+    "metaDescription": "Happy kiss day font style test: bold script and circled timed like plain text in a Mac voice, small caps shrank to initials and fullwidth went silent.",
+    "keywords": "happy kiss day font style, kiss day fancy font, kiss day stylish text, fancy text screen reader, kiss day font copy paste",
+    "canonicalURL": "https://subhsandesh.in/blog/happy-kiss-day-font-style",
+    "ogType": "article",
+    "tags": [
+      "kiss day",
+      "fonts",
+      "unicode",
+      "accessibility",
+      "valentine week 2027"
+    ],
+    "keyTakeaways": [
+      "A real font changes only how letters look; a copy-paste \"font\" replaces them with different Unicode characters.",
+      "In our macOS test, bold script and circled \"Happy Kiss Day\" were spoken exactly as long as plain text (0.90 s in the Indian English voice).",
+      "Fullwidth text produced 0.01 s of audio, and \"Happy Ｋｉｓｓ Day\" timed exactly like \"Happy Day\".",
+      "Small caps shrank: \"Kɪꜱꜱ\" timed the same as the letter K, because its letters come from phonetic alphabets.",
+      "Unicode has 1,127 letters and digits named \"mathematical\" but none in Devanagari, so a Hindi wish cannot be \"fancy-fonted\"."
+    ],
+    "faqs": [
+      {
+        "question": "What is the best font style for Happy Kiss Day?",
+        "answer": "For copy-paste text, bold or script styles: in our Mac test they were spoken in exactly the same time as plain words. For anything long, use a real font in your editor instead."
+      },
+      {
+        "question": "Are fancy fonts from generators real fonts?",
+        "answer": "No. A generator swaps each letter for a different Unicode character that looks styled. A real font keeps ordinary letters and only changes how they are drawn."
+      },
+      {
+        "question": "Can text-to-speech read fancy text?",
+        "answer": "Some styles. We tested the Mac's built-in speech voices, not a screen reader itself: bold script and circled letters timed exactly like plain text, small caps came out shorter and fullwidth letters produced no speech."
+      },
+      {
+        "question": "Why did fullwidth text go silent?",
+        "answer": "Fullwidth letters exist to align Latin text with Chinese, Japanese and Korean characters. The two voices we timed produced no audio for them, even in the middle of a normal sentence."
+      },
+      {
+        "question": "What is wrong with small caps text?",
+        "answer": "Its letters are borrowed from phonetic alphabets. Unicode advises using ordinary letters with markup instead, and our voices spoke only the H, K and D."
+      },
+      {
+        "question": "Is spacing out letters a good style?",
+        "answer": "Not for a wish. \"H a p p y K i s s D a y\" was spelled out letter by letter and took almost three times longer than the plain phrase."
+      },
+      {
+        "question": "Can I get a fancy font for a Hindi Kiss Day wish?",
+        "answer": "Not by copy-paste. Unicode has no mathematical Devanagari letters, so change the look of Hindi text with a real font in an editor."
+      },
+      {
+        "question": "Will a styled hashtag work like the normal one?",
+        "answer": "It is a different string of characters. It sounded the same as #KissDay in our test, but tap it after posting to see whether your app groups it with the plain tag."
+      },
+      {
+        "question": "How can I check what my phone reads aloud?",
+        "answer": "Turn on its built-in screen reader in the accessibility settings and let it read your draft once before sending."
+      },
+      {
+        "question": "When is Kiss Day 2027?",
+        "answer": "It lands on Saturday, 13 Feb 2027. It is the second-to-last stop of the eight-day Valentine Week."
+      }
+    ],
+    "coverImageQuery": "phone screen fancy text accessibility",
+    "coverImagePrompt": "A phone on a pink table showing \"Happy Kiss Day\" in several styles, script, circled and wide letters, with a soft sound-wave graphic beside each line, the wide-letter line showing a flat wave. Clean, family-safe, 16:9 with space for a title. No text except a small subtle \"subhsandesh.in\" watermark bottom-right.",
+    "contentMarkdown": "# Happy Kiss Day Font Style: We Timed a Mac Voice Reading 12 Fancy Styles\n\nA happy kiss day font style can mean two different things: a real font that changes only how the letters look, or a copy-paste \"font\" that swaps your letters for different Unicode characters. The first is always safe. The second is a gamble: in our text-to-speech timing test on a Mac on 24 December 2026, a fullwidth \"Ｈａｐｐｙ Ｋｉｓｓ Ｄａｙ\" produced 0.01 seconds of audio, effectively silence, while a small-caps version came out short enough to suggest only \"H, K, D\" was spoken.\n\nWith Kiss Day falling on Saturday 13 February 2027, you have about seven weeks from 24 December 2026 to settle on a look. Below is what we tested, why some styles vanish when spoken, and a simple rule for styling a wish so that its words survive being read aloud.\n\n## Two things called a \"font style\", and only one changes the letters\n\nWhen you pick a font in an editor, on Instagram or in a design app, the letters underneath stay ordinary A to Z. The app simply draws them in a different shape, so copying the text somewhere else brings back plain words.\n\nA \"fancy font\" generator works the other way round. It replaces each letter with a separate character that happens to look styled, such as a mathematical script H or a circled K, so the styling travels with the text into a bio, a chat or a comment.\n\nThat portability is the whole appeal, and it is also the catch, because the swap is invisible to you once the text is pasted. Software that reads text aloud, searches it or sorts it now sees unfamiliar characters instead of the word \"Kiss\", and what happens next depends on the software.\n\n## The timing test: 12 styles, two macOS voices, clip lengths compared\n\nWe typed \"Happy Kiss Day\" in 12 styles and had the built-in text-to-speech engine of macOS 26.5.1 (the `say` command, not the VoiceOver screen reader) speak each one with two voices: Rishi, an Indian English voice, and Samantha, an American one. We saved every clip as audio and measured its length, because two clips of identical length almost certainly contain identical speech. We did not transcribe the clips, so what each voice said is inferred from timing; the method is crude but reproducible, and a re-run of five styles gave identical lengths.\n\nIn plain letters the phrase took 0.90 seconds in Rishi's voice and 1.05 seconds in Samantha's. Six of the other eleven styles matched Samantha's plain time to the hundredth of a second, and the rest did not.\n\n| Style | How it looks | Rishi (plain = 0.90 s) | Samantha (plain = 1.05 s) | What the timing tells you |\n|---|---|---|---|---|\n| Bold script | 𝓗𝓪𝓹𝓹𝔂 𝓚𝓲𝓼𝓼 𝓓𝓪𝔂 | 0.90 s | 1.05 s | Read exactly like plain words |\n| Circled | Ⓗⓐⓟⓟⓨ Ⓚⓘⓢⓢ Ⓓⓐⓨ | 0.90 s | 1.05 s | Read exactly like plain words |\n| Small caps | Hᴀᴘᴘʏ Kɪꜱꜱ Dᴀʏ | 0.76 s | 0.84 s | Shortened: \"Kɪꜱꜱ\" timed the same as the letter K alone |\n| Fullwidth | Ｈａｐｐｙ Ｋｉｓｓ Ｄａｙ | 0.01 s | 0.01 s | Nothing spoken at all |\n| Spaced out | H a p p y K i s s D a y | 2.48 s | 2.46 s | Spelled letter by letter, almost three times longer |\n\nBold, bold fraktur and monospace behaved like bold script, and the double-struck version came within 0.05 seconds of plain. Strikethrough, made by adding a combining stroke after each letter, was also timed the same as plain in Samantha's voice.\n\nThe mixed sentence was the most telling result. \"Happy Ｋｉｓｓ Day\" ran exactly as long as \"Happy Day\" in both voices, so a single fullwidth word drops silently out of an otherwise normal wish, with no warning to the listener that anything is missing.\n\n## Why fullwidth disappears and small caps shrink\n\nFullwidth letters were never meant as decoration. Unicode's [chart for Halfwidth and Fullwidth Forms](https://www.unicode.org/charts/PDF/UFF00.pdf) lists them as \"Fullwidth ASCII variants\", each marked as a wide version of an ordinary letter, and they exist so that Latin letters line up with Chinese, Japanese and Korean characters in the same grid.\n\nSmall caps are stitched together from phonetic alphabets. In our version, ᴀ and ᴘ come from Phonetic Extensions, ɪ and ʏ from IPA Extensions, and ꜱ from Latin Extended-D, which are three separate blocks built for linguists writing down sounds.\n\nUnicode's own [Phonetic Extensions chart](https://www.unicode.org/charts/PDF/U1D00.pdf) is blunt about it. It says these small capitals are for phonetic work where the style variation carries meaning, and that for general text you should \"use regular Latin, Greek or Cyrillic letters with markup instead.\"\n\nThe voices we tested appear to say only the ordinary capitals, H, K and D, and skip the phonetic letters in between. If a screen reader's voice behaves the same way, which we did not test, a listener sent \"Hᴀᴘᴘʏ Kɪꜱꜱ Dᴀʏ\" could hear three initials and nothing to explain them.\n\n## Your partner's phone may not behave like our Mac\n\nA screen reader is not the voice itself. In a 2024 study in the journal [Tradumàtica](https://revistes.uab.cat/tradumatica/article/view/n22-garcia-garcinuno-torres-del-rey), researchers at the University of Salamanca explain that the speech synthesiser, not the screen reader, produces the audio, and that each screen reader comes with its own: Eloquence for JAWS, eSpeak for NVDA.\n\nThey tested JAWS, NVDA, VoiceOver on Mac and iPhone, and TalkBack on Android, the last with a Samsung voice. Building on earlier tests of multilingual web pages, they report that the switch from one language's voice to another was sometimes erratic.\n\nSo treat our timings as one honest sample, not a rule for every phone. A style that reads cleanly through one voice can stumble through another, which is a good reason to avoid the riskiest styles entirely rather than hoping your recipient's setup copes.\n\n## What Hindi and Hinglish wishes cannot do\n\nCopy-paste fonts only exist for some alphabets. We checked every character name in Unicode 17.0 and found 1,127 letters and digits with \"mathematical\" in their names, covering Latin, Greek, Arabic and the digits 0 to 9, with not one in Devanagari.\n\nThat means no generator can turn \"हैप्पी किस डे\" into a fancy script. If a site claims to, it is either showing you a picture or a real font, and a real font installed in your editor is what changes Devanagari's look safely.\n\nFor Hinglish, the mixed case is the risky one. A wish like \"Happy Kiss Day, meri jaan\" with only \"Kiss\" styled in fullwidth will, on the voices we tried, lose the very word the day is named after.\n\n## A safe way to style a Kiss Day wish\n\nThe goal is to keep the look without hiding the words. These four habits worked in our test and follow Unicode's own advice:\n\n1. **Style one decorative word at most.** Keep the name, the date and the actual message in ordinary letters, so nothing important hangs on how a voice handles one style.\n2. **Prefer bold, script or circled over fullwidth and small caps.** In our test the first three read exactly like plain words, and the last two did not.\n3. **Never space letters out for effect.** \"K I S S\" is spelled out one letter at a time and took almost three times as long to hear.\n4. **Use a real font for anything long.** A caption tool, card maker or editor with a proper font keeps the letters ordinary underneath, which is the \"markup\" Unicode recommends.\n\nHashtags deserve a quick check too, since they are how a post gets found. \"#𝓚𝓲𝓼𝓼𝓓𝓪𝔂\" sounded exactly as long as \"#KissDay\" in our test, but it is a different string of characters, so tap it after posting to see whether your app files it with the plain tag.\n\nIf you are curious how your own phone handles a style, turn on its built-in screen reader from the accessibility settings and let it read your draft once. Thirty seconds of listening tells you more than any list of fonts.\n\n## When the styling should be the experience, not the text\n\nA styled line is a small flourish, and it ends once it is read. The words matter more than the letters they are dressed in. If you would rather your partner explore something you made for them on 13 February, SubhSandesh has three Kiss Day tiers, each shared as one link.\n\nThe standard [Kiss Day page](https://subhsandesh.in/happy-kiss-day) hands them a kiss jar to keep topping up until it brims over, a letter closed with a lipstick seal to open, and a stack of kiss coupons to scratch open with a fingertip. The [Kiss Day ✦ Premium — Mwah Booth](https://subhsandesh.in/happy-kiss-day-premium) sets up a tiny booth where they kiss your photo, page through a kiss menu, pretty up a photo strip of you both with decorations and catch flying kisses. Once your chosen track reaches its chorus, lipstick prints crowd together into one big heart across the screen, and that is their cue to say yes.\n\nWith the [Kiss Day ✦ Ultra — Where I'd Kiss You](https://subhsandesh.in/happy-kiss-day-ultra), they search an illustrated portrait to find where you would kiss them: the cheek comes first, the nose second, a hand third and the forehead last of all. Your field notes wait at the end, and the Kiss Map stays with them once the search is done.\n\nWhatever you send, keep it warm, kind and comfortable for both of you, and only as affectionate as your partner is happy with. Every word in it should still reach them clearly, even when a voice reads it out loud.\n",
+    "readingTime": 7,
+    "structuredData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "@id": "https://subhsandesh.in/blog/happy-kiss-day-font-style#post",
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Mathematical Alphanumeric Symbols",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Mathematical_Alphanumeric_Symbols",
+              "https://www.wikidata.org/wiki/Q1421761"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Screen reader",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Screen_reader",
+              "https://www.wikidata.org/wiki/Q1328864"
+            ]
+          }
+        ],
+        "mentions": [
+          {
+            "@type": "Thing",
+            "name": "Unicode",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Unicode",
+              "https://www.wikidata.org/wiki/Q8819"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Typography",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Typography",
+              "https://www.wikidata.org/wiki/Q159964"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Kiss",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Kiss",
+              "https://www.wikidata.org/wiki/Q7307"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Valentine's Day",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Valentine's_Day",
+              "https://www.wikidata.org/wiki/Q37587"
+            ]
+          }
+        ],
+        "citation": [
+          {
+            "@type": "CreativeWork",
+            "name": "García-Garcinuño Á, Torres-del-Rey J. Multilingual accessibility in human-screen reader interaction with web content: an exploratory study. Revista Tradumàtica 22:426-449",
+            "url": "https://revistes.uab.cat/tradumatica/article/view/n22-garcia-garcinuno-torres-del-rey",
+            "datePublished": "2024-12-01",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Universitat Autònoma de Barcelona (peer-reviewed, CC BY)"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Unicode Consortium, Halfwidth and Fullwidth Forms code chart (FF00–FFEF), Unicode 18.0",
+            "url": "https://www.unicode.org/charts/PDF/UFF00.pdf",
+            "datePublished": "",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Unicode Consortium"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Unicode Consortium, Phonetic Extensions code chart (1D00–1D7F), Unicode 18.0",
+            "url": "https://www.unicode.org/charts/PDF/U1D00.pdf",
+            "datePublished": "",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Unicode Consortium"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "batchMeta": {
+    "keyword": "happy kiss day font style",
+    "anchorKeyword": "happy kiss day font style",
+    "angle": "Wins by being the only happy kiss day font style page that times what a Mac text-to-speech voice does with copy-paste styles: a clip-length timing test of 12 styles in two voices showing fullwidth goes silent and small caps shrink to initials, plus the Devanagari limit.",
+    "categorySlug": "valentines-day",
+    "templateUrls": [
+      "https://subhsandesh.in/happy-kiss-day",
+      "https://subhsandesh.in/happy-kiss-day-premium",
+      "https://subhsandesh.in/happy-kiss-day-ultra"
+    ],
+    "factsUsed": [],
+    "sources": [
+      {
+        "url": "https://revistes.uab.cat/tradumatica/article/view/n22-garcia-garcinuno-torres-del-rey",
+        "stat": "Full PDF read 24 Dec 2026: the speech synthesiser, not the screen reader, generates audio; built-in TTS such as Eloquence for JAWS, eSpeak for NVDA; tested JAWS, NVDA, VoiceOver (Mac, iOS), TalkBack with Samsung TTS; language switching in speech sometimes erratic (García 2020 data).",
+        "publishedDate": "2024-12-01"
+      },
+      {
+        "url": "https://www.unicode.org/charts/PDF/UFF00.pdf",
+        "stat": "Read 24 Dec 2026: \"Fullwidth ASCII variants\"; FF21 FULLWIDTH LATIN CAPITAL LETTER A with <wide> 0041 decomposition.",
+        "publishedDate": ""
+      },
+      {
+        "url": "https://www.unicode.org/charts/PDF/U1D00.pdf",
+        "stat": "Read 24 Dec 2026: \"non-IPA phonetic extensions, mostly for the Uralic Phonetic Alphabet\"; small capitals for phonetic use; \"For general text, use regular Latin, Greek or Cyrillic letters with markup instead.\"",
+        "publishedDate": ""
+      }
+    ],
+    "serp": {
+      "date": "2026-12-24",
+      "method": "scripts/serp-ddg.mjs run once (no results parsed). One WebSearch \"happy kiss day font style\" (US index). Firecrawl not used. Read: kapwing.com best-fonts-for-valentines-day, justcreative.com best-valentines-day-fonts; fontspace 403; others judged from titles and snippets.",
+      "top10": [
+        "fontspace.com/category/kissing",
+        "fontspace.com/collection/kiss-fonts",
+        "1001fonts.com warm-kisses-font",
+        "befonts.com warm-kisses-font",
+        "1001fonts.com valentines-day fonts category",
+        "myfonts.com every-little-kiss-font",
+        "creativemarket.com Happy-Valentines-Day",
+        "justcreative.com best-valentines-day-fonts",
+        "kapwing.com best-fonts-for-valentines-day",
+        "myfonts.com happy-valentine-font"
+      ],
+      "readInFull": [
+        "kapwing.com",
+        "justcreative.com"
+      ],
+      "whyTheyRank": "Font directories and marketplaces with \"kiss\" font names; listicles by design blogs with domain authority.",
+      "gaps": "None addresses copy-paste Unicode \"fonts\", accessibility or what screen readers say; none covers Hindi/Devanagari; nothing specific to Kiss Day 13 Feb.",
+      "weakCount": "8 of 10 weak for the Kiss Day intent (directory or marketplace listings); kapwing and justcreative are solid generic Valentine font guides."
+    },
+    "structuralLimitations": [
+      "factsUsed is empty: facts.md has no font or accessibility data. Accepted structural fail.",
+      "Listening test used the macOS 26.5.1 `say` speech engine (voices Rishi en-IN, Samantha en-US), not VoiceOver or TalkBack themselves; results are inferred from clip duration, not transcribed. Android/TalkBack not tested (no device).",
+      "Twins avoided: rose font-style (UTF-8 bytes table, Letterlike holes, RNIB, TR25, OFL), chocolate stylish-name (NFKC table, U1D400, WCAG images-of-text), teddy font-styles (OFL font list), rose emoji-text (emoji names read aloud), teddy best-wishes (WhatsApp formatting).",
+      "Phase 8 (24 Dec 2026): reviewer re-ran the test on the same Mac (macOS 26.5.1 `say`, Rishi and Samantha) for plain, fullwidth, small caps, circled, bold script, 'Happy Ｋｉｓｓ Day' and 'Happy Day' — every duration matched the table. H1 changed from 'a Phone Voice' to 'a Mac Voice' (it was never a phone); body, FAQ and excerpt now say text-to-speech, not a screen reader, and that speech content is inferred from timing. Unicode count corrected from 1,152 to 1,127: 1,152 characters carry 'MATHEMATICAL' in their names (Unicode 17.0), but 25 are symbols (nabla, partial differential), not letters or digits. Tradumàtica authors (Álvaro García Garcinuño, Jesús Torres-del-Rey, Universidad de Salamanca) confirmed on the journal page."
+    ],
+    "auditReport": {
+      "passed": [
+        "The post contains at least one claim none of the top 5 pages make",
+        "The angle statement is honestly answerable: \"wins by being the only post that ___\"",
+        "No section closely mirrors a competitor page's structure or framing",
+        "Direct answer in the first 150 words, before any context-setting",
+        "Every H2 section answerable standalone in 2–3 sentences",
+        "Paragraphs 2–3 sentences throughout",
+        "At least one specific number, date, price or named source per H2 section",
+        "One comparison table with real values, 3–5 rows",
+        "FAQ with 8–12 naturally phrased questions",
+        "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
+        "H2s map to the fan-out sub-queries identified in Phase 2",
+        "Target keyword in H1, metaTitle, slug, and first 100 words",
+        "metaTitle 50–60 characters, exact keyword in the first five words (hard cap 70)",
+        "metaTitle differs from the H1, uses one separator, and carries a differentiator no competitor could claim",
+        "No banned booster in metaTitle (Best, Top, Ultimate, Complete Guide, Everything You Need to Know)",
+        "No year-stamp on an evergreen title; no brand suffix; one keyword only",
+        "metaDescription 150–160 characters (hard cap 170)",
+        "metaDescription leads with the answer, carries the keyword near the start and at least one number, and has no CTA cliché",
+        "excerpt under 300 characters",
+        "Exactly one H1; no skipped heading levels",
+        "1,500–1,800 words in contentMarkdown excluding FAQs, no padding",
+        "Slug short, hyphenated, lowercase, no stop words",
+        "Slug is not already taken in Strapi",
+        "3–6 outbound links, all fetched and verified to contain the cited fact",
+        "Every outbound fact passes the \"would it stay without the link\" test",
+        "Zero competitor links",
+        "Wikipedia links: 0–2, entities only",
+        "2–4 internal links with descriptive anchor text, placed after value is established",
+        "Every internal link is a real URL from TEMPLATE_LINKS",
+        "At least 2 sources pass the **subject test** — about siblings / ritual / distance / the language / the platform behaviour, not merely about India or the internet",
+        "At least 1 of those is peer-reviewed or scholarly, and open-access",
+        "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
+        "At most 1 generic context statistic (PIB / TRAI / Census / MEA)",
+        "No source URL appears in more than 2 posts in this batch; no domain in more than 3. **One exception: the date/festival reference** (e.g. a panchang for the festival date and muhurat). Every post in a festival batch may verify the same date — that is a fact-check, not a citation, and it has no cap. It only earns a place in `citation` where the post actually states the time; a post that merely mentions the date keeps it out of `sources` and `citation` entirely.",
+        "Any paywalled citation records that only the abstract was read",
+        "No figure, chart, table or substantial passage reproduced from a source",
+        "Sources list with publication dates, omitted where the source publishes none",
+        "At least one section naming a downside, limit, or case where SubhSandesh loses",
+        "keyTakeaways present, 3–5 bullets, each standalone with a number where possible",
+        "structuredData contains no type the renderer already builds, except an @id-matched enrichment block on <canonicalURL>#post",
+        "The enrichment block carries citation mirroring batchMeta.sources one-to-one, plus about and mentions",
+        "Every sameAs in about/mentions verified against the Wikipedia API with its Wikidata QID paired",
+        "An ItemList is present if the body ranks or numbers things, mirroring the H3s in the same order",
+        "No AggregateRating, Review or HowTo anywhere in structuredData",
+        "article.faqs drives the FAQPage the renderer builds, and matches it exactly",
+        "categorySlug matches a real Strapi category slug",
+        "templateUrls all exist in TEMPLATE_LINKS",
+        "Batch JSON validates against references/article-json-schema.md"
+      ],
+      "failed": [
+        {
+          "item": "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
+          "why": "Structural: facts.md has nothing on fonts or text styling; the post relies on its own listening test. Closes if SubhSandesh logs text-style usage."
+        },
+        {
+          "item": "At least one table column uses first-party data",
+          "why": "Partly first-hand: timings are our own measurements, but no SubhSandesh platform data applies. Closes only with site data on styled text."
+        }
+      ],
+      "honestAssessment": "The SERP is font directories, so a searcher wanting a downloadable kiss font is better served by them; this page wins the copy-paste-and-read-aloud sub-intent with a reproducible timing test (re-run in review with identical results) that no top-10 page ran. It is one TTS engine on one Mac, not VoiceOver or TalkBack, which the post now says plainly; there is no first-party SubhSandesh data."
+    },
+    "generatedAt": "2026-12-24T15:13:10.344Z"
+  }
+}
