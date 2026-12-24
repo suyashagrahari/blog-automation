@@ -74,3 +74,18 @@
 - promise-b4 C done (11–15).
 - REVIEWED kiss-b3 I: Meier/Bruno/Hill reused sources swapped; gay-couples de-mirrored from hug same-sex post; Navtej quotes verified.
 - REVIEWED kiss-b3 J — kiss-b3 ALL 50 REVIEWED.
+- REVIEWED promise-b4 A: cluster de-mirrored; unverifiable 'keeps no record' line cut.
+- REVIEWED promise-b4 B. FINAL SWEEP: 4 of 5 B posts still open with same 'what top pages miss' section — structural mirror noted.
+- promise-b4 G done (31–35).
+- promise-b4 H done (36–40).
+- REVIEWED promise-b4 D: NFHS-5 sentence corrected; Hong Kong fix; helplines verified.
+- promise-b4 I done (41–45).
+- REVIEWED promise-b4 F: Gandhi 1927 Desai scan confirmed (PD in India); CDC reused points cut.
+- 2026-12-24: weekly limit hit; user re-logged in; resumed writer J + reviews C,E,G,H,I via SendMessage.
+- REVIEWED promise-b4 E: 48.3% cut; JoWR DOAJ OK; HMA s.7(2) point dropped (promise-b2 owns).
+- REVIEWED promise-b4 G: CCPA reuse cut (blinkit); promise-ring OA → failed; '2,000-year' claim fixed. FINAL SWEEP: blinkit now cites Nimkar 2025 pill-organiser study — check subject fit.
+- promise-b4 J done (46–50) — ALL 200 WRITTEN.
+- REVIEWED promise-b4 H: 48.3% cut x2; reply post de-mirrored from kiss-b2 reply post; Platts iqrar-nama added.
+- REVIEWED promise-b4 C: forced apology facts cut; PLOS MH paper replaced; Verhallen reframed (rumination only).
+- REVIEWED promise-b4 I: BNS s.69 verified against Gazette (Act 45 of 2023); Garcia-Rada re-angled; reused sources swapped.
+- FINAL SWEEP promise-b4 done 2026-12-24; REPORT written. ALL 200 COMPLETE.
