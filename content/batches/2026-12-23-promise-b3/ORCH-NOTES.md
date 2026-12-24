@@ -265,3 +265,7 @@
 - launched rev promise-b5 J abf389a6c0ac97555; kiss-b4 sweep: fixed 'tap' template mechanics in 12 posts
 - hug-b5 I written
 - launched rev hug-b5 I a881ccdf75e456f4f
+- REVIEWED kiss-b5 I (Blinkit paper RETRACTED per Crossref → replaced; TODO sweep: retraction check across all 250)
+- Retraction sweep (all 5 batches): 243 PMC IDs via Europe PMC + 48 DOIs via Crossref — 0 retracted
+- REVIEWED hug-b4 J. hug-b4 50/50 reviewed
+- hug-b4 sweep: wallpaper OA item → failed (thesis only); good-night 'coupons unlock' fixed. Launched miss-you fact remover a7b16af7e21df3b85 (hug-b4 reply/quotes-for-him, hug-b5 thinking-of-you, kiss-b4 paragraph, kiss-b5 long-distance-ideas). kiss-b4 paragraph edit needs amend commit after.

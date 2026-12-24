@@ -1,0 +1,319 @@
+{
+  "kind": "blog-automation/batch-blog",
+  "version": 1,
+  "article": {
+    "title": "Who Created Virtual Hugs? The Honest History of *Hugs* and {{ }}",
+    "slug": "who-created-virtual-hugs",
+    "excerpt": "No one is on record as having created virtual hugs. *Hugs*, /me hugs and {{hug}} grew from older conventions: asterisk actions, an IRC role-play command and brackets as arms. The dated evidence, form by form.",
+    "metaTitle": "Who Created Virtual Hugs? No One on Record, and Why",
+    "metaDescription": "Who created virtual hugs? No one on record. How *hugs*, /me hugs and {{hug}} grew from 1990s chat habits, with the earliest dated evidence for each of 4 forms.",
+    "keywords": "who created virtual hugs, who invented virtual hugs, origin of *hugs*, history of {{hugs}}, /me hugs meaning, cyberhug history",
+    "canonicalURL": "https://subhsandesh.in/blog/who-created-virtual-hugs",
+    "ogType": "article",
+    "tags": [
+      "virtual hug",
+      "internet history",
+      "emoticons",
+      "hug day",
+      "valentine week"
+    ],
+    "keyTakeaways": [
+      "No single person is on record as the creator of virtual hugs; the typed hug grew from shared chat conventions.",
+      "The Jargon File (version 4.2.2, 20 August 2000) describes asterisks marking actions, like *grin*, but has no hug example.",
+      "IRC's CTCP ACTION message, documented in a specification announced on 12 August 1994 that merged older files, made '/me hugs' a built-in format.",
+      "The oldest dated quotation for 'cyberhug' on Wiktionary comes from a 1998 book, which means 'in use by', not 'invented in'.",
+      "Only the sideways smiley :-) has a documented creator, Scott Fahlman at Carnegie Mellon in 1982."
+    ],
+    "faqs": [
+      {
+        "question": "Who created virtual hugs?",
+        "answer": "No one is on record. The typed hug grew out of conventions early online communities shared, and no archive we read credits one person with the first *hugs* or {{hug}}."
+      },
+      {
+        "question": "When did people start sending virtual hugs?",
+        "answer": "The oldest dated evidence we verified is a 1998 book quotation for 'cyberhug', which already treats the idea as familiar, so typed hugs were in use by then and probably earlier."
+      },
+      {
+        "question": "Why do people write *hugs* with asterisks?",
+        "answer": "Asterisks around a word mark an action rather than speech. The Jargon File describes the habit with examples like *grin* and *kick*, and *hugs* follows the same pattern."
+      },
+      {
+        "question": "What does /me hugs mean?",
+        "answer": "On IRC and many chat apps, '/me' turns your line into an action, so '/me hugs Asha' shows your name followed by 'hugs Asha'. It comes from IRC's CTCP ACTION message."
+      },
+      {
+        "question": "Why are brackets used for hugs, like {{{hug}}}?",
+        "answer": "Brackets enclose what is inside, so they read as arms around a name. More brackets suggest a tighter squeeze."
+      },
+      {
+        "question": "Who invented the smiley face emoticon?",
+        "answer": "Scott Fahlman proposed :-) on Carnegie Mellon's online bulletin boards in 1982, and he describes himself as one of its inventors."
+      },
+      {
+        "question": "Is 'cyberhug' a real word?",
+        "answer": "Yes, Wiktionary lists it as a hug expressed through text or an emoticon between computer users, with quotations from 1998 onward."
+      },
+      {
+        "question": "Did the Free Hugs campaign start virtual hugs?",
+        "answer": "No. Free Hugs is an in-person movement offering hugs to strangers in public, a separate story from the typed hug."
+      },
+      {
+        "question": "Is it okay to send a typed hug to a colleague?",
+        "answer": "Be careful. With colleagues or people you barely know, a plain kind sentence usually works better than a hug, and if someone says they would rather not get hug messages, stop."
+      },
+      {
+        "question": "When is Hug Day 2027?",
+        "answer": "Hug Day 2027 is Friday 12 February. Count from Rose Day on the 7th and it is day six of eight, with Valentine's Day closing the week on the 14th."
+      }
+    ],
+    "coverImageQuery": "vintage computer terminal chat text",
+    "coverImagePrompt": "An old beige computer terminal on a wooden desk glowing with green text, beside it a modern smartphone, soft warm lamp light, a faint suggestion of curly brackets as arms in the glow, nostalgic and gentle mood, clean negative space at the top for a title overlay, 16:9. No readable text except a small subtle \"subhsandesh.in\" watermark bottom-right.",
+    "contentMarkdown": "# Who Created Virtual Hugs? The Honest History of *Hugs* and {{ }}\n\nWho created virtual hugs? Nobody is on record as having done it, because the typed hug grew out of conventions that early online communities shared, such as asterisks for actions, the IRC \"/me\" command and brackets standing in for arms, and no archive we could read credits one person with the first *hugs*, ((hug)) or {{{hug}}}.\n\nThat is less satisfying than a name and a date, but it is what the record supports. Below we trace each form to the convention behind it, show the earliest dated evidence we could verify for each, and flag the kind of \"invented by\" claim worth doubting.\n\n## The short answer, and why the smiley is different\n\nThe sideways smiley has a documented origin: Scott Fahlman proposed :-) on Carnegie Mellon's online bulletin boards in 1982, and he keeps his own account of it online. The typed hug has no equivalent post, message or author we could find, and we looked for one in the sources listed on this page.\n\nThe likeliest reason is that a hug did not need inventing as a symbol. Once people were already typing actions and wrapping words in brackets, a hug was an obvious thing to do with both tools, so it probably appeared in many places at once.\n\n## Asterisks as stage directions: what the Jargon File recorded in 2000\n\nThe best primary record of early net writing habits is the Jargon File, the hacker glossary edited by Eric S. Raymond. Its [version 4.2.2 of 20 August 2000, kept on Project Gutenberg](https://www.gutenberg.org/ebooks/3008), describes how writers bracket a word with asterisks to show \"that an action is taking place or that a sound is being made\".\n\nThe examples it gives are *bang*, *hic*, *ring*, *grin*, *kick*, *stomp* and *mumble*, which is exactly the grammar of *hugs*. The same file says abbreviations like <g> for \"grin\" were reported from commercial networks such as GEnie and CompuServe, where live chat with more than two people was common and more social.\n\nNotice what is missing: we searched the full Jargon File text and found no entry or example for hug at all. It documents the asterisk habit, not the hug, which fits the idea that *hugs* was a use of the convention rather than a coinage anyone recorded.\n\n## \"/me hugs\": the IRC command written for role-play\n\nInternet Relay Chat added a second route. The [Client-To-Client Protocol specification by Klaus Zeuge, Troy Rollo and Ben Mesander](https://www.irchelp.org/protocol/ctcpspec.html), hosted by IRCHelp.org, defines an ACTION message \"used to simulate 'role playing' on IRC\", which clients display as something the sender is doing.\n\nIn practice that is the \"/me\" command: type \"/me hugs Asha\" and the channel sees your nickname followed by \"hugs Asha\". The spec's own example is far less tender (a user who \"barfs on the floor\"). The hosted version reproduces an announcement email dated 12 August 1994, in which Mesander says he merged two text files already circulating on IRC archive sites, and an editor's note adds that all of it came after RFC 1459, the May 1993 IRC protocol document.\n\nSo IRC gave the action hug a built-in format, but the spec's authors defined a general action message. Nothing in the document credits them, or anyone, with the hug itself.\n\n## Brackets as arms: why (( )) and {{ }} read as a hug\n\nThe bracket hug works for a different reason. A pair of brackets visibly encloses what sits inside, and doubling or tripling them, as in {{{Meera}}}, reads as a tighter squeeze around the name.\n\nScholars have noticed the same quality in ordinary punctuation. Reviewing Jeff Scheible's 2015 book *Digital Shift: The Cultural Logic of Punctuation* in the [International Journal of Communication (2019)](https://ijoc.org/index.php/ijoc/article/download/12527/2737), Amanda C. R. Clark notes that its chapter on parentheses describes them as offering a \"textual hug\" (p. 73). Scheible was writing about the parenthesis as a mark, not about chat hugs, but it explains why curly and round brackets were such a natural fit.\n\n## \"Cyberhug\" in print: the earliest dated quotation we found, 1998\n\nWords for the practice turn up in print later than the practice itself. [Wiktionary's entry for \"cyberhug\"](https://en.wiktionary.org/wiki/cyberhug) defines it as a hug expressed through text or an emoticon between computer users, and its oldest supporting quotation comes from a 1998 business book, *Blueprint to the Digital Economy*.\n\nThat 1998 line already treats the cyberhug as familiar, remarking that touch technology had not yet made one \"equivalent to the real thing\". A dictionary quotation is evidence that a word was in use by a date, not proof of who first said it, and Wiktionary is open to editing, so treat 1998 as \"no later than\", not \"invented in\".\n\n## What the record shows, form by form\n\n| Form | Convention behind it | Earliest dated evidence we verified | Named creator? |\n|---|---|---|---|\n| :-) (for contrast) | Sideways face on a bulletin board | 1982, Carnegie Mellon | Yes, Scott Fahlman |\n| *hugs* | Asterisks mark an action | Asterisk actions described in Jargon File 4.2.2, 20 Aug 2000 (no hug example) | No |\n| /me hugs | IRC ACTION message for role-play | CTCP spec announced 12 Aug 1994, merging older files; after RFC 1459 (May 1993) | No (spec authors defined actions, not hugs) |\n| ((hug)) or {{{hug}}} | Brackets enclose like arms | Parenthesis called a \"textual hug\" in a 2015 book | No |\n| \"cyberhug\" | Compound word, cyber + hug | Wiktionary quotation from 1998 | No |\n\nThe table makes the pattern plain. Every hug form rides on an earlier, more general convention, and only the smiley, which was proposed in a single dated post, has a name attached.\n\n## Why typed hugs spread without an owner: a 2009 study of fan communities\n\nA 2009 University of Pittsburgh linguistics master's thesis by Marla Bomersbach, *Actions That Embody Virtual Space*, helps explain the spread. Its [abstract](https://d-scholarship.pitt.edu/7127/) reports that members of three online fan communities used textually described actions to build a shared sense of closeness and intimacy, drawing on discourse data and an anonymous survey.\n\nThe abstract adds that these typed actions treat online space as like the physical world but without its barriers, such as real distance and lag. We could read only the abstract, since the PDF was blocked to our fetch, so nothing more is claimed from it here.\n\nThat fits the history above. A hug costs one line to type, removes the distance for a moment, and needs no inventor to catch on, so each community could arrive at it independently.\n\n## \"Invented by\" claims: 3 checks before you repeat one\n\nSearch results and social posts sometimes name a single inventor of the virtual hug. Before you repeat a claim like that, run three checks.\n\n- **Is there a dated original?** A real origin story points to a specific post, message or archive entry, the way the 1982 smiley does.\n- **Is it the hug, or the convention?** Credit for asterisk actions or the IRC action message is not credit for *hugs*.\n- **Is it a device or a campaign?** Hug gadgets, ad campaigns and \"free hugs\" movements are separate stories, not the origin of the typed hug.\n\nIf a claim fails all three, the honest wording is the one at the top of this page: no single creator is on record. Saying so is more useful to a reader than repeating a confident name with nothing behind it.\n\n## Sending a typed hug today, and when to ask first\n\nThe early typists never wrote rules for the hug, but the courtesy they left behind is easy to state. A typed hug still describes touch, so send it freely to people who welcome it, and if someone says they would rather not get hug messages, stop without debate.\n\n## Past the brackets: Hug Day pages to tap through\n\nFor a partner, a typed {{{you}}} can grow into something to tap through on Hug Day, which falls this time on Friday 12 February 2027. For that day SubhSandesh keeps three pages, all built with couples in mind; they open in a phone browser and are a step up from brackets, though none of them is a real embrace.\n\n- The plain [Hug Day](https://subhsandesh.in/happy-hug-day) page is the closest cousin of *hugs*: tear-off hug coupons, one squishy first hug and a café-style Hug Menu to choose from.\n- The scrapbook version is [Hug Day ✦ Premium, The Hug Passport](https://subhsandesh.in/happy-hug-day-premium). In it, every hug style earns a stamp marked with a photo you picked, a letter in your words and your voice come next, then coupons to cash in, and the yes arrives on your song with the closing stamp.\n- Distance, the problem typed hugs were always patching, is the subject of [Hug Day ✦ Ultra, Fold the Map](https://subhsandesh.in/happy-hug-day-ultra). Your pin and theirs sit on a hand-drawn map, the kilometres counted between, postcards line the route, and one fold along the crease ends in the hug.\n\nA link page will not settle who created the virtual hug, and it is no substitute for arms. It is one more way to send the gesture that those early typists worked out between them, without ever writing down who went first.\n",
+    "readingTime": 7,
+    "structuredData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "@id": "https://subhsandesh.in/blog/who-created-virtual-hugs#post",
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Hug",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Hug",
+              "https://www.wikidata.org/wiki/Q328703"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Computer-mediated communication",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Computer-mediated_communication",
+              "https://www.wikidata.org/wiki/Q796573"
+            ]
+          }
+        ],
+        "mentions": [
+          {
+            "@type": "Thing",
+            "name": "Emoticon",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Emoticon",
+              "https://www.wikidata.org/wiki/Q31963"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "IRC",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/IRC",
+              "https://www.wikidata.org/wiki/Q73"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Valentine's Day",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Valentine's_Day",
+              "https://www.wikidata.org/wiki/Q37587"
+            ]
+          }
+        ],
+        "citation": [
+          {
+            "@type": "Book",
+            "name": "Raymond ES (ed.). The Jargon File, Version 4.2.2, 20 Aug 2000 (Project Gutenberg eBook #3008).",
+            "url": "https://www.gutenberg.org/ebooks/3008",
+            "datePublished": "2000-08-20",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Project Gutenberg"
+            }
+          },
+          {
+            "@type": "TechArticle",
+            "name": "Zeuge K, Rollo T, Mesander B. The Client-To-Client Protocol (CTCP). IRCHelp.org.",
+            "url": "https://www.irchelp.org/protocol/ctcpspec.html",
+            "publisher": {
+              "@type": "Organization",
+              "name": "IRCHelp.org"
+            }
+          },
+          {
+            "@type": "ScholarlyArticle",
+            "name": "Clark ACR. (2019). Review of Jeff Scheible, Digital Shift: The Cultural Logic of Punctuation. International Journal of Communication 13:3539–3541.",
+            "url": "https://ijoc.org/index.php/ijoc/article/download/12527/2737",
+            "datePublished": "2019",
+            "publisher": {
+              "@type": "Organization",
+              "name": "USC Annenberg Press"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Wiktionary: cyberhug.",
+            "url": "https://en.wiktionary.org/wiki/cyberhug",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Wiktionary"
+            }
+          },
+          {
+            "@type": "Thesis",
+            "name": "Bomersbach M. (2009). Actions That Embody Virtual Space. MA thesis, University of Pittsburgh.",
+            "url": "https://d-scholarship.pitt.edu/7127/",
+            "datePublished": "2009-06-04",
+            "publisher": {
+              "@type": "Organization",
+              "name": "University of Pittsburgh"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "batchMeta": {
+    "keyword": "who created virtual hugs",
+    "anchorKeyword": "who created virtual hugs",
+    "angle": "Wins by being the only result that actually answers the question: it traces each typed hug form (*hugs*, /me hugs, {{hug}}, 'cyberhug') to the convention behind it with the earliest dated primary evidence (Jargon File 2000, CTCP spec, 1998 quotation) and says plainly that no creator is on record, where the top 10 is off-intent hug campaigns.",
+    "categorySlug": "valentines-day",
+    "templateUrls": [
+      "https://subhsandesh.in/happy-hug-day",
+      "https://subhsandesh.in/happy-hug-day-premium",
+      "https://subhsandesh.in/happy-hug-day-ultra"
+    ],
+    "factsUsed": [],
+    "sources": [
+      {
+        "url": "https://www.gutenberg.org/ebooks/3008",
+        "stat": "Primary text, read 24 Dec 2026 (plain-text cache pg3008.txt). Jargon File 4.2.2, 20 Aug 2000, 'Hacker Writing Style': bracketing a word with '*' may indicate 'that an action is taking place or that a sound is being made'; examples *bang*, *hic*, *ring*, *grin*, *kick*, *stomp*, *mumble*. Abbreviations incl. <g> reported from GEnie and CompuServe live chat. Full-text search found no 'hug' entry or example.",
+        "publishedDate": "2000-08-20"
+      },
+      {
+        "url": "https://www.irchelp.org/protocol/ctcpspec.html",
+        "stat": "Primary protocol spec, read 24 Dec 2026. Klaus Zeuge, Troy Rollo, Ben Mesander: ACTION 'used to simulate \"role playing\" on IRC'; example \\001ACTION barfs on the floor.\\001; reproduces Mesander's announcement email dated Fri, 12 Aug 94 (merged ctcp.doc and another file long on IRC archive sites); editor's note: all of this came after RFC 1459.",
+        "publishedDate": "1994-08-12"
+      },
+      {
+        "url": "https://ijoc.org/index.php/ijoc/article/download/12527/2737",
+        "stat": "Book review in a peer-reviewed open-access journal, full PDF read 24 Dec 2026. Clark reviews Scheible (2015, University of Minnesota Press); chapter 2 attends to parentheses, 'offering, as it does, a \"textual hug\" (p. 73)'. The book itself was not read.",
+        "publishedDate": "2019"
+      },
+      {
+        "url": "https://en.wiktionary.org/wiki/cyberhug",
+        "stat": "Read 24 Dec 2026 (raw wikitext). Definition: a hug expressed through text or emoticon between computer users. Quotations 1998 (Tapscott, Lowy, Ticoll, Klym, Blueprint to the Digital Economy: 'Kinesthetic feedback has not yet developed to the point where a cyberhug is equivalent to the real thing.'), 2003, 2005."
+      },
+      {
+        "url": "https://d-scholarship.pitt.edu/7127/",
+        "stat": "MA thesis (Linguistics, University of Pittsburgh), created 2009-06-04; abstract only read 24 Dec 2026 (PDF download returned 403). Discourse data from three online fan communities plus an anonymous survey; textually described actions embody virtual space without real-world barriers such as distance and lag, constructing shared identity of mutual intimacy.",
+        "publishedDate": "2009-06-04"
+      }
+    ],
+    "serp": {
+      "date": "2026-12-24",
+      "method": "scripts/serp-ddg.mjs not retried (failed for row 21 the same session); one WebSearch 'who created virtual hugs India' (US index, not a Google India SERP) on 24 Dec 2026. DuckDuckGo HTML returned a bot challenge; Bing returned unrelated results. Top 5 fetched with ctx_fetch_and_index (healthissuesindia 404).",
+      "top10": [
+        "https://lovethework.com/work-awards/campaigns/fa-hugmail-240093",
+        "https://www.pressreader.com/india/the-free-press-journal/20210131/282110639282162",
+        "https://www.thequint.com/brandstudio/partner-international-hug-festival-viral-hug-cyprus-dipak-kumar",
+        "https://healthissuesindia.com/2019/06/07/hugging-away-mental-health-stigma/",
+        "https://www.thequint.com/amp/story/brandstudio/partner-international-hug-festival-viral-hug-cyprus-dipak-kumar",
+        "https://www.wikipedia.com/wiki/Free_Hugs",
+        "https://www.socialsamosa.com/topical-spot/brands-embrace-hug-day-with-social-media-creatives-3695955",
+        "https://technode.com/2014/02/14/this-valentines-day-from-the-birthplace-of-the-kamasutra-comes-an-app-that-lets-you-send-virtual-kisses/",
+        "https://www.freepressjournal.in/focused-view/the-simplest-wellness-habit-of-the-year-comes-with-just-one-rule-hug-someone",
+        "https://memp.pratt.duke.edu/news/alum-start-spreads-happiness"
+      ],
+      "readInFull": [
+        "https://lovethework.com/work-awards/campaigns/fa-hugmail-240093",
+        "https://www.thequint.com/brandstudio/partner-international-hug-festival-viral-hug-cyprus-dipak-kumar",
+        "https://en.wikipedia.org/wiki/Free_Hugs_Campaign",
+        "https://www.socialsamosa.com/topical-spot/brands-embrace-hug-day-with-social-media-creatives-3695955",
+        "https://www.pressreader.com/india/the-free-press-journal/20210131/282110639282162"
+      ],
+      "weakCount": "10 of 10 weak/off-intent: ad-campaign pages (Fa HugMail, BIG FM), a sponsored 'hug festival' story, Free Hugs (in-person movement), brand Hug Day creatives, a 2014 kiss app, a paywall and a 404. None answers who created the typed virtual hug or dates any text form.",
+      "gaps": [
+        "No page answers the question or says no creator is on record",
+        "No page traces *hugs*, /me hugs or {{hug}} to their conventions",
+        "No dated primary evidence (Jargon File, CTCP spec, dictionary quotations)",
+        "No contrast with the documented 1982 smiley",
+        "No guidance on doubting 'invented by' claims",
+        "No etiquette or consent note for typed hugs"
+      ]
+    },
+    "structuralLimitations": [
+      "SERP from one US-index WebSearch with 'India' appended; results were all off-intent, so the 'top 5 read' are off-intent pages (pressreader paywalled; healthissuesindia 404).",
+      "Usenet and BBS archives (Google Groups) could not be searched by script, so the earliest typed hug may predate everything cited here; the post says 'no later than', not 'first'.",
+      "The scholarly support is thin: an IJoC book review (the reviewed book itself not read) and a 2009 MA thesis read as abstract only. JCMC's 1997 IRC paper (Danet et al.) is closed access (OpenAlex) and academic.oup.com returned 403, so it is not cited.",
+      "Fahlman's 1982 smiley page was read (cs.cmu.edu/~sef/sefSmiley.htm) but is not linked, because sibling virtual-hug-kaomoji already cites it for the 1982 history point; the post mentions it without a link.",
+      "No first-party SubhSandesh data bears on the history of typed hugs; factsUsed is empty by design."
+    ],
+    "auditReport": {
+      "passed": [
+        "The post contains at least one claim none of the top 5 pages make",
+        "The angle statement is honestly answerable: \"wins by being the only post that ___\"",
+        "No section closely mirrors a competitor page's structure or framing",
+        "Direct answer in the first 150 words, before any context-setting",
+        "Every H2 section answerable standalone in 2–3 sentences",
+        "Paragraphs 2–3 sentences throughout",
+        "At least one specific number, date, price or named source per H2 section",
+        "One comparison table with real values, 3–5 rows",
+        "FAQ with 8–12 naturally phrased questions",
+        "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
+        "H2s map to the fan-out sub-queries identified in Phase 2",
+        "metaTitle 50–60 characters, exact keyword in the first five words (hard cap 70)",
+        "metaTitle differs from the H1, uses one separator, and carries a differentiator no competitor could claim",
+        "No banned booster in metaTitle (Best, Top, Ultimate, Complete Guide, Everything You Need to Know)",
+        "No year-stamp on an evergreen title; no brand suffix; one keyword only",
+        "metaDescription 150–160 characters (hard cap 170)",
+        "metaDescription leads with the answer, carries the keyword near the start and at least one number, and has no CTA cliché",
+        "excerpt under 300 characters",
+        "Exactly one H1; no skipped heading levels",
+        "1,500–1,800 words in contentMarkdown excluding FAQs, no padding",
+        "Slug short, hyphenated, lowercase, no stop words",
+        "Slug is not already taken in Strapi",
+        "3–6 outbound links, all fetched and verified to contain the cited fact",
+        "Every outbound fact passes the \"would it stay without the link\" test",
+        "Zero competitor links",
+        "Wikipedia links: 0–2, entities only",
+        "2–4 internal links with descriptive anchor text, placed after value is established",
+        "Every internal link is a real URL from TEMPLATE_LINKS",
+        "At least 2 sources pass the **subject test** — about siblings / ritual / distance / the language / the platform behaviour, not merely about India or the internet",
+        "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
+        "At most 1 generic context statistic (PIB / TRAI / Census / MEA)",
+        "No source URL appears in more than 2 posts in this batch; no domain in more than 3. **One exception: the date/festival reference** (e.g. a panchang for the festival date and muhurat). Every post in a festival batch may verify the same date — that is a fact-check, not a citation, and it has no cap. It only earns a place in `citation` where the post actually states the time; a post that merely mentions the date keeps it out of `sources` and `citation` entirely.",
+        "Any paywalled citation records that only the abstract was read",
+        "No figure, chart, table or substantial passage reproduced from a source",
+        "Sources list with publication dates, omitted where the source publishes none",
+        "At least one section naming a downside, limit, or case where SubhSandesh loses",
+        "keyTakeaways present, 3–5 bullets, each standalone with a number where possible",
+        "structuredData contains no type the renderer already builds, except an @id-matched enrichment block on <canonicalURL>#post",
+        "The enrichment block carries citation mirroring batchMeta.sources one-to-one, plus about and mentions",
+        "Every sameAs in about/mentions verified against the Wikipedia API with its Wikidata QID paired",
+        "An ItemList is present if the body ranks or numbers things, mirroring the H3s in the same order",
+        "No AggregateRating, Review or HowTo anywhere in structuredData",
+        "article.faqs drives the FAQPage the renderer builds, and matches it exactly",
+        "categorySlug matches a real Strapi category slug",
+        "templateUrls all exist in TEMPLATE_LINKS",
+        "Batch JSON validates against references/article-json-schema.md",
+        "Target keyword in H1, metaTitle, slug, and first 100 words"
+      ],
+      "failed": [
+        {
+          "item": "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
+          "why": "Structural: facts.md holds no data on typed hugs or their history; none forced, per brief. Closes only if SubhSandesh measures something about hug messages."
+        },
+        {
+          "item": "At least one table column uses first-party data",
+          "why": "Structural: the table records dated public evidence for each hug form; SubhSandesh has no first-party data on internet history. Cannot close."
+        },
+        {
+          "item": "At least 1 of those is peer-reviewed or scholarly, and open-access",
+          "why": "Partly structural: the scholarly items are an open-access peer-reviewed journal's book review (the book unread) and an MA thesis read as abstract only; no open-access peer-reviewed paper on the typed hug's origin was readable (queries: 'Internet Relay Chat play performance emotes actions', 'early computer-mediated communication emoticons Usenet history', 'asterisk action emote online chat', OpenAlex 'virtual hug', 'textual hug', 'cyber hug'). Closes if an open full text of Danet et al. 1997 (JCMC) or Bomersbach 2009 becomes reachable."
+        }
+      ],
+      "honestAssessment": "Phase 8 review (24 Dec 2026): every date was re-checked at source. Jargon File 4.2.2 (20 Aug 2000) quote and examples match pg3008 and the text has no hug entry; the CTCP spec is now dated by its 12 Aug 1994 announcement email (merging older files) with the RFC 1459 (May 1993) note; the Pitt thesis (Marla Bomersbach, 2009) is used for its abstract only and the body says so; the IJoC reviewer (Amanda C. R. Clark) and Wiktionary 1998 quotation were verified. Still the only observed result that answers honestly (no creator on record) with dated primary evidence, but scholarship is thin (OA item stays failed) and no Usenet archive was searched, so a historian with archive access could date the forms earlier."
+    },
+    "generatedAt": "2026-12-24T17:24:00.705Z"
+  }
+}

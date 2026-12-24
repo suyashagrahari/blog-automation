@@ -1,0 +1,319 @@
+{
+  "kind": "blog-automation/batch-blog",
+  "version": 1,
+  "article": {
+    "title": "Happy Hug Day DP: Which Hug Pose Survives the Circle, With 5 Ideas",
+    "slug": "happy-hug-day-dp",
+    "excerpt": "Which hug pose survives a round DP frame, worked out pose by pose, plus 5 Hug Day DP ideas from two faces to none, a consent check and what two studies say about profile photos.",
+    "metaTitle": "Happy Hug Day DP: The Hug Pose That Fits a Round Frame",
+    "metaDescription": "Happy hug day DP tip: a back hug keeps both faces larger in a round frame than a side hug (38.0% vs 32.5% each, our model). 5 ideas, from two faces to none.",
+    "keywords": "happy hug day dp, hug day dp, hug day profile picture, hug day couple dp, hug day whatsapp dp",
+    "canonicalURL": "https://subhsandesh.in/blog/happy-hug-day-dp",
+    "ogType": "article",
+    "tags": [
+      "hug day",
+      "dp",
+      "profile picture",
+      "valentine week",
+      "privacy"
+    ],
+    "keyTakeaways": [
+      "In our geometry model, a cheek-to-cheek side hug leaves each head filling 32.5% of a round DP frame, against 76.9% for a single face.",
+      "A back hug with one chin on a shoulder keeps both faces larger (38.0% each), and an over-the-shoulder shot with one face reaches 47.5%.",
+      "Two of the 5 ideas show one face or none, for couples who are not public at home or online.",
+      "Facebook said in 2017 that profile pictures with an added design layer were at least 75% less likely to be copied in its preliminary tests in India.",
+      "Hug Day 2027 is Friday 12 February; agree with your partner on which photo, for how long and who can see it."
+    ],
+    "faqs": [
+      {
+        "question": "What is the best hug pose for a Hug Day DP?",
+        "answer": "A back hug with one chin resting on the other's shoulder. Both faces stay close and slightly stacked, so in our geometry check each head fills about 38% of the round frame, more than in a side-by-side hug."
+      },
+      {
+        "question": "Why do both faces look tiny in my couple DP?",
+        "answer": "Profile pictures are shown as small circles and a side-by-side hug is wide. In our model each head fills only about a third of the circle in a cheek-to-cheek pose, less than half the size of a solo face."
+      },
+      {
+        "question": "Can I make a Hug Day DP without showing faces?",
+        "answer": "Yes. Photograph your hands clasped across your partner's back, or look over their shoulder so only your face shows. Both still read as a hug at a small size."
+      },
+      {
+        "question": "Should I ask my partner before putting our hug photo as my DP?",
+        "answer": "Yes. Agree on which photo, how long it stays and who can see it. A no is a full answer, and a faceless idea is always an option."
+      },
+      {
+        "question": "What size should a Hug Day DP be?",
+        "answer": "We suggest a square of 1080 by 1080 pixels with the faces in the middle third. We could not confirm each app's current upload size from its help pages."
+      },
+      {
+        "question": "Does adding a frame or sticker to my DP help?",
+        "answer": "Possibly. When Facebook piloted its profile picture guard in India in 2017, it reported that pictures with an extra design layer were at least 75% less likely to be copied in preliminary tests. It is the company's own figure."
+      },
+      {
+        "question": "Can a hug DP stay up for the rest of Valentine Week?",
+        "answer": "Decide before you post. Change it on Thursday night, 11 February, and agree whether it stays for Hug Day only, through Kiss Day and Valentine's Day, or longer."
+      },
+      {
+        "question": "Can I use a Hug Day DP for family instead of a partner?",
+        "answer": "Yes. A tight crop of an old photo of you hugging a parent, grandparent or sibling makes a Hug Day DP that says nothing about your love life."
+      },
+      {
+        "question": "What if my family does not know about my relationship?",
+        "answer": "Choose a picture with one face or none, or skip the couple DP. A DP is visible to everyone who can see your profile, which is why many people keep a partner out of it."
+      },
+      {
+        "question": "When is Hug Day 2027?",
+        "answer": "Next year's falls on 12 February, a Friday. So a DP change belongs on Thursday night, with Kiss Day photos waiting a day later in the eight-day Valentine Week."
+      }
+    ],
+    "coverImageQuery": "couple back hug smiling at camera",
+    "coverImagePrompt": "Square illustration of a round profile-picture frame containing a couple in a back hug, one chin resting on the other's shoulder, both smiling, warm window light, soft pastel background, with a faint dashed square around the circle showing the crop, no text.",
+    "contentMarkdown": "# Happy Hug Day DP: Which Hug Pose Survives the Circle, With 5 Ideas\n\nA happy hug day DP works best when the two heads sit close and slightly stacked, as in a back hug with one chin on the other's shoulder, because a round profile frame squeezes a side-by-side hug hard. In our geometry check, a cheek-to-cheek side hug leaves each head filling about 32.5% of the circle, against 76.9% for a single face, so that is the pose to avoid if you want both faces recognisable in a chat list.\n\nFriday 12 February 2027 is Hug Day. What follows: five DP ideas, from both faces to none, the numbers behind each pose, what two studies say about faces and couple photos in profile pictures, and the one conversation to have before either of you changes yours.\n\n## A hug inside a circle: each head gets 32.5% to 47.5% of the frame\n\nMost apps show a DP as a circle cut from a square, and a hug is wider than a face. We modelled each head as an oval one unit wide and 1.3 units tall, placed the two heads as they sit in common hug poses, and worked out the smallest circle that holds them. The share below is how much of that circle one head fills.\n\n| Hug pose | Faces you see | Each head fills (our model) | Versus a solo face (76.9%) | Best for |\n|---|---|---|---|---|\n| Cheek to cheek, side by side | 2 | 32.5% | Less than half the size | Large screens, not a DP |\n| Back hug, chin on shoulder | 2 | 38.0% | About half | Couples who want both faces |\n| Forehead to forehead, in profile | 2 | 38.2% | About half | Close crops, no direct gaze |\n| Over the shoulder, one face to camera | 1 | 47.5% | About 60% | One partner private |\n| Hands only, clasped on a back | 0 | — | — | Anyone keeping it private |\n\nThe figures are our own geometry, not a measurement of any app, and real heads tilt and overlap. The pattern holds, though: the more the two heads stack or overlap, the bigger each face stays when the frame shrinks.\n\n## 5 Hug Day DP ideas, from both faces to none\n\nShoot every idea as a square, with the heads in the middle third, and leave a little space above the hair. We suggest a 1080 × 1080 square; we could not confirm each app's current upload size from its help pages.\n\n### 1. The back hug, chin on shoulder\n\nOne of you stands in front, the other hugs from behind and rests a chin on the near shoulder. Both faces point at the camera, close together and slightly stacked, which is why this pose keeps them the largest of the two-face options. Hold the phone at eye level with a timer, not at arm's length, so nobody's arm fills the frame.\n\n### 2. Over the shoulder, one face to the camera\n\nYou hug normally and look at the camera over your partner's shoulder; they face away. Only your face is visible, so this suits a partner who is not public online, or a relationship that is not yet known at home. The back of their head and the hug itself carry the meaning.\n\n### 3. The top-down hug\n\nHold the phone straight above you both while you hug, heads together, and look up. Shot from above, two heads fall into a compact round shape that suits the frame. Natural light from a window to one side keeps faces from going flat.\n\n### 4. Hands clasped on a back\n\nPhotograph only your hands meeting across your partner's back, close enough to see the fabric of the shirt or kurta. There are no faces at all, so it works for anyone who keeps their relationship off their profile, and it still reads clearly as a hug at a small size. A patterned top makes it more personal than a plain one.\n\n### 5. A childhood hug with family\n\nFor a DP that is about family, not a partner, scan or photograph an old print of you hugging a parent, grandparent or sibling. Crop tight to the faces, because old prints often have a lot of background. It says \"Hug Day\" without saying anything about your love life.\n\n## Shooting it on Thursday evening: 4 steps for a sharp DP\n\nA DP is shown tiny, so small faults like blur or a dark face show up more, not less. Give yourselves ten minutes on Thursday 11 February while there is still daylight.\n\n1. Wedge the phone at head height against a mug or a row of jars, set the timer, then step in and hug properly.\n2. Face a window; light from the front or side keeps both faces bright.\n3. Tap on the nearer face to focus, and take a burst of several frames, because one of you will blink.\n4. Pinch the gallery grid down until each frame is fingernail-sized, and keep only the frames where both faces survive.\n\n## Direct gaze and a posed picture: what 186 WhatsApp profile photos showed\n\nA DP is often the only picture people see of you in a chat. A 2026 study presented at the [European Conference on Cognitive Ergonomics](https://dl.acm.org/doi/10.1145/3822301.3822312) coded the WhatsApp profile pictures of 186 young adults in Italy and compared them with how much those people said they disclose about themselves.\n\nDeeper self-disclosure went with a more direct gaze and a more deliberately posed picture, and more intentional disclosure went with more expressive faces. We could read only the abstract, so the effect sizes are not reported here. For a Hug Day DP, the practical reading is modest and ours, not the authors': a posed, straight-to-camera hug photo fits someone comfortable sharing more, while a side view or a faceless idea suits someone who is not.\n\n## When a couple DP cannot go up: a 7-year relationship with no photos\n\nNot everyone can put a partner in a DP. In a 2014 study in the journal [*Cyberpsychology*](https://cyberpsychology.eu/article/view/4308), Smeeta Mishra and Surhita Basu interviewed young Muslim women at a university in New Delhi about the photos they posted online. One 22-year-old, Sameya, said she had kept a seven-year relationship off social media and did not have a single photo of herself with her boyfriend there, because her parents did not approve of him.\n\nThe study is small and specific, and it is about Facebook in 2014, not WhatsApp in 2027. Its lesson travels, though: a hug DP announces a relationship to everyone who can see your profile, including relatives. Ideas 2 and 4 above exist for exactly this reason.\n\n## A frame over the photo: what Facebook said after its 2017 India pilot\n\nHug Day frames and borders are more than decoration. When Facebook [piloted a profile picture guard in India in June 2017](https://about.fb.com/news/2017/06/giving-people-more-control-over-their-facebook-profile-picture/), it said some women in India chose not to share profile pictures showing their faces at all, because they worried about what might happen to the photos.\n\nThe company also reported that in its preliminary tests, people were at least 75% less likely to copy a profile picture that carried an extra design layer. That figure is nine years old, unpublished and never tested by anyone outside the company. Still, a heart border or a small \"Happy Hug Day\" sticker across a corner makes your hug photo a little less useful to anyone who might lift it.\n\n## Their face, their yes: agreeing on a hug DP and when it comes down\n\nTwo people appear in a hug photo, yet only one of you sets the DP. Show your partner the exact frame before it goes up and let them veto it, because your favourite picture of them may be one they dislike.\n\nIf either of you has relatives, colleagues or an ex in your contacts, check your app's profile photo privacy setting first, or pick idea 2 or 4. A no is a full answer, and nobody owes anyone a public hug, any more than a real one.\n\nPut it up on the night of Thursday 11 February and it greets people on Friday morning. Saturday 13 February is Kiss Day and the next day is Valentine's Day, so settle together whether the hug photo stays until Monday; several changes in one week can draw questions you did not mean to invite, and one faceless picture kept all week avoids them.\n\n## The two-face shot you kept off your DP: SubhSandesh's Hug Day pages\n\nIf idea 2 or 4 won the DP slot, the photo with both faces still has a use. SubhSandesh has built a three-tier set of Hug Day pages for couples, each sent to your partner as one link.\n\n- [Hug Day](https://subhsandesh.in/happy-hug-day) is the light one: a café where hugs come off a menu, a first hug soft enough to squish, and coupons you rip off one at a time.\n- Leftover hug photos belong in [Hug Day ✦ Premium, The Hug Passport](https://subhsandesh.in/happy-hug-day-premium). Inside the passport, five hugs wait to be collected (back, bear, twirl, pat-pat, long-distance), and each carries a stamp holding a photo you uploaded. Past the stamps sit a letter you wrote, your voice, coupons they can redeem, and a closing yes that lands as the last stamp meets your song.\n- Couples split between cities get [Hug Day ✦ Ultra, Fold the Map](https://subhsandesh.in/happy-hug-day-ultra). The map is hand-drawn, you get one pin and they get the other, the distance in kilometres is written across the gap, postcards mark the road, and folding pulls it shut until the two of you hug at the crease.\n\nNone of the three touches your profile, which suits a couple like the one in the Mishra and Basu study better than a public DP would. Ask before you upload their photos there too; the same yes applies.\n",
+    "readingTime": 8,
+    "structuredData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "@id": "https://subhsandesh.in/blog/happy-hug-day-dp#post",
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Hug",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Hug",
+              "https://www.wikidata.org/wiki/Q328703"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Avatar (computing)",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Avatar_(computing)",
+              "https://www.wikidata.org/wiki/Q152402"
+            ]
+          }
+        ],
+        "mentions": [
+          {
+            "@type": "Thing",
+            "name": "WhatsApp",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/WhatsApp",
+              "https://www.wikidata.org/wiki/Q1049511"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Valentine's Day",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Valentine's_Day",
+              "https://www.wikidata.org/wiki/Q37587"
+            ]
+          }
+        ],
+        "citation": [
+          {
+            "@type": "CreativeWork",
+            "name": "Curro F, Nanni E, Parlangeli O (2026). Dimensions of Self-Disclosure and Visual Self-Presentation in WhatsApp Profile Pictures Among Young Adults. Proceedings of the 2026 European Conference on Cognitive Ergonomics. doi:10.1145/3822301.3822312",
+            "url": "https://dl.acm.org/doi/10.1145/3822301.3822312",
+            "datePublished": "2026-09-14",
+            "publisher": {
+              "@type": "Organization",
+              "name": "ACM"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Mishra S, Basu S (2014). Family honor, cultural norms and social networking: Strategic choices in the visual self-presentation of young Indian Muslim women. Cyberpsychology 8(2), Article 3. doi:10.5817/CP2014-2-3",
+            "url": "https://cyberpsychology.eu/article/view/4308",
+            "datePublished": "2014",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Masaryk University"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Soman A (2017). Giving People More Control Over Their Facebook Profile Picture. Meta Newsroom, 21 June 2017",
+            "url": "https://about.fb.com/news/2017/06/giving-people-more-control-over-their-facebook-profile-picture/",
+            "datePublished": "2017-06-21",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Meta (Facebook)"
+            }
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "name": "5 Hug Day DP ideas, from both faces to none",
+        "numberOfItems": 5,
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "1. The back hug, chin on shoulder"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "2. Over the shoulder, one face to the camera"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "3. The top-down hug"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "4. Hands clasped on a back"
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "name": "5. A childhood hug with family"
+          }
+        ]
+      }
+    ]
+  },
+  "batchMeta": {
+    "keyword": "happy hug day dp",
+    "anchorKeyword": "happy hug day dp",
+    "angle": "Wins by being the only result for 'happy hug day dp' that works out which hug poses keep both faces readable inside a round profile frame, with pose-by-pose figures from our own geometry, faceless options, Facebook's India profile-picture findings and two studies on profile photos and hidden relationships.",
+    "categorySlug": "valentines-day",
+    "templateUrls": [
+      "https://subhsandesh.in/happy-hug-day",
+      "https://subhsandesh.in/happy-hug-day-premium",
+      "https://subhsandesh.in/happy-hug-day-ultra"
+    ],
+    "factsUsed": [],
+    "sources": [
+      {
+        "url": "https://dl.acm.org/doi/10.1145/3822301.3822312",
+        "stat": "Abstract only (via Crossref/OpenAlex; ACM full text behind a bot check on 25 Dec 2026; licence CC BY 4.0). 186 Italian young adults; self-report self-disclosure compared with independent visual coding of their WhatsApp profile pictures. Deeper disclosure co-occurred with more direct gaze and a more deliberately posed image; more intentional disclosure with more expressive facial displays. Phase 8: Crossref confirms ACM, Proceedings of the 2026 European Conference on Cognitive Ergonomics, authors Francesco Curro, Elisa Nanni, Oronzo Parlangeli, issued 14 Sep 2026; OpenAlex abstract re-read (186 Italian young adults; gaze/pose and expressive-face findings). The body now marks the DP advice as our reading, not the authors'.",
+        "publishedDate": "2026-09-14"
+      },
+      {
+        "url": "https://cyberpsychology.eu/article/view/4308",
+        "stat": "Full text read 25 Dec 2026. Interviews with young Muslim women at a New Delhi university. Sameya, 22, kept a seven-year relationship 'hidden' from social media and had 'not a single photograph of him and me on Facebook' because her parents did not approve. (teddy-b4 used this paper for a different point: 'nice' photos and tagging.) Phase 8: HTML galley re-read 25 Dec 2026 — 18 in-depth interviews at a university in New Delhi (2011–2013); Sameya, 22, quote and 7-year relationship confirmed.",
+        "publishedDate": "2014"
+      },
+      {
+        "url": "https://about.fb.com/news/2017/06/giving-people-more-control-over-their-facebook-profile-picture/",
+        "stat": "Read 25 Dec 2026. India pilot of a profile picture guard; 'some women choose not to share profile pictures that include their faces anywhere on the internet because they're concerned about what may happen to their photos'; 'when someone adds an extra design layer to their profile picture, other people are at least 75% less likely to copy that picture' (preliminary tests). Phase 8: page re-read 25 Dec 2026; both quoted passages confirmed.",
+        "publishedDate": "2017-06-21"
+      }
+    ],
+    "serp": {
+      "date": "2026-12-25",
+      "method": "node scripts/serp-ddg.mjs 'happy hug day dp' --region in-en timed out (ConnectTimeout). One WebSearch ('happy hug day dp India', US index) used; pages read with ctx_fetch_and_index. oneindia.com returned HTTP 403; india.com URLs now open a generic lifestyle index. Firecrawl not used.",
+      "top10": [
+        "thehansindia.com Hug Day 2025 types of hugs",
+        "india.com Hug Day 2022 quotes and SMS (now a generic lifestyle page)",
+        "newsable.asianetnews.com 2025 7 ways",
+        "india.com Hug Day 2018 wishes and GIFs",
+        "indiatvnews.com Hug Day 2024 wishes and images",
+        "thequint.com Hug Day 2023 quotes and images for WhatsApp status/DP",
+        "socialsamosa.com brands embrace Hug Day (2024)",
+        "oneindia.com Hug Day 2021 wishes (403)",
+        "newsable.asianetnews.com 50+ Hug Day wishes 2026",
+        "newsable.asianetnews.com Hug Day 2022 quotes gallery"
+      ],
+      "readInFull": [
+        "thequint.com 2023: nine wish lines (one attributed to Taylor Swift, a modern copyrighted quote) and an image block 'for WhatsApp DP and Facebook Status'; says Hug Day 2023 was a Sunday; no DP guidance, no image rights. Ranks on authority and 'WhatsApp DP' in the copy.",
+        "socialsamosa.com 2024: brand Hug Day creatives (Swiggy Instamart, Myntra, Spotify, Netflix posts); trade roundup, not a DP page.",
+        "indiatvnews.com 2024: wishes and statuses; collage credited 'Goggle'; no DP content.",
+        "thehansindia.com 2025: types of hugs and meanings; no DP content.",
+        "newsable.asianetnews.com 2026: 50+ one-liners over Gemini AI images; nothing on DPs."
+      ],
+      "weakCount": "10 of 10: no result gives DP-specific advice (crop, pose, size, privacy, consent); one suggests using its news images as a WhatsApp DP without mentioning rights.",
+      "gaps": [
+        "No advice on which hug pose works in a round frame",
+        "No faceless or one-face options for private couples",
+        "No consent step for putting a partner's face in a DP",
+        "No India-specific privacy context for profile photos",
+        "No size or shooting advice",
+        "Images offered for DPs with no rights information"
+      ]
+    },
+    "structuralLimitations": [
+      "factsUsed is empty: facts.md has no Hug Day or profile-picture data and no platform line answers which hug photo to use as a DP; none forced, per BRIEF.",
+      "The comparison table comes from our own geometry model (heads as 1 × 1.3 ovals placed in typical poses; smallest enclosing circle computed numerically), not from SubhSandesh data or any app's rendering, so the first-party table item is recorded failed and the post labels the figures as a model.",
+      "Curro et al. (2026) was read as abstract only (ACM page behind a bot check); the post says so and reports no effect sizes.",
+      "Mishra & Basu (2014) is a small interview study of Facebook use in 2014; the post presents one participant's account as an illustration.",
+      "The Facebook 75% figure is the company's own preliminary-test claim from 2017, not peer reviewed; the post says so. about.fb.com reaches its 3-post batch cap with this post.",
+      "WhatsApp's help pages on profile photo privacy render by script and returned no readable text, so no WhatsApp setting names or sizes are printed.",
+      "SERP shares 8 of 10 URLs with sibling hug-day-good-morning-images (same Hug Day news roundups); this post is sharpened to the DP sub-intent (crop, pose, privacy).",
+      "SERP read from a US-index WebSearch on 25 Dec 2026; Indian results may differ.",
+      "Phase 8 de-mirroring: the three-bullet consent checklist (which photo / how long / who can see) and the separate \"how long to keep it\" H2 mirrored kiss-day-dp, propose-day-dp and teddy-day-dp; they are merged into one prose section with its own heading. The closing \"everyone sees a DP, one person opens a page\" framing duplicated kiss-day-dp's last two H2s and was replaced with a link back to the Mishra and Basu privacy case.",
+      "The geometry model figures (76.9% solo, 32.5% cheek to cheek) were spot-checked analytically in Phase 8 (1 × 1.3 ovals: solo share 0.5/0.65; side-by-side enclosing radius 1.0); the other rows were not recomputed. The metaDescription now labels the figures as our model."
+    ],
+    "auditReport": {
+      "passed": [
+        "The post contains at least one claim none of the top 5 pages make",
+        "The angle statement is honestly answerable: \"wins by being the only post that ___\"",
+        "No section closely mirrors a competitor page's structure or framing",
+        "Direct answer in the first 150 words, before any context-setting",
+        "Every H2 section answerable standalone in 2–3 sentences",
+        "Paragraphs 2–3 sentences throughout",
+        "At least one specific number, date, price or named source per H2 section",
+        "One comparison table with real values, 3–5 rows",
+        "FAQ with 8–12 naturally phrased questions",
+        "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
+        "H2s map to the fan-out sub-queries identified in Phase 2",
+        "metaTitle 50–60 characters, exact keyword in the first five words (hard cap 70)",
+        "metaTitle differs from the H1, uses one separator, and carries a differentiator no competitor could claim",
+        "No banned booster in metaTitle (Best, Top, Ultimate, Complete Guide, Everything You Need to Know)",
+        "No year-stamp on an evergreen title; no brand suffix; one keyword only",
+        "metaDescription 150–160 characters (hard cap 170)",
+        "metaDescription leads with the answer, carries the keyword near the start and at least one number, and has no CTA cliché",
+        "excerpt under 300 characters",
+        "Exactly one H1; no skipped heading levels",
+        "1,500–1,800 words in contentMarkdown excluding FAQs, no padding",
+        "Slug short, hyphenated, lowercase, no stop words",
+        "Slug is not already taken in Strapi",
+        "3–6 outbound links, all fetched and verified to contain the cited fact",
+        "Every outbound fact passes the \"would it stay without the link\" test",
+        "Zero competitor links",
+        "Wikipedia links: 0–2, entities only",
+        "2–4 internal links with descriptive anchor text, placed after value is established",
+        "Every internal link is a real URL from TEMPLATE_LINKS",
+        "At least 2 sources pass the **subject test** — about siblings / ritual / distance / the language / the platform behaviour, not merely about India or the internet",
+        "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
+        "At most 1 generic context statistic (PIB / TRAI / Census / MEA)",
+        "No source URL appears in more than 2 posts in this batch; no domain in more than 3. **One exception: the date/festival reference** (e.g. a panchang for the festival date and muhurat). Every post in a festival batch may verify the same date — that is a fact-check, not a citation, and it has no cap. It only earns a place in `citation` where the post actually states the time; a post that merely mentions the date keeps it out of `sources` and `citation` entirely.",
+        "Any paywalled citation records that only the abstract was read",
+        "No figure, chart, table or substantial passage reproduced from a source",
+        "Sources list with publication dates, omitted where the source publishes none",
+        "At least one section naming a downside, limit, or case where SubhSandesh loses",
+        "keyTakeaways present, 3–5 bullets, each standalone with a number where possible",
+        "structuredData contains no type the renderer already builds, except an @id-matched enrichment block on <canonicalURL>#post",
+        "The enrichment block carries citation mirroring batchMeta.sources one-to-one, plus about and mentions",
+        "Every sameAs in about/mentions verified against the Wikipedia API with its Wikidata QID paired",
+        "An ItemList is present if the body ranks or numbers things, mirroring the H3s in the same order",
+        "No AggregateRating, Review or HowTo anywhere in structuredData",
+        "article.faqs drives the FAQPage the renderer builds, and matches it exactly",
+        "categorySlug matches a real Strapi category slug",
+        "templateUrls all exist in TEMPLATE_LINKS",
+        "Batch JSON validates against references/article-json-schema.md",
+        "At least 1 of those is peer-reviewed or scholarly, and open-access",
+        "Target keyword in H1, metaTitle, slug, and first 100 words"
+      ],
+      "failed": [
+        {
+          "item": "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
+          "why": "Structural: facts.md holds no Hug Day or profile-picture data, and none of its platform lines answers which hug photo to use as a DP; none forced per BRIEF. Closes only if SubhSandesh measures photo uploads by pose or tier on Hug Day pages."
+        },
+        {
+          "item": "At least one table column uses first-party data",
+          "why": "Structural: the table's shares come from our own geometric model, labelled as such, not from SubhSandesh platform data. Closes only with platform data on Hug Day photo use."
+        }
+      ],
+      "honestAssessment": "An answer engine has a specific reason to cite this page: it is the only result that answers which hug pose fits a round DP, with stated (modelled) numbers, faceless options and an India-specific privacy case from a peer-reviewed interview study, while every ranking page is a wish roundup. The geometry is a model rather than a measurement, the ECCE study was read as abstract only, there is no first-party SubhSandesh data, and the page cannot match the news sites' authority or their ready-made images."
+    },
+    "generatedAt": "2026-12-24T19:48:06.757Z"
+  }
+}

@@ -1,0 +1,281 @@
+{
+  "kind": "blog-automation/batch-blog",
+  "version": 1,
+  "article": {
+    "title": "Happy Hug Day Stylish Name: 12 Name-First Frames and What Fancy Letters Break",
+    "slug": "happy-hug-day-stylish-name",
+    "excerpt": "Fancy-letter names like 𝐑𝐢𝐲𝐚 are separate Unicode characters, not a font. Our 25 December 2026 test shows where they break search and sorting, and 12 Hug Day name frames that start with plain letters.",
+    "metaTitle": "Happy Hug Day Stylish Name: 12 Frames That Still Search",
+    "metaDescription": "Happy Hug Day stylish name: 12 name-first frames to copy, plus our 25 Dec 2026 test showing fancy letters miss a plain search and sort after Z in some apps.",
+    "keywords": "happy hug day stylish name, hug day stylish name, stylish name for hug day, hug day name style copy paste, fancy name hug day",
+    "canonicalURL": "https://subhsandesh.in/blog/happy-hug-day-stylish-name",
+    "ogType": "article",
+    "tags": [
+      "hug day",
+      "stylish name",
+      "unicode",
+      "accessibility",
+      "valentine week"
+    ],
+    "keyTakeaways": [
+      "Generator 'fonts' such as 𝐑𝐢𝐲𝐚 are separate Unicode characters; in our 25 December 2026 test a plain search for 'Hug' missed all four fancy styles.",
+      "A raw character-code sort put every fancy name after Zara, while ICU's collation placed it next to plain Riya, because UTS #10 gives font variants only a tertiary difference.",
+      "A name that starts with an emoji went to the top of the ICU list and the bottom of the raw one, so put symbols after the name.",
+      "In a 2026 study of 46 children, those with reading disabilities read a mixed list of six fonts, including script and decorative faces, more slowly and with more errors.",
+      "Set a Hug Day display name on Thursday 11 February 2027 and switch back on Monday 15 February."
+    ],
+    "faqs": [
+      {
+        "question": "How do I write a stylish name for Happy Hug Day?",
+        "answer": "Start with your plain name and add symbols after it, for example 'Riya 🫂 Happy Hug Day' or 'Riya ✧ hug radius: 2 metres'. The letters stay searchable and the symbols do the styling."
+      },
+      {
+        "question": "Are stylish name generators real fonts?",
+        "answer": "No. They swap each letter for a different Unicode character, such as mathematical bold or script letters. That is why a plain search for the name may not find it."
+      },
+      {
+        "question": "Why does my fancy name show at the bottom of a contact list?",
+        "answer": "Some apps sort by raw character codes, and fancy letters sit far beyond the ordinary alphabet. In our test that put every fancy 'Riya' after 'Zara', while a language-aware sort kept it beside plain Riya."
+      },
+      {
+        "question": "Can people search for my name if it is in fancy letters?",
+        "answer": "Not reliably. In our test a plain search for 'Hug' found none of the four fancy styles; some apps fold the letters back before searching and some do not."
+      },
+      {
+        "question": "Which fancy letter style is easiest to read?",
+        "answer": "Sans-serif bold, such as 𝗥𝗶𝘆𝗮, was the clearest of the styles we tested. Script styles like 𝓡𝓲𝔂𝓪 are the hardest, and decorative faces can slow readers with reading difficulties."
+      },
+      {
+        "question": "Does an emoji at the start of my name cause problems?",
+        "answer": "It can. In our test '🫂 Riya 🫂' sorted before Aman in one method and after Zara in the other, so put the emoji after your name instead."
+      },
+      {
+        "question": "Can a screen reader read a stylish name?",
+        "answer": "It reads emoji by their names, so keep to one or two. The NSW Government's accessibility toolkit advises against pasting text in various fonts, so plain letters with a symbol or two are the safer choice."
+      },
+      {
+        "question": "Is there a stylish version of Hindi names?",
+        "answer": "Not as copy-paste letters. For a decorative Devanagari name, set it in a real font on an image and keep your profile name in plain script."
+      },
+      {
+        "question": "Should I put my partner's name in my Hug Day display name?",
+        "answer": "Ask first. A couple name tells your whole contact list about the relationship, so it needs both people's agreement."
+      },
+      {
+        "question": "When should I change my name for Hug Day 2027?",
+        "answer": "Hug Day is Friday 12 February 2027. Set the name on Thursday evening and switch back on Monday 15 February, after Valentine's Day."
+      }
+    ],
+    "coverImageQuery": "name tag sticker heart hug pastel",
+    "coverImagePrompt": "Flat pastel illustration of a phone contact list where one entry has a small hug emoji after a plain name, with two tiny hearts beside it, soft cream and lilac colours, no real names, no readable text.",
+    "contentMarkdown": "# Happy Hug Day Stylish Name: 12 Name-First Frames and What Fancy Letters Break\n\nA happy hug day stylish name is usually your name, or the words \"Happy Hug Day\", pasted in fancy letters from a generator, such as 𝐑𝐢𝐲𝐚 or 𝓡𝓲𝔂𝓪. Those letters are not a font: each one is a separate Unicode character, so a plain search for \"Riya\" or \"Hug\" does not find them, and different apps sort them in different places. The safer stylish name starts with ordinary letters and adds the styling after them, as in the 12 frames below.\n\nWe tested five styles on 25 December 2026 with a short Node.js 22.20 script running ICU 77.1, the same library family many apps use for sorting. Anyone can repeat it: sort the list with `Intl.Collator('en')`, sort it again with a plain `.sort()`, and check each name with `.includes('Hug')`.\n\nYou have weeks to try a name on your own phone first. The day to aim for is Friday, 12 February 2027.\n\n## 5 stylish versions of \"Riya · Happy Hug Day\", tested on 25 December 2026\n\nEach row shows what happened when our script searched the styled text for the plain word \"Hug\", and where it landed in a six-name list (Aman, Kabir, Meera, Riya, Zara and the styled name) sorted two ways: by raw character codes, and by ICU's language-aware collation. Every test ran on the strings exactly as printed in the table.\n\n| Style | How it looks | Plain search for \"Hug\" finds it | Raw code sort puts it | ICU sort puts it | Our verdict |\n|---|---|---|---|---|---|\n| Plain name first, symbols after | Riya 🫂 Happy Hug Day | Yes | With the R names | With the R names | Use it |\n| Emoji first | 🫂 Riya 🫂 | No (the word is not there) | After Zara | Before Aman | Move the emoji after the name |\n| Maths bold | 𝐑𝐢𝐲𝐚 · 𝐇𝐚𝐩𝐩𝐲 𝐇𝐮𝐠 𝐃𝐚𝐲 | No | After Zara | Next to plain Riya | Fine in a chat, poor as a display name |\n| Bold script | 𝓡𝓲𝔂𝓪 · 𝓗𝓪𝓹𝓹𝔂 𝓗𝓾𝓰 𝓓𝓪𝔂 | No | After Zara | Next to plain Riya | Hardest to read; keep it short |\n| Sans-serif bold | 𝗥𝗶𝘆𝗮 · 𝗛𝗮𝗽𝗽𝘆 𝗛𝘂𝗴 𝗗𝗮𝘆 | No | After Zara | Next to plain Riya | Clearest of the fancy styles |\n\nThe pattern is the same for every fancy style, monospace (𝚁𝚒𝚢𝚊) included: invisible to a plain search, and either filed with the R names or pushed past Z depending on how the app sorts. Only the name that started with plain letters behaved normally in every test.\n\n## After Z or beside Riya: why apps disagree on where a fancy name goes\n\nThe Unicode Collation Algorithm, set out in [Unicode Technical Standard #10](https://www.unicode.org/reports/tr10/) (version 18.0.0, dated 31 August 2026), gives \"font\" variants of a letter the same base weight as the plain letter and separates them only at the third, or tertiary, level. That is why ICU's sort placed 𝐑𝐢𝐲𝐚 straight after Riya in our list.\n\nAn app that sorts by raw character codes does something else. The fancy letters sit far beyond the ordinary alphabet in Unicode, so in our raw sort both fancy versions of Riya fell after Zara, at the very bottom of the list.\n\nYou cannot tell from the outside which method an app uses. If you set a styled name as your display name for Hug Day, expect a friend's contact list or group member list to file you somewhere odd.\n\n## Searching for 𝐇𝐮𝐠: why a typed \"Hug\" missed every fancy style\n\nIn our script, a simple search for the plain word \"Hug\" returned no match in any of the four fancy styles, because 𝐇 and H are different characters. Some apps fold such letters back to plain ones before searching and some do not, so behaviour varies from app to app.\n\nFor Hug Day this matters in two places. A group chat renamed to \"𝓗𝓾𝓰 𝓓𝓪𝔂 𝓖𝓪𝓷𝓰\" may not turn up when someone types \"hug\" into the chat search, and a styled display name can make you hard to find for the very people you want to hug.\n\nThe fix is simple: keep the searchable part plain. \"Hug Day Gang ✦\" finds itself; \"𝓗𝓾𝓰 𝓓𝓪𝔂 𝓖𝓪𝓷𝓰\" may not.\n\n## What 46 children reading 6 fonts showed about decorative letters\n\nFancy letters also cost some readers effort. In a 2026 study in [Ophthalmic & Physiological Optics](https://europepmc.org/article/PMC/PMC13368950), M. Argilés and colleagues in Spain asked 46 children aged 6 to 12, 24 of them with reading disabilities, to read word lists set in six fonts, including the script Mistral, the decorative Harrington and an italic.\n\nChildren with reading disabilities read the mixed-font list more slowly and with more errors than their classmates. The authors note that high-contrast decorative faces such as Mistral and Harrington may hinder fluent reading, though the study did not compare fonts one by one and tested printed words, not phone screens.\n\nGovernment guidance points the same way. The NSW Government's [social media accessibility toolkit](https://www.digital.nsw.gov.au/delivery/accessibility-and-inclusivity-toolkit/communication/social-media) advises against copying and pasting text in various fonts, and notes that screen readers announce emoji by name, such as \"Grinning face with big eyes\".\n\n## 12 stylish Hug Day names that keep the letters plain\n\nReplace Riya and Kabir with your own names. Every frame starts with the plain name, because in our test a name that opened with an emoji jumped to the top of the ICU list and the bottom of the raw one, and the symbols after it do the styling.\n\n- Riya 🫂 Happy Hug Day\n- Riya ⟡ hug day edition\n- Riya · hugging season · 12.02.27\n- Riya + Kabir = one hug\n- RIYA | HUG DAY | FRIDAY\n- Riya ✧ hug radius: 2 metres\n- Riya ~ squeeze day ~\n- Riya 🤍 12 Feb 🤍 hugs only\n- Riya, hugged by Kabir\n- Riya & Kabir ♡ Hug Day 2027\n- Riya → 🫂 ← Kabir\n- Riya ⋆ certified hugger ⋆\n\nA screen reader will speak each emoji by its name, so keep to one or two per name. Spaced capitals such as \"R I Y A\" are read letter by letter and also defeat a search for \"Riya\", which is why none of the 12 uses them.\n\n## For a DP or a status image: a real font, not pasted letters\n\nIf you love the look of script lettering, put it in a picture instead of in your name field. A phone photo editor or a design app can set \"Happy Hug Day, Riya\" in a proper script typeface on a Hug Day image, and the name in your profile can stay plain.\n\nAdd the words as alt text or a caption when the app allows it, so a screen-reader user still gets the greeting. Hindi and other Indian-script names have no copy-paste fancy-letter versions at all, so for a Devanagari name, an image with a real font is the only way to get a decorative look.\n\n## Their name, their say: 1 check before a couple-name DP\n\nA display name such as \"♡ Riya & Kabir ♡\" announces a relationship to everyone in your contacts, including family and colleagues. Ask the other person before you put their name in yours, and drop it without fuss if they would rather not.\n\nThe same goes for a group name built on a friend's name. A hug is touch, and a public name that implies one should have both people's agreement.\n\n## A letter will not fit in a name field: the Hug Day café, passport and map\n\nA name field holds a few dozen characters and no pictures, so it cannot carry a letter or a photo. The Hug Day pages SubhSandesh makes, three of them and all meant for couples, hold exactly those things.\n\n- On the [Hug Day page](https://subhsandesh.in/happy-hug-day), a snug café hands over a Hug Menu, a soft first hug that squishes, and hug coupons ready to tear.\n- Hug Day ✦ Premium, [The Hug Passport](https://subhsandesh.in/happy-hug-day-premium), asks your partner to fill a passport with hug stamps (bear, pat-pat, back, long-distance and twirl), every one showing a photo of yours, after which they open your letter, listen to your voice, cash in coupons, and a yes comes as that closing stamp lands on your song.\n- For two cities there is [Fold the Map, Hug Day ✦ Ultra](https://subhsandesh.in/happy-hug-day-ultra): two pins, yours and theirs, are set apart on a hand-drawn map, kilometres written between, your postcards guide them across, and folding the paper until the pins touch ends in a hug on the crease.\n\nThe honest limit: SubhSandesh describes no font or name-styling option on these pages, so they will not make your name fancy. They are for one partner's phone, not for your profile, and none of them beats saying the name out loud during a real hug.\n\n## Friday 12 February 2027: set the name on Thursday night, change it back on Monday\n\nA Hug Day name works best for a few days, not a month. Set it on the evening of Thursday, 11 February, so it is in place when people wake up on Friday, and switch back to your everyday name on Monday, 15 February, after Valentine's Day on Sunday.\n\nBefore you save, try one thing: type your plain name into your own app's search and see whether the new version still turns up. If it does not, swap the fancy letters for a frame from the list above.\n",
+    "readingTime": 7,
+    "structuredData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "@id": "https://subhsandesh.in/blog/happy-hug-day-stylish-name#post",
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Mathematical Alphanumeric Symbols",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Mathematical_Alphanumeric_Symbols",
+              "https://www.wikidata.org/wiki/Q1421761"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Hug",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Hug",
+              "https://www.wikidata.org/wiki/Q328703"
+            ]
+          }
+        ],
+        "mentions": [
+          {
+            "@type": "Thing",
+            "name": "Unicode",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Unicode",
+              "https://www.wikidata.org/wiki/Q8819"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Screen reader",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Screen_reader",
+              "https://www.wikidata.org/wiki/Q1328864"
+            ]
+          }
+        ],
+        "citation": [
+          {
+            "@type": "CreativeWork",
+            "name": "Unicode Technical Standard #10: Unicode Collation Algorithm, Version 18.0.0 (Revision 55)",
+            "url": "https://www.unicode.org/reports/tr10/",
+            "datePublished": "2026-08-31",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Unicode Consortium"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Argilés M, Rovira-Gay C, Gantz L, Pérez-Mañá L, Sunyer-Grau B, Gispets J (2026). The Role of Visual Perception in Reading Across Fonts and Similar Words in Children with Reading Disabilities. Ophthalmic & Physiological Optics. doi:10.1007/s44402-026-00094-4",
+            "url": "https://europepmc.org/article/PMC/PMC13368950",
+            "datePublished": "2026",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Springer (Ophthalmic & Physiological Optics)"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "NSW Government: Accessibility and inclusivity toolkit — Social media",
+            "url": "https://www.digital.nsw.gov.au/delivery/accessibility-and-inclusivity-toolkit/communication/social-media",
+            "publisher": {
+              "@type": "Organization",
+              "name": "NSW Government (Digital NSW)"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "batchMeta": {
+    "keyword": "happy hug day stylish name",
+    "anchorKeyword": "happy hug day stylish name",
+    "angle": "Wins by being the only result for 'happy hug day stylish name' that tests fancy-letter names for search and sorting (Node 22 / ICU 77.1, 25 Dec 2026), explains the result with UTS #10's tertiary weights, offers 12 name-first frames, and cites a 2026 study on decorative fonts and readers with reading disabilities.",
+    "categorySlug": "valentines-day",
+    "templateUrls": [
+      "https://subhsandesh.in/happy-hug-day",
+      "https://subhsandesh.in/happy-hug-day-premium",
+      "https://subhsandesh.in/happy-hug-day-ultra"
+    ],
+    "factsUsed": [],
+    "sources": [
+      {
+        "url": "https://www.unicode.org/reports/tr10/",
+        "stat": "Read 25 Dec 2026. Table 17 'Tertiary Weight Assignments' gives the <font> decomposition type tertiary weight 0x0005 (lowercase) and 0x000B (uppercase), i.e. font variants differ from the plain letter only at level 3. Our Node 22.20 / ICU 77.1 test: Intl.Collator('en') placed 𝐑𝐢𝐲𝐚, 𝓡𝓲𝔂𝓪, 𝗥𝗶𝘆𝗮 and 𝚁𝚒𝚢𝚊 strings directly after 'Riya'; a raw code-point sort placed them after 'Zara'; '🫂 Riya 🫂' sorted first under ICU and last under raw sort; String.includes('Hug') was false for all four fancy styles.",
+        "publishedDate": "2026-08-31"
+      },
+      {
+        "url": "https://europepmc.org/article/PMC/PMC13368950",
+        "stat": "Full text read 25 Dec 2026 (CC BY 4.0). 46 children aged 6–12 in Spain (24 with, 22 without reading disabilities); word lists presented in six fonts: Monotype Italics, Lucida Console, Bradley Hand, Mistral, Harrington, Calibri. Children with reading disabilities had longer reading times (p = 0.002) and more errors (p < 0.001) on the different-fonts list. Authors: Mistral and Harrington display high stroke contrast, 'visually decorative forms that may hinder rapid or fluent reading'. No per-font comparison reported.",
+        "publishedDate": "2026"
+      },
+      {
+        "url": "https://www.digital.nsw.gov.au/delivery/accessibility-and-inclusivity-toolkit/communication/social-media",
+        "stat": "Read 25 Dec 2026. 'Maintain consistency by using the standard platform font... and refrain from copying and pasting text in various fonts'; 'Screen readers will read emojis appropriately, such as reading Grinning face with big eyes'; 'Avoid excessive use of emojis'."
+      }
+    ],
+    "serp": {
+      "date": "2026-12-25",
+      "method": "node scripts/serp-ddg.mjs 'happy hug day stylish name' --region in-en parsed no results. One WebSearch ('happy hug day stylish name India', US index); top 4 on the list fetched with a node script. Firecrawl not used.",
+      "top10": [
+        "newsable.asianetnews.com Valentine's Day 2025: 7 ways to make Hug Day memorable",
+        "newsable.asianetnews.com Hug Day 2026: why we celebrate",
+        "socialsamosa.com brands embrace Hug Day (2024)",
+        "thehansindia.com Hug Day 2025 types of hugs and meaning",
+        "newsable.asianetnews.com Happy Hug Day 2022 quotes, SMS, status",
+        "india.com Happy Hug Day 2022 (now a generic lifestyle page)",
+        "newsable.asianetnews.com over 50 Hug Day wishes 2026",
+        "indiatvnews.com Happy Hug Day 2019 five ideas",
+        "giftstoindia24x7.com hug day valentine week (gift listing)",
+        "topindiannews.com Hug Day 2026"
+      ],
+      "readInFull": [
+        "asianetnews 2025 7 ways (~1,250 words incl. furniture): celebration ideas gallery; nothing on names or fonts. Ranks on domain authority.",
+        "asianetnews 2026 why celebrate (~1,200 words): origin-style explainer; no names/fonts.",
+        "thehansindia 2025 (~750 words): types of hugs; mentions comfort/consent; no names/fonts.",
+        "asianetnews 2022 (~1,350 words): quotes/SMS gallery; no names/fonts.",
+        "socialsamosa 2024 (~420 words, read for row 37): brand creatives; off-intent."
+      ],
+      "weakCount": "10 of 10 weak and off-intent: no result offers stylish names, fonts or Unicode guidance; one is a gift listing and one URL now opens a generic page.",
+      "gaps": [
+        "no stylish names at all",
+        "no explanation of what generator letters are",
+        "no search/sorting/accessibility caveats",
+        "no name-first frames",
+        "no consent note for couple names",
+        "stale 2019–2026 pages"
+      ]
+    },
+    "structuralLimitations": [
+      "factsUsed is empty: facts.md holds no Hug Day or name-styling data, and none of its platform-wide lines answers how to style a name; none forced, per BRIEF.",
+      "The table reports our own Node.js 22.20 / ICU 77.1 test of strings, not SubhSandesh data and not tests inside WhatsApp, Instagram or phone contact apps; the body says apps differ. First-party table item recorded failed.",
+      "Fraktur and double-struck styles were left out: their capital H is not in the Mathematical Alphanumeric Symbols block (an earlier promise-b5 post covers that borrowing), and our naive converter produced reserved code points for it.",
+      "Argilés 2026 tested printed word lists in six fonts with 46 children and did not compare fonts one by one; the body says so. Earlier stylish-name and font posts own the UTF-8 byte, NFKC, macOS voice-timing, Letterlike and Tigwell CHI 2020 points; none is repeated.",
+      "template-spec.md lists no font or name-styling options for the Hug Day pages; the body says so. SERP was entirely off-intent for this keyword (WebSearch, US index).",
+      "Phase 8 re-ran the string test on 25 Dec 2026 (Node v22.20.0, ICU 77.1) and reproduced every table cell: includes('Hug') false for all four fancy styles; raw sort puts every fancy and emoji-first name last; Intl.Collator('en') puts fancy names straight after 'Riya' and '🫂 Riya 🫂' first. The method is now printed in the body so readers can repeat it. The script is copied into research/happy-hug-day-stylish-name.md (Phase 8 section).",
+      "Subject test: UTS #10 (font-variant collation) and the NSW toolkit (pasted fonts on social media) are about fancy text itself. Argilés 2026 (Crossref-verified authors; Ophthalmic & Physiological Optics, now Springer, CC BY) studies children reading words in six fonts including decorative ones; it is the closest open peer-reviewed study on decorative letterforms we found, but it is about printed fonts, not Unicode lookalikes, so its support is indirect and the body says so."
+    ],
+    "auditReport": {
+      "passed": [
+        "The post contains at least one claim none of the top 5 pages make",
+        "The angle statement is honestly answerable: \"wins by being the only post that ___\"",
+        "No section closely mirrors a competitor page's structure or framing",
+        "Direct answer in the first 150 words, before any context-setting",
+        "Every H2 section answerable standalone in 2–3 sentences",
+        "Paragraphs 2–3 sentences throughout",
+        "At least one specific number, date, price or named source per H2 section",
+        "One comparison table with real values, 3–5 rows",
+        "FAQ with 8–12 naturally phrased questions",
+        "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
+        "H2s map to the fan-out sub-queries identified in Phase 2",
+        "metaTitle 50–60 characters, exact keyword in the first five words (hard cap 70)",
+        "metaTitle differs from the H1, uses one separator, and carries a differentiator no competitor could claim",
+        "No banned booster in metaTitle (Best, Top, Ultimate, Complete Guide, Everything You Need to Know)",
+        "No year-stamp on an evergreen title; no brand suffix; one keyword only",
+        "metaDescription 150–160 characters (hard cap 170)",
+        "metaDescription leads with the answer, carries the keyword near the start and at least one number, and has no CTA cliché",
+        "excerpt under 300 characters",
+        "Exactly one H1; no skipped heading levels",
+        "1,500–1,800 words in contentMarkdown excluding FAQs, no padding",
+        "Slug short, hyphenated, lowercase, no stop words",
+        "Slug is not already taken in Strapi",
+        "3–6 outbound links, all fetched and verified to contain the cited fact",
+        "Every outbound fact passes the \"would it stay without the link\" test",
+        "Zero competitor links",
+        "Wikipedia links: 0–2, entities only",
+        "2–4 internal links with descriptive anchor text, placed after value is established",
+        "Every internal link is a real URL from TEMPLATE_LINKS",
+        "At least 2 sources pass the **subject test** — about siblings / ritual / distance / the language / the platform behaviour, not merely about India or the internet",
+        "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
+        "At most 1 generic context statistic (PIB / TRAI / Census / MEA)",
+        "No source URL appears in more than 2 posts in this batch; no domain in more than 3. **One exception: the date/festival reference** (e.g. a panchang for the festival date and muhurat). Every post in a festival batch may verify the same date — that is a fact-check, not a citation, and it has no cap. It only earns a place in `citation` where the post actually states the time; a post that merely mentions the date keeps it out of `sources` and `citation` entirely.",
+        "Any paywalled citation records that only the abstract was read",
+        "No figure, chart, table or substantial passage reproduced from a source",
+        "Sources list with publication dates, omitted where the source publishes none",
+        "At least one section naming a downside, limit, or case where SubhSandesh loses",
+        "keyTakeaways present, 3–5 bullets, each standalone with a number where possible",
+        "structuredData contains no type the renderer already builds, except an @id-matched enrichment block on <canonicalURL>#post",
+        "The enrichment block carries citation mirroring batchMeta.sources one-to-one, plus about and mentions",
+        "Every sameAs in about/mentions verified against the Wikipedia API with its Wikidata QID paired",
+        "An ItemList is present if the body ranks or numbers things, mirroring the H3s in the same order",
+        "No AggregateRating, Review or HowTo anywhere in structuredData",
+        "article.faqs drives the FAQPage the renderer builds, and matches it exactly",
+        "categorySlug matches a real Strapi category slug",
+        "templateUrls all exist in TEMPLATE_LINKS",
+        "Batch JSON validates against references/article-json-schema.md",
+        "At least 1 of those is peer-reviewed or scholarly, and open-access",
+        "Target keyword in H1, metaTitle, slug, and first 100 words"
+      ],
+      "failed": [
+        {
+          "item": "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
+          "why": "Structural: facts.md has no Hug Day, Valentine-week or name-styling data, and its platform-wide lines do not answer how to style a name; none forced per BRIEF. Closes only if SubhSandesh measures name or display-text use."
+        },
+        {
+          "item": "At least one table column uses first-party data",
+          "why": "Structural: the table records our own dated string test (Node 22.20 / ICU 77.1), first-hand but not SubhSandesh platform data. Closes only with platform data on name styling."
+        }
+      ],
+      "honestAssessment": "No top-10 result for this keyword offers a stylish name with any test behind it; this post gives 12 name-first frames and a dated, repeatable test of what fancy Unicode letters do to search and sorting, explained through UTS #10 and the NSW accessibility guidance. The test ran in Node, not inside WhatsApp or Instagram, the font study is indirect (printed fonts, 46 children), factsUsed is empty and generator sites will keep the pure copy-paste click, so it competes for readers who want a name that looks good and still works."
+    },
+    "generatedAt": "2026-12-24T20:37:41.535Z"
+  }
+}
