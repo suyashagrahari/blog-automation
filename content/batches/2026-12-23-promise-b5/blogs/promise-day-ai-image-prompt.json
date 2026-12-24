@@ -1,0 +1,367 @@
+{
+  "kind": "blog-automation/batch-blog",
+  "version": 1,
+  "article": {
+    "title": "Promise Day AI Image Prompt: 8 Recipes That Keep Pinkies and Spelling Intact",
+    "slug": "promise-day-ai-image-prompt",
+    "excerpt": "Eight Promise Day AI image prompts built subject, setting, style, plus the two fixes most lists skip: why models botch pinky swears, and why on-image text should stay under 25 characters.",
+    "metaTitle": "Promise Day AI Image Prompt | 8 Fixes for Hands and Text",
+    "metaDescription": "Promise Day AI image prompt recipes: 8 copy-ready prompts, why pinky swears break (CVPR 2024), and the 25-character rule that keeps \"Happy Promise Day\" spelled.",
+    "keywords": "promise day ai image prompt, promise day gemini prompt, pinky promise ai image, happy promise day ai text, promise day image prompt ideas",
+    "canonicalURL": "https://subhsandesh.in/blog/promise-day-ai-image-prompt",
+    "ogType": "article",
+    "tags": [
+      "promise day",
+      "ai image prompts",
+      "valentine week",
+      "gemini",
+      "chatgpt"
+    ],
+    "keyTakeaways": [
+      "Promise Day 2027 is on Thursday 11 February, fifth in an eight-day Valentine Week (7–14 February).",
+      "Hands are a documented weak spot: the CVPR 2024 HanDiffuser paper lists wrong finger counts and impossible finger angles as common text-to-image artefacts, so show pinky swears as silhouettes, papercuts or side views.",
+      "Google's Imagen prompt guide advises 25 characters or fewer of on-image text; \"Happy Promise Day\" is 17, so it fits.",
+      "Describe what to leave out plainly (\"wall, frame\") rather than writing \"no walls\", per the same guide.",
+      "OpenAI says its images carry Content Credentials and a SynthID watermark, but metadata can be stripped and does not show how much was generated, so tell them which part is AI."
+    ],
+    "faqs": [
+      {
+        "question": "What is a good Promise Day AI image prompt?",
+        "answer": "Name one subject, one setting and one style, in that order, and keep any text under 25 characters. For example: shadows of two hands hooking little fingers on a pale blue bedroom wall at night, minimalist photograph, 9:16, with \"Happy Promise Day\" in small rounded letters."
+      },
+      {
+        "question": "Why does AI draw extra fingers in pinky promise images?",
+        "answer": "Hands are a known weak spot for text-to-image models. The CVPR 2024 HanDiffuser paper lists irregular poses, wrong finger counts and implausible finger angles as common artefacts. Show the gesture as a silhouette, papercut or side view, or restyle a real photo of your own hands."
+      },
+      {
+        "question": "How do I get \"Happy Promise Day\" spelled correctly in an AI image?",
+        "answer": "Put the words in quotation marks, name a general font style and keep the text to 25 characters or fewer, as Google's Imagen guide advises. \"Happy Promise Day\" is 17 characters. If it still comes out wrong, generate without text and add the words in a photo editor."
+      },
+      {
+        "question": "When is Promise Day 2027?",
+        "answer": "Thursday, 11 February 2027, with Teddy Day on the Wednesday before it and Hug Day on the Friday after. Generate your picture on the 9th or 10th, leaving room for retries."
+      },
+      {
+        "question": "Can I use Gemini or ChatGPT for these prompts?",
+        "answer": "Yes, the prompts are plain descriptions that work in chat-based image tools. If the tool has no separate negative-prompt box, fix problems with a follow-up such as \"remove the extra hand on the left\"."
+      },
+      {
+        "question": "How do I stop the AI adding things I do not want?",
+        "answer": "Describe the unwanted thing plainly instead of writing \"no\". Google's Imagen guide recommends a negative prompt like \"wall, frame\" rather than \"no walls\" or \"don't show walls\"."
+      },
+      {
+        "question": "Does a ChatGPT image carry a hidden AI label?",
+        "answer": "Yes. OpenAI says images from ChatGPT or its API carry Content Credentials metadata and a SynthID watermark, but platforms and file conversions may remove the metadata, and the signal does not show how much was generated. Tell your partner yourself which part is AI."
+      },
+      {
+        "question": "Which Promise Day prompt should I try first?",
+        "answer": "Start with the lamplight shadows prompt: two hands' shadows on a bedroom wall hide finger detail, so a slightly wrong hand barely shows, and the 17-character greeting sits within the 25-character text limit."
+      },
+      {
+        "question": "What size should a Promise Day AI image be for WhatsApp status?",
+        "answer": "Ask for a 9:16 vertical image for a status or story and a square image for a feed post or chat greeting. Most chat-based tools accept the ratio written into the prompt."
+      },
+      {
+        "question": "Is an AI image or a Promise Day page better?",
+        "answer": "An AI image suits anything public, like a status or story. A SubhSandesh Promise Day page is made for one person to play through, so it suits the promise itself but cannot sit on a status."
+      }
+    ],
+    "coverImageQuery": "pinky promise silhouette dusk",
+    "coverImagePrompt": "Two shadows on a whitewashed Indian terrace wall at dusk, little fingers hooked in a pinky swear, a string of warm fairy lights along the parapet. Soft orange sky, minimalist photographic style, clean negative space at the top for a title, 16:9. No text except a small subtle \"subhsandesh.in\" watermark bottom-right.",
+    "contentMarkdown": "# Promise Day AI Image Prompt: 8 Recipes That Keep Pinkies and Spelling Intact\n\nA good promise day ai image prompt names one subject, one Indian setting and one style, keeps any on-image text to 25 characters or fewer, and avoids close-up fingers unless you are happy to regenerate. You will want the picture ready for Thursday, 11 February 2027, fifth stop of a Valentine Week that spans eight dates, 7 to 14 February. Below are 8 prompts written for that day, the two failures you will hit most often, and how to label the result honestly.\n\nThose two failures are hands and lettering. A pinky swear is the day's main picture, and it is exactly the gesture image models draw worst; \"Happy Promise Day\" is the line everyone wants on top, and it is the text they misspell. Both problems are studied, so the fixes below lean on research rather than guesswork.\n\n## Why the pinky swear trips up image models: a CVPR 2024 finding\n\nResearchers who built HanDiffuser, presented at CVPR 2024, start from a blunt observation: [text-to-image models draw convincing people but lose realism at the hands](https://openaccess.thecvf.com/content/CVPR2024/html/Narasimhaswamy_HanDiffuser_Text-to-Image_Generation_With_Realistic_Hand_Appearances_CVPR_2024_paper.html). The artefacts they list are irregular poses and shapes, the wrong number of fingers, and fingers bent in ways no joint allows. Two little fingers hooked together, with eight other fingers folded around them, is close to a worst case.\n\nTheir fix is architectural (they feed the model 3D hand and finger parameters), so it is not something you can type into a chat box. What you can control is how much the image depends on fingers being right. Pull the camera back, show the hands from the side, turn them into shadows or paper cut-outs, or let an object carry the promise instead.\n\n- **Riskiest:** a close-up photo of two hands, pinkies linked, under bright light.\n- **Safer:** the same gesture as a silhouette, a line drawing or a papercut.\n- **Safest:** no hands at all; a jar, a note, two pairs of slippers, two walking sticks.\n\n## 25 characters or fewer: getting \"Happy Promise Day\" spelled right\n\nGarbled lettering has a known cause. A 2023 paper at the ACL conference showed that [popular image generators lack character-level input features](https://aclanthology.org/2023.acl-long.900/), so the model struggles to predict a word as a sequence of letter shapes; character-aware text encoders did far better on the authors' spelling and text-drawing tests. In practice, longer and less common words break first.\n\nGoogle's own [prompt guide for its Imagen models](https://docs.cloud.google.com/vertex-ai/generative-ai/docs/image/img-gen-prompt-guide?hl=en) gives matching advice: keep text to 25 characters or fewer, use no more than three distinct phrases, and expect to regenerate. \"Happy Promise Day\" is 17 characters including spaces, so it fits; \"Happy Promise Day, my forever person\" (36) does not.\n\nSo put the text in quotation marks, name a general font style (\"bold rounded letters\", \"brush script\"), and say where it sits. If a long line matters to you, generate the picture without text and type the words on afterwards in your phone's photo editor, where every letter will be exactly what you wrote.\n\n## 8 Promise Day AI image prompts, built subject first\n\nEach prompt follows the order Google's guide recommends: subject, then context and background, then style. Paste one as written, check the result, then change one element at a time rather than rewriting the whole prompt.\n\n### 1. Lamplight shadows on a bedroom wall\n\n> Shadows of two hands hooking little fingers in a pinky swear, cast by a bedside lamp onto a pale blue bedroom wall, the blurred shadow of a ceiling fan above, night, minimalist photograph, 9:16 vertical, text \"Happy Promise Day\" in small white rounded letters at the top\n\nThe shadows hide finger detail, so a slightly odd hand barely shows. Of the eight, this is the safest place to start.\n\n### 2. The papercut pinky swear\n\n> Layered paper-cut illustration of two hands linking little fingers, cut from red and cream card, soft studio shadow between layers, plain blush background, flat lay, square format\n\n### 3. Promise chits in a tiffin box\n\n> A stainless-steel tiffin box open on an office desk beside a closed laptop, its compartments filled with small folded paper chits in pastel colours, one chit unfolded on the lid showing faint handwritten lines that are not legible, warm afternoon light, shallow depth of field, photograph\n\nAsking for lines that are \"not legible\" stops the model inventing fake words on the note. Write your real promise in the caption instead.\n\n### 4. Red thread on two little fingers\n\n> Close side view of two little fingers loosely tied together with a single red cotton thread, resting on a block-printed cotton bedsheet, morning window light, soft watercolour style\n\nWatercolour forgives a slightly odd knuckle in a way photographs do not. Keep the thread single and the fingers relaxed, because a tight knot invites tangled joints.\n\n### 5. Two pairs of slippers at the door\n\n> Two pairs of slippers side by side on a doormat outside a flat door in an Indian apartment corridor, a marigold toran above the door, evening light, cosy illustration, text \"I'll come home\" in small hand-lettered style\n\n\"I'll come home\" is 14 characters, so it sits comfortably inside the limit. Swap in any short promise of your own, counting the spaces.\n\n### 6. Two walking sticks on a bench\n\n> Two wooden walking sticks leaning against each other on an empty park bench, two pairs of reading glasses folded on the seat, winter morning mist, gentle oil-painting style\n\nA promise about growing old together reads well without a single person in frame. Objects also spare you every face and finger problem in one go.\n\n### 7. A promise written on a steamed mirror\n\n> A bathroom mirror misted with steam, a small heart and the word \"always\" traced in the mist by a finger, toothbrush cup at the edge of frame, photograph, soft light\n\n\"Always\" is six letters, short enough that most models spell it correctly. A longer word traced in mist tends to come back smudged into nonsense.\n\n### 8. Trace the shape from a photo of your own hands\n\n> Using the uploaded photo of our two hands, keep the same pose and framing, restyle as a soft pastel illustration, add a faint glow around the linked little fingers\n\nUpload only a picture you took and both of you agree to share. Starting from a real photo of your own hands also solves the finger problem, because the model copies the shape it is given.\n\n## Leave things out by naming them, not by saying \"no\"\n\nGoogle's guide makes a point many prompt lists ignore: when you want something gone, describe it plainly instead of writing \"no\" or \"don't\". Its example is a negative prompt of \"wall, frame\", not \"no walls\" or \"don't show walls\". Write the unwanted things as a short list of plain nouns.\n\nTools differ here. Some have a separate negative-prompt box; in a chat-style tool without one, a follow-up such as \"remove the extra hand on the left\" is the simplest route. The table pairs each common Promise Day failure with a fix.\n\n| Failure | What you'll notice | Fix in the prompt | Fallback |\n|---|---|---|---|\n| Wrong finger count | 6 fingers, fused pinkies | Silhouette, papercut or side view (prompts 1, 2, 4) | Restyle a real photo of your hands (prompt 8) |\n| Misspelt greeting | \"Happy Promse Day\" | Under 25 characters, in quotation marks, font named | Generate without text, type it in a photo editor |\n| Invented writing on notes | Fake words on paper | Ask for lines that are \"not legible\" (prompt 3) | Crop the note out |\n| Generic Western scene | Champagne picnic, no Indian detail | Name one local object: toran, block print, terrace | Swap the setting word, keep the rest |\n\n## What the hidden AI tag can't tell them: OpenAI's provenance note\n\nOpenAI's help page on provenance, updated in December 2026, says images made with ChatGPT or its API carry both Content Credentials metadata and an invisible SynthID watermark. The same page warns that [platforms, editing tools and file conversions may remove metadata](https://help.openai.com/en/articles/8912793-c2pa-in-chatgpt-images), and that a signal alone does not show whether, or how much of, an image was generated or edited.\n\nThat second point matters for prompt 8 in particular, where half the picture is your real photo and half is the model's restyle. Only you know the split, so say it in your message: \"the glow and the colours are AI, the hands are ours from Goa\". And before their face, or even their hand, goes into any prompt, get a yes from them.\n\n## When a picture is not enough: a jar, a club and a garden to play through\n\nAn AI image is a still frame: it looks lovely on a status and says nothing back. For a promise the other person takes part in, SubhSandesh offers three interactive Promise Day designs, and not one of them asks for a generated picture.\n\n[Promise Day](https://subhsandesh.in/happy-promise-day) keeps things short. Your partner links little fingers with you on screen, digs into a jar where your promises are kept, and reaches a love letter that closes the way stamp-paper agreements do, with their signature.\n\n[Promise Day ✦ Premium — The Pinky Promise Club](https://subhsandesh.in/happy-promise-day-premium) is busier: a pinky hook to begin, promises fished one by one out of a starry paper jar, club rules to put their name to, a bracelet to thread, then your diary to read. The song you pick carries the finale, where a love lock clicks closed at the chorus and the promises float up as little lanterns.\n\n[Promise Day ✦ Ultra — The Promise Garden](https://subhsandesh.in/happy-promise-day-ultra) is the patient one. Each promise you write becomes a seed packet your partner sows in a window box; they water it, tug worries out like weeds and drag a sun across a year of sky. The final bud opens on your voice.\n\n## Picture or page: which one should carry the promise on 11 February\n\nAn AI image is the better choice for anything public: a WhatsApp status, an Instagram story, a group-chat greeting on the morning of 11 February. A SubhSandesh page is made for one person, takes longer to fill in than a prompt takes to type, and cannot sit on a status the way a picture can.\n\nThe page also cannot fix a weak promise. If what you write is \"I'll love you forever\", no jar, lantern or seed packet will make it land; something keepable, like \"I'll learn your mother's dal recipe by March\", carries further. Write that first, then decide whether it belongs in a picture or a page.\n",
+    "readingTime": 9,
+    "structuredData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "@id": "https://subhsandesh.in/blog/promise-day-ai-image-prompt#post",
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Text-to-image model",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Text-to-image_model",
+              "https://www.wikidata.org/wiki/Q113940039"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Pinky swear",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Pinky_swear",
+              "https://www.wikidata.org/wiki/Q899501"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Valentine's Week",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Valentine's_Week",
+              "https://www.wikidata.org/wiki/Q138309865"
+            ]
+          }
+        ],
+        "mentions": [
+          {
+            "@type": "Thing",
+            "name": "Prompt engineering",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Prompt_engineering",
+              "https://www.wikidata.org/wiki/Q108941486"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Typography",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Typography",
+              "https://www.wikidata.org/wiki/Q159964"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Content Credentials",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Content_Credentials",
+              "https://www.wikidata.org/wiki/Q135658935"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Google Gemini",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Google_Gemini",
+              "https://www.wikidata.org/wiki/Q116698014"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "ChatGPT",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/ChatGPT",
+              "https://www.wikidata.org/wiki/Q115564437"
+            ]
+          }
+        ],
+        "citation": [
+          {
+            "@type": "CreativeWork",
+            "name": "Narasimhaswamy et al., HanDiffuser: Text-to-Image Generation With Realistic Hand Appearances (CVPR 2024)",
+            "url": "https://openaccess.thecvf.com/content/CVPR2024/html/Narasimhaswamy_HanDiffuser_Text-to-Image_Generation_With_Realistic_Hand_Appearances_CVPR_2024_paper.html",
+            "datePublished": "2024-06",
+            "publisher": {
+              "@type": "Organization",
+              "name": "IEEE/CVF (Computer Vision Foundation open access)"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Liu et al., Character-Aware Models Improve Visual Text Rendering (ACL 2023)",
+            "url": "https://aclanthology.org/2023.acl-long.900/",
+            "datePublished": "2023-07",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Association for Computational Linguistics"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Google Cloud: Prompt and image attribute guide (Imagen on Vertex AI)",
+            "url": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/image/img-gen-prompt-guide?hl=en",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Google Cloud"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "OpenAI Help Center: Provenance signals in content processed by OpenAI tools",
+            "url": "https://help.openai.com/en/articles/8912793-c2pa-in-chatgpt-images",
+            "datePublished": "2026-12",
+            "publisher": {
+              "@type": "Organization",
+              "name": "OpenAI"
+            }
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "name": "8 Promise Day AI image prompts",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Lamplight shadows on a bedroom wall"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "The papercut pinky swear"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Promise chits in a tiffin box"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Red thread on two little fingers"
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "name": "Two pairs of slippers at the door"
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "name": "Two walking sticks on a bench"
+          },
+          {
+            "@type": "ListItem",
+            "position": 7,
+            "name": "A promise written on a steamed mirror"
+          },
+          {
+            "@type": "ListItem",
+            "position": 8,
+            "name": "Trace the shape from a photo of your own hands"
+          }
+        ]
+      }
+    ]
+  },
+  "batchMeta": {
+    "keyword": "promise day ai image prompt",
+    "anchorKeyword": "promise day ai image prompt",
+    "angle": "Wins by being the only Promise Day prompt post that designs every prompt around the two documented weak spots of text-to-image models — hands (CVPR 2024) and spelling (ACL 2023, Google's 25-character guidance) — with Indian settings and an honest-labelling step; facts.md has no Promise Day or AI-image data, so no first-party figure is forced.",
+    "categorySlug": "valentines-day",
+    "templateUrls": [
+      "https://subhsandesh.in/happy-promise-day",
+      "https://subhsandesh.in/happy-promise-day-premium",
+      "https://subhsandesh.in/happy-promise-day-ultra"
+    ],
+    "factsUsed": [],
+    "sources": [
+      {
+        "url": "https://openaccess.thecvf.com/content/CVPR2024/html/Narasimhaswamy_HanDiffuser_Text-to-Image_Generation_With_Realistic_Hand_Appearances_CVPR_2024_paper.html",
+        "stat": "Abstract read 24 Dec 2026: text-to-image models generate high-quality humans but realism is lost at the hands; common artefacts are irregular hand poses and shapes, incorrect numbers of fingers and physically implausible finger orientations. Proposed fix injects SMPL/MANO hand parameters (architectural, not a prompt technique). Peer-reviewed conference paper, open access.",
+        "publishedDate": "2024-06"
+      },
+      {
+        "url": "https://aclanthology.org/2023.acl-long.900/",
+        "stat": "Abstract read 24 Dec 2026: current image generation models struggle to produce well-formed visual text; popular text-to-image models lack character-level input features; character-aware encoders outperform character-blind ones on the WikiSpell and DrawText tasks, with 30+ point accuracy gains on visual spelling. Peer-reviewed, open access.",
+        "publishedDate": "2023-07"
+      },
+      {
+        "url": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/image/img-gen-prompt-guide?hl=en",
+        "stat": "Read 24 Dec 2026: start from subject, context and background, and style; for text in images keep it to 25 characters or less, use at most three distinct phrases, expect to regenerate, specify general font style and size; for negative prompts plainly describe what you do not want (\"wall, frame\") and avoid \"no\"/\"don't\". No publication date shown."
+      },
+      {
+        "url": "https://help.openai.com/en/articles/8912793-c2pa-in-chatgpt-images",
+        "stat": "Read 24 Dec 2026 (page said \"Updated: 12 days ago\"): images generated with ChatGPT or the OpenAI API include Content Credentials and SynthID watermarks; metadata can be removed by platforms, editing tools and file conversions; a signal alone does not show whether or to what extent content was generated or edited.",
+        "publishedDate": "2026-12"
+      }
+    ],
+    "serp": {
+      "date": "2026-12-24",
+      "method": "serp-ddg.mjs parsed nothing (tried once); DuckDuckGo HTML returned a 202 challenge; one WebSearch \"promise day ai image prompt India\" (US index, not an Indian SERP). keyword-inventory.csv ranking_urls for this row are Hug Day pages (stale/mismatched), so not inherited. Firecrawl not used.",
+      "top10": [
+        "dreamina.capcut.com/sv-se/ai-image/india-independence-day-special-photo-prompt (off-intent)",
+        "dreamina.capcut.com/ai-image/india-independence-day-special-photo-prompt (off-intent)",
+        "indiatvnews.com Republic Day 2026 Gemini prompts (off-intent)",
+        "media.io/ai/de/explore/zone/prompt-seen-26-january (off-intent)",
+        "media.io/ai/it/... (off-intent duplicate)",
+        "freepressjournal.in Independence Day 2025 ChatGPT prompts (off-intent)",
+        "microsoft mcaps sample prompts PDF (off-intent)",
+        "dreamina ro-ro duplicate (off-intent)",
+        "sundayguardianlive.com Independence Day 2026 AI prompts (off-intent)",
+        "media.io/image-effects/gemini-ai-promise-day-photo-prompt.html (the only on-intent result, position 11)"
+      ],
+      "readInFull": [
+        "media.io Promise Day prompts for Gemini (~3,500 words incl. prompts): 20+ prompt cards (9:16 cards, couple photo restyles with \"keep facial identity\"), steps, FAQ. Ranks on exact-match title and many copyable prompts. Misses: calls Promise Day the \"fourth day\" (it is the fifth), prints 2026 dates in every prompt, Western scenes (champagne picnic, navy suit), no hand/finger or spelling advice, no consent line, no AI labelling, upsells credits.",
+        "indiatvnews Republic Day 2026 Gemini prompts (~900 words): steps + 5 prompts; ranks on news-domain authority; off-intent; no failure fixes.",
+        "sundayguardianlive Independence Day 2026 prompts (~850 words): 12 prompts each with text in image, tips section; long prompts with 30+ character text lines it never warns will misspell.",
+        "republicworld Republic Day 2026 five prompts (~340 words): short symbolic prompts with an \"impact\" line; thin.",
+        "freepressjournal Independence Day 2025 ChatGPT prompts (~560 words readable): prompt list; stale year.",
+        "dreamina Independence Day prompt (~1,700 words, mostly product copy): 3 prompts, tool upsell."
+      ],
+      "weakCount": "10 of 10 weak: 9 off-intent (other occasions) and the one on-intent page has a wrong day number and 2026 dates."
+    },
+    "structuralLimitations": [
+      "facts.md has no Promise Day or AI-image data; factsUsed = 0 by the brief's no-forced-facts rule.",
+      "SERP is a US-index WebSearch; 9 of the top 10 were other-occasion prompt pages, so the \"top 5\" read are mostly off-intent; the single on-intent page (media.io) ranked 11th.",
+      "Both scholarly sources (CVPR 2024, ACL 2023) were read at abstract level only; nothing beyond the abstracts is claimed.",
+      "Twins checked for structure and ideas: rose-day-ai-image-prompts (6-slot formula, GenEval, MeitY), kiss-day-ai-image-prompt (5-part formula, tool rules, deepfake), chocolate-day-ai-image-prompt (exclusion line per prompt, 19 interviews, Gemini age limit), teddy-day-ai-photo-prompts, propose-day-ai-prompt (136-prompt bias test), ganesh-chaturthi-ai-prompts. This post uses none of their sources and organises around hands and spelling; sister hug-day-ai-image-prompts is being written in parallel.",
+      "Brief/ranking claim corrected: media.io calls Promise Day the fourth day of Valentine Week; it is the fifth (Rose 7, Propose 8, Chocolate 9, Teddy 10, Promise 11 Feb 2027).",
+      "Phase 8 (24 Dec 2026): prompts 1 (rooftop-style silhouettes at dusk) and 3 (jar of folded paper stars/hearts) rebuilt as a lamplight bedroom-wall shadow and a tiffin box of chits because kiss-day-ai-image-prompt already uses those ideas; prompt 8 retitled around the hands-photo fix. The labelling section was refocused on OpenAI's 'a signal does not show how much was generated' point, leaving consent and label placement to promise-day-ai-images; closing H2 and two FAQs changed for the same reason."
+    ],
+    "auditReport": {
+      "passed": [
+        "The post contains at least one claim none of the top 5 pages make",
+        "The angle statement is honestly answerable: \"wins by being the only post that ___\"",
+        "No section closely mirrors a competitor page's structure or framing",
+        "Direct answer in the first 150 words, before any context-setting",
+        "Every H2 section answerable standalone in 2–3 sentences",
+        "Paragraphs 2–3 sentences throughout",
+        "At least one specific number, date, price or named source per H2 section",
+        "One comparison table with real values, 3–5 rows",
+        "FAQ with 8–12 naturally phrased questions",
+        "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
+        "H2s map to the fan-out sub-queries identified in Phase 2",
+        "Target keyword in H1, metaTitle, slug, and first 100 words",
+        "metaTitle 50–60 characters, exact keyword in the first five words (hard cap 70)",
+        "metaTitle differs from the H1, uses one separator, and carries a differentiator no competitor could claim",
+        "No banned booster in metaTitle (Best, Top, Ultimate, Complete Guide, Everything You Need to Know)",
+        "No year-stamp on an evergreen title; no brand suffix; one keyword only",
+        "metaDescription 150–160 characters (hard cap 170)",
+        "metaDescription leads with the answer, carries the keyword near the start and at least one number, and has no CTA cliché",
+        "excerpt under 300 characters",
+        "Exactly one H1; no skipped heading levels",
+        "1,500–1,800 words in contentMarkdown excluding FAQs, no padding",
+        "Slug short, hyphenated, lowercase, no stop words",
+        "Slug is not already taken in Strapi",
+        "3–6 outbound links, all fetched and verified to contain the cited fact",
+        "Every outbound fact passes the \"would it stay without the link\" test",
+        "Zero competitor links",
+        "Wikipedia links: 0–2, entities only",
+        "2–4 internal links with descriptive anchor text, placed after value is established",
+        "Every internal link is a real URL from TEMPLATE_LINKS",
+        "At least 2 sources pass the **subject test** — about siblings / ritual / distance / the language / the platform behaviour, not merely about India or the internet",
+        "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
+        "At most 1 generic context statistic (PIB / TRAI / Census / MEA)",
+        "No source URL appears in more than 2 posts in this batch; no domain in more than 3. **One exception: the date/festival reference** (e.g. a panchang for the festival date and muhurat). Every post in a festival batch may verify the same date — that is a fact-check, not a citation, and it has no cap. It only earns a place in `citation` where the post actually states the time; a post that merely mentions the date keeps it out of `sources` and `citation` entirely.",
+        "Any paywalled citation records that only the abstract was read",
+        "No figure, chart, table or substantial passage reproduced from a source",
+        "Sources list with publication dates, omitted where the source publishes none",
+        "At least one section naming a downside, limit, or case where SubhSandesh loses",
+        "keyTakeaways present, 3–5 bullets, each standalone with a number where possible",
+        "structuredData contains no type the renderer already builds, except an @id-matched enrichment block on <canonicalURL>#post",
+        "The enrichment block carries citation mirroring batchMeta.sources one-to-one, plus about and mentions",
+        "Every sameAs in about/mentions verified against the Wikipedia API with its Wikidata QID paired",
+        "An ItemList is present if the body ranks or numbers things, mirroring the H3s in the same order",
+        "No AggregateRating, Review or HowTo anywhere in structuredData",
+        "article.faqs drives the FAQPage the renderer builds, and matches it exactly",
+        "categorySlug matches a real Strapi category slug",
+        "templateUrls all exist in TEMPLATE_LINKS",
+        "Batch JSON validates against references/article-json-schema.md",
+        "At least 1 of those is peer-reviewed or scholarly, and open-access"
+      ],
+      "failed": [
+        {
+          "item": "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
+          "why": "Structural: facts.md has no Promise Day or AI-image data, and the brief forbids forcing platform-wide figures. Closes when SubhSandesh measures Promise Day page creation or image use."
+        },
+        {
+          "item": "At least one table column uses first-party data",
+          "why": "Structural: the failure/fix table is editorial guidance built on the cited sources; no first-party data on AI images exists."
+        }
+      ],
+      "honestAssessment": "The only on-intent ranking page misnumbers the day and never explains why pinky-swear prompts come back with six fingers or misspelt text; this post builds eight prompts around those two documented failures with cited fixes, Indian settings, and a note on what a hidden AI tag cannot tell the recipient. It has no first-party data, both papers are read at abstract level, and media.io and Dreamina have far more authority and image galleries, so it competes on usefulness for answer engines rather than on visuals."
+    },
+    "generatedAt": "2026-12-24T13:19:52.587Z"
+  }
+}

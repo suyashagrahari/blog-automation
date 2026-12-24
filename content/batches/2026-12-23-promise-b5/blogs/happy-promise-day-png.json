@@ -1,0 +1,285 @@
+{
+  "kind": "blog-automation/batch-blog",
+  "version": 1,
+  "article": {
+    "title": "Happy Promise Day Text PNG: Keep the Transparency After You Hit Send",
+    "slug": "happy-promise-day-png",
+    "excerpt": "Make a Happy Promise Day text PNG with a real alpha channel, then keep it working: a 2022 test found 11 of 13 social networks re-compressed uploads as JPEG, which drops transparency, so overlay first and send second.",
+    "metaTitle": "Happy Promise Day Text PNG: Keep Transparency After Sending",
+    "metaDescription": "Happy promise day text PNG: what alpha is (RFC 2083, 1997), making one in GIMP, and why 11 of 13 social networks re-compressed uploads as JPEG, with fixes.",
+    "keywords": "happy promise day text png, promise day text png, happy promise day png, promise day png transparent, happy promise day transparent text",
+    "canonicalURL": "https://subhsandesh.in/blog/happy-promise-day-png",
+    "ogType": "article",
+    "tags": [
+      "promise day",
+      "png",
+      "transparency",
+      "valentine week",
+      "image formats"
+    ],
+    "keyTakeaways": [
+      "RFC 2083 (March 1997) introduced PNG as a patent-free GIF replacement with a full alpha channel, so every pixel can be partly see-through.",
+      "GIF offers only on/off transparency and JPEG none, so script edges look jagged or boxed in those formats.",
+      "A 2022 test of 13 social networks found 11 re-compressed uploads with their own JPEG settings and resized them, e.g. WhatsApp 1600 × 1200 and Instagram 1080 × 1080.",
+      "Overlay the PNG on your photo first and send the finished picture; send the bare PNG only as a file or document.",
+      "On a 1080 × 1080 photo, keep at least 54 pixels (about 5%) between the words and every edge."
+    ],
+    "faqs": [
+      {
+        "question": "What is a Happy Promise Day text PNG?",
+        "answer": "An image file containing only the words, such as 'Happy Promise Day', on a transparent background. Because PNG stores an alpha channel, you can place it over any photo and only the letters show."
+      },
+      {
+        "question": "Why does my transparent PNG show a black background on WhatsApp?",
+        "answer": "Sent as a photo, it was most likely converted to JPEG, which cannot store transparency. A 2022 study found 11 of 13 social networks re-compressed uploads with their own JPEG settings. Put the text on your photo before sending, or send the PNG as a document."
+      },
+      {
+        "question": "How do I make a transparent text PNG myself?",
+        "answer": "In GIMP, create a canvas, add an alpha channel under Layer, Transparency, Add Alpha Channel, delete the background, type your text and export as PNG. GIMP's documentation notes a single background layer has no alpha until you add one."
+      },
+      {
+        "question": "Is a GIF as good as a PNG for transparent text?",
+        "answer": "No. GIF transparency is on or off for one colour, with no partial pixels, so curved script edges look jagged or carry a halo. PNG's full alpha channel keeps them smooth."
+      },
+      {
+        "question": "Does any social network keep my image exactly as uploaded?",
+        "answer": "In the 2022 test of 13 networks, only Flickr and Google Currents applied no compression and kept the original size. The study used JPEG test files, so it does not prove a PNG keeps its transparency there; check by downloading your own upload."
+      },
+      {
+        "question": "Where should I place Promise Day text on a photo?",
+        "answer": "Where the photo is quiet: above heads or across the bottom fifth of a selfie, above hooked fingers in a hands photo, or in the upper third of a sky. Keep about 5% of the width clear at each edge."
+      },
+      {
+        "question": "Why does my text have a white halo on a dark photo?",
+        "answer": "Its soft edge pixels were saved against white. Re-export from a transparent canvas, or add a thin dark outline to the letters."
+      },
+      {
+        "question": "What size should a Promise Day text PNG be?",
+        "answer": "Make it at least as wide as the photo you will use, for example 1080 pixels for an Instagram square, then crop close to the text with a small margin."
+      },
+      {
+        "question": "When is Promise Day 2027?",
+        "answer": "Thursday, 11 February 2027. Valentine Week begins that Sunday with Rose Day, so by Thursday you are five days in, three short of the 14th."
+      },
+      {
+        "question": "Does SubhSandesh provide Promise Day PNGs?",
+        "answer": "No PNGs. What SubhSandesh offers instead is three illustrated Promise Day pages, shared by link in Normal, Premium and Ultra styles, that your partner taps through. For a status or post, your own text PNG on a photo is the simpler choice."
+      }
+    ],
+    "coverImageQuery": "transparent text overlay photo editing phone",
+    "coverImagePrompt": "A phone screen in an editing app showing the words 'Happy Promise Day' in white script floating over a grey-and-white checkerboard transparency grid, beside it a second phone showing the same words placed over a warm sunset photo of two hooked little fingers, clean desk, no brand logos.",
+    "contentMarkdown": "# Happy Promise Day Text PNG: Keep the Transparency After You Hit Send\n\nA happy promise day text PNG is the words alone on a see-through background, saved as a PNG file with an alpha channel, so you can lay \"Happy Promise Day\" over any photo. Most of them fail after export, not before. A 2022 study of 13 social networks found that 11 of them re-compressed and resized uploaded images with their own JPEG settings, and JPEG cannot store transparency.\n\nSo the rule for Thursday 11 February 2027 is simple: put the text PNG on your photo first, then send the finished picture. When we checked the ten results for this phrase on 25 December 2026, we found wish roundups, a stock listing, one unreadable page and other days' greetings, and none offered a PNG file or explained transparency.\n\n## PNG versus GIF in RFC 2083 (1997): see-through at every pixel\n\nThe PNG format was published as RFC 2083 in March 1997, described as \"a patent-free replacement for GIF\" with \"an optional alpha channel\" ([RFC 2083, PNG Specification Version 1.0](https://www.rfc-editor.org/rfc/rfc2083.txt)). The same document lists a \"full alpha channel (general transparency masks)\" among the features GIF did not have.\n\nIn practice that means every pixel carries its own level of see-through, rather than one colour being switched off for the whole file as in a GIF. The RFC is candid that alpha is \"really the degree of opacity of the pixel\", even though everyone calls it transparency, and it is exactly the part a JPEG throws away.\n\n## 4 formats and what they do to see-through text\n\nOnly one of the common formats does the job fully. Here is how the four you will meet compare:\n\n- **PNG:** full alpha, every pixel from 0 to 100% opaque, and lossless, so text edges stay crisp. This is the one to save.\n- **GIF:** transparency is on or off for a single colour, with no partial pixels, so script edges look jagged or carry a halo.\n- **JPEG:** no transparency at all; anything see-through is filled, usually with white or black, the moment a file becomes a JPEG.\n- **WebP:** can carry transparency, but many people convert WebP downloads to JPEG without noticing, which removes it.\n\n## Why a text-only PNG beats a ready-made greeting image: 3 reasons\n\nA finished greeting image from a wish page carries someone else's photo, often a stock couple neither of you knows. A text-only PNG lets the picture be yours: your hands, your street, the cup of coffee you share on Thursday mornings.\n\n- **One file, many photos:** make the PNG once and drop it onto a selfie for your partner, a sunset for your status and a plain card for your parents.\n- **Your words, your spelling:** you choose the exact line, the language and the size, instead of a caption written for everyone.\n- **A small, reusable file:** a short line of text on a transparent canvas is usually a fraction of the size of a full photo, so it is quick to keep on your phone and reuse.\n\nThe trade-off is a minute of placing it yourself. The next two sections show how to make the file and what happens to it once it leaves your phone.\n\n## Making one in GIMP, menu by menu\n\nGIMP is open-source and runs on Windows, macOS and Linux. Its documentation notes that an image with a single background layer has no alpha channel until you add one, under Layer, then Transparency, then Add Alpha Channel ([GIMP 2.10 documentation](https://docs.gimp.org/2.10/en/gimp-layer-alpha-add.html)).\n\n- Create a new image, for example 1080 × 1080 pixels.\n- Choose Layer, Transparency, Add Alpha Channel, then select all and press Delete so the canvas shows the checkerboard.\n- Use the Text tool to type \"Happy Promise Day\" in the colour you want.\n- Crop the canvas close to the text, leaving about 20 pixels of space on each side.\n- Choose File, Export As, name the file with a .png ending and keep the default settings.\n\nBefore you rely on it, open the exported file in your phone's gallery. If it shows a black or white box around the words, the gallery is not displaying alpha; drop it onto a photo in an editor to check it properly.\n\n## What social apps do to your file: 13 networks tested in 2022\n\nFabio Bertini, Rajesh Sharma and Danilo Montesi uploaded test images to 13 social networks and downloaded them again ([Journal of Imaging, 2022](https://europepmc.org/article/PMC/PMC9146095)). They report that uploads were compressed by each platform's own JPEG algorithm and resized, and that only Flickr and Google Currents applied no compression and kept the original size. For standard-size images, ten networks cut the file by between 30% and 76% and VK compressed only lightly; a large 4128 × 2322 photo lost more than 80% everywhere except those two.\n\nThe platforms do not publish how they process images, the authors note, so they treated them as a black box. Their test images were JPEGs, so the paper does not show PNG handling directly; it does show that what arrives is the platform's JPEG, at the platform's size.\n\n| Platform | Default size in the 2022 test | Re-compressed on upload? | What to send on Promise Day |\n|---|---|---|---|\n| WhatsApp | 1600 × 1200 | Yes | The finished photo with text already on it |\n| Instagram | 1080 × 1080 | Yes | A 1080 × 1080 export with the text placed |\n| Facebook | 2048 × 1152 | Yes | The flattened photo, not the bare PNG |\n| Telegram | 1280 × 720 | Yes | The flattened photo, or send as a file |\n| Flickr | 2048 × 1152 | No | The PNG survives, but few people send cards here |\n\nThese sizes date from the 2022 study and apps change their settings, so treat them as a guide. If you want the bare PNG to arrive untouched, send it as a document or file attachment rather than as a photo.\n\n## Overlay first, send second: 4 photos and where the words go\n\nPut the text where the photo is quiet. On a 1080 × 1080 picture, keep at least 54 pixels, about 5%, between the words and every edge so nothing is cropped in a preview.\n\n- **A couple selfie:** the text goes in the empty space above your heads or across the bottom fifth, never over faces.\n- **Two hands with hooked little fingers:** place the words in a short line above the hands, so the gesture stays the centre.\n- **A sunset or sky:** the upper third is usually plain enough for white script with a thin dark outline.\n- **A plain wall or table:** centre the text and make it larger, about a third of the picture's width.\n\nIf the background is busy, add a soft dark shadow under the letters rather than a box. A box hides the photo; a shadow just separates the words from it.\n\n## Side dish, not main course: Promise Day pages for one person on 11 February\n\nA text PNG decorates a photo. If you would prefer to send something interactive on the day, SubhSandesh has three illustrated Promise Day pages shared by link, each built around a promise instead of a caption.\n\n- [Promise Day](https://subhsandesh.in/happy-promise-day): the plainest of the three. It starts on a pinky swear, moves on to a jar holding promises, and the closing love letter, styled like stamp paper, waits for your partner's signature.\n- [Promise Day ✦ Premium — The Pinky Promise Club](https://subhsandesh.in/happy-promise-day-premium): it begins when they hook your pinky. Then come paper-star promises picked from a jar, club rules awaiting their signature, beads for a bracelet and pages of your diary; once your chosen song reaches the chorus, a love lock locks and every promise lifts away like a lantern.\n- [Promise Day ✦ Ultra — The Promise Garden](https://subhsandesh.in/happy-promise-day-ultra): promises come as seed packets. Think of it as a time-lapse: packets go into a window box and get watered, worries get pulled like weeds, the sun is dragged around a full year, and when the very last bloom unfolds, it speaks in your voice.\n\nFor a WhatsApp status or a quick post, the text PNG on a photo is still the faster, simpler choice. The pages suit a message meant for one person.\n\n## A black box, a white halo or jagged edges: 3 fixes\n\nThree things go wrong most often once the file leaves your phone. Each has a quick fix, and none needs new software.\n\n- **A black or white box around the words:** the file became a JPEG somewhere, or the viewer ignores alpha. Overlay it on the photo before sending.\n- **A thin white halo on a dark photo:** the text was exported against white and its soft edge pixels kept the colour. Re-export from a transparent canvas, or add a one-pixel dark outline.\n- **Jagged, stepped letters:** the file is a GIF or was saved with one-colour transparency. Re-export as PNG with full alpha.\n",
+    "readingTime": 7,
+    "structuredData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "@id": "https://subhsandesh.in/blog/happy-promise-day-png#post",
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "PNG",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/PNG",
+              "https://www.wikidata.org/wiki/Q178051"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Alpha compositing",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Alpha_compositing",
+              "https://www.wikidata.org/wiki/Q693457"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Valentine's Week",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Valentine's_Week",
+              "https://www.wikidata.org/wiki/Q138309865"
+            ]
+          }
+        ],
+        "mentions": [
+          {
+            "@type": "Thing",
+            "name": "GIMP",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/GIMP",
+              "https://www.wikidata.org/wiki/Q8038"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Pinky swear",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Pinky_swear",
+              "https://www.wikidata.org/wiki/Q899501"
+            ]
+          }
+        ],
+        "citation": [
+          {
+            "@type": "CreativeWork",
+            "name": "Bertini F, Sharma R, Montesi D (2022). Are Social Networks Watermarking Us or Are We (Unawarely) Watermarking Ourself? Journal of Imaging 8(5):132",
+            "url": "https://europepmc.org/article/PMC/PMC9146095",
+            "datePublished": "2022-05",
+            "publisher": {
+              "@type": "Organization",
+              "name": "MDPI"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Boutell T, et al. RFC 2083: PNG (Portable Network Graphics) Specification Version 1.0. March 1997",
+            "url": "https://www.rfc-editor.org/rfc/rfc2083.txt",
+            "datePublished": "1997-03",
+            "publisher": {
+              "@type": "Organization",
+              "name": "IETF / RFC Editor"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "GIMP 2.10 documentation: Add Alpha Channel",
+            "url": "https://docs.gimp.org/2.10/en/gimp-layer-alpha-add.html",
+            "publisher": {
+              "@type": "Organization",
+              "name": "The GIMP Team"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "batchMeta": {
+    "keyword": "happy promise day text png",
+    "anchorKeyword": "happy promise day text png",
+    "angle": "Wins by being the only result for 'happy promise day text png' that explains the alpha channel from the 1997 PNG spec, shows how to make one in GIMP, and uses a 2022 test of 13 social networks to explain why transparency disappears after sending, with a platform table and fixes.",
+    "categorySlug": "valentines-day",
+    "templateUrls": [
+      "https://subhsandesh.in/happy-promise-day",
+      "https://subhsandesh.in/happy-promise-day-premium",
+      "https://subhsandesh.in/happy-promise-day-ultra"
+    ],
+    "factsUsed": [],
+    "sources": [
+      {
+        "url": "https://europepmc.org/article/PMC/PMC9146095",
+        "stat": "Full text read 25 Dec 2026. Bertini F, Sharma R, Montesi D. Journal of Imaging 2022;8(5):132 (MDPI, OA). 13 SNs tested; Table 1 default sizes: Facebook 2048×1152, Flickr 2048×1152, Google Currents 2048×1152, Instagram 1080×1080, LinkedIn 2048×1152, Pinterest 2048×1152, Telegram 1280×720, Tumblr 1280×720, Twitter 2048×1152, Viber 1280×720, VK 2560×1440, WeChat 1280×720, WhatsApp 1600×1200. 'when an image is uploaded to an SN, it is compressed by the JPG compression algorithm adopted by the platform'; Flickr and Google Currents apply no compression; SNs a 'black box'. Test images were JPEG (PNG handling not tested). Not used in any other post (grep 25 Dec 2026).",
+        "publishedDate": "2022-05"
+      },
+      {
+        "url": "https://www.rfc-editor.org/rfc/rfc2083.txt",
+        "stat": "Read 25 Dec 2026. Boutell T et al., RFC 2083, March 1997: 'PNG provides a patent-free replacement for GIF'; 'plus an optional alpha channel'; features not in GIF include 'Full alpha channel (general transparency masks)'; 'An alpha value of zero represents full transparency, and a value of (2^bitdepth)-1 represents a fully opaque pixel'; 'alpha is really the degree of opacity of the pixel'. Standard (cap-exempt).",
+        "publishedDate": "1997-03"
+      },
+      {
+        "url": "https://docs.gimp.org/2.10/en/gimp-layer-alpha-add.html",
+        "stat": "Read 25 Dec 2026: 'If your image has only one layer, this background layer has no Alpha channel. In this case, you can Add an Alpha channel with this command'; Layer → Transparency → Add Alpha Channel."
+      }
+    ],
+    "serp": {
+      "date": "2026-12-25",
+      "method": "serp-ddg.mjs not retried (connect timeout earlier this session). One WebSearch 'happy promise day text png India' (US index). Firecrawl not used.",
+      "top10": [
+        "indiatvnews.com Happy Promise Day 2025 wishes/images",
+        "indiatvnews.com Happy Promise Day 2026 quotes/images",
+        "stock.adobe.com 'Happy Promise Day 2025' scroll (paid, AI-generated listing)",
+        "aajtak.in Promise Day Wishes 2025 (Hindi)",
+        "thequint.com Republic Day wishes (off-intent)",
+        "apnlive.com ?p=281785 (403)",
+        "d.sheep-mine.ts.net (unreadable)",
+        "thequint.com Promise Day 2022 wishes/images",
+        "apnlive.com ?p=445565 (403)",
+        "thequint.com Promise Day 2024 wishes"
+      ],
+      "readInFull": [
+        "aajtak.in 2025 (~1,070 words, 30 images, Hindi): wishes and status lines; no PNG or transparency.",
+        "thequint.com 2022 (~266 words): wishes, images; stale.",
+        "thequint.com 2024 (~466 words): wishes for WhatsApp/Facebook status; no PNG.",
+        "indiatvnews.com 2025/2026 (~395/405 words): wish roundups with images; no PNG files.",
+        "stock.adobe.com listing: paid AI-generated image with '2025' in the art; skipped as a product page."
+      ],
+      "whyTheyRank": "News wish pages rank for 'happy promise day'; 'text png' adds no design-intent page in this index.",
+      "whereTheyLag": "Of the 10 seen on 25 Dec 2026: 0 offer a transparent PNG or explain transparency; 0 mention what WhatsApp/Instagram do to uploads; 5 print a past year (2022, 2024, 2025, 2026); 2 are 403 and 1 unreadable; 1 is off-intent (Republic Day).",
+      "weakCount": "10 of 10 weak for the text-PNG intent."
+    },
+    "structuralLimitations": [
+      "PLAN-locked slug 'happy-promise-day-png' drops the content word 'text' from the keyword 'happy promise day text png', so 'Target keyword in H1, metaTitle, slug, and first 100 words' fails on the slug (BRIEF lesson 13: never rename PLAN slugs).",
+      "facts.md has no image-format or Promise Day data; factsUsed = 0 (brief: never force facts).",
+      "Bertini et al. tested JPEG uploads in or before 2022; platform sizes and compression may have changed and PNG handling was not tested directly. The body says both.",
+      "GIF/JPEG/WebP behaviour in the format list is standard format knowledge; only PNG's alpha and GIF's lack of full alpha are cited (RFC 2083).",
+      "Twins checked: happy-rose-day-text-png (W3C PNG-3 2025, compositing, RFC 9649, OFL FAQ, JGED; 1080 test, edge pixels, 3 checks, 5 steps) and happy-kiss-day-text-png (alpha 1977 memo, CSS colours, PMC11967997, WCAG contrast; outline, 64-colour 7 KB). No source or point reused; this post's sections are alpha spec → format list → why text-only → GIMP → platform recompression table → placement → pages → fixes.",
+      "Phase 8 (25 Dec 2026): \"13 social networks re-compress\" corrected to 11 of 13 (Flickr and Google Currents applied no compression) in the intro, metaDescription, excerpt, FAQ and takeaways; added the paper's measured compression ranges (30–76% for standard images, >80% for 4128 × 2322 except those two). The alpha section was reframed to PNG-versus-GIF because the 0/max alpha explanation and the \"script edges look smooth\" point are already made by happy-rose-day-text-png and happy-kiss-day-text-png; the baked-in checkerboard tip and the \"is it really transparent\" FAQ were cut (rose-text-png \"3 checks\", hug-png \"0 transparent pixels\"). Template copy no longer invents a door or a watering can. Platform sizes stay labelled as 2022 study values."
+    ],
+    "auditReport": {
+      "passed": [
+        "The post contains at least one claim none of the top 5 pages make",
+        "The angle statement is honestly answerable: \"wins by being the only post that ___\"",
+        "No section closely mirrors a competitor page's structure or framing",
+        "Direct answer in the first 150 words, before any context-setting",
+        "Every H2 section answerable standalone in 2–3 sentences",
+        "Paragraphs 2–3 sentences throughout",
+        "At least one specific number, date, price or named source per H2 section",
+        "One comparison table with real values, 3–5 rows",
+        "FAQ with 8–12 naturally phrased questions",
+        "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
+        "H2s map to the fan-out sub-queries identified in Phase 2",
+        "metaTitle 50–60 characters, exact keyword in the first five words (hard cap 70)",
+        "metaTitle differs from the H1, uses one separator, and carries a differentiator no competitor could claim",
+        "No banned booster in metaTitle (Best, Top, Ultimate, Complete Guide, Everything You Need to Know)",
+        "No year-stamp on an evergreen title; no brand suffix; one keyword only",
+        "metaDescription 150–160 characters (hard cap 170)",
+        "metaDescription leads with the answer, carries the keyword near the start and at least one number, and has no CTA cliché",
+        "excerpt under 300 characters",
+        "Exactly one H1; no skipped heading levels",
+        "1,500–1,800 words in contentMarkdown excluding FAQs, no padding",
+        "Slug short, hyphenated, lowercase, no stop words",
+        "Slug is not already taken in Strapi",
+        "3–6 outbound links, all fetched and verified to contain the cited fact",
+        "Every outbound fact passes the \"would it stay without the link\" test",
+        "Zero competitor links",
+        "Wikipedia links: 0–2, entities only",
+        "2–4 internal links with descriptive anchor text, placed after value is established",
+        "Every internal link is a real URL from TEMPLATE_LINKS",
+        "At least 2 sources pass the **subject test** — about siblings / ritual / distance / the language / the platform behaviour, not merely about India or the internet",
+        "At least 1 of those is peer-reviewed or scholarly, and open-access",
+        "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
+        "At most 1 generic context statistic (PIB / TRAI / Census / MEA)",
+        "No source URL appears in more than 2 posts in this batch; no domain in more than 3. **One exception: the date/festival reference** (e.g. a panchang for the festival date and muhurat). Every post in a festival batch may verify the same date — that is a fact-check, not a citation, and it has no cap. It only earns a place in `citation` where the post actually states the time; a post that merely mentions the date keeps it out of `sources` and `citation` entirely.",
+        "Any paywalled citation records that only the abstract was read",
+        "No figure, chart, table or substantial passage reproduced from a source",
+        "Sources list with publication dates, omitted where the source publishes none",
+        "At least one section naming a downside, limit, or case where SubhSandesh loses",
+        "keyTakeaways present, 3–5 bullets, each standalone with a number where possible",
+        "structuredData contains no type the renderer already builds, except an @id-matched enrichment block on <canonicalURL>#post",
+        "The enrichment block carries citation mirroring batchMeta.sources one-to-one, plus about and mentions",
+        "Every sameAs in about/mentions verified against the Wikipedia API with its Wikidata QID paired",
+        "An ItemList is present if the body ranks or numbers things, mirroring the H3s in the same order",
+        "No AggregateRating, Review or HowTo anywhere in structuredData",
+        "article.faqs drives the FAQPage the renderer builds, and matches it exactly",
+        "categorySlug matches a real Strapi category slug",
+        "templateUrls all exist in TEMPLATE_LINKS",
+        "Batch JSON validates against references/article-json-schema.md"
+      ],
+      "failed": [
+        {
+          "item": "Target keyword in H1, metaTitle, slug, and first 100 words",
+          "why": "Structural: the PLAN-locked slug 'happy-promise-day-png' omits 'text'; the keyword is in the H1, metaTitle and first sentence. Closes only if the slug is changed in PLAN before publishing."
+        },
+        {
+          "item": "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
+          "why": "Structural: facts.md has no image-format or Promise Day data; forcing platform-wide figures would be a defect per the brief. Closes if SubhSandesh records Promise Day usage."
+        },
+        {
+          "item": "At least one table column uses first-party data",
+          "why": "Structural: the table carries a 2022 third-party study's platform sizes and our sending advice; no first-party image data exists."
+        }
+      ],
+      "honestAssessment": "The top 10 is wish roundups with no PNGs; this is the only page that explains PNG transparency from RFC 2083 and, using a 13-network study, why it is lost after sending (11 of 13 re-compressed to JPEG), with an overlay-first rule and fixes. Its platform figures date from 2022 and tested JPEGs, it offers no downloadable PNG, and the PLAN slug drops \"text\", so it is unlikely to outrank file-download pages for searchers who just want an image."
+    },
+    "generatedAt": "2026-12-24T20:05:10.000Z"
+  }
+}

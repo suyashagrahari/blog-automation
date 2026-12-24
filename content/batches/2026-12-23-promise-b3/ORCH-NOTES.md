@@ -269,3 +269,6 @@
 - Retraction sweep (all 5 batches): 243 PMC IDs via Europe PMC + 48 DOIs via Crossref — 0 retracted
 - REVIEWED hug-b4 J. hug-b4 50/50 reviewed
 - hug-b4 sweep: wallpaper OA item → failed (thesis only); good-night 'coupons unlock' fixed. Launched miss-you fact remover a7b16af7e21df3b85 (hug-b4 reply/quotes-for-him, hug-b5 thinking-of-you, kiss-b4 paragraph, kiss-b5 long-distance-ideas). kiss-b4 paragraph edit needs amend commit after.
+- hug-b5 J written (hug-b5 50/50). hug-b4 committed ab39028
+- launched rev hug-b5 J a2079b58de325ac7d
+- REVIEWED promise-b5 J. promise-b5 50/50 reviewed

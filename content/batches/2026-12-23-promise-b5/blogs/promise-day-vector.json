@@ -1,0 +1,329 @@
+{
+  "kind": "blog-automation/batch-blog",
+  "version": 1,
+  "article": {
+    "title": "Promise Day Vector: SVG and EPS Files You Can Legally Edit",
+    "slug": "promise-day-vector",
+    "excerpt": "What a Promise Day vector is (SVG, EPS, AI, PDF), the four licence labels on stock sites, why recolouring or tracing still copies art, and a five-shape kit to build your own in Inkscape.",
+    "metaTitle": "Promise Day Vector: SVG Files, Licences and a 5-Shape Kit",
+    "metaDescription": "Promise day vector guide: 5 formats compared, 4 stock licence labels, why recolouring or tracing still copies art (2025 review) and 5 shapes to draw.",
+    "keywords": "promise day vector, promise day svg, promise day vector free, pinky promise vector, promise day clipart vector",
+    "canonicalURL": "https://subhsandesh.in/blog/promise-day-vector",
+    "ogType": "article",
+    "tags": [
+      "promise day",
+      "vector",
+      "svg",
+      "graphic design",
+      "licensing"
+    ],
+    "keyTakeaways": [
+      "A true vector stores paths, not pixels: SVG, EPS, AI and the vector parts of a PDF scale without blur; a PNG does not.",
+      "W3C's SVG 2 snapshot of 6 October 2026 defines SVG as an XML language for 2D vector and mixed graphics, so colours can be edited as text.",
+      "A 2025 review lists 5 edits that still copy an illustration: recolouring, flipping, placing in another image, tracing and using part of it, with no '10% difference' rule.",
+      "There are 6 Creative Commons licences, all requiring credit; an ND licence forbids adaptations, and only the copyright owner can apply one.",
+      "At 300 dpi an A5 card needs 1748 × 2480 pixels and an A4 sheet 2480 × 3508."
+    ],
+    "faqs": [
+      {
+        "question": "What is a Promise Day vector?",
+        "answer": "Artwork for Promise Day stored as paths and shapes rather than pixels, usually as an SVG, EPS, AI or PDF file. It can be scaled to any size, from a sticker to a poster, without blurring."
+      },
+      {
+        "question": "Can I edit a free Promise Day vector and use it commercially?",
+        "answer": "Only if its licence allows both editing and commercial use. A Creative Commons 'no derivatives' licence forbids adaptations, and 'personal use only' files cannot go on products you sell. Read the site's licence page, not just the thumbnail badge."
+      },
+      {
+        "question": "If I change the colours of a downloaded vector, is it mine?",
+        "answer": "No. A 2025 review of illustration copyright lists recolouring, flipping, placing in another image, tracing and using only part of a drawing as edits that leave it not substantively different from the original. There is no rule that a set percentage of change makes it new."
+      },
+      {
+        "question": "How do I open an SVG file without paid software?",
+        "answer": "Any modern web browser displays SVG, and Inkscape opens and edits it. Because SVG is XML text, you can also open it in a text editor and change values such as colour codes."
+      },
+      {
+        "question": "How do I make a pinky promise vector?",
+        "answer": "In Inkscape, draw two rounded rectangles as little fingers, overlap their tips at about 45 degrees and merge them with Path, then Union. Give it a thick, even stroke so it still reads at sticker size."
+      },
+      {
+        "question": "Can I turn a photo into a vector?",
+        "answer": "Yes, with Path, then Trace Bitmap in Inkscape, which uses a tracer derived from Potrace. Inkscape's own tutorial says the result is not an exact duplicate, only curves to work from, and tracing someone else's photo or art still copies it."
+      },
+      {
+        "question": "What size should I export a Promise Day card at?",
+        "answer": "At 300 dpi, an A6 card needs 1240 × 1748 pixels and an A5 card 1748 × 2480. For a printer, send the PDF or SVG itself instead of a pixel export."
+      },
+      {
+        "question": "Is EPS still useful?",
+        "answer": "Mostly for older print workflows. Inkscape can import EPS when Ghostscript is installed, but SVG or PDF is easier to share today."
+      },
+      {
+        "question": "When is Promise Day 2027?",
+        "answer": "Thursday 11 February 2027, which leaves time to draw, export and print before Valentine Week's eight days begin on 7 February."
+      },
+      {
+        "question": "Does SubhSandesh sell Promise Day vectors?",
+        "answer": "No. SubhSandesh makes three illustrated Promise Day pages sent as a link for one person to tap through. A designer who needs a sticker or banner needs a vector file instead."
+      }
+    ],
+    "coverImageQuery": "vector illustration pinky promise heart flat",
+    "coverImagePrompt": "A laptop screen showing a vector editor with a flat pinky-promise illustration made of simple rounded shapes, a geometric red heart and small five-point stars, anchor points visible on the curves, a printed A5 card of the same design beside the laptop, clean desk, no brand logos.",
+    "contentMarkdown": "# Promise Day Vector: SVG and EPS Files You Can Legally Edit\n\nA promise day vector is artwork stored as paths and shapes rather than pixels, usually as SVG, EPS, AI or PDF, so it stays sharp at any size from a phone sticker to an A4 print. Before you edit one you downloaded, read its licence: recolouring, flipping or auto-tracing someone else's drawing still copies it, according to a 2025 review of illustration copyright. The safest Promise Day vector is one you build yourself from five simple shapes in a free editor such as Inkscape.\n\nThis guide covers the formats, what SVG is, the licence labels on stock sites, why small edits do not make art yours, a five-shape kit for Thursday 11 February 2027, export sizes and what to check before you sell a design. It is written for designers, small shops and anyone making a card, sticker or banner, because when we searched the phrase on 25 December 2026 the ten results were gift listings, one news explainer and unrelated policy pages, none with a vector file or a word on licences.\n\n## 5 file formats compared: which one is really a vector\n\n| Format | What it stores | Scales without blur | Open-source app that opens it | Good for |\n|---|---|---|---|---|\n| SVG | Paths, shapes and text as XML | Yes | Inkscape, any web browser | Web, cutting machines, editing |\n| EPS | PostScript drawing commands | Yes | Inkscape, with Ghostscript installed | Older print workflows |\n| AI | Adobe Illustrator's own format | Yes | Partly, in Inkscape (PDF-compatible files) | Handing files to Illustrator users |\n| PDF | Can hold vectors, pixels or both | Only the vector parts | Any PDF reader; Inkscape to edit | Sending print-ready files |\n| PNG | Pixels, with transparency | No | Any image viewer | Final export for chats and posts |\n\nA PNG labelled \"Promise Day vector\" on a download site is not a vector at all. If enlarging it makes the edges soft and stepped, it is pixels.\n\n## What SVG is: the W3C's definition, October 2026 snapshot\n\nThe W3C's SVG 2 specification describes SVG as \"a language based on XML for describing two-dimensional vector and mixed vector/raster graphics\", stylable and \"scalable to different display resolutions\" ([W3C SVG 2, Candidate Recommendation Snapshot, 6 October 2026](https://www.w3.org/TR/SVG2/)). It allows three kinds of object: vector shapes made of straight lines and curves, images, and text.\n\nBecause an SVG file is text, you can open it in any text editor and see each shape written out. Changing a colour can be as simple as replacing one hex code, such as `#e63946`, with another.\n\nThat openness cuts both ways. A file that is easy to edit is also easy to copy, which is why the licence matters more for vectors than for photos.\n\n## The licence check: 4 labels you will meet on stock sites\n\nMost free vector downloads carry one of four kinds of label. Read the site's own licence page, not just the badge on the thumbnail.\n\n- **Free with attribution:** use it, including commercially on many sites, if you credit the creator in the way the site specifies.\n- **A Creative Commons licence:** a 2025 review by Jon Cornwall and seven co-authors explains that there are six CC licences, that all require credit (\"BY\"), and that a \"no derivatives\" (ND) licence forbids making an adaptation ([Anatomical Sciences Education, 2025](https://europepmc.org/article/PMC/PMC11908999)).\n- **Personal use only:** fine for a card you hand to your partner, not for a café menu or a product you sell.\n- **Premium or paid:** a licence you buy, usually with limits on print runs or resale; keep the receipt and the licence text.\n\nThe review also notes that only the copyright owner can apply a CC licence. A vector re-uploaded by someone who did not draw it carries no valid licence, whatever its badge says.\n\nA genuine CC badge is not a free pass either. The authors point out that you can still infringe a Creative Commons work by using it in a way its licence does not allow, such as adapting an ND file or selling an NC one.\n\n## Recolour, flip, trace: 5 edits that still count as copying\n\nThe same review lists five edits that still leave a copy, because the result is not substantively different from the original: recolouring, flipping it horizontally or vertically, placing it inside another image, tracing it, and using only part of it. The authors stress that no statute offers a bright-line rule such as \"a 10% difference between illustrations\".\n\nTheir test is whether a skilled observer can see the original underneath. If they can, the new piece is likely to be treated as a copy unless it is used for critique or makes an original contribution.\n\nFor a Promise Day vector, that rules out the common shortcut of downloading a pinky-promise illustration, changing pink to red and calling it yours. Drawing your own version from scratch is quicker than most people expect.\n\n## Build your own Promise Day vector from 5 shapes\n\nEach of these takes under ten minutes in Inkscape with the basic shape tools. Group each finished motif so you can scale it as one piece.\n\n### 1. The pinky hook\n\nDraw two rounded rectangles for little fingers, overlap their tips at about 45 degrees, and use Path, then Union, to merge the overlap. A thick, even stroke reads better at sticker size than a thin one.\n\n### 2. The geometric heart\n\nPlace two circles side by side and a square rotated 45 degrees below them, then union all three. It is a standard vector trick and gives a clean, symmetrical heart every time.\n\n### 3. The paper star\n\nUse the star tool with five corners and set the rounding to a small value so the points look folded rather than sharp. Duplicate it at three sizes for a scattered pattern.\n\n### 4. The promise jar\n\nDraw a tall rounded rectangle for the jar, a short wide one for the lid, and drop three or four stars inside. Lower the jar's fill opacity to about 30% so it looks like glass over the stars.\n\n### 5. The ribbon banner\n\nA long rectangle with two notched triangles at the ends holds a short line such as \"Pinky promise\". Convert the text to paths before you share the file so it looks the same on a computer without your font.\n\nIf you would rather start from your own photo, Inkscape's Path, then Trace Bitmap (Shift+Alt+B) turns it into paths using a tracer derived from Peter Selinger's Potrace library ([Inkscape tutorial: Tracing bitmaps](https://inkscape.org/doc/tutorials/tracing/tutorial-tracing.html)). The tutorial is frank that the tracer is not meant to produce an exact duplicate or a final product, only curves to work from.\n\n## Exporting: 3 print sizes at 300 dpi, and 1 for screens\n\nA vector has no fixed size until you export it, so decide where it is going first. At 300 dots per inch, an A6 card (105 × 148 mm) needs 1240 × 1748 pixels, an A5 card (148 × 210 mm) needs 1748 × 2480, and an A4 sheet (210 × 297 mm) needs 2480 × 3508.\n\nFor a printer, send the PDF or SVG itself, so it can print at full sharpness. For WhatsApp or Instagram, export a PNG at the size the post needs, because most chat apps send an SVG as a document rather than showing it as a picture.\n\n## From one SVG frame to an animated link: Promise Day's Normal, Premium and Ultra\n\nYour SVG is one frame. Turned into motion, the same motifs (a hooked pinky, a jar, a sky of stars) are roughly what SubhSandesh's three illustrated Promise Day pages animate, and they are made for couples, shared by link, not for shop windows.\n\n- [Promise Day](https://subhsandesh.in/happy-promise-day): in vector terms, three layers: a pinky swear on top, a promise jar beneath it, and at the base a love letter drawn up like stamp paper for your partner's signature.\n- [Promise Day ✦ Premium — The Pinky Promise Club](https://subhsandesh.in/happy-promise-day-premium): more artboards: a pinky hook to get in, paper stars lifted from a jar, club rules to sign, a bracelet being strung and your diary flipping open, then, timed to your song's chorus, a love lock clicking shut while each promise floats off as a lantern.\n- [Promise Day ✦ Ultra — The Promise Garden](https://subhsandesh.in/happy-promise-day-ultra): the most layered of the three: every promise a seed packet that goes into a window box, gets watered, has its worries pulled like weeds and its sun dragged across a year; when the last bud finally opens, your voice plays.\n\nA designer making stickers or a shop banner needs the vector, not a page. The pages are for one person sending one promise to another.\n\n## Selling a Promise Day design: 3 checks first\n\nIf your vector is going on mugs, cards or a marketplace, check the font licence covers embedding or commercial products, or convert the text to paths only if that licence allows it. Many free fonts permit this, but some \"free for personal use\" fonts do not.\n\nKeep every motif your own, with no brand logos or famous characters inside the design. Finally, save your working files with their dates; a dated source file with layers is the simplest proof that you drew it.",
+    "readingTime": 7,
+    "structuredData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "@id": "https://subhsandesh.in/blog/promise-day-vector#post",
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Vector graphics",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Vector_graphics",
+              "https://www.wikidata.org/wiki/Q170130"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "SVG",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/SVG",
+              "https://www.wikidata.org/wiki/Q2078"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Valentine's Week",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Valentine's_Week",
+              "https://www.wikidata.org/wiki/Q138309865"
+            ]
+          }
+        ],
+        "mentions": [
+          {
+            "@type": "Thing",
+            "name": "Inkscape",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Inkscape",
+              "https://www.wikidata.org/wiki/Q8041"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Creative Commons license",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Creative_Commons_license",
+              "https://www.wikidata.org/wiki/Q284742"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Potrace",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Potrace",
+              "https://www.wikidata.org/wiki/Q500753"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Encapsulated PostScript",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Encapsulated_PostScript",
+              "https://www.wikidata.org/wiki/Q1047541"
+            ]
+          }
+        ],
+        "citation": [
+          {
+            "@type": "CreativeWork",
+            "name": "Cornwall J, et al. (2025). Legal and ethical considerations around the use of existing illustrations to generate new illustrations in the anatomical sciences. Anatomical Sciences Education 18(3):289–300",
+            "url": "https://europepmc.org/article/PMC/PMC11908999",
+            "datePublished": "2025-03",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Wiley / American Association for Anatomy"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "W3C. Scalable Vector Graphics (SVG) 2, Candidate Recommendation Snapshot, 6 October 2026",
+            "url": "https://www.w3.org/TR/SVG2/",
+            "datePublished": "2026-10-06",
+            "publisher": {
+              "@type": "Organization",
+              "name": "World Wide Web Consortium"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Inkscape tutorial: Tracing bitmaps",
+            "url": "https://inkscape.org/doc/tutorials/tracing/tutorial-tracing.html",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Inkscape Project"
+            }
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "name": "5 shapes for a Promise Day vector",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "The pinky hook"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "The geometric heart"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "The paper star"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "The promise jar"
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "name": "The ribbon banner"
+          }
+        ]
+      }
+    ]
+  },
+  "batchMeta": {
+    "keyword": "promise day vector",
+    "anchorKeyword": "promise day vector",
+    "angle": "Wins by being the only result for 'promise day vector' that explains which formats are true vectors, how stock licences work, and why recolouring or tracing still copies (Cornwall et al. 2025), then gives a five-shape kit to draw an original in Inkscape, with print export sizes.",
+    "categorySlug": "valentines-day",
+    "templateUrls": [
+      "https://subhsandesh.in/happy-promise-day",
+      "https://subhsandesh.in/happy-promise-day-premium",
+      "https://subhsandesh.in/happy-promise-day-ultra"
+    ],
+    "factsUsed": [],
+    "sources": [
+      {
+        "url": "https://europepmc.org/article/PMC/PMC11908999",
+        "stat": "Full text read 25 Dec 2026. Cornwall J, White R, Pennefather P, Hildebrandt S, Gregory J, Smith HF, Organ J, Krebs C. Anatomical Sciences Education 2025;18(3):289–300 (Wiley, open access). Six CC licences, all require attribution; ND prohibits adaptations; CC licences can only be asserted by the copyright owner. No 'bright-line' rules such as '10% difference between illustrations'. Fig 1: recoloured, flipped, placed into another image, traced, part used = not substantively different. Not used in any other post (grep 25 Dec 2026).",
+        "publishedDate": "2025-03"
+      },
+      {
+        "url": "https://www.w3.org/TR/SVG2/",
+        "stat": "Read 25 Dec 2026: W3C Candidate Recommendation Snapshot 06 October 2026. 'SVG is a language based on XML for describing two-dimensional vector and mixed vector/raster graphics. SVG content is stylable, scalable to different display resolutions'; three types of graphic objects: vector graphic shapes, images and text. Standard (cap-exempt).",
+        "publishedDate": "2026-10-06"
+      },
+      {
+        "url": "https://inkscape.org/doc/tutorials/tracing/tutorial-tracing.html",
+        "stat": "Read 25 Dec 2026: Path⇒Trace Bitmap (Shift+Alt+B); 'the Tracer's purpose is not to reproduce an exact duplicate of the original image; nor is it intended to produce a final product'; tracer derived from the original Potrace library by Peter Selinger; five filter options."
+      }
+    ],
+    "serp": {
+      "date": "2026-12-25",
+      "method": "serp-ddg.mjs not retried (connect timeout earlier this session). One WebSearch 'promise day vector India' (US index). Firecrawl not used. No stock-image sites appeared in this index.",
+      "top10": [
+        "giftstoindia24x7.com Promise Day (gift listing)",
+        "interflora.in Promise Day (gift listing)",
+        "pmindia.gov.in (off-intent)",
+        "indembassyseoul.gov.in film PDF (off-intent)",
+        "competitiveness.in (off-intent)",
+        "static.pib.gov.in PDF (off-intent)",
+        "narendramodi.in (off-intent)",
+        "freepressjournal.in What is Promise Day (explainer)",
+        "dmifinance.in GDP PDF (off-intent)",
+        "indemb-oman.gov.in India Perspectives (off-intent)"
+      ],
+      "readInFull": [
+        "freepressjournal.in (~522 words): meaning and significance; says Valentine's Week 'consists of seven days' (it runs eight, 7–14 Feb); no images or vectors.",
+        "interflora.in (~502 words, 96 images): gift listing headed 'Promise Day 2022', significance blurb; no vectors.",
+        "giftstoindia24x7.com (~447 words, 85 images): gift listing with 'When is Promise Day in 2025?'; no vectors.",
+        "Remaining 7: government, finance and policy pages unrelated to Promise Day (off-intent, not read)."
+      ],
+      "whyTheyRank": "In the US index the phrase has no design-intent pages; gift retailers rank on 'promise day' and policy pages on 'India'. In India, stock-image hubs (competitors) likely rank but were not visible in this index.",
+      "whereTheyLag": "Of the 10 seen on 25 Dec 2026: 0 offer a vector, explain a file format or a licence; 2 print stale years (2022, 2025); 1 miscounts Valentine Week as seven days; 7 are off-intent.",
+      "weakCount": "10 of 10 weak for the vector/licensing intent."
+    },
+    "structuralLimitations": [
+      "facts.md has no design or Promise Day data; factsUsed = 0 (brief: never force facts).",
+      "Cornwall et al. (2025) review copyright for anatomical illustrations across jurisdictions (US, Canada, Berne), not Indian law or greeting-card vectors; the post applies its reproduction examples by analogy and says it is a review of illustration copyright.",
+      "The format table's 'free app' column (Inkscape, Ghostscript for EPS, PDF-compatible AI files) reflects common practice and was not verified against a single fetched page; SVG properties are from the W3C spec.",
+      "India SERP not visible: the US index showed no stock-image sites, which likely dominate the India results; they are competitors and would not be cited anyway.",
+      "No sibling or earlier Valentine-week post targets vectors; nearest are text-png posts (W3C PNG-3, compositing, OFL, Porter-Duff) and cartoon posts (Inkscape about page, CC BY page). None of their sources or points reused; Inkscape is cited here for Trace Bitmap only.",
+      "Phase 8 (25 Dec 2026): the dated-SERP H2 was folded into one intro sentence so the cluster does not carry two \"what the search showed\" sections (cartoon keeps its own); Cornwall et al. claims re-verified in full text: the five edits are stated as infringing (\"copyright is violated if … recolored, flipped, placed into another image, traced, or used in part\"), not as \"commonly reproduced in published work\"; \"cropped\" corrected to \"used only part of it\"; added the review's point that a CC work can still be infringed by uses its licence does not allow. Template H2 renamed out of the cluster's shared \"3 Promise Day pages\" pattern; \"pinky hook at the door\" (not in template-spec) removed."
+    ],
+    "auditReport": {
+      "passed": [
+        "The post contains at least one claim none of the top 5 pages make",
+        "The angle statement is honestly answerable: \"wins by being the only post that ___\"",
+        "No section closely mirrors a competitor page's structure or framing",
+        "Direct answer in the first 150 words, before any context-setting",
+        "Every H2 section answerable standalone in 2–3 sentences",
+        "Paragraphs 2–3 sentences throughout",
+        "At least one specific number, date, price or named source per H2 section",
+        "One comparison table with real values, 3–5 rows",
+        "FAQ with 8–12 naturally phrased questions",
+        "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
+        "H2s map to the fan-out sub-queries identified in Phase 2",
+        "Target keyword in H1, metaTitle, slug, and first 100 words",
+        "metaTitle 50–60 characters, exact keyword in the first five words (hard cap 70)",
+        "metaTitle differs from the H1, uses one separator, and carries a differentiator no competitor could claim",
+        "No banned booster in metaTitle (Best, Top, Ultimate, Complete Guide, Everything You Need to Know)",
+        "No year-stamp on an evergreen title; no brand suffix; one keyword only",
+        "metaDescription 150–160 characters (hard cap 170)",
+        "metaDescription leads with the answer, carries the keyword near the start and at least one number, and has no CTA cliché",
+        "excerpt under 300 characters",
+        "Exactly one H1; no skipped heading levels",
+        "1,500–1,800 words in contentMarkdown excluding FAQs, no padding",
+        "Slug short, hyphenated, lowercase, no stop words",
+        "Slug is not already taken in Strapi",
+        "3–6 outbound links, all fetched and verified to contain the cited fact",
+        "Every outbound fact passes the \"would it stay without the link\" test",
+        "Zero competitor links",
+        "Wikipedia links: 0–2, entities only",
+        "2–4 internal links with descriptive anchor text, placed after value is established",
+        "Every internal link is a real URL from TEMPLATE_LINKS",
+        "At least 2 sources pass the **subject test** — about siblings / ritual / distance / the language / the platform behaviour, not merely about India or the internet",
+        "At least 1 of those is peer-reviewed or scholarly, and open-access",
+        "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
+        "At most 1 generic context statistic (PIB / TRAI / Census / MEA)",
+        "No source URL appears in more than 2 posts in this batch; no domain in more than 3. **One exception: the date/festival reference** (e.g. a panchang for the festival date and muhurat). Every post in a festival batch may verify the same date — that is a fact-check, not a citation, and it has no cap. It only earns a place in `citation` where the post actually states the time; a post that merely mentions the date keeps it out of `sources` and `citation` entirely.",
+        "Any paywalled citation records that only the abstract was read",
+        "No figure, chart, table or substantial passage reproduced from a source",
+        "Sources list with publication dates, omitted where the source publishes none",
+        "At least one section naming a downside, limit, or case where SubhSandesh loses",
+        "keyTakeaways present, 3–5 bullets, each standalone with a number where possible",
+        "structuredData contains no type the renderer already builds, except an @id-matched enrichment block on <canonicalURL>#post",
+        "The enrichment block carries citation mirroring batchMeta.sources one-to-one, plus about and mentions",
+        "Every sameAs in about/mentions verified against the Wikipedia API with its Wikidata QID paired",
+        "An ItemList is present if the body ranks or numbers things, mirroring the H3s in the same order",
+        "No AggregateRating, Review or HowTo anywhere in structuredData",
+        "article.faqs drives the FAQPage the renderer builds, and matches it exactly",
+        "categorySlug matches a real Strapi category slug",
+        "templateUrls all exist in TEMPLATE_LINKS",
+        "Batch JSON validates against references/article-json-schema.md"
+      ],
+      "failed": [
+        {
+          "item": "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
+          "why": "Structural: facts.md has no design, vector or Promise Day data; forcing platform-wide figures would be a defect per the brief. Closes if SubhSandesh records Promise Day usage."
+        },
+        {
+          "item": "At least one table column uses first-party data",
+          "why": "Structural: the format table compares file formats; no first-party data applies."
+        }
+      ],
+      "honestAssessment": "The visible top 10 has no design content; the India SERP is likely stock-image hubs offering files without explanation. This page is the only one explaining true vector formats, licence labels and why recolouring or tracing still copies art (from a 2025 open-access review), with a do-it-yourself kit and print sizes, so it could be cited for \"can I edit or sell a free Promise Day vector\". It offers no downloadable files and no first-party data, which limits how many searchers it satisfies."
+    },
+    "generatedAt": "2026-12-24T20:05:35.000Z"
+  }
+}

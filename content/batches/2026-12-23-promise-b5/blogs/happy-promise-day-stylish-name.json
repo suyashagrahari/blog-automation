@@ -1,0 +1,313 @@
+{
+  "kind": "blog-automation/batch-blog",
+  "version": 1,
+  "article": {
+    "title": "Happy Promise Day Stylish Name: What the Fancy Letters Really Are, and a Safer Way to Style a Name",
+    "slug": "happy-promise-day-stylish-name",
+    "excerpt": "Stylish-name generators swap every letter for Unicode maths symbols, which Unicode says should not be used for styling. Where ꧁ ꧂ and ღ come from, what screen-reader users said about decorated names, and six safer patterns.",
+    "metaTitle": "Happy Promise Day Stylish Name: 6 Patterns That Read Right",
+    "metaDescription": "Happy Promise Day stylish name text swaps all 15 letters for maths symbols Unicode says are not for styling. Where ꧁꧂ and ღ come from, plus 6 safer patterns.",
+    "keywords": "happy promise day stylish name, promise day stylish name, stylish name for promise day, fancy name text promise day, promise day name style",
+    "canonicalURL": "https://subhsandesh.in/blog/happy-promise-day-stylish-name",
+    "ogType": "article",
+    "tags": [
+      "promise day",
+      "stylish name",
+      "unicode",
+      "accessibility",
+      "valentine week"
+    ],
+    "keyTakeaways": [
+      "Generators replace all 15 letters of \"Happy Promise Day\" with maths symbols; the script style also borrows ℋ, ℴ and ℯ from Unicode's older Letterlike Symbols block.",
+      "Unicode 17.0, chapter 22: maths alphanumeric characters \"should not be used to represent styling of nonmathematical text\".",
+      "Popular decorations come from other scripts: ꧁ ꧂ are Javanese punctuation, ༺ ༻ are Tibetan marks and ღ is the Georgian letter ghan.",
+      "In a CHI 2020 study (58 surveyed, 11 interviewed), visually impaired users flagged emoji-decorated usernames; the authors advise putting decoration at the end, if at all. Maths-letter names were not tested.",
+      "Unicode's security standard UTS #39 (27 August 2026) says mathematical letter-like symbols can be blocked in identifiers, so keep the name plain and style around it."
+    ],
+    "faqs": [
+      {
+        "question": "How do I write a stylish name for Happy Promise Day?",
+        "answer": "Keep the name in plain letters and add one symbol after it, such as \"Meher ∞\" or \"Happy Promise Day, Kabir ♡\". If you want fancy lettering, put it in an image and type the name in the caption."
+      },
+      {
+        "question": "Are stylish name generators real fonts?",
+        "answer": "No. They replace each letter with a look-alike character, mostly from Unicode's Mathematical Alphanumeric Symbols block. The text looks styled but is no longer made of ordinary letters."
+      },
+      {
+        "question": "Why does Unicode say not to use maths letters for names?",
+        "answer": "Chapter 22 of the Unicode Standard says characters from the Mathematical Alphanumeric Symbols block should not be used to represent styling of nonmathematical text. They exist for formulas, where a bold and an italic letter mean different things."
+      },
+      {
+        "question": "What are the ꧁ ꧂ symbols around stylish names?",
+        "answer": "Unicode names them JAVANESE LEFT RERENGGAN and JAVANESE RIGHT RERENGGAN: they are punctuation marks from the Javanese script, borrowed as decoration."
+      },
+      {
+        "question": "Is ღ a heart symbol?",
+        "answer": "No. ღ is GEORGIAN LETTER GHAN, a lowercase letter of the Georgian alphabet. It looks like a curly heart, which is why stylish-name generators use it."
+      },
+      {
+        "question": "Can a screen reader read a stylish name?",
+        "answer": "Not reliably. Screen-reader users in a 2020 CHI study described emoji-decorated usernames as a barrier; maths-letter names were not tested there, and whether they are read as a name, as symbol names or skipped depends on the software."
+      },
+      {
+        "question": "Will Instagram or WhatsApp accept a stylish name?",
+        "answer": "It varies. Unicode's security standard recommends restricting mathematical letter-like symbols in identifiers and says they can be blocked, so a platform may refuse, convert or later reject a styled name."
+      },
+      {
+        "question": "Can people find me if my name is in fancy text?",
+        "answer": "Usually not by typing your ordinary name, because 𝓜𝓮𝓱𝓮𝓻 and Meher are different characters. Paste the styled name into your own phone's search first to see."
+      },
+      {
+        "question": "Is a stylish name fine in a private chat?",
+        "answer": "Mostly, if your partner is sighted and their phone is up to date. Keep the decoration after the name and the name itself in plain letters, so it still reads correctly in notifications and search."
+      },
+      {
+        "question": "When should I post a stylish-name status for Promise Day?",
+        "answer": "Early on Thursday 11 February 2027, before work: Promise Day is a working day and not a holiday anywhere, so a status posted at night may go unseen."
+      }
+    ],
+    "coverImageQuery": "name written with decorative symbols on phone screen",
+    "coverImagePrompt": "A hand holding a smartphone over a pastel desk; the screen shows an unbranded chat with a short plain-text name followed by a small infinity symbol, and beside the phone a paper card with an elegant hand-lettered heading. Soft daylight, shallow depth of field, clean space on the right for a title, 16:9. No other legible text except a small subtle \"subhsandesh.in\" watermark bottom-right.",
+    "contentMarkdown": "# Happy Promise Day Stylish Name: What the Fancy Letters Really Are, and a Safer Way to Style a Name\n\nA happy promise day stylish name is usually made by a generator that swaps each letter of a name for a look-alike character from Unicode's mathematical alphabets, then adds decorations such as ꧁ ꧂ or ♡. It looks like a new font, but the letters stop being letters: the Unicode Standard says these maths characters \"should not be used to represent styling of nonmathematical text\". Search boxes, screen readers and some username fields treat them as symbols.\n\nThe safer way to style a name is to keep the name itself in plain letters and decorate around it, with one symbol placed after the name, or to put the fancy lettering in an image. Below: what a generator really does to \"Happy Promise Day\", where the popular decorations come from, what visually impaired users told researchers about emoji-decorated usernames, and six patterns to copy for Thursday 11 February 2027.\n\n## What a generator does to \"Happy Promise Day\": 15 letters, 0 left ordinary\n\nThe phrase has 15 letters, and every common \"stylish\" setting replaces all 15. Most come from Unicode's Mathematical Alphanumeric Symbols block (U+1D400 to U+1D7FF), but a few styles reach into an older block as well, which the table counts.\n\n| Style | How \"Happy Promise Day\" looks | Letters borrowed from the Letterlike Symbols block | Ordinary letters left |\n|---|---|---|---|\n| Bold | 𝐇𝐚𝐩𝐩𝐲 𝐏𝐫𝐨𝐦𝐢𝐬𝐞 𝐃𝐚𝐲 | 0 | 0 of 15 |\n| Script | ℋ𝒶𝓅𝓅𝓎 𝒫𝓇ℴ𝓂𝒾𝓈ℯ 𝒟𝒶𝓎 | 3 (ℋ, ℴ, ℯ) | 0 of 15 |\n| Bold script | 𝓗𝓪𝓹𝓹𝔂 𝓟𝓻𝓸𝓶𝓲𝓼𝓮 𝓓𝓪𝔂 | 0 | 0 of 15 |\n| Fraktur (gothic) | ℌ𝔞𝔭𝔭𝔶 𝔓𝔯𝔬𝔪𝔦𝔰𝔢 𝔇𝔞𝔶 | 1 (ℌ) | 0 of 15 |\n| Double-struck | ℍ𝕒𝕡𝕡𝕪 ℙ𝕣𝕠𝕞𝕚𝕤𝕖 𝔻𝕒𝕪 | 2 (ℍ, ℙ) | 0 of 15 |\n\nThe borrowed letters explain a small oddity you may have noticed. Unicode's Symbols chapter says 24 double-struck, italic, Fraktur and script characters already existed in the Letterlike Symbols block, so \"holes\" were left in the maths alphabets where they would have gone ([Unicode 17.0, chapter 22](https://www.unicode.org/versions/Unicode17.0.0/core-spec/chapter-22/)). A script H in a stylish name is therefore U+210B, from a different block than the letters beside it, and a font can draw it in a slightly different design.\n\n## Unicode's own rule on maths letters: 1 sentence every generator ignores\n\nThe same chapter is blunt about what these characters are for. The maths alphabets exist because a bold x and an italic x mean different things in a formula, and characters from that block \"should not be used to represent styling of nonmathematical text\".\n\nThat rule is not about taste. Software that follows the standard is entitled to treat 𝓜𝓮𝓱𝓮𝓻 as a string of maths symbols, not as the name Meher, which is what the next three sections show in practice.\n\n## Decorations borrow from 4 writing systems: Javanese, Georgian, Tibetan and card suits\n\nThe brackets and hearts that frame stylish names are rarely what they seem. Unicode's character database lists ꧁ and ꧂ as JAVANESE LEFT RERENGGAN and JAVANESE RIGHT RERENGGAN, punctuation from the Javanese script, and ༺ ༻ as TIBETAN MARK GUG RTAGS GYON and GYAS ([UnicodeData.txt, Unicode 17.0](https://www.unicode.org/Public/17.0.0/ucd/UnicodeData.txt)).\n\nThe curly \"heart\" ღ is the most surprising: it is GEORGIAN LETTER GHAN, an ordinary lowercase letter of the Georgian alphabet. ♡ is WHITE HEART SUIT, the playing-card symbol, which at least is a symbol rather than another language's letter.\n\nNone of this makes them forbidden. It does mean a decorated name like ꧁ღMeherღ꧂ mixes three scripts and a name, and every program that reads it, from a search index to a screen reader, has to decide what to do with characters borrowed from Java and Georgia.\n\n## What 58 visually impaired people and 11 screen-reader users said about emoji-decorated usernames\n\nIn a CHI 2020 study, Garreth Tigwell, Benjamin Gorman and Rachel Menzies surveyed 58 visually impaired people and interviewed 11 screen-reader users about emoji and decorative symbols ([Emoji Accessibility for Visually Impaired People, author copy](https://eprints.bournemouth.ac.uk/33854/1/tigwell-gorman-menzies-CHI2020.pdf)). Decorative emoji in usernames came up as a specific problem, because a screen reader can announce every one of them before it reaches the person's name.\n\nOne participant described feeling \"shut out of content or a conversation solely because of a text decoration trend\". The authors' recommendation is direct: avoid emoji in usernames, and at a minimum put them at the end, so a listener can skip past once they know who is speaking.\n\nThe study looked at decorative emoji, not maths letters, and its 11 interviewees are a small group. Only part of its advice carries over to stylish names: decoration placed before a name delays it. How a screen reader handles a maths-letter name such as 𝓜𝓮𝓱𝓮𝓻 was not tested there and depends on the software.\n\n## Why a platform may block it: Unicode's security standard of 27 August 2026\n\nLook-alike letters are also a security problem, because 𝐏𝐚𝐲𝐏𝐚𝐥 can imitate a real account. Unicode's security standard, UTS #39 (version 18.0, dated 27 August 2026), lists \"mathematical letter-like symbols\" among characters recommended as Restricted in identifiers, and says such characters \"can be blocked to further reduce the possibilities for visual confusion\" ([UTS #39: Unicode Security Mechanisms](https://www.unicode.org/reports/tr39/)).\n\nThis is why some apps refuse a styled username, quietly convert it, or show a warning. A display name may accept it today and reject it after an update, so do not build a Promise Day surprise around one platform accepting your styled text.\n\n## 6 safer stylish-name patterns for Promise Day\n\nThese keep the name in plain letters, put any decoration after it, and use at most one or two symbols. Swap in the real name; each pattern works in a chat, a status or a caption.\n\n1. **Name, then one symbol:** Meher ∞\n2. **Greeting in plain words, decoration last:** Happy Promise Day, Kabir ♡\n3. **A promise label after the name:** Tara · promise kept ✦\n4. **Two names, one joining symbol:** Ishaan ∞ Noor\n5. **Date as decoration:** Aarav, 11·02·2027 ♡\n6. **The styled words in an image, the name typed in the caption:** design \"Happy Promise Day\" in a script font on the image, then write \"For Zoya\" as ordinary text underneath.\n\nPattern 6 gives you the look of a stylish name without the cost. The image can carry any lettering you like, from a script face to hand-drawn letters, while the typed caption stays readable to search, screen readers and the person whose name it is. Add a short image description if the app offers one, so the styled words are not lost to anyone listening.\n\n## 4 places a styled name can break\n\nA styled name behaves differently depending on where you paste it. Check the place before you commit to one, because the same string can work in a chat and fail in a bio.\n\n- **A private chat:** displays on most current phones; a screen reader may read symbol names or skip characters.\n- **Instagram or WhatsApp bio, display name:** may be accepted, refused or converted, given the restriction guidance above.\n- **Search:** someone searching \"Meher\" is unlikely to find 𝓜𝓮𝓱𝓮𝓻, because the characters are different code points.\n- **A printed card:** irrelevant, since paper has fonts, not code points; use a real script typeface instead.\n\n## Putting the name inside a page: SubhSandesh's 3 Promise Day templates\n\nIf the point of a stylish name is to make someone feel singled out, a page they open does more than lettering. SubhSandesh's Promise Day pages carry your words in an activity; type the name in plain letters in your message so it reads the same on every phone.\n\n[Promise Day](https://subhsandesh.in/happy-promise-day) runs in three beats. First the two of you swear on little fingers, next a jar gives up your promises one at a time, and last comes a love letter they sign the way one signs stamp paper; a name typed plainly there reads exactly as you wrote it.\n\n[Promise Day ✦ Premium — The Pinky Promise Club](https://subhsandesh.in/happy-promise-day-premium) is built around the idea of a club. Membership starts with a pinky hook, the promises are tucked inside paper stars in a jar, the rules need their signature, and then come the bracelet and your diary. Save your best song for it, since the chorus is when the love lock fastens and every promise rises like a lantern.\n\n[Promise Day ✦ Ultra — The Promise Garden](https://subhsandesh.in/happy-promise-day-ultra) grows each promise from a seed packet. In a window box your partner sows and waters them, tugs out the worries, wheels the sun across a year, and the final bud unfolds to your voice.\n\nThe template descriptions do not mention a styled-name or font option, so the decoration has to live in your own words or images. For a quick Promise Day status, pattern 1 or 2 above is all you need.\n\n## The 5-second paste test before you send\n\nPaste your styled name into your phone's contacts or chat search. If the search cannot find the person by that name, neither can anyone else's phone, and a screen reader may not read it as a name either.\n\nIf it fails, move the styling to an image or cut it back to one symbol after the plain name. Repeat the test on a second phone if you can, since an older handset may lack the fonts for some decorations. The name is the one part of a Promise Day message that should never need decoding.\n",
+    "readingTime": 7,
+    "structuredData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "@id": "https://subhsandesh.in/blog/happy-promise-day-stylish-name#post",
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Mathematical Alphanumeric Symbols",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Mathematical_Alphanumeric_Symbols",
+              "https://www.wikidata.org/wiki/Q1421761"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Promise",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Promise",
+              "https://www.wikidata.org/wiki/Q1425577"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Valentine's Week",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Valentine's_Week",
+              "https://www.wikidata.org/wiki/Q138309865"
+            ]
+          }
+        ],
+        "mentions": [
+          {
+            "@type": "Thing",
+            "name": "Unicode",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Unicode",
+              "https://www.wikidata.org/wiki/Q8819"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Screen reader",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Screen_reader",
+              "https://www.wikidata.org/wiki/Q1328864"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Emoji",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Emoji",
+              "https://www.wikidata.org/wiki/Q1049294"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Pinky swear",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Pinky_swear",
+              "https://www.wikidata.org/wiki/Q899501"
+            ]
+          }
+        ],
+        "citation": [
+          {
+            "@type": "CreativeWork",
+            "name": "The Unicode Standard, Version 17.0 — Chapter 22: Symbols (22.2 Letterlike Symbols; Mathematical Alphanumeric Symbols)",
+            "url": "https://www.unicode.org/versions/Unicode17.0.0/core-spec/chapter-22/",
+            "datePublished": "2025-09",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Unicode Consortium"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "UnicodeData.txt, Unicode 17.0.0",
+            "url": "https://www.unicode.org/Public/17.0.0/ucd/UnicodeData.txt",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Unicode Consortium"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Tigwell GW, Gorman BM, Menzies R (2020). Emoji Accessibility for Visually Impaired People. CHI '20, Honolulu. doi:10.1145/3313831.3376267 (author copy, Bournemouth University eprints)",
+            "url": "https://eprints.bournemouth.ac.uk/33854/1/tigwell-gorman-menzies-CHI2020.pdf",
+            "datePublished": "2020-04-25",
+            "publisher": {
+              "@type": "Organization",
+              "name": "ACM (author copy: Bournemouth University)"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Unicode Technical Standard #39: Unicode Security Mechanisms, Version 18.0.0 (Revision 34)",
+            "url": "https://www.unicode.org/reports/tr39/",
+            "datePublished": "2026-08-27",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Unicode Consortium"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "batchMeta": {
+    "keyword": "happy promise day stylish name",
+    "anchorKeyword": "happy promise day stylish name",
+    "angle": "Wins by being the only result for \"happy promise day stylish name\" that shows exactly what a generator does to the phrase (all 15 letters replaced, with Letterlike \"holes\"), quotes Unicode's own rule against using maths letters for styling, traces the popular decorations to Javanese, Tibetan and Georgian characters, grounds the accessibility cost in a peer-reviewed CHI 2020 study of decorated usernames, and gives six patterns that keep the name readable — where the US top 10 is wish lists and stylish-name app pages.",
+    "categorySlug": "valentines-day",
+    "templateUrls": [
+      "https://subhsandesh.in/happy-promise-day",
+      "https://subhsandesh.in/happy-promise-day-premium",
+      "https://subhsandesh.in/happy-promise-day-ultra"
+    ],
+    "factsUsed": [],
+    "sources": [
+      {
+        "url": "https://www.unicode.org/versions/Unicode17.0.0/core-spec/chapter-22/",
+        "stat": "Read 24 Dec 2026: \"There are 24 double-struck, italic, Fraktur, and script characters that already exist in the Letterlike Symbols block (U+2100..U+214F)… corresponding holes have been left in the mathematical alphabets.\" and \"Characters from the Mathematical Alphanumeric symbols block should not be used to represent styling of nonmathematical text.\" Chapter 22 not used for this point in any earlier Valentine-week post (chocolate-day-stylish-name used UAX #15 and the U1D400 chart).",
+        "publishedDate": "2025-09"
+      },
+      {
+        "url": "https://www.unicode.org/Public/17.0.0/ucd/UnicodeData.txt",
+        "stat": "Read 24 Dec 2026: A9C1 JAVANESE LEFT RERENGGAN (Po); A9C2 JAVANESE RIGHT RERENGGAN (Po); 0F3A TIBETAN MARK GUG RTAGS GYON (Ps); 0F3B TIBETAN MARK GUG RTAGS GYAS (Pe); 10E6 GEORGIAN LETTER GHAN (Ll); 2661 WHITE HEART SUIT (So); 210B SCRIPT CAPITAL H; 2134 SCRIPT SMALL O; 212F SCRIPT SMALL E; 210C BLACK-LETTER CAPITAL H; 210D DOUBLE-STRUCK CAPITAL H; 2119 DOUBLE-STRUCK CAPITAL P. Reference file (cap-exempt); earlier posts used it for other characters."
+      },
+      {
+        "url": "https://eprints.bournemouth.ac.uk/33854/1/tigwell-gorman-menzies-CHI2020.pdf",
+        "stat": "Full text read 24 Dec 2026. Online survey of 58 visually impaired participants + 11 semi-structured interviews with screen-reader users. Decorative emoji in usernames caused challenges; P6: \"shut out of content or a conversation solely because of a text decoration trend\"; recommendation: \"Emoji in usernames (such as on Twitter) should be avoided. At a minimum, consider placing emoji at the end of your username\". Peer-reviewed CHI paper, green OA. Used in 4 earlier posts for other points (none for usernames/decorated names).",
+        "publishedDate": "2020-04-25"
+      },
+      {
+        "url": "https://www.unicode.org/reports/tr39/",
+        "stat": "Read 24 Dec 2026: Restricted characters \"can be blocked to further reduce the possibilities for visual confusion. They include… characters only used in specialized fields, such as liturgical characters, phonetic letters, and mathematical letter-like symbols\". Version 18.0.0 dated 2026-08-27; mixed-script confusable example \"paypal\" with Cyrillic а.",
+        "publishedDate": "2026-08-27"
+      }
+    ],
+    "serp": {
+      "date": "2026-12-24",
+      "method": "serp-ddg.mjs parsed nothing earlier this session (row 11); not retried. One WebSearch \"happy promise day stylish name India\" (US index); the tool ran two passes and returned a wishes set and a stylish-name app set. Firecrawl not used.",
+      "top10": [
+        "indiatvnews.com Happy Promise Day 2025 wishes",
+        "indiatvnews.com Valentine Week topic page",
+        "indiatvnews.com Happy Promise Day 2026 quotes",
+        "dwsjewellery.com blog: meaningful promises (jeweller)",
+        "newsable.asianetnews.com Promise Day 2022 five promises",
+        "apps.apple.com Stylish Name Generator (in)",
+        "apps.apple.com Nickname Generator: Fancy Text",
+        "programminginsider.com Stylish Names: the ultimate guide (2026)",
+        "chrome.google.com web store stylish-name extension",
+        "stylish-names.com news"
+      ],
+      "readInFull": [
+        "indiatvnews 2025 wishes: five wishes, image and status lines; no name styling.",
+        "indiatvnews 2026 quotes: Hinglish/English lines; no name styling.",
+        "apps.apple.com Stylish Name Generator (in store): ₹299 app; description lists \"Unicode fancy letters\", \"calligraphy fonts\", \"cursive fonts\"; no accessibility or platform caveats.",
+        "programminginsider Stylish Names guide (29 Jun 2026): explains Unicode fonts, symbols ★ ✦ ♛ ✿ ꧁ ꧂, emoji decorations, letter substitutions; promotes a generator; no mention of screen readers, search or Unicode guidance.",
+        "sundayguardianlive Promise Day 2026 (wishes; read as the next on-intent page): no name styling; unsourced survey claim."
+      ],
+      "whyTheyRank": "News domains rank on \"happy promise day\"; app-store and generator pages rank on \"stylish name\". No page joins the two intents.",
+      "whereTheyLag": "Of the 10 seen on 24 Dec 2026, 0 explain what stylish-name characters are, 0 cite Unicode, 0 mention screen readers, search or username blocking, 0 trace ꧁ ꧂ or ღ to their scripts; one is a jeweller blog and three are app or extension listings.",
+      "weakCount": "10 of 10 weak for the combined intent (wish lists, listings, a generator promo)."
+    },
+    "structuralLimitations": [
+      "facts.md has no name-styling or Promise Day data; factsUsed = 0 (brief: never force facts).",
+      "Tigwell et al. studied decorative emoji (including emoji in usernames), not maths-letter names, with 11 interviewees; at Phase 8 review the post was reworded to apply only the 'decoration after the name' advice and to say maths-letter names were not tested. Quotes re-checked against the Bournemouth eprint PDF on 24 Dec 2026.",
+      "No screen-reader listening test was run (happy-kiss-day-font-style did one); behaviour is described with hedges from the sources rather than measured.",
+      "Platform behaviour (Instagram/WhatsApp acceptance of styled names) was not tested; the post cites UTS #39 guidance and words platform behaviour conditionally.",
+      "Twins and priorOverlap checked: chocolate-day-stylish-name (chocolate-b5) used UAX #15/NFKC, U1D400 chart, PMC13295811 and WCAG images-of-text, a bytes column and 12 lines; none reused, no bytes column, no NFKC section. promise-b1/promise-day-wishes-name owns name-led wishes; this post offers display patterns, not wishes, and uses none of its sources (PMC4429924, PMC4971049, PMC10885827). The sibling font-style post mentions generator text in two sentences only.",
+      "SERP shares 2 URLs (both indiatvnews pages) with the sister font-style, calligraphy and cursive rows; the sub-intent here is name styling."
+    ],
+    "auditReport": {
+      "passed": [
+        "The post contains at least one claim none of the top 5 pages make",
+        "The angle statement is honestly answerable: \"wins by being the only post that ___\"",
+        "No section closely mirrors a competitor page's structure or framing",
+        "Direct answer in the first 150 words, before any context-setting",
+        "Every H2 section answerable standalone in 2–3 sentences",
+        "Paragraphs 2–3 sentences throughout",
+        "At least one specific number, date, price or named source per H2 section",
+        "One comparison table with real values, 3–5 rows",
+        "FAQ with 8–12 naturally phrased questions",
+        "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
+        "H2s map to the fan-out sub-queries identified in Phase 2",
+        "Target keyword in H1, metaTitle, slug, and first 100 words",
+        "metaTitle 50–60 characters, exact keyword in the first five words (hard cap 70)",
+        "metaTitle differs from the H1, uses one separator, and carries a differentiator no competitor could claim",
+        "No banned booster in metaTitle (Best, Top, Ultimate, Complete Guide, Everything You Need to Know)",
+        "No year-stamp on an evergreen title; no brand suffix; one keyword only",
+        "metaDescription 150–160 characters (hard cap 170)",
+        "metaDescription leads with the answer, carries the keyword near the start and at least one number, and has no CTA cliché",
+        "excerpt under 300 characters",
+        "Exactly one H1; no skipped heading levels",
+        "1,500–1,800 words in contentMarkdown excluding FAQs, no padding",
+        "Slug short, hyphenated, lowercase, no stop words",
+        "Slug is not already taken in Strapi",
+        "3–6 outbound links, all fetched and verified to contain the cited fact",
+        "Every outbound fact passes the \"would it stay without the link\" test",
+        "Zero competitor links",
+        "Wikipedia links: 0–2, entities only",
+        "2–4 internal links with descriptive anchor text, placed after value is established",
+        "Every internal link is a real URL from TEMPLATE_LINKS",
+        "At least 2 sources pass the **subject test** — about siblings / ritual / distance / the language / the platform behaviour, not merely about India or the internet",
+        "At least 1 of those is peer-reviewed or scholarly, and open-access",
+        "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
+        "At most 1 generic context statistic (PIB / TRAI / Census / MEA)",
+        "No source URL appears in more than 2 posts in this batch; no domain in more than 3. **One exception: the date/festival reference** (e.g. a panchang for the festival date and muhurat). Every post in a festival batch may verify the same date — that is a fact-check, not a citation, and it has no cap. It only earns a place in `citation` where the post actually states the time; a post that merely mentions the date keeps it out of `sources` and `citation` entirely.",
+        "Any paywalled citation records that only the abstract was read",
+        "No figure, chart, table or substantial passage reproduced from a source",
+        "Sources list with publication dates, omitted where the source publishes none",
+        "At least one section naming a downside, limit, or case where SubhSandesh loses",
+        "keyTakeaways present, 3–5 bullets, each standalone with a number where possible",
+        "structuredData contains no type the renderer already builds, except an @id-matched enrichment block on <canonicalURL>#post",
+        "The enrichment block carries citation mirroring batchMeta.sources one-to-one, plus about and mentions",
+        "Every sameAs in about/mentions verified against the Wikipedia API with its Wikidata QID paired",
+        "An ItemList is present if the body ranks or numbers things, mirroring the H3s in the same order",
+        "No AggregateRating, Review or HowTo anywhere in structuredData",
+        "article.faqs drives the FAQPage the renderer builds, and matches it exactly",
+        "categorySlug matches a real Strapi category slug",
+        "templateUrls all exist in TEMPLATE_LINKS",
+        "Batch JSON validates against references/article-json-schema.md"
+      ],
+      "failed": [
+        {
+          "item": "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
+          "why": "Structural: facts.md has no data on names, text styling or Promise Day; forcing platform-wide figures would be a defect per the brief. Closes if SubhSandesh measures name fields or styled text in Promise Day pages."
+        },
+        {
+          "item": "At least one table column uses first-party data",
+          "why": "Structural: the table is built from Unicode character data; no first-party name-styling data exists."
+        }
+      ],
+      "honestAssessment": "Ranking pages are wish lists and generator listings that never say what stylish-name characters are, so a page that shows the substitution letter by letter, quotes Unicode's own guidance (chapter 22, UTS #39), names the borrowed decorations and backs the accessibility cost with a peer-reviewed study gives an answer engine something no competitor has. It has no first-party data, its accessibility study covers emoji-decorated usernames rather than maths letters (the post now says so and applies only the 'decoration after the name' advice), and platform behaviour is described from standards, not tested."
+    },
+    "generatedAt": "2026-12-24T16:12:51.103Z"
+  }
+}

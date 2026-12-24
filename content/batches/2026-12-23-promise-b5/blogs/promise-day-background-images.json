@@ -1,0 +1,337 @@
+{
+  "kind": "blog-automation/batch-blog",
+  "version": 1,
+  "article": {
+    "title": "Promise Day Background Images: Plain vs Textured, Text Contrast and Licence-Safe Sources",
+    "slug": "promise-day-background-images",
+    "excerpt": "How to choose Promise Day backgrounds that keep your words readable: plain, gradient, texture, bokeh and busy photos ranked by contrast risk, W3C's lightest-patch test, why pink-on-pink fails, and licence-safe sources.",
+    "metaTitle": "Promise Day Background Images: Contrast, Texture, Licence",
+    "metaDescription": "Promise day background images that keep text readable: 5 background types ranked, the 4.5:1 rule, W3C's lightest-patch test, a 2022 colour study, CC0 caveats.",
+    "keywords": "promise day background images, promise day background, text contrast background, plain vs textured background, licence safe background images, CC0 backgrounds",
+    "canonicalURL": "https://subhsandesh.in/blog/promise-day-background-images",
+    "ogType": "article",
+    "tags": [
+      "promise day",
+      "backgrounds",
+      "contrast",
+      "design",
+      "valentine week"
+    ],
+    "keyTakeaways": [
+      "Plain colours and soft gradients are the safest Promise Day backgrounds; sharp, busy photos are the riskiest for text.",
+      "WCAG 2.2 sets 4.5:1 for normal text and 3:1 for large text (18 pt, or 14 pt bold), and computed ratios are not rounded.",
+      "W3C's F83 quick check: measure light text against the lightest patch of the image behind it, or dark text against the darkest.",
+      "A 2022 study found that at low contrast a coloured background made fine detail about two chart lines harder to resolve, so avoid pink-on-pink for the actual promise.",
+      "A 1,080-pixel-wide design shows at roughly a third of its size on a phone, so design text to pass 4.5:1, not the large-text rule."
+    ],
+    "faqs": [
+      {
+        "question": "What makes a good Promise Day background image?",
+        "answer": "A plain colour, soft gradient or fine texture with a quiet area for text. Busy photos need darkening, blurring or a text box before words go on them."
+      },
+      {
+        "question": "What contrast ratio should my text have?",
+        "answer": "Aim for at least 4.5:1 for ordinary text; WCAG 2.2 lets large lettering (18 point, or 14 point bold) drop to 3:1. Do not round: 4.499:1 fails."
+      },
+      {
+        "question": "How do I check contrast when text sits on a photo?",
+        "answer": "Follow W3C's F83 quick check: compare light text with the lightest area of the image behind it, or dark text with the darkest area. If that fails, check each letter."
+      },
+      {
+        "question": "Is pink text on a pink background a good idea?",
+        "answer": "Not for the main promise. A 2022 study found that at low contrast, coloured backgrounds made fine detail harder to resolve than neutral ones. Use a much darker shade for the words."
+      },
+      {
+        "question": "Plain or textured background: which is better?",
+        "answer": "Plain is easier to read; fine paper or linen textures add a handmade feel if the grain is small and low in contrast. Use bold text on textures."
+      },
+      {
+        "question": "Does a drop shadow fix text on a busy background?",
+        "answer": "Rarely on its own. W3C treats only a wide halo around letters as background, so a thin shadow seldom adds enough contrast. Darken the image or add a text box instead."
+      },
+      {
+        "question": "Where can I get licence-safe Promise Day backgrounds?",
+        "answer": "Make your own: a flat colour, a gradient or a photo of paper, fabric or fairy lights. If you use a CC0 image, note that the deed's author makes no warranties, so check the uploader actually owned it."
+      },
+      {
+        "question": "Can I use background images from a Google image search?",
+        "answer": "Not just because they appear there. Search results show where an image is, not whether you may reuse it; follow the image to its source and read its licence."
+      },
+      {
+        "question": "When is Promise Day 2027?",
+        "answer": "Thursday 11 February 2027. If your background is for a printed card, finish it a few days earlier so there is time to print."
+      },
+      {
+        "question": "Can I upload my background to a SubhSandesh Promise Day page?",
+        "answer": "Their descriptions mention no background upload; each design comes with its own visuals. Use your background for a card or status and send the page link alongside."
+      }
+    ],
+    "coverImageQuery": "blush paper texture gradient flat background",
+    "coverImagePrompt": "Three side-by-side Promise Day background swatches on a desk: a flat deep maroon card, a soft rose-to-peach gradient card and a fine kraft-paper card, each with a small blank area for text, soft daylight, minimal styling, 16:9, photorealistic. No text except a small subtle \"subhsandesh.in\" watermark bottom-right.",
+    "contentMarkdown": "# Promise Day Background Images: Plain vs Textured, Text Contrast and Licence-Safe Sources\n\nThe best promise day background images are plain or softly textured, with a quiet patch where the words go. Aim for text contrast of at least 4.5:1, relaxing to 3:1 only when the lettering is large. W3C's test for text over a picture is simple: check the letters against the lightest part of the image behind light text, or the darkest part behind dark text.\n\nColoured backgrounds need more care than grey ones. A 2022 eye study found that at very low contrast a coloured background made fine detail about two chart lines harder to read than a neutral one. The safest source is a background you shot or made yourself.\n\n## 5 background types for a Promise Day design, from safest to riskiest\n\nEach type changes how hard the text has to work. Pick the background after you know how many words it must carry, not before.\n\n### 1. A plain solid colour\n\nA single flat colour is the easiest background to read text on, because nothing behind the letters competes with them. A deep maroon with cream text or a pale blush with dark brown text both clear 4.5:1 comfortably.\n\n### 2. A soft two-colour gradient\n\nA gentle fade from rose to peach adds warmth without adding detail. Check contrast at both ends, because text that reads well over the dark end may vanish where the gradient turns pale.\n\n### 3. A paper, linen or kraft texture\n\nFine textures look handmade and suit a Promise Day \"contract\" or letter style. Keep the grain small and low in contrast, so it reads as surface rather than as pattern.\n\n### 4. A blurred photo with bokeh\n\nFairy lights or candles thrown out of focus make a romantic, low-detail backdrop. The bright circles are the risk: a white highlight behind a white letter makes it disappear.\n\n### 5. A sharp, busy photo\n\nA crowded scene with edges, faces or lettering of its own is the hardest background for text. Use it only with one of the rescue fixes later in this guide, or keep the words off it entirely.\n\n## Contrast risk by background type\n\nThe table ranks the five types by how easily text gets lost. \"Risk\" means the chance that some letters fall below 4.5:1 without extra work.\n\n| Background type | Contrast risk | Text treatment that works | Best Promise Day use |\n|---|---|---|---|\n| Plain solid colour | Low | Any colour that clears 4.5:1 | Long promises, lists, contracts |\n| Soft gradient | Low to medium | Check both ends; use the darker end | A single line plus a name |\n| Paper or linen texture | Medium | Bold weight, dark ink tone | Letter or \"signed promise\" styles |\n| Blurred bokeh photo | Medium to high | Darken the photo or add a text box | Short captions of 3 to 6 words |\n| Sharp, busy photo | High | Text box or move text off the photo | Photo-led posts with a tiny caption |\n\n## The contrast numbers: 4.5:1, 3:1 and what counts as large\n\nW3C's [Understanding page for WCAG 2.2 contrast](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html) puts the floor at 4.5:1 for ordinary body copy, with large lettering allowed to drop to 3:1. Large means at least 18 point, or 14 point in bold.\n\nThe ratios are hard thresholds: the page notes that computed values should not be rounded, so 4.499:1 does not meet 4.5:1. A free contrast checker gives you the number once you know the two colours.\n\n### On a phone, most text is not large\n\nA status or card image is scaled down to fit the width of the screen it is opened on. A 1,080-pixel-wide design shown on a phone whose layout is roughly 360 to 430 pixels across appears at about a third of its size, so lettering that looked large while you designed it often lands at body-text size (our arithmetic, not a measurement).\n\nDesign as if your text will be held to the 4.5:1 rule. If it can pass that, it will pass wherever it is opened.\n\n## The lightest-patch test for text over a picture\n\nW3C's failure technique [F83](https://www.w3.org/WAI/WCAG22/Techniques/failures/F83) describes what goes wrong when text sits on an image without enough contrast. Features of the picture get confused with the letters, so an F can read as an E where a dark line crosses it.\n\nIts quick check is the one to copy. For light text, find the lightest area of the image behind the words and measure contrast against that; for dark text, use the darkest area.\n\n### How to run the test in 3 steps\n\n1. **Zoom into the area behind your words** and pick out the single lightest or darkest patch with an eyedropper tool.\n2. **Measure that patch against your text colour** in any contrast checker.\n3. **If it fails, check letter by letter.** If any letter still falls short, the design needs one of the fixes below.\n\n## Coloured backgrounds at low contrast: a 2022 eye study\n\nResearchers at Universiti Teknologi MARA in Malaysia tested 31 young adults on letter charts at eight contrast levels, with and without blue, green, orange and red backgrounds. Their [open-access paper in the Journal of Ophthalmic and Vision Research](https://europepmc.org/article/PMC/PMC9185210) found that contrast alone explained 97.16% of the variation in what people could resolve on neutral backgrounds, but only 77.4% once colour was added.\n\nAt the lowest contrast tested, black text on a coloured background scored 0.43 logMAR against 0.29 without colour. That gap is roughly two lines on an eye chart.\n\n### What that means for pink-on-pink designs\n\nThe classic Promise Day palette of rose text on a blush background is exactly the low-contrast, coloured case where reading got harder. If you love the tone-on-tone look, keep it for a decorative word and set the actual promise in a much darker shade.\n\nThe study measured letter charts at 4 metres, not phone captions held close. We are carrying its direction over to greeting designs, not its exact numbers.\n\n## 4 ways to rescue text on a busy background\n\nWhen the background fails the lightest-patch test, change the background behind the words rather than the words themselves. These four fixes keep the photo and fix the reading.\n\n1. **Darken or lighten the whole image** by 30 to 50% so the text colour stands out against everything.\n2. **Blur just the area behind the text**, which removes the edges F83 warns about.\n3. **Add a solid or semi-solid text box** in a colour that clears 4.5:1 with your words.\n4. **Move the text** to the sky, a wall or any area with no detail.\n\nA thin drop shadow alone rarely saves it. W3C's guidance treats a wide halo around letters as background, so only a halo broad enough to act as its own panel really helps.\n\n## Licence-safe sources for Promise Day backgrounds\n\nA background you made yourself carries no licence questions at all. A flat colour, a gradient or a photo of your own bedsheet, notebook paper or fairy lights is free of anyone else's rights.\n\nIf you use someone else's image, read the licence before you post. Creative Commons' [CC0 deed](https://creativecommons.org/publicdomain/zero/1.0/) lets you copy and modify a dedicated work, but the person who applied it \"makes no warranties about the work\". If an uploader tagged a photo CC0 that was never theirs, that tag does not protect you.\n\n### 3 habits that keep you out of trouble\n\nSave the page where you found the image along with its licence. Avoid pictures with recognisable people or logos for anything public, since a copyright waiver does not clear a stranger's face or a company's brand.\n\nNever lift a background from an image search result just because it appears there. Search results show where an image is, not whether you may use it.\n\n## Using these backgrounds alongside SubhSandesh's Promise Day pages\n\nA background image suits a status, a card or a printed note. SubhSandesh's Promise Day pages come with their own designs, and their descriptions mention no background upload, so treat the two as a pair rather than one inside the other.\n\n- The [Promise Day page](https://subhsandesh.in/happy-promise-day) pairs well with a plain-colour card. Inside: little fingers locking on screen, a jar holding promises, plus a letter laid out like stamp paper for them to sign.\n- For the bokeh look, choose [The Pinky Promise Club (Promise Day ✦ Premium)](https://subhsandesh.in/happy-promise-day-premium). It moves from a hooked pinky to stars pulled from a paper jar, signed club rules, a strung bracelet and an open diary, and the closing moment is a love lock that clicks once the chorus of your song arrives, sending the promises up as lanterns over the page.\n- [The Promise Garden (Promise Day ✦ Ultra)](https://subhsandesh.in/happy-promise-day-ultra) suits a kraft-paper texture. Seed packets hold each promise; there is planting, watering and worry-weeding in a window box, a year of sun to steer, and a final bud carrying your voice.\n\n## Low vision, commercial use and other cases this guide does not cover\n\nThe colour study tested 31 young adults with healthy eyes at a distance, not people reading phone captions. Older readers or anyone with low vision will need more contrast than these examples.\n\nWe have no SubhSandesh data on which backgrounds people choose or share, so the safest-to-riskiest order is our judgement from the contrast rules. Licence advice here is general, not legal advice for a commercial project.\n",
+    "readingTime": 7,
+    "structuredData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "@id": "https://subhsandesh.in/blog/promise-day-background-images#post",
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Contrast (vision)",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Contrast_(vision)",
+              "https://www.wikidata.org/wiki/Q690182"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Promise",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Promise",
+              "https://www.wikidata.org/wiki/Q1425577"
+            ]
+          }
+        ],
+        "mentions": [
+          {
+            "@type": "Thing",
+            "name": "Bokeh",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Bokeh",
+              "https://www.wikidata.org/wiki/Q328099"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Valentine's Week",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Valentine's_Week",
+              "https://www.wikidata.org/wiki/Q138309865"
+            ]
+          }
+        ],
+        "citation": [
+          {
+            "@type": "CreativeWork",
+            "name": "Chen AH, Muhamad N (2022). Impact of Color and Polarity on Visual Resolution with Varying Contrast Ratios and Different Text Backgrounds. Journal of Ophthalmic and Vision Research 17(2):217–224. doi:10.18502/jovr.v17i2.10793",
+            "url": "https://europepmc.org/article/PMC/PMC9185210",
+            "datePublished": "2022-04-29",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Ophthalmic Research Center (Knowledge E)"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "W3C WAI. Technique F83: Failure of Success Criteria 1.4.3 and 1.4.6 due to using background images that do not provide sufficient contrast with foreground text",
+            "url": "https://www.w3.org/WAI/WCAG22/Techniques/failures/F83",
+            "datePublished": "2026-11-16",
+            "publisher": {
+              "@type": "Organization",
+              "name": "W3C"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "W3C WAI. Understanding Success Criterion 1.4.3: Contrast (Minimum), WCAG 2.2",
+            "url": "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html",
+            "publisher": {
+              "@type": "Organization",
+              "name": "W3C"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Creative Commons. CC0 1.0 Universal deed",
+            "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Creative Commons"
+            }
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "name": "5 background types for a Promise Day design, from safest to riskiest",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "A plain solid colour"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "A soft two-colour gradient"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "A paper, linen or kraft texture"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "A blurred photo with bokeh"
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "name": "A sharp, busy photo"
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "name": "On a phone, most text is not large"
+          },
+          {
+            "@type": "ListItem",
+            "position": 7,
+            "name": "How to run the test in 3 steps"
+          },
+          {
+            "@type": "ListItem",
+            "position": 8,
+            "name": "What that means for pink-on-pink designs"
+          },
+          {
+            "@type": "ListItem",
+            "position": 9,
+            "name": "3 habits that keep you out of trouble"
+          }
+        ]
+      }
+    ]
+  },
+  "batchMeta": {
+    "keyword": "promise day background images",
+    "anchorKeyword": "promise day background images",
+    "angle": "Wins by treating backgrounds as a readability problem: five types ranked by contrast risk, WCAG thresholds, W3C's F83 lightest-patch test, a 2022 colour-and-contrast study and CC0 warranty caveats — where the ranking pages are off-intent Republic Day and India wallpaper galleries.",
+    "categorySlug": "valentines-day",
+    "templateUrls": [
+      "https://subhsandesh.in/happy-promise-day",
+      "https://subhsandesh.in/happy-promise-day-premium",
+      "https://subhsandesh.in/happy-promise-day-ultra"
+    ],
+    "factsUsed": [],
+    "sources": [
+      {
+        "url": "https://europepmc.org/article/PMC/PMC9185210",
+        "stat": "Full text read via Europe PMC fullTextXML 25 Dec 2026 (CC BY). 31 young adults (mean age 22.46); eight contrast ratios, positive/negative polarity, with and without blue/green/orange/red backgrounds; contrast explained 97.16% of variance in visual resolution without colour vs 77.4% with colour; at 0.15 contrast with background colour 0.43 logMAR vs 0.29 without (about two lines). Not used in any other post.",
+        "publishedDate": "2022-04-29"
+      },
+      {
+        "url": "https://www.w3.org/WAI/WCAG22/Techniques/failures/F83",
+        "stat": "Read 25 Dec 2026 (page updated 16 Nov 2026). Background features can be confused with text (black lines make F's look like E's); quick check: contrast between the text and the area of the image that is darkest (for dark text) or lightest (for light text); if false, check the background behind each letter. Not cited by any other post.",
+        "publishedDate": "2026-11-16"
+      },
+      {
+        "url": "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html",
+        "stat": "Read 25 Dec 2026: 4.5:1 normal, 3:1 large text; large = at least 18 point or 14 point bold; 'computed values should not be rounded (e.g., 4.499:1 would not meet the 4.5:1 threshold)'; a wide border around a letter 'acts as a halo and would be considered background'. w3.org is cap-exempt; the 4.5:1 point is common elsewhere, the no-rounding and halo points are used here."
+      },
+      {
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "stat": "Deed read 25 Dec 2026: the person who associated a work with the deed 'makes no warranties about the work, and disclaims liability for all uses of the work, to the fullest extent permitted by applicable law'. Earlier posts cite the copy/modify and publicity-rights points; this post uses only the no-warranty point. creativecommons.org not otherwise in this batch."
+      }
+    ],
+    "serp": {
+      "date": "2026-12-25",
+      "method": "serp-ddg.mjs failed (connect timeout). One WebSearch 'promise day background images' (US index). Firecrawl not used. Pages read with a node fetch script.",
+      "top10": [
+        "template.net India Republic Day backgrounds (off-intent)",
+        "wallpapers.com Indian backgrounds p.34 (off-intent)",
+        "template.net India backgrounds (off-intent)",
+        "adobe.com/in Republic Day banner maker (off-intent)",
+        "remaining results: stock/wallpaper listings and Promise Day wish pages"
+      ],
+      "readInFull": [
+        "template.net Republic Day (~2,350 words, 60 images, FAQ): free background gallery, not Promise Day.",
+        "wallpapers.com Indian backgrounds (~2,340 words, 180 images): wallpaper gallery.",
+        "template.net India (~2,100 words): background gallery.",
+        "adobe express Republic Day banner maker (~1,140 words): tool landing page."
+      ],
+      "weak": "10 of 10: off-intent national-day galleries, wallpaper listings or wish pages; none covers text contrast, background type or licences for Promise Day.",
+      "gaps": [
+        "Which background types keep text readable",
+        "Contrast thresholds and how to test over photos",
+        "Why tone-on-tone pink fails",
+        "Fixes for busy photos",
+        "Licence-safe sources and CC0 caveats"
+      ]
+    },
+    "structuralLimitations": [
+      "facts.md has no Promise Day or background data; factsUsed = 0. The 48.3% phone-open line was removed in Phase 8 (25 Dec 2026): it describes SubhSandesh page views, not a reader's background image, so it failed the 'directly answers the reader' test; replaced by labelled scaling arithmetic.",
+      "Pexels and Pixabay licence pages returned 403 to our fetch; Unsplash licence already cited by 3 Valentine posts for the same point, so not used.",
+      "The colour study tested letter charts at 4 m with 31 healthy young adults; the post says its direction, not its numbers, carries over.",
+      "Twins checked: kiss-day-background-editing (JIPR 5619, CC licences page, CC attribution wiki, GIMP gradient), happy-promise-day-wallpaper (PMC13750496, Apple HIG layout, Android display cutout). None reused; this post is about text contrast on design backgrounds, not wallpaper sizes or editing tools.",
+      "Phase 8 review (25 Dec 2026): Chen & Muhamad 2022 (Ai-Hong Chen, Nurulain Muhamad; Universiti Teknologi MARA; J Ophthalmic Vis Res, Knowledge E, CC BY) 97.16%/77.4% and 0.43 vs 0.29 logMAR ('approximately two lines') re-verified in full text; W3C F83 quick check and CC0 no-warranty sentence re-fetched. Template 'lock' wording aligned to template-spec 'love lock'; 'do not take your background' reworded conditionally."
+    ],
+    "auditReport": {
+      "passed": [
+        "The post contains at least one claim none of the top 5 pages make",
+        "The angle statement is honestly answerable: \"wins by being the only post that ___\"",
+        "No section closely mirrors a competitor page's structure or framing",
+        "Direct answer in the first 150 words, before any context-setting",
+        "Every H2 section answerable standalone in 2–3 sentences",
+        "Paragraphs 2–3 sentences throughout",
+        "At least one specific number, date, price or named source per H2 section",
+        "One comparison table with real values, 3–5 rows",
+        "FAQ with 8–12 naturally phrased questions",
+        "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
+        "H2s map to the fan-out sub-queries identified in Phase 2",
+        "Target keyword in H1, metaTitle, slug, and first 100 words",
+        "metaTitle 50–60 characters, exact keyword in the first five words (hard cap 70)",
+        "metaTitle differs from the H1, uses one separator, and carries a differentiator no competitor could claim",
+        "No banned booster in metaTitle (Best, Top, Ultimate, Complete Guide, Everything You Need to Know)",
+        "No year-stamp on an evergreen title; no brand suffix; one keyword only",
+        "metaDescription 150–160 characters (hard cap 170)",
+        "metaDescription leads with the answer, carries the keyword near the start and at least one number, and has no CTA cliché",
+        "excerpt under 300 characters",
+        "Exactly one H1; no skipped heading levels",
+        "1,500–1,800 words in contentMarkdown excluding FAQs, no padding",
+        "Slug short, hyphenated, lowercase, no stop words",
+        "Slug is not already taken in Strapi",
+        "3–6 outbound links, all fetched and verified to contain the cited fact",
+        "Every outbound fact passes the \"would it stay without the link\" test",
+        "Zero competitor links",
+        "Wikipedia links: 0–2, entities only",
+        "2–4 internal links with descriptive anchor text, placed after value is established",
+        "Every internal link is a real URL from TEMPLATE_LINKS",
+        "At least 2 sources pass the **subject test** — about siblings / ritual / distance / the language / the platform behaviour, not merely about India or the internet",
+        "At least 1 of those is peer-reviewed or scholarly, and open-access",
+        "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
+        "At most 1 generic context statistic (PIB / TRAI / Census / MEA)",
+        "No source URL appears in more than 2 posts in this batch; no domain in more than 3. **One exception: the date/festival reference** (e.g. a panchang for the festival date and muhurat). Every post in a festival batch may verify the same date — that is a fact-check, not a citation, and it has no cap. It only earns a place in `citation` where the post actually states the time; a post that merely mentions the date keeps it out of `sources` and `citation` entirely.",
+        "Any paywalled citation records that only the abstract was read",
+        "No figure, chart, table or substantial passage reproduced from a source",
+        "Sources list with publication dates, omitted where the source publishes none",
+        "At least one section naming a downside, limit, or case where SubhSandesh loses",
+        "keyTakeaways present, 3–5 bullets, each standalone with a number where possible",
+        "structuredData contains no type the renderer already builds, except an @id-matched enrichment block on <canonicalURL>#post",
+        "The enrichment block carries citation mirroring batchMeta.sources one-to-one, plus about and mentions",
+        "Every sameAs in about/mentions verified against the Wikipedia API with its Wikidata QID paired",
+        "An ItemList is present if the body ranks or numbers things, mirroring the H3s in the same order",
+        "No AggregateRating, Review or HowTo anywhere in structuredData",
+        "article.faqs drives the FAQPage the renderer builds, and matches it exactly",
+        "categorySlug matches a real Strapi category slug",
+        "templateUrls all exist in TEMPLATE_LINKS",
+        "Batch JSON validates against references/article-json-schema.md"
+      ],
+      "failed": [
+        {
+          "item": "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
+          "why": "Structural: facts.md has no Promise Day, background or design-choice data. The one candidate line (48.3% of shared pages opened on a phone) was cut in Phase 8 because it measures SubhSandesh page views, not the backgrounds readers make for cards and statuses, and so does not answer the reader (BRIEF forced-facts rule). Closes if SubhSandesh records which backgrounds or text colours users choose."
+        },
+        {
+          "item": "At least one table column uses first-party data",
+          "why": "Structural: no first-party data on background choice exists; the risk column is derived from the WCAG rules."
+        }
+      ],
+      "honestAssessment": "The SERP is off-intent Republic Day galleries, so a post that answers how to choose and test Promise Day backgrounds, with WCAG thresholds, W3C's F83 lightest-patch test and an OA colour-contrast study, should be more useful for the query than anything ranking and is citable by answer engines. It offers no downloadable backgrounds, which many searchers want, has no first-party data at all, and its one study tested eye charts at 4 m rather than phone captions."
+    },
+    "generatedAt": "2026-12-24T20:06:20.969Z"
+  }
+}

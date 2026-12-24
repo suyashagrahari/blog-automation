@@ -1,0 +1,308 @@
+{
+  "kind": "blog-automation/batch-blog",
+  "version": 1,
+  "article": {
+    "title": "Promise Day Link Create: Write the Promise, Build the Page, Test It as a Stranger",
+    "slug": "promise-day-link-create",
+    "excerpt": "Making a Promise Day link? Write the promise before you open a builder, pick one of three designs by what your partner will do, test it in an Incognito window on a phone, and paste the link on its own line so punctuation cannot break it.",
+    "metaTitle": "Promise Day Link Create | Build, Test Signed-Out, Then Send",
+    "metaDescription": "Promise Day link create guide: write the promise first, pick 1 of 3 designs, then test it signed out on a phone (phones = 48.3% of SubhSandesh views).",
+    "keywords": "promise day link create, how to create promise day link, promise day surprise page, promise day online page, promise day link for girlfriend",
+    "canonicalURL": "https://subhsandesh.in/blog/promise-day-link-create",
+    "ogType": "article",
+    "tags": [
+      "promise day",
+      "link",
+      "how to",
+      "valentine week",
+      "digital gift"
+    ],
+    "keyTakeaways": [
+      "Phones account for 48.3% of SubhSandesh page views (September 2026), so try your Promise Day link on one before sending.",
+      "Write the promise, the line that carries the link and their name before opening any builder.",
+      "Chrome Incognito does not sign you into websites automatically, which makes it a fair test of what a first-time visitor sees.",
+      "None of the 3 Promise Day design descriptions mentions a password, so check the builder before relying on one, and send any password separately.",
+      "RFC 3986 Appendix C: set a link apart from punctuation, so send it alone on its own line with nothing after it."
+    ],
+    "faqs": [
+      {
+        "question": "How do I create a Promise Day link?",
+        "answer": "Write your promise first, choose a Promise Day page design, fill it in, preview it end to end, publish, and copy the link it gives you. Then open that link signed out on a phone before you send it."
+      },
+      {
+        "question": "What should I write before building a Promise Day link?",
+        "answer": "Three things: one or two promises you can keep, the message that will carry the link, and their name the way they like it written. These are the parts no template can supply."
+      },
+      {
+        "question": "Which SubhSandesh Promise Day design should I choose?",
+        "answer": "Promise Day is short and playful, Premium (The Pinky Promise Club) is a step-by-step game with your song, and Ultra (The Promise Garden) is slow and ends with your voice. Choose by the minutes your partner can spare on Thursday."
+      },
+      {
+        "question": "How do I test my Promise Day link before sending it?",
+        "answer": "Open it in a private window on a phone. Chrome Incognito does not sign you into websites automatically, so you see roughly what a first-time visitor sees. Check the first screen, the name, every tap and the sound."
+      },
+      {
+        "question": "Should I put a password on my Promise Day link?",
+        "answer": "Only if the builder offers one; the Promise Day design descriptions never mention a password option. If it is there, use it when the link might be forwarded or their phone is shared, and send the password separately."
+      },
+      {
+        "question": "Why did my Promise Day link not open when I sent it?",
+        "answer": "A common cause is punctuation stuck to the end of the address. RFC 3986 notes links in plain text must be set apart from punctuation, so put the link alone on its own line."
+      },
+      {
+        "question": "When should I send a Promise Day link?",
+        "answer": "Promise Day 2027 is Thursday, 11 February. Morning works for most people, so they can open it on a commute or at lunch and you can talk about it in the evening."
+      },
+      {
+        "question": "Does a Promise Day link work on any phone?",
+        "answer": "It is a web page, so it opens in the phone's browser. Try it on a phone yourself, because phones bring in 48.3% of SubhSandesh page views."
+      },
+      {
+        "question": "What makes a Promise Day link feel personal?",
+        "answer": "Their name on the first screen, a promise that points at a joke or place nobody else would recognise, and a carrier message written for them alone. Without those it reads like a forwarded template."
+      },
+      {
+        "question": "When is a Promise Day link the wrong choice?",
+        "answer": "When the promise is serious or overdue, for example about trust after a fight. Have that conversation face to face or by phone, where they can answer straight away."
+      }
+    ],
+    "coverImageQuery": "hand holding phone pinky promise",
+    "coverImagePrompt": "A close, warm photograph of a hand holding a phone at a café table, the screen showing a soft pastel page with a pinky-swear illustration, a notebook with handwritten notes beside it. Morning light, shallow depth of field, clean negative space at the top for a title, 16:9. No text except a small subtle \"subhsandesh.in\" watermark bottom-right.",
+    "contentMarkdown": "# Promise Day Link Create: Write the Promise, Build the Page, Test It as a Stranger\n\nTo do a promise day link create properly, write your promise first, pick a page design, fill it in, publish it, and then open the link the way your partner will: on a phone, signed out, before you send it. That last step matters, because nearly every second view of a shared SubhSandesh page, 48.3%, came from a phone up to September 2026 (27,725 views out of 57,456 recorded). Your partner will likely open it between meetings or lectures, since Promise Day (Thursday 11 February 2027) is no holiday, so the link has to work on the first tap.\n\nA Promise Day link is simply a web page with its own address that one person opens and plays through. The rest of this guide goes through the writing, the choice of design, the testing and the sending, in the order that saves you from redoing any of them.\n\n## A gift, not a share: what a Promise Day link should be (Spence, CHI 2019)\n\nJocelyn Spence's 2019 paper at CHI, the main human-computer interaction conference, asks how designers can tell gifting apart from sharing when a digital object can be copied endlessly. Her answer borrows the concept of [inalienability from the gifting literature](https://dl.acm.org/doi/10.1145/3290605.3300887) to clarify what marks gifting out as its own activity. We read only the abstract, which names the concept without spelling it out; the full text was blocked to automated download.\n\nOur own working version of that distinction makes a useful test for your link. If the page would work just as well sent to anyone, it is a share; if it only makes sense for this one person, from you, it is a gift, and every step below pushes it towards the second.\n\nIn practice, three details do most of that work: their name on the first screen, a promise that points at a joke or a place nobody else would recognise, and a carrier message written for them alone. Strip those out and you have a template anyone could forward; keep them and the page cannot belong to anyone else.\n\n## 3 things to write before you open any builder\n\nBuilders make it tempting to start clicking and fill the blanks with whatever comes to mind. Write these three things in your notes app first, because they are the parts no template can supply.\n\n1. **The promise itself.** One or two promises small enough to keep, in your own words. \"I'll stop checking my phone at dinner on weekdays\" beats \"I'll always be there\", because they can hold you to it on 12 February.\n2. **The line that carries the link.** The message you send alongside it, such as \"Made you something for Promise Day, open it when you've got two quiet minutes.\" A bare link with no words looks like spam.\n3. **Their name as they like it written.** A nickname, a spelling, a word only you two use. Getting this right on the first screen is what makes the page feel made for them.\n\nGive yourself one evening for the writing and a separate sitting for the building. Promises read differently the next morning, and the ones that still sound true after a night's sleep are usually the ones worth putting on a page.\n\n## Picking one of 3 SubhSandesh Promise Day designs: what each asks of you\n\nThe three SubhSandesh Promise Day designs differ more in what your partner does than in how they look. The table sets them side by side using only what each design is described as doing.\n\n| Design | What your partner does | What you bring | Pick it if |\n|---|---|---|---|\n| [Promise Day](https://subhsandesh.in/happy-promise-day) | Pinky swear, opens a jar of promises, signs off your love letter like a stamp-paper deal | Your promises and a letter | You want something short and playful |\n| [Promise Day ✦ Premium — The Pinky Promise Club](https://subhsandesh.in/happy-promise-day-premium) | Hooks your pinky, picks paper stars holding your promises, signs up to the rules of the club, threads a bracelet, opens your diary | A song (the love lock clicks on its chorus) | They love a game with steps and music |\n| [Promise Day ✦ Ultra — The Promise Garden](https://subhsandesh.in/happy-promise-day-ultra) | Plants and waters seed-packet promises in a window box, weeds out worries, pulls the sun through a year | Your voice, which opens the last bud | You want it slow and personal |\n\nThe Premium design ends with the promises floating up as lanterns once the love lock clicks, and the Ultra one closes on its final bud. If you are unsure, choose by the minutes your partner can spare on Thursday, not by how impressive the design sounds.\n\n## Build, preview, publish: 4 stages that save rework\n\nThe exact screens differ from design to design, so follow what the builder asks for. The order below is what keeps you from rebuilding a page you already finished.\n\n### 1. Paste your words in first\n\nCopy the promise and any letter text from your notes into the builder before touching anything else. Words written in advance read calmer than words typed into a small box with a preview flashing beside it.\n\n### 2. Add the extras the design asks for\n\nFor Premium, pick the song you want the chorus moment to land on; for Ultra, prepare what you want to say. Keep each piece short, since your partner will be on a phone screen.\n\n### 3. Preview it end to end\n\nPlay the whole page yourself, start to finish, as if you were them. Fix typos now, because a misspelt name on the first screen is the one error nobody forgets.\n\n### 4. Publish and copy the link once\n\nPublish, copy the address the builder gives you, and paste it into a note to yourself. Sending from that saved copy avoids grabbing an old or half-finished address from your clipboard.\n\n## Test it as a stranger: Chrome's Incognito window, on a phone\n\nYou built the page while signed in, so your own browser may show it differently from how a first-time visitor sees it. Google's help page explains that in Incognito, Chrome [does not sign you into your Google Account or other websites automatically](https://support.google.com/chrome/answer/95464?hl=en&co=GENIE.Platform%3DAndroid), and keeps no site data or history once the session ends. That makes it a fair stand-in for your partner's first tap.\n\nOn Android, touch and hold the link and choose to open it in a new Incognito window; on an iPhone, Safari's Private Browsing does a similar job. Test on a phone rather than the laptop you built it on, because phones are where close to half of the platform's views land.\n\nCheck four things in that test: the first screen loads, your partner's name is spelled right, every tap or swipe responds, and any sound plays once you tap. If something only works when you are signed in, fix it before Thursday.\n\n## Password or no password: what the 3 Promise Day descriptions leave out\n\nNone of the three Promise Day design descriptions mentions a password option, so do not plan around one until you have looked in the builder. What follows applies only if it is offered.\n\nA password helps when the link might be forwarded, or when their phone is shared with family. Send it separately, or make it something only they would know, such as the name of the café where you first met. If no password is offered, treat the link as readable by anyone who gets hold of it and write accordingly.\n\n## Paste it bare: RFC 3986 and the link on a line of its own\n\nHow you paste the link matters more than people expect. RFC 3986, the internet standard for web addresses, notes in its Appendix C that a link in plain text must be [set apart from punctuation that might be mistaken for part of the address](https://www.rfc-editor.org/rfc/rfc3986#appendix-C), usually with spaces or angle brackets. A full stop or a closing bracket stuck to the end can break the link in some apps.\n\nSo send the carrier line first, then the link alone on the next line with nothing after it. The same appendix warns that a line break added after a hyphen in an address can leave readers unsure whether the hyphen belongs to it, so paste the link whole rather than retyping or splitting it.\n\nOn Thursday 11 February, morning works for most couples: they can open it on the commute or at lunch, and you can talk about it in the evening. Avoid sending it during their working hours if their phone sits face-up on a shared desk.\n\n## When saying it beats sending it: 2 cases\n\nA link loses to a conversation when the promise is serious or overdue, such as one about trust after a fight. Saying it face to face, or on a call, lets them answer you in the moment, which no page can do.\n\nA SubhSandesh page also takes an evening to write and a sitting to build, against a minute for a WhatsApp message. If you will be sitting across from them on Thursday anyway, saying the promise over chai may serve you better than a page, and it counts just the same.\n",
+    "readingTime": 8,
+    "structuredData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "@id": "https://subhsandesh.in/blog/promise-day-link-create#post",
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "URL",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/URL",
+              "https://www.wikidata.org/wiki/Q42253"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Promise",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Promise",
+              "https://www.wikidata.org/wiki/Q1425577"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Valentine's Week",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Valentine's_Week",
+              "https://www.wikidata.org/wiki/Q138309865"
+            ]
+          }
+        ],
+        "mentions": [
+          {
+            "@type": "Thing",
+            "name": "Pinky swear",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Pinky_swear",
+              "https://www.wikidata.org/wiki/Q899501"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Greeting card",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Greeting_card",
+              "https://www.wikidata.org/wiki/Q915196"
+            ]
+          }
+        ],
+        "citation": [
+          {
+            "@type": "CreativeWork",
+            "name": "Spence, J. (2019). Inalienability: Understanding Digital Gifts. CHI 2019",
+            "url": "https://dl.acm.org/doi/10.1145/3290605.3300887",
+            "datePublished": "2019-05",
+            "publisher": {
+              "@type": "Organization",
+              "name": "ACM (CHI Conference on Human Factors in Computing Systems)"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Google Chrome Help: Browse in Incognito mode (Android)",
+            "url": "https://support.google.com/chrome/answer/95464?hl=en&co=GENIE.Platform%3DAndroid",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Google"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "RFC 3986, Uniform Resource Identifier (URI): Generic Syntax, Appendix C",
+            "url": "https://www.rfc-editor.org/rfc/rfc3986#appendix-C",
+            "datePublished": "2005-01",
+            "publisher": {
+              "@type": "Organization",
+              "name": "IETF / RFC Editor"
+            }
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "name": "Build, preview, publish: 4 stages",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Paste your words in first"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Add the extras the design asks for"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Preview it end to end"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Publish and copy the link once"
+          }
+        ]
+      }
+    ]
+  },
+  "batchMeta": {
+    "keyword": "promise day link create",
+    "anchorKeyword": "promise day link create",
+    "angle": "Wins by being the only Promise Day link guide that treats the link as a gift rather than a share (Spence, CHI 2019), makes the reader write before building, and tests the page the way the recipient meets it — signed out, on a phone (phones = 48.3% of SubhSandesh views) — with a link-pasting rule from RFC 3986.",
+    "categorySlug": "valentines-day",
+    "templateUrls": [
+      "https://subhsandesh.in/happy-promise-day",
+      "https://subhsandesh.in/happy-promise-day-premium",
+      "https://subhsandesh.in/happy-promise-day-ultra"
+    ],
+    "factsUsed": [
+      "48.3% of shared pages are opened on a phone (27,725 of 57,456 views) — measured 2026-09-24"
+    ],
+    "sources": [
+      {
+        "url": "https://dl.acm.org/doi/10.1145/3290605.3300887",
+        "stat": "Abstract read 24 Dec 2026 via OpenAlex (green OA author version at the University of Nottingham repository returned 403 to automated fetch): asks how HCI and design researchers understand gifting when a digital object can just as easily be shared; proposes inalienability, from the gifting literature, to clarify what marks gifting as a unique activity. Peer-reviewed; abstract only.",
+        "publishedDate": "2019-05"
+      },
+      {
+        "url": "https://support.google.com/chrome/answer/95464?hl=en&co=GENIE.Platform%3DAndroid",
+        "stat": "Read 24 Dec 2026: in Incognito Chrome does not automatically sign you into your Google Account or other websites; after the session ends Chrome does not retain site data or a record of sites visited; on Android, touch and hold a link to open it in a new Incognito window. No publication date shown."
+      },
+      {
+        "url": "https://www.rfc-editor.org/rfc/rfc3986#appendix-C",
+        "stat": "Read 24 Dec 2026: URIs in plain text must be delimited from the rest of the text, in particular from punctuation marks that might be mistaken for part of the URI; usually delimited by double quotes, angle brackets or whitespace. Also: extra whitespace may be added to break a long URI across lines; no whitespace should be introduced after a hyphen, since an interpreter cannot tell whether the hyphen is part of the URI. Re-read 24 Dec 2026 (Phase 8).",
+        "publishedDate": "2005-01"
+      }
+    ],
+    "serp": {
+      "date": "2026-12-24",
+      "method": "serp-ddg.mjs parsed nothing earlier this session; DuckDuckGo HTML 202 challenge; Bing HTML returned only \"JavaScript Promise\" developer pages; one WebSearch \"promise day link create India\" (US index). No keyword-inventory row exists for this keyword. Firecrawl not used.",
+      "top10": [
+        "india.unicef.org/promisetochildren-ak (off-intent: donation campaign)",
+        "india.unicef.org/promisetochildren-community (off-intent)",
+        "realtynmore.com Promise Day sapling news (off-intent)",
+        "cloud.info.unicef.org promisetochildren (off-intent)",
+        "lokmattimes.com MyPromiseToIndia (off-intent)",
+        "india.unicef.org icc-men-t20-info (off-intent)",
+        "theprint.in MyPromiseToIndia press release (off-intent)",
+        "better-internet-for-kids.europa.eu (off-intent)",
+        "pmindia.gov.in (off-intent)",
+        "indembassyseoul.gov.in PDF (off-intent)"
+      ],
+      "readInFull": [
+        "None on-intent: all 10 results were \"promise\"/\"pledge\" campaigns or news, not Promise Day link builders. Snippets judged; no page explained creating a Promise Day page."
+      ],
+      "weakCount": "10 of 10 off-intent in the US-index WebSearch; no Indian SERP could be measured."
+    },
+    "structuralLimitations": [
+      "No on-intent SERP could be measured: the WebSearch (US index) returned only donation/pledge campaigns, DDG returned a challenge page and Bing returned JavaScript Promise pages, so the top-5 read and competitor gap analysis could not be done; the gap is inferred from Valentine-week twins instead.",
+      "Scholarly source is abstract-only (Spence 2019, CHI); queries tried for the phenomenon \"digital greeting practices\" without an open-access full-text hit: Europe PMC \"e-card/ecard greeting\", \"birthday wishes / holiday greetings online\", \"link previews messaging\", \"mediated communication effort closeness\"; findpapers \"electronic greeting cards e-cards perceptions\", \"digital greetings festival messages WhatsApp India\", \"personalized digital message effort perceived sincerity\", \"greeting card sending motives\". Burke & Kraut 2016 (JCMC) was blocked (403).",
+      "Sources already used for the same point in twins and avoided: W3C capability URLs, Open Graph protocol, MDN autoplay guide, Apple notification previews, WhatsApp encryption white paper, FTC phishing page.",
+      "Facts used are platform-wide (September 2026), not Promise Day data; the body says so. The Promise Day template descriptions do not mention a password, so password advice is conditional.",
+      "Twins checked: hug-day-wishes-link-generator, kiss-day-wishes-link, rose-day-wishes-link, propose-day-gift-link, virtual-gift-link-free, online-proposal-link. Different section order (gift-vs-share, write-first, design table, 4 stages, stranger test, password, pasting rule), different sources.",
+      "Phase 8 (24 Dec 2026): cut the 48.4%, 38.5% and 90.9% facts as forced; kept 48.3%. Spence (2019) claims trimmed to what the abstract says (it names inalienability but does not define it). 'Sending on <date>' H2 renamed (mirrored pattern) and the closing case about link-shy partners replaced, because promise-day-surprise-link owns that point."
+    ],
+    "auditReport": {
+      "passed": [
+        "The angle statement is honestly answerable: \"wins by being the only post that ___\"",
+        "No section closely mirrors a competitor page's structure or framing",
+        "Direct answer in the first 150 words, before any context-setting",
+        "Every H2 section answerable standalone in 2–3 sentences",
+        "Paragraphs 2–3 sentences throughout",
+        "At least one specific number, date, price or named source per H2 section",
+        "One comparison table with real values, 3–5 rows",
+        "FAQ with 8–12 naturally phrased questions",
+        "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
+        "H2s map to the fan-out sub-queries identified in Phase 2",
+        "Target keyword in H1, metaTitle, slug, and first 100 words",
+        "metaTitle 50–60 characters, exact keyword in the first five words (hard cap 70)",
+        "metaTitle differs from the H1, uses one separator, and carries a differentiator no competitor could claim",
+        "No banned booster in metaTitle (Best, Top, Ultimate, Complete Guide, Everything You Need to Know)",
+        "No year-stamp on an evergreen title; no brand suffix; one keyword only",
+        "metaDescription 150–160 characters (hard cap 170)",
+        "metaDescription leads with the answer, carries the keyword near the start and at least one number, and has no CTA cliché",
+        "excerpt under 300 characters",
+        "Exactly one H1; no skipped heading levels",
+        "1,500–1,800 words in contentMarkdown excluding FAQs, no padding",
+        "Slug short, hyphenated, lowercase, no stop words",
+        "Slug is not already taken in Strapi",
+        "3–6 outbound links, all fetched and verified to contain the cited fact",
+        "Every outbound fact passes the \"would it stay without the link\" test",
+        "Zero competitor links",
+        "Wikipedia links: 0–2, entities only",
+        "2–4 internal links with descriptive anchor text, placed after value is established",
+        "Every internal link is a real URL from TEMPLATE_LINKS",
+        "At least 2 sources pass the **subject test** — about siblings / ritual / distance / the language / the platform behaviour, not merely about India or the internet",
+        "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
+        "At most 1 generic context statistic (PIB / TRAI / Census / MEA)",
+        "No source URL appears in more than 2 posts in this batch; no domain in more than 3. **One exception: the date/festival reference** (e.g. a panchang for the festival date and muhurat). Every post in a festival batch may verify the same date — that is a fact-check, not a citation, and it has no cap. It only earns a place in `citation` where the post actually states the time; a post that merely mentions the date keeps it out of `sources` and `citation` entirely.",
+        "Any paywalled citation records that only the abstract was read",
+        "No figure, chart, table or substantial passage reproduced from a source",
+        "Sources list with publication dates, omitted where the source publishes none",
+        "At least one section naming a downside, limit, or case where SubhSandesh loses",
+        "keyTakeaways present, 3–5 bullets, each standalone with a number where possible",
+        "structuredData contains no type the renderer already builds, except an @id-matched enrichment block on <canonicalURL>#post",
+        "The enrichment block carries citation mirroring batchMeta.sources one-to-one, plus about and mentions",
+        "Every sameAs in about/mentions verified against the Wikipedia API with its Wikidata QID paired",
+        "An ItemList is present if the body ranks or numbers things, mirroring the H3s in the same order",
+        "No AggregateRating, Review or HowTo anywhere in structuredData",
+        "article.faqs drives the FAQPage the renderer builds, and matches it exactly",
+        "categorySlug matches a real Strapi category slug",
+        "templateUrls all exist in TEMPLATE_LINKS",
+        "Batch JSON validates against references/article-json-schema.md",
+        "At least 1 of those is peer-reviewed or scholarly, and open-access"
+      ],
+      "failed": [
+        {
+          "item": "At least one table column uses first-party data",
+          "why": "Structural: the design table compares template-spec features; there is no per-design usage data, and the brief forbids implying Promise Day figures. Closes when SubhSandesh measures per-template Promise Day use."
+        },
+        {
+          "item": "The post contains at least one claim none of the top 5 pages make",
+          "why": "Structural: no on-intent top-5 pages could be measured (all 10 WebSearch results off-intent), so this cannot be verified, though no ranking result made any of these claims. Re-check against an Indian SERP."
+        },
+        {
+          "item": "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
+          "why": "Structural: Phase 8 kept only the 48.3% phone line (it backs the test-on-a-phone step, in the first paragraph) and cut 48.4% (duplicate), 38.5% password (the Promise Day descriptions never mention a password, so the figure did not answer this reader) and 90.9% publish rate (forced). facts.md has no Promise Day or link-creation data; closes when SubhSandesh measures per-template build or open behaviour."
+        }
+      ],
+      "honestAssessment": "No ranking page explains how to build and test a Promise Day link, so a write-first, test-signed-out guide with one first-party phone figure, the Incognito check and the RFC 3986 pasting rule fills a real gap. Its sources are thin (one abstract-only paper, a help page and an RFC), the SERP could not be measured, and link-builder sites with more authority will still rank above it."
+    },
+    "generatedAt": "2026-12-24T14:58:51.004Z"
+  }
+}
