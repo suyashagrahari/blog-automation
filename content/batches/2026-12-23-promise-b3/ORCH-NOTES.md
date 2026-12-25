@@ -272,3 +272,7 @@
 - hug-b5 J written (hug-b5 50/50). hug-b4 committed ab39028
 - launched rev hug-b5 J a2079b58de325ac7d
 - REVIEWED promise-b5 J. promise-b5 50/50 reviewed
+- REVIEWED hug-b5 I (POSH s.9(1)/s.19(c) exact; PIB TUS same-point cut; Portuguese OA → failed)
+- kiss-b5 J written — ALL 250 WRITTEN
+- launched rev kiss-b5 J a541e196d11d49e2e (last review)
+- REVIEWED hug-b5 J. hug-b5 50/50 reviewed
