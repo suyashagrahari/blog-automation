@@ -1,0 +1,309 @@
+{
+  "kind": "blog-automation/batch-blog",
+  "version": 1,
+  "article": {
+    "title": "Happy Kiss Day Text PNG: Pick a Colour That Stays Readable on Any Photo",
+    "slug": "happy-kiss-day-text-png",
+    "excerpt": "Make a happy kiss day text PNG that stays readable: why PNG keeps the see-through background, 4 steps to make one, contrast ratios for 5 Kiss Day colours on 3 backgrounds, and what our test files weighed.",
+    "metaTitle": "Happy Kiss Day Text PNG: Contrast Checked for 5 Colours",
+    "metaDescription": "Happy kiss day text PNG tips: save as PNG not JPG, add an 8 px white outline, and our contrast check: crimson drops to 1.11:1 on mid-tone photos without one.",
+    "keywords": "happy kiss day text png, kiss day png text, transparent kiss day text, kiss day text overlay, happy kiss day png",
+    "canonicalURL": "https://subhsandesh.in/blog/happy-kiss-day-text-png",
+    "ogType": "article",
+    "tags": [
+      "kiss day",
+      "png",
+      "transparency",
+      "typography",
+      "valentine week 2027"
+    ],
+    "keyTakeaways": [
+      "Hot pink scored only 1.69:1 against a warm mid-tone in our check, because contrast is measured light against dark, not by hue.",
+      "Crimson text scored 4.99:1 on white but only 1.11:1 on a warm mid-tone photo in our contrast check, so red lettering needs an outline.",
+      "An 8-pixel white outline keeps the word shape at 4.49:1 or better on all three backgrounds we tested.",
+      "A 64-colour PNG kept its transparency in our test and cut the plain text file from 21 KB to 7 KB.",
+      "Alvy Ray Smith dates the code behind the integral alpha channel, which makes soft letter edges possible, to 28 December 1977."
+    ],
+    "faqs": [
+      {
+        "question": "What is a happy Kiss Day text PNG?",
+        "answer": "An image of the words \"Happy Kiss Day\" with a transparent background, so it can be laid over a photo, story or card without a box around it."
+      },
+      {
+        "question": "Why should I save it as PNG and not JPG?",
+        "answer": "JPG has no transparency, so the empty area around the words becomes a solid block of colour that covers part of your photo."
+      },
+      {
+        "question": "What colour should Kiss Day text be?",
+        "answer": "Any colour works if you add an outline. Without one, crimson fell to 1.11:1 on a warm mid-tone and maroon to 1.59:1 on a dark photo in our check."
+      },
+      {
+        "question": "How thick should the outline be?",
+        "answer": "About 8 pixels on a 1080-pixel-wide canvas. That was enough in our test for the white edge to read at 4.49:1 even on a mid-tone background."
+      },
+      {
+        "question": "Is a drop shadow better than an outline?",
+        "answer": "Not for file size. Our soft shadow made 24.26% of the canvas partly transparent, raised the PNG to 59 KB and showed banding when reduced to 64 colours."
+      },
+      {
+        "question": "Why does bright pink text vanish on a beige photo?",
+        "answer": "The contrast formula in W3C guidance measures light against dark and leaves hue out. Hot pink and a warm mid-tone are close in lightness, 1.69:1 in our check, so the letters blend in."
+      },
+      {
+        "question": "Can a small PNG still be transparent?",
+        "answer": "Yes. In our test a version reduced to 64 colours stayed transparent and weighed 7 KB, a third of the full-colour file."
+      },
+      {
+        "question": "Is WebP better than PNG for a text overlay?",
+        "answer": "Sometimes. Our lossless WebP (9 KB) was smaller than the full-colour PNG (21 KB) but larger than the 64-colour PNG (7 KB), so for flat lettering the palette PNG won."
+      },
+      {
+        "question": "Is red text a good idea on a green garden photo?",
+        "answer": "Not on its own. A 2025 IOVS study found readers with red–green colour-vision deficiency read red-on-green letters less well, so add a white outline that gives every eye a light–dark edge."
+      },
+      {
+        "question": "When is Kiss Day 2027?",
+        "answer": "The 2027 date is Saturday the 13th of February, which is the seventh slot in the eight-day Valentine Week that closes on Sunday the 14th."
+      }
+    ],
+    "coverImageQuery": "transparent text overlay couple photo",
+    "coverImagePrompt": "A phone screen showing a warm couple photo with the words \"Happy Kiss Day\" in crimson script edged by a clean white outline, beside a second version without the outline that fades into the background. Soft light, family-safe, 16:9 with space for a title. No text except a small subtle \"subhsandesh.in\" watermark bottom-right.",
+    "contentMarkdown": "# Happy Kiss Day Text PNG: Pick a Colour That Stays Readable on Any Photo\n\nA happy kiss day text PNG is an image of the words with a see-through background, made to sit on top of a photo or story. Save it as PNG, never JPG, which flattens the background to a solid colour. If the letters are lipstick red, give them a white outline: in our check, crimson text scored a contrast ratio of just 1.11 to 1 against a mid-tone photo, close to invisible, but 4.99 to 1 against its own white outline.\n\nThe day to use it is a Saturday, 13 February 2027. This guide starts with where soft transparency came from, then builds an overlay around a colour choice, shows which Kiss Day colours read on which backgrounds, and ends with the smallest file that kept everything.\n\n## Why script edges can look smooth: an alpha channel dated to 1977\n\nA text PNG works because a pixel does not have to be simply in or out: it can be anything from fully clear to fully solid. That idea has a surprisingly short history, and one person wrote much of it down.\n\nComputer-graphics pioneer Alvy Ray Smith, in his 1995 [technical memo on alpha and the history of digital compositing](http://alvyray.com/Memos/CG/Microsoft/7_alpha.pdf), separates crude binary masking, where a pixel is either in or out, from subtle matting with partial transparency. He credits himself and Ed Catmull with the integral alpha channel, and dates the code behind it to 28 December 1977.\n\nThe difference shows on the curves of script letters. With in-or-out masking alone, the edges of a \"K\" turn into steps; with Smith's subtle matting, the rim of each stroke can fade into whatever photo sits underneath.\n\n## Building the overlay around one colour choice: 4 steps\n\nReady-made files are hard to find for this exact phrase. When we searched \"happy kiss day text png\" on 24 December 2026, all 10 top results were news-site wish lists dated 2021 to 2026 or a topic index, and none offered a PNG; one labelled Kiss Day the sixth day of Valentine Week, when 13 February is the seventh of its eight days. Making your own takes about ten minutes in any editor that supports layers, on a phone or a laptop:\n\n1. **Look at the photo first.** Note whether the spot where the words will sit is light, dark or mid-toned, because the colour table below turns that one observation into a choice.\n2. **Type \"Happy Kiss Day\" large on a transparent canvas.** Use a font whose licence allows image use, and check that licence before posting the result publicly.\n3. **Add a white outline of about 8 pixels.** The colour table below shows why this matters so much for red text.\n4. **Export as PNG and try the 64-colour option.** For flat lettering, the file-size section below shows why a reduced palette is worth a look.\n\nIf your editor offers no transparent canvas, start with a plain white one and use its background-removal tool after typing. Check the edges closely afterwards, because removal tools sometimes nibble into thin script strokes.\n\nFor our own test we rendered the phrase at 150 pixels tall in Bradley Hand Bold, a script font bundled with macOS, on a 1080 × 360 canvas. Only 8.6% of that canvas held any ink, so most of the file is empty space waiting for a photo.\n\n## Which Kiss Day colour reads on which photo: our contrast check\n\nWe calculated contrast ratios for five colours people reach for on Kiss Day, using their exact values from the W3C's [list of CSS named colours](https://www.w3.org/TR/css-color-4/#named-colors) and the contrast formula used in accessibility guidelines. The three backgrounds stand for a white wall, a dark night photo (#1A1A1A) and a warm mid-tone such as skin, wood or a sofa (#8B7355).\n\n| Text colour (CSS value) | On a white wall | On a dark night photo | On a warm mid-tone | Needs an outline? |\n|---|---|---|---|---|\n| Crimson (#DC143C) | 4.99 : 1 | 3.49 : 1 | 1.11 : 1 | Yes, on any mixed photo |\n| Deep pink (#FF1493) | 3.64 : 1 | 4.78 : 1 | 1.23 : 1 | Yes |\n| Hot pink (#FF69B4) | 2.65 : 1 | 6.57 : 1 | 1.69 : 1 | Yes, unless the photo is dark |\n| Maroon (#800000) | 10.95 : 1 | 1.59 : 1 | 2.44 : 1 | Yes, unless the photo is light |\n| White (#FFFFFF) | 1.00 : 1 | 17.40 : 1 | 4.49 : 1 | Only on light photos |\n\nThe key to reading the table is one design choice explained in the W3C's [note on the contrast criterion](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html): the ratio is calculated so that hue is not a key factor, only light against dark. That is why a vivid hot pink still scores 1.69 to 1 on a beige sofa and seems to melt into it.\n\nThe same note explains the choice: people with colour-vision deficiency can still judge light against dark even when they cannot tell certain hues apart. Our last column flags anything under 3 to 1, the level that guidance sets for large lettering, which a Kiss Day overlay nearly always is.\n\nHue alone is a weak signal, and research on reading backs that up. Optometrists at King Saud University, publishing in [Investigative Ophthalmology & Visual Science](https://pmc.ncbi.nlm.nih.gov/articles/PMC11967997/) in April 2025, tested 94 Arabic readers on a red-on-green chart whose letters differed from the paper almost only in colour, at 0.8% luminance contrast, plus four extra readers with red–green colour-vision deficiency.\n\nThe four colour-deficient readers managed worse reading acuity and needed larger print on the red-on-green chart than on a grey one. For a Kiss Day overlay, the lesson is plain: red script over a green garden or leafy backdrop can blur into it for some viewers, while an outline adds the light-dark edge that every eye can use.\n\n## The 8-pixel white outline: why it fixes almost everything\n\nEvery colour in the table fails somewhere, because photos mix light and dark areas within a single frame. The outline solves this by carrying its own background with the letters. In most editors the setting is called stroke or outline, and it sits next to the text colour.\n\nWith an 8-pixel white stroke, crimson sits against white at 4.99 to 1 wherever the text lands. The white edge itself reads at 4.49 to 1 on our mid-tone and 17.40 to 1 on the night photo, so the word shape stays visible on all three backgrounds.\n\nA soft drop shadow is the other common fix, but it costs more. In our test, the blurred shadow made 24.26% of the canvas partly transparent, against 1.68% for plain text, and those in-between pixels are what make a file large and band when compressed.\n\n## Shrinking the file: a 64-colour PNG came to 7 KB\n\nSize matters more than it seems, because a story editor or a chat app may recompress a heavy file and soften the letters you worked on. Smaller, simpler files tend to survive that trip with cleaner edges.\n\n\nWe exported our test text in Pillow on 24 December 2026. The plain crimson lettering weighed 21 KB as a full-colour PNG and 7 KB once reduced to 64 colours, and the smaller file kept its see-through background with no change we could see in flat lettering.\n\nLossless WebP, at 9 KB, landed between the two. For simple text, the reduced-palette PNG was the smallest file that kept everything we cared about.\n\nWith the outline added, the full-colour PNG rose to 42 KB and the 64-colour one to 12 KB. The shadowed version reached 59 KB as a full PNG, and its soft edge showed visible steps once squeezed to 64 colours, so keep shadows in full colour or skip them.\n\n## Past the overlay: Kiss Day, Mwah Booth and Where I'd Kiss You on SubhSandesh\n\nA text PNG labels a photo, and that is all it does. When the plan is for your partner to tap, open and play on 13 February instead of reading a caption, SubhSandesh offers three Kiss Day tiers, each opened from one link.\n\nOn the basic [Kiss Day page](https://subhsandesh.in/happy-kiss-day), a kiss jar fills until it overflows, a lipstick-sealed envelope gives up your letter, and there are kiss coupons to scratch. The [Kiss Day ✦ Premium — Mwah Booth](https://subhsandesh.in/happy-kiss-day-premium) opens a pocket-sized kissing booth: they kiss your photo, decorate a strip of couple snaps, thumb through a kiss menu and grab flying kisses. When your chosen track hits its chorus, a heart built of lipstick prints floods the screen and they say yes.\n\nThe [Kiss Day ✦ Ultra — Where I'd Kiss You](https://subhsandesh.in/happy-kiss-day-ultra) turns an illustrated portrait into a small search for your kisses: cheek, nose, hand and, saved for last, forehead. After that they read the field notes you wrote, and they get to keep the Kiss Map afterwards as a souvenir of the hunt.\n\nOur contrast figures have one clear limit: they use flat stand-in colours, while a real photo shifts from pixel to pixel under the words. For a photo story on 13 February, a well-outlined overlay is the right tool on its own, and a page would only add a step.\n",
+    "readingTime": 7,
+    "structuredData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "@id": "https://subhsandesh.in/blog/happy-kiss-day-text-png#post",
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "PNG",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/PNG",
+              "https://www.wikidata.org/wiki/Q178051"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Alpha compositing",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Alpha_compositing",
+              "https://www.wikidata.org/wiki/Q693457"
+            ]
+          }
+        ],
+        "mentions": [
+          {
+            "@type": "Thing",
+            "name": "Kiss",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Kiss",
+              "https://www.wikidata.org/wiki/Q7307"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "WebP",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/WebP",
+              "https://www.wikidata.org/wiki/Q62617958"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Typography",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Typography",
+              "https://www.wikidata.org/wiki/Q159964"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Valentine's Day",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Valentine's_Day",
+              "https://www.wikidata.org/wiki/Q37587"
+            ]
+          }
+        ],
+        "citation": [
+          {
+            "@type": "CreativeWork",
+            "name": "Alvy Ray Smith, Alpha and the History of Digital Compositing (Technical Memo 7)",
+            "url": "http://alvyray.com/Memos/CG/Microsoft/7_alpha.pdf",
+            "datePublished": "1995-08-15",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Alvy Ray Smith (Microsoft Technical Memo)"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "W3C, CSS Color Module Level 4, Named Colors",
+            "url": "https://www.w3.org/TR/css-color-4/#named-colors",
+            "datePublished": "2026-12-17",
+            "publisher": {
+              "@type": "Organization",
+              "name": "W3C"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Alabdulkader B, Almustanyir A, Alsalem N, Almutleb E, Alhassan M, Hovis JK. Arabic Reading Performance With a Chromatic Acuity Chart. Invest Ophthalmol Vis Sci 66(4):3",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11967997/",
+            "datePublished": "2025-04-01",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Association for Research in Vision and Ophthalmology (CC BY 4.0, peer-reviewed)"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "W3C WAI, Understanding SC 1.4.3 Contrast (Minimum)",
+            "url": "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html",
+            "datePublished": "",
+            "publisher": {
+              "@type": "Organization",
+              "name": "W3C"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "batchMeta": {
+    "keyword": "happy kiss day text png",
+    "anchorKeyword": "happy kiss day text png",
+    "angle": "Wins by being the only happy kiss day text png post that calculates contrast ratios for five Kiss Day colours on three photo backgrounds, shows why an 8-pixel outline fixes red lettering, and measures four file formats for the same transparent text.",
+    "categorySlug": "valentines-day",
+    "templateUrls": [
+      "https://subhsandesh.in/happy-kiss-day",
+      "https://subhsandesh.in/happy-kiss-day-premium",
+      "https://subhsandesh.in/happy-kiss-day-ultra"
+    ],
+    "factsUsed": [],
+    "sources": [
+      {
+        "url": "http://alvyray.com/Memos/CG/Microsoft/7_alpha.pdf",
+        "stat": "Full memo read 24 Dec 2026: distinguishes binary masking from subtle matting; credits Catmull and Smith with the integral alpha channel; code dated 28 December 1977; Porter and Duff later distinguished premultiplied alpha.",
+        "publishedDate": "1995-08-15"
+      },
+      {
+        "url": "https://www.w3.org/TR/css-color-4/#named-colors",
+        "stat": "Read 24 Dec 2026: crimson #dc143c, deeppink #ff1493, hotpink #ff69b4, maroon #800000, white #ffffff.",
+        "publishedDate": "2026-12-17"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11967997/",
+        "stat": "Full text read 24 Dec 2026: 94 participants; red-on-green chart luminous contrast 0.8% (Michelson); four extra participants with congenital red-green colour-vision defects had poorer reading acuity and larger critical print size on red-on-green than achromatic charts.",
+        "publishedDate": "2025-04-01"
+      },
+      {
+        "url": "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html",
+        "stat": "Read 24 Dec 2026: contrast is calculated so that colour (hue) is not a key factor; people with colour vision deficiency can still perceive light-dark contrast; large-scale text (18 pt / 14 pt bold) 3:1.",
+        "publishedDate": ""
+      }
+    ],
+    "serp": {
+      "date": "2026-12-24",
+      "method": "serp-ddg not re-run (parsed nothing earlier today). One WebSearch \"happy kiss day text png India\" (US index). Firecrawl not used. Read: indiatvnews 2026, indiatvnews 2025, thehansindia 2025, asianetnews 2026, asianetnews 2022; newsx 2026 returned 403 (judged from snippet).",
+      "top10": [
+        "indiatvnews.com Kiss Day 2026 wishes",
+        "indiatvnews.com Happy Kiss Day 2025",
+        "thehansindia.com Happy Kiss Day 2025",
+        "newsable.asianetnews.com Kiss Day 2026 50 wishes",
+        "newsable.asianetnews.com Kiss Day 2022",
+        "indiatvnews.com topic/images",
+        "newsx.com Kiss Day 2026",
+        "thequint.com happy-kiss-day-quotes-images-wishes",
+        "thequint.com amp Kiss Day 2021",
+        "thequint.com Kiss Day 2023"
+      ],
+      "readInFull": [
+        "indiatvnews 2026",
+        "indiatvnews 2025",
+        "thehansindia 2025",
+        "asianetnews 2026",
+        "asianetnews 2022"
+      ],
+      "whyTheyRank": "News authority on \"happy kiss day\" plus \"images\" in titles; no page matches \"text png\".",
+      "gaps": "No page offers a transparent PNG or explains transparency; asianet 2026 calls Kiss Day the \"6th Day of the Valentine Week\" and credits images to Gemini; indiatv images are Freepik; nobody addresses legibility of coloured text over photos.",
+      "weakCount": "10 of 10 weak for the intent: all wish lists or a topic index; none serves a PNG."
+    },
+    "structuralLimitations": [
+      "factsUsed is empty: no facts.md line bears on text overlays; no Kiss Day usage data. Accepted structural fail.",
+      "Contrast ratios are our calculation (WCAG relative-luminance formula) for flat colours; real photos vary pixel to pixel. Backgrounds #1A1A1A and #8B7355 are our stand-ins, not measured photos.",
+      "File sizes from Pillow 13.0.0 (24 Dec 2026), Bradley Hand Bold 150 px on 1080 × 360; 64-colour palette via fast octree quantisation.",
+      "Peer-reviewed OA item: Alabdulkader et al. 2025 IOVS (ARVO, CC BY), unused elsewhere in the corpus; it covers chromatic vs luminance contrast in reading, not PNG. Smith 1995 memo is scholarly but not peer-reviewed. Yu et al. 2022 J Vis already in 4 Valentine-week posts; Ohnishi 2020 (SAGE) and Dobres 2016 (T&F) rejected as banned publishers.",
+      "Brief: Valentine Week eight days — confirmed; asianet 2026 says Kiss Day is the 6th day (it is the 7th).",
+      "Phase 8 (24 Dec 2026): happy-rose-day-text-png already made the PNG-3 alpha-sample definition, the '1% of edge pixels' point, the JPG-loses-transparency four-file test, the 'check it on a dark background' test and a '2 places a text PNG beats everything' closing. Removed here: the png-3 link and definition, the 1.68% edge-pixel claim, the JPG row/FAQ numbers, the dark-background check and the old closing; the steps were rebuilt around choosing a colour from the contrast table.",
+      "Phase 8: propose-day-images-wife already used WCAG 1.4.3 for '4.5:1 / 3:1, photos exempt, useful yardstick'. The Understanding page is now cited only for why the formula ignores hue (re-read 24 Dec 2026), with 3:1 mentioned once as the flag threshold.",
+      "Contrast ratios re-computed by the Phase 8 reviewer with the WCAG relative-luminance formula: all 15 table values match. IOVS paper authors (Alabdulkader, Almustanyir, Alsalem, Almutleb, Alhassan, Hovis; King Saud University) confirmed in Europe PMC."
+    ],
+    "auditReport": {
+      "passed": [
+        "The post contains at least one claim none of the top 5 pages make",
+        "The angle statement is honestly answerable: \"wins by being the only post that ___\"",
+        "No section closely mirrors a competitor page's structure or framing",
+        "Direct answer in the first 150 words, before any context-setting",
+        "Every H2 section answerable standalone in 2–3 sentences",
+        "Paragraphs 2–3 sentences throughout",
+        "At least one specific number, date, price or named source per H2 section",
+        "One comparison table with real values, 3–5 rows",
+        "FAQ with 8–12 naturally phrased questions",
+        "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
+        "H2s map to the fan-out sub-queries identified in Phase 2",
+        "Target keyword in H1, metaTitle, slug, and first 100 words",
+        "metaTitle 50–60 characters, exact keyword in the first five words (hard cap 70)",
+        "metaTitle differs from the H1, uses one separator, and carries a differentiator no competitor could claim",
+        "No banned booster in metaTitle (Best, Top, Ultimate, Complete Guide, Everything You Need to Know)",
+        "No year-stamp on an evergreen title; no brand suffix; one keyword only",
+        "metaDescription 150–160 characters (hard cap 170)",
+        "metaDescription leads with the answer, carries the keyword near the start and at least one number, and has no CTA cliché",
+        "excerpt under 300 characters",
+        "Exactly one H1; no skipped heading levels",
+        "1,500–1,800 words in contentMarkdown excluding FAQs, no padding",
+        "Slug short, hyphenated, lowercase, no stop words",
+        "Slug is not already taken in Strapi",
+        "3–6 outbound links, all fetched and verified to contain the cited fact",
+        "Every outbound fact passes the \"would it stay without the link\" test",
+        "Zero competitor links",
+        "Wikipedia links: 0–2, entities only",
+        "2–4 internal links with descriptive anchor text, placed after value is established",
+        "Every internal link is a real URL from TEMPLATE_LINKS",
+        "At least 2 sources pass the **subject test** — about siblings / ritual / distance / the language / the platform behaviour, not merely about India or the internet",
+        "At least 1 of those is peer-reviewed or scholarly, and open-access",
+        "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
+        "At most 1 generic context statistic (PIB / TRAI / Census / MEA)",
+        "No source URL appears in more than 2 posts in this batch; no domain in more than 3. **One exception: the date/festival reference** (e.g. a panchang for the festival date and muhurat). Every post in a festival batch may verify the same date — that is a fact-check, not a citation, and it has no cap. It only earns a place in `citation` where the post actually states the time; a post that merely mentions the date keeps it out of `sources` and `citation` entirely.",
+        "Any paywalled citation records that only the abstract was read",
+        "No figure, chart, table or substantial passage reproduced from a source",
+        "Sources list with publication dates, omitted where the source publishes none",
+        "At least one section naming a downside, limit, or case where SubhSandesh loses",
+        "keyTakeaways present, 3–5 bullets, each standalone with a number where possible",
+        "structuredData contains no type the renderer already builds, except an @id-matched enrichment block on <canonicalURL>#post",
+        "The enrichment block carries citation mirroring batchMeta.sources one-to-one, plus about and mentions",
+        "Every sameAs in about/mentions verified against the Wikipedia API with its Wikidata QID paired",
+        "An ItemList is present if the body ranks or numbers things, mirroring the H3s in the same order",
+        "No AggregateRating, Review or HowTo anywhere in structuredData",
+        "article.faqs drives the FAQPage the renderer builds, and matches it exactly",
+        "categorySlug matches a real Strapi category slug",
+        "templateUrls all exist in TEMPLATE_LINKS",
+        "Batch JSON validates against references/article-json-schema.md"
+      ],
+      "failed": [
+        {
+          "item": "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
+          "why": "Structural: facts.md has no Kiss Day or overlay data; the post relies on its own contrast and file-size measurements. Closes when Kiss Day 2027 usage is measured."
+        },
+        {
+          "item": "At least one table column uses first-party data",
+          "why": "Partly first-hand: the contrast values are our own calculations, but no SubhSandesh platform data from facts.md bears on text colour. Closes only if the site records overlay colours."
+        }
+      ],
+      "honestAssessment": "The colour-by-background contrast table (re-computed and correct) and the palette-size finding exist on none of the ten pages analysed, which all serve wish lists rather than PNGs, so an answer engine has a concrete reason to cite this page for \"what colour should Kiss Day text be on a photo\". The news incumbents hold far more authority on \"happy kiss day\"; this competes on how-to sub-queries only, with no first-party SubhSandesh data and contrast figures based on flat stand-in colours rather than real photos."
+    },
+    "generatedAt": "2026-12-24T14:59:08.390Z"
+  }
+}

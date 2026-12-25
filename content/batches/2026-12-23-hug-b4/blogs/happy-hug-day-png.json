@@ -1,0 +1,339 @@
+{
+  "kind": "blog-automation/batch-blog",
+  "version": 1,
+  "article": {
+    "title": "Happy Hug Day Text PNG: We Tested 58 \"Transparent\" Files and 5 Fonts",
+    "slug": "happy-hug-day-png",
+    "excerpt": "We checked 58 free 'transparent' Hug Day previews (none were) and measured how five fonts hold up at sticker size. Script feels warm but breaks first; here is a two-font Hug Day PNG that keeps both.",
+    "metaTitle": "Happy Hug Day Text PNG: 58 Files Tested, 0 Transparent",
+    "metaDescription": "Happy hug day text PNG test: 58 'transparent' previews held 0 transparent pixels. Which of 5 fonts survives a phone story, and a two-font PNG to make yourself.",
+    "keywords": "happy hug day text png, hug day text png, happy hug day png, hug day lettering, hug day transparent png",
+    "canonicalURL": "https://subhsandesh.in/blog/happy-hug-day-png",
+    "ogType": "article",
+    "tags": [
+      "hug day",
+      "png",
+      "typography",
+      "valentine week",
+      "design"
+    ],
+    "keyTakeaways": [
+      "All 58 preview images from a top free PNG search for 'happy hug day', each named 'png-transparent', had zero transparent pixels and a checkerboard painted in (checked 25 December 2026).",
+      "In Shaikh's 2007 study of 379 raters, script and handwriting typefaces felt the warmest and happiest but averaged 0.098 on legibility, against 2.079 for sans serif.",
+      "Set at 600 pixels wide, a hairline script kept 0.5% of its ink after 3 pixels were shaved from every edge; Brush Script kept 30.0% and Arial Rounded Bold 42.5%.",
+      "In the same study, Comic Sans topped the least-favourite list with 40 of 180 votes, while also drawing 19 favourite votes.",
+      "Best layout: 'Hug' large in a thick brush script, 'Happy' and 'Day' small in a rounded sans, exported as PNG on a transparent 1080-pixel canvas."
+    ],
+    "faqs": [
+      {
+        "question": "Why does my Hug Day PNG show a checkerboard on my photo?",
+        "answer": "Because the checkerboard is part of the picture. In all 58 free previews we checked, the grey-and-white pattern was painted into ordinary pixels and the files had no transparency at all."
+      },
+      {
+        "question": "Are free 'transparent' Hug Day PNGs really transparent?",
+        "answer": "The 58 previews we downloaded from a top free PNG search on 25 December 2026 were not: each was an 8-bit palette image with no transparency entry. Files behind a site's download button may differ."
+      },
+      {
+        "question": "Which font is best for Happy Hug Day text?",
+        "answer": "A thick brush script for the main word and a rounded sans for small words. In our test a hairline script nearly vanished when edges were shaved, while Brush Script and Arial Rounded Bold kept far more of their strokes."
+      },
+      {
+        "question": "Why do script fonts feel right for Hug Day?",
+        "answer": "In a 2007 study of 379 raters, script and handwriting typefaces were rated the most soft, relaxed, happy and warm of all type classes, though also the hardest to read."
+      },
+      {
+        "question": "What size should a Hug Day text PNG be?",
+        "answer": "Make the canvas 1080 pixels wide, the width of a phone story. The previews we checked were all 920 pixels wide, so they get enlarged on a story."
+      },
+      {
+        "question": "Can I save a text PNG as JPEG?",
+        "answer": "No. JPEG has no transparency, so the background fills with a solid colour, usually white. Export as PNG."
+      },
+      {
+        "question": "Is Comic Sans a good font for Hug Day?",
+        "answer": "It is divisive. In Shaikh's 2007 study, Comic Sans was named least favourite 40 times out of 180 entries, more than any other typeface, though 19 people named it their favourite. A rounded sans gives a similar softness."
+      },
+      {
+        "question": "What can I write instead of Happy Hug Day?",
+        "answer": "Short lines shrink better: Hello hugger, Hugged and ready, Miles then hugs, Ek pyaari jhappi, Squeeze incoming or Hug o'clock. Keep to about 16 characters in one line."
+      },
+      {
+        "question": "Should I ask before posting a hug photo with text on it?",
+        "answer": "Yes. Ask your partner, friend or a child's parent before their picture goes up with Happy Hug Day across it, and use your own hands or a drawing if they would rather not appear."
+      },
+      {
+        "question": "When should I post my Hug Day PNG?",
+        "answer": "Before your contacts wake up on Hug Day, which in 2027 is a Friday, 12 February. Save the PNG afterwards; Kiss Day arrives the next morning and next February will come round too."
+      }
+    ],
+    "coverImageQuery": "happy hug day hand lettering transparent",
+    "coverImagePrompt": "Flat graphic of the words 'Happy Hug Day' with 'Hug' in a thick rose-coloured brush script and 'Happy' and 'Day' in a small rounded sans, floating over a soft blurred photo of two people hugging, a faint checkerboard visible only in one corner to suggest transparency, clean modern style.",
+    "contentMarkdown": "# Happy Hug Day Text PNG: We Tested 58 \"Transparent\" Files and 5 Fonts\n\nA happy hug day text PNG is meant to be lettering with nothing behind it, so you can drop \"Happy Hug Day\" onto a photo or a status. On 25 December 2026 we downloaded all 58 preview images from a top-ranking free PNG search for the phrase, and not one contained a single transparent pixel: every file had a grey-and-white checkerboard painted into it.\n\nBelow is what we found in those files, and a font test showing which lettering stays readable when it is shrunk onto a story. After that comes a simple way to make a real transparent Hug Day PNG of your own before Friday 12 February 2027.\n\n## 58 \"png-transparent\" previews, 0 transparent pixels\n\nEvery one of the 58 preview files had a name beginning \"png-transparent\". We opened each with the Pillow imaging library, whose [documentation](https://pillow.readthedocs.io/en/stable/handbook/concepts.html) describes mode P as 8-bit pixels mapped through a colour palette, and checked its colour data: all 58 were 8-bit palette images with no transparency entry at all.\n\nWe then read the top-left corner of each picture. In all 58, it alternated between pure white and a light grey (#E6E6E6), the checkerboard that editing apps use to show \"nothing here\". In these previews, that pattern is ordinary pixels, so it travels with the image onto your photo.\n\nTwo more details stood out. Only 18 of the 58 file names even contained the word \"hug\", and every preview was 920 pixels wide, below the 1080 width of a phone story. We tested the previews a search page serves and saves, not files behind a site's download button, which may differ.\n\n## Why script lettering feels like a hug: 379 readers rated 40 typefaces\n\nMost Hug Day PNGs use flowing script, and there is research behind that instinct. In a 2007 doctoral dissertation at [Wichita State University](http://hdl.handle.net/10057/1109), psychologist A. Dawn Shaikh asked 379 people to rate 40 onscreen typefaces on 15 pairs of opposite words, such as warm–cool and happy–sad.\n\nScript and handwriting faces came out as the most feminine, beautiful, soft, relaxed, happy and warm of all the type classes. The same faces paid for it in legibility: on a scale from +3 (legible) to −3 (illegible), script and handwriting averaged 0.098, against 2.079 for sans serif faces.\n\nThat trade-off is the whole design problem of a Hug Day text PNG. The word should feel like a hug, and it still has to be read in a second on a small screen.\n\n## 5 fonts, 1 phrase, 600 pixels wide: how much of each letter survives\n\nTo see the trade-off in pixels, we set \"Happy Hug Day\" in five fonts that ship with macOS, each sized to exactly 600 pixels wide, about the width of a sticker on a 1080-pixel story. We then measured two things with Pillow and NumPy on 25 December 2026.\n\nThe first is how much ink is left after shaving 3 pixels off every edge, a stand-in for what blur and compression eat. The second is how many edge pixels stay fully solid when the PNG is shrunk to half size, as happens when a story is viewed small.\n\n| Font (class) | Ink pixels at 600 px wide | Ink left after shaving 3 px | Pixels still fully solid at half size |\n|---|---|---|---|\n| Snell Roundhand (hairline script) | 6,960 | 0.5% | 36.1% |\n| Bradley Hand Bold (handwriting) | 9,205 | 11.8% | 60.8% |\n| Brush Script (brush script) | 13,023 | 30.0% | 65.7% |\n| Arial Rounded Bold (rounded sans) | 14,084 | 42.5% | 75.1% |\n| Arial Bold (sans serif) | 14,780 | 45.4% | 72.7% |\n\nThe hairline script almost vanished: shaving 3 pixels left half a percent of it. Brush Script kept 30%, because its strokes are thick even though they flow, and the rounded sans kept almost as much ink as plain Arial Bold while looking softer.\n\nThese are our own measurements of one phrase on one day, not a reading test with people. They point the same way as Shaikh's ratings: the thinner the script, the faster it falls apart on a phone.\n\n## Skip Comic Sans: 40 of 180 \"least favourite\" votes in the same study\n\nShaikh's raters could also name a favourite and a least favourite typeface. Arial was named favourite 60 times out of 262 entries, and Comic Sans topped the least-favourite list with 40 of 180, ahead of the Times family with 32.\n\nComic Sans also collected 19 favourite votes, so it divides people rather than pleasing them. \"Any scripted types\" drew 6 least-favourite votes and the curly novelty face Curlz drew 5, a reminder that playful can tip into annoying. For Hug Day, a rounded sans gives the softness without the groan.\n\nIf you want to look up what a particular font tends to signal, a 2023 review in the journal [*Visible Language*](https://doi.org/10.34314/gqyvz646) pooled 34 studies rating 229 qualities across 635 typefaces into one dataset. We read only its abstract, which says the dataset was built so designers can compare typefaces across studies.\n\n## A two-font Hug Day text PNG in 6 steps\n\nThis layout gives you script warmth where it is safe and plain readability where it counts. It takes about ten minutes in any phone design app that can export PNG.\n\n1. **Start a transparent canvas 1080 pixels wide.** In most design apps this is a \"transparent background\" toggle on the canvas or at export.\n2. **Set \"Hug\" big in a thick brush script.** Make it at least half the canvas width; at that size even a flowing face keeps its strokes.\n3. **Set \"Happy\" above and \"Day\" below in a rounded sans.** Keep them about a third the height of \"Hug\", so the eye reads the script first and the small words without effort.\n4. **Choose one colour with a darker or lighter edge.** A thin outline in a contrasting tone keeps the letters visible on both light and dark photos.\n5. **Export as PNG.** Not JPEG, which has no transparency and will fill the background with white.\n6. **Test it before Hug Day.** Place it on a photo in your story editor and look at it on the phone at arm's length; if any letter breaks up, thicken it or make it larger.\n\n## 6 short lines to letter instead of \"Happy Hug Day\"\n\nShort phrases survive shrinking better than long ones, because each letter gets more of the 600 pixels. In our test, the three words of \"Happy Hug Day\" left each character, spaces included, under 50 pixels of width; a two-word line gives each letter more room.\n\n- **Hello, hugger** — two short words that suit any hug photo.\n- **Hugged and ready** — playful for a couple heading out the door together.\n- **Miles, then hugs** — good for long distance, paired with an empty doorway or a train window.\n- **Ek pyaari jhappi** — Hindi for \"one sweet hug\", in Roman letters so the script face can set it.\n- **Squeeze incoming** — for friends and siblings, with a cartoon or a doodle.\n- **Hug o'clock** — a light line over a morning coffee or a clock face.\n\nSet the main word of each line in the brush script and any small word in the rounded sans, as in the steps above. Keep to one line of no more than about 16 characters if the PNG will sit in a corner of a photo.\n\n## Putting it on a photo of someone: ask first\n\nA text PNG usually ends up on a photo, and a Hug Day photo usually has another person in it. Ask before you post a hug picture of your partner, a friend or a child with \"Happy Hug Day\" across it, and use a picture of your own hands or a drawing if they would rather not appear.\n\nThis coming Hug Day falls on 12 February 2027, a Friday, so get your post up before people commute. Kiss Day takes over on Saturday, and the PNG can wait in your files until next February.\n\n## When a caption is not enough: three Hug Day pages\n\nLettering labels a picture; it cannot open into anything. For something your partner can tap through, SubhSandesh has made three Hug Day pages for couples.\n\n- Basic: [Hug Day](https://subhsandesh.in/happy-hug-day) opens in a cosy café: they pick from the Hug Menu, give the first hug a squish and rip coupons off one by one.\n- Photo-led: [Hug Day ✦ Premium, The Hug Passport](https://subhsandesh.in/happy-hug-day-premium) gives every hug they collect a stamp carrying one of your pictures: a long-distance hug, a pat-pat, a twirl, a back hug, a bear hug. Your letter and your voice wait inside, the hug coupons can be redeemed, and they say yes when the passport's last stamp comes down on your song.\n- Long distance: [Hug Day ✦ Ultra, Fold the Map](https://subhsandesh.in/happy-hug-day-ultra) arrives as a hand-drawn map. Your two pins sit in two cities with the kilometres marked between, postcards go ahead along the route, and with each fold the paper closes the gap, until the pins touch and a hug lands on the crease.\n\nThe text PNG is still worth making first. You can reuse it on every photo you post that week, while a page is a single gift for your partner.\n",
+    "readingTime": 7,
+    "structuredData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "@id": "https://subhsandesh.in/blog/happy-hug-day-png#post",
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Portable Network Graphics",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/PNG",
+              "https://www.wikidata.org/wiki/Q178051"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Typography",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Typography",
+              "https://www.wikidata.org/wiki/Q159964"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Hug",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Hug",
+              "https://www.wikidata.org/wiki/Q328703"
+            ]
+          }
+        ],
+        "mentions": [
+          {
+            "@type": "Thing",
+            "name": "Transparency (graphic)",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Transparency_(graphic)",
+              "https://www.wikidata.org/wiki/Q2449569"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Graphic design",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Graphic_design",
+              "https://www.wikidata.org/wiki/Q185925"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Valentine's Day",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Valentine's_Day",
+              "https://www.wikidata.org/wiki/Q37587"
+            ]
+          }
+        ],
+        "citation": [
+          {
+            "@type": "CreativeWork",
+            "name": "Shaikh AD (2007). Psychology of onscreen type: investigations regarding typeface personality, appropriateness, and impact on document perception. PhD dissertation, Wichita State University",
+            "url": "http://hdl.handle.net/10057/1109",
+            "datePublished": "2007",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Wichita State University (SOAR repository)"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Pillow (PIL Fork) documentation, Handbook: Concepts (version 13.0.0)",
+            "url": "https://pillow.readthedocs.io/en/stable/handbook/concepts.html",
+            "datePublished": "2026",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Pillow project (Python imaging library)"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Piovesan A, Sinico M, Perondi L (2023). The perception of qualities in typefaces: a data review. Visible Language 57(2):36-79",
+            "url": "https://doi.org/10.34314/gqyvz646",
+            "datePublished": "2023-12-14",
+            "publisher": {
+              "@type": "Organization",
+              "name": "University of Cincinnati (Visible Language)"
+            }
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "name": "A two-font Hug Day text PNG in 6 steps",
+        "numberOfItems": 6,
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "1. Start a transparent canvas 1080 pixels wide"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "2. Set 'Hug' big in a thick brush script"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "3. Set 'Happy' and 'Day' in a rounded sans"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "4. Choose one colour with a contrasting edge"
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "name": "5. Export as PNG"
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "name": "6. Test it before Hug Day"
+          }
+        ]
+      }
+    ]
+  },
+  "batchMeta": {
+    "keyword": "happy hug day text png",
+    "anchorKeyword": "happy hug day text png",
+    "angle": "Wins by being the only result for 'happy hug day text png' that tests what the ranking free PNG sites actually serve (58 'png-transparent' previews, none transparent) and measures which fonts survive at story size, tied to a 379-rater typeface-personality study, with a two-font layout readers can make.",
+    "categorySlug": "valentines-day",
+    "templateUrls": [
+      "https://subhsandesh.in/happy-hug-day",
+      "https://subhsandesh.in/happy-hug-day-premium",
+      "https://subhsandesh.in/happy-hug-day-ultra"
+    ],
+    "factsUsed": [],
+    "sources": [
+      {
+        "url": "http://hdl.handle.net/10057/1109",
+        "stat": "Full PDF read 25 Dec 2026. 379 people rated 40 typefaces on 15 semantic differential scales. Script/handwriting faces perceived as the most feminine, beautiful, expensive, soft, delicate, relaxed, quiet, happy, weak and warm. Table 16 perceived legibility (+3 legible to -3 illegible): sans serif 2.079, serif 2.021, script/handwriting 0.098, display -0.1752. Table 20: favourite typeface entries 262 (Arial 60); least favourite entries 180 (Comic Sans 40, Times family 32, Arial 16, Courier 15, Webdings/Wingdings 8, any scripted types 6, Curlz 5, Impact 5); Comic Sans also 19 favourite votes. Phase 8: SOAR repository record confirms Shaikh, Audrey Dawn, Psychology of onscreen type (dissertation, 2007-05); abstract confirms 379 raters, 40 typefaces, 15 semantic differential scales and lower perceived legibility for script/handwriting faces.",
+        "publishedDate": "2007"
+      },
+      {
+        "url": "https://pillow.readthedocs.io/en/stable/handbook/concepts.html",
+        "stat": "Read 25 Dec 2026. Modes: 'P (8-bit pixels, mapped to any other mode using a color palette)'; 'RGBA (4x8-bit pixels, true color with transparency mask)'. Used to explain how the 58 previews were classified.",
+        "publishedDate": "2026"
+      },
+      {
+        "url": "https://doi.org/10.34314/gqyvz646",
+        "stat": "Abstract read 25 Dec 2026: findings of 34 studies that asked participants to rate 229 qualities in 635 typefaces, combined into a unified dataset. Used only as a pointer. Phase 8: Crossref resolves the DOI to University of Cincinnati Press, Visible Language, authors Andrea Piovesan, Michele Sinico, Luciano Perondi, 14 Dec 2023 (not a banned publisher). Abstract only; the body now says so and claims nothing about the tables.",
+        "publishedDate": "2023-12-14"
+      }
+    ],
+    "serp": {
+      "date": "2026-12-25",
+      "method": "node scripts/serp-ddg.mjs 'happy hug day text png' --region in-en (DuckDuckGo India; succeeded on this run). pngwing.com search page fetched and its 58 preview PNGs downloaded and analysed with Pillow/NumPy (venv happy-hug-day-png-venv). pngtree, pngegg and pnghut returned HTTP 403. No WebSearch used. Firecrawl not used.",
+      "top10": [
+        "pngtree.com/so/happy-hugging-day",
+        "freepik.com hug-day-png",
+        "pngtree.com/so/hug-day",
+        "pngwing.com search 'happy hug day'",
+        "vecteezy.com hug-day-stickers",
+        "pngwing.com search 'hug Day'",
+        "freepik.com photos hug-day-png",
+        "pngegg.com search 'hug Day'",
+        "pnghut.com search hug-day",
+        "imgbin.com National Hugging Day illustration PNG"
+      ],
+      "readInFull": [
+        "pngwing.com search 'happy hug day': 58 preview images, all named 'png-transparent-…', all 920 px wide, all 8-bit palette with no transparency, all with a white/#E6E6E6 checkerboard in the pixels; only 18 names contain 'hug', 8 contain 'text'. Detail pages list larger sizes (e.g. 1280 × 1280) behind a script-driven download.",
+        "pngtree, pngegg, pnghut: HTTP 403 to our fetcher; judged from SERP titles as similar stock search pages."
+      ],
+      "weakCount": "10 of 10: all are stock or free-PNG search pages; none offers guidance on fonts, legibility or checking transparency, and the one we could test served fake-transparent previews.",
+      "gaps": [
+        "No check of whether 'transparent' files are transparent",
+        "No advice on which fonts survive story size",
+        "No layout guidance for Hug Day lettering",
+        "No short alternative lines",
+        "No consent note for text over a photo of someone"
+      ]
+    },
+    "structuralLimitations": [
+      "factsUsed is empty: facts.md has no Hug Day, image or typography data; none forced, per BRIEF.",
+      "The table is our own render-and-measure test (5 macOS fonts, one phrase, 600 px wide, erosion and half-size alpha metrics), not SubhSandesh data or a human legibility test; the first-party table item is recorded failed and the post labels it.",
+      "The 58-file audit covers previews served on one search page on one day, not files behind download buttons; the post says so. The site is a top-10 competitor and is not linked.",
+      "The PLAN-locked slug happy-hug-day-png drops 'text' from the keyword.",
+      "Piovesan et al. (2023) read at abstract level only and used as a pointer, not for a finding.",
+      "Shaikh (2007) used mostly US university participants rating Latin typefaces; Indian readers and Devanagari lettering were not tested.",
+      "Twins avoided: rose-day-text-png (W3C PNG-3, compositing, RFC 9649, OFL, 1080 four-file test, dark-background check) and kiss-day text PNG (alpha memo, CSS colours, WCAG contrast, 8-px outline, 64-colour file size).",
+      "Cheung et al. 2022 (Vision) was considered and dropped: teddy-b4 teddy-day-font-styles already uses it for the same point.",
+      "Phase 8: the Premium bullet's \"recorded voice\" (not in template-spec) became \"your voice\"; the closing \"everyone sees / only one person opens\" line, shared in idea with happy-hug-day-dp and kiss-day-dp, was rewritten; three lettering lines that already appear in earlier Valentine-week posts (Come here, One more hug, Arms open) were replaced and the lines re-checked against the 16-character limit the post sets.",
+      "rose-day-text-png (rose-b5) also reported that a download page's \"PNG\" preview had no transparency (one WebP preview). This post's 58-file test with a painted-in checkerboard is a larger, separate measurement, but the headline point overlaps; recorded for the orchestrator."
+    ],
+    "auditReport": {
+      "passed": [
+        "The post contains at least one claim none of the top 5 pages make",
+        "The angle statement is honestly answerable: \"wins by being the only post that ___\"",
+        "No section closely mirrors a competitor page's structure or framing",
+        "Direct answer in the first 150 words, before any context-setting",
+        "Every H2 section answerable standalone in 2–3 sentences",
+        "Paragraphs 2–3 sentences throughout",
+        "At least one specific number, date, price or named source per H2 section",
+        "One comparison table with real values, 3–5 rows",
+        "FAQ with 8–12 naturally phrased questions",
+        "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
+        "H2s map to the fan-out sub-queries identified in Phase 2",
+        "metaTitle 50–60 characters, exact keyword in the first five words (hard cap 70)",
+        "metaTitle differs from the H1, uses one separator, and carries a differentiator no competitor could claim",
+        "No banned booster in metaTitle (Best, Top, Ultimate, Complete Guide, Everything You Need to Know)",
+        "No year-stamp on an evergreen title; no brand suffix; one keyword only",
+        "metaDescription 150–160 characters (hard cap 170)",
+        "metaDescription leads with the answer, carries the keyword near the start and at least one number, and has no CTA cliché",
+        "excerpt under 300 characters",
+        "Exactly one H1; no skipped heading levels",
+        "1,500–1,800 words in contentMarkdown excluding FAQs, no padding",
+        "Slug short, hyphenated, lowercase, no stop words",
+        "Slug is not already taken in Strapi",
+        "3–6 outbound links, all fetched and verified to contain the cited fact",
+        "Every outbound fact passes the \"would it stay without the link\" test",
+        "Zero competitor links",
+        "Wikipedia links: 0–2, entities only",
+        "2–4 internal links with descriptive anchor text, placed after value is established",
+        "Every internal link is a real URL from TEMPLATE_LINKS",
+        "At least 2 sources pass the **subject test** — about siblings / ritual / distance / the language / the platform behaviour, not merely about India or the internet",
+        "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
+        "At most 1 generic context statistic (PIB / TRAI / Census / MEA)",
+        "No source URL appears in more than 2 posts in this batch; no domain in more than 3. **One exception: the date/festival reference** (e.g. a panchang for the festival date and muhurat). Every post in a festival batch may verify the same date — that is a fact-check, not a citation, and it has no cap. It only earns a place in `citation` where the post actually states the time; a post that merely mentions the date keeps it out of `sources` and `citation` entirely.",
+        "Any paywalled citation records that only the abstract was read",
+        "No figure, chart, table or substantial passage reproduced from a source",
+        "Sources list with publication dates, omitted where the source publishes none",
+        "At least one section naming a downside, limit, or case where SubhSandesh loses",
+        "keyTakeaways present, 3–5 bullets, each standalone with a number where possible",
+        "structuredData contains no type the renderer already builds, except an @id-matched enrichment block on <canonicalURL>#post",
+        "The enrichment block carries citation mirroring batchMeta.sources one-to-one, plus about and mentions",
+        "Every sameAs in about/mentions verified against the Wikipedia API with its Wikidata QID paired",
+        "An ItemList is present if the body ranks or numbers things, mirroring the H3s in the same order",
+        "No AggregateRating, Review or HowTo anywhere in structuredData",
+        "article.faqs drives the FAQPage the renderer builds, and matches it exactly",
+        "categorySlug matches a real Strapi category slug",
+        "templateUrls all exist in TEMPLATE_LINKS",
+        "Batch JSON validates against references/article-json-schema.md",
+        "At least 1 of those is peer-reviewed or scholarly, and open-access"
+      ],
+      "failed": [
+        {
+          "item": "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
+          "why": "Structural: facts.md holds no Hug Day, image or typography data; none forced per BRIEF. Closes only if SubhSandesh measures text or sticker use on Hug Day pages."
+        },
+        {
+          "item": "At least one table column uses first-party data",
+          "why": "Structural: the table is our own font measurement, not SubhSandesh platform data. Closes only with platform data."
+        },
+        {
+          "item": "Target keyword in H1, metaTitle, slug, and first 100 words",
+          "why": "Structural: the PLAN-locked slug happy-hug-day-png omits 'text'; the keyword is in the H1, the metaTitle and the first sentence."
+        }
+      ],
+      "honestAssessment": "The page gives an answer engine two citable, checkable findings the ranking stock sites cannot offer: their 'transparent' previews held no transparent pixels in our 58-file test, and hairline scripts fall apart at story size in our render test, backed by a 379-rater typeface dissertation. It offers no ready-made download, which is what many searchers want first, its fake-transparency finding partly echoes an earlier Rose Day post, and it has no first-party SubhSandesh data."
+    },
+    "generatedAt": "2026-12-24T20:09:53.976Z"
+  }
+}

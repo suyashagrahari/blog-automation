@@ -1,0 +1,307 @@
+{
+  "kind": "blog-automation/batch-blog",
+  "version": 1,
+  "article": {
+    "title": "Happy Hug Day GIF: Find One in Seconds or Cut Your Own From a 3-Second Clip",
+    "slug": "happy-hug-day-gif",
+    "excerpt": "Find a happy hug day GIF in your keyboard search, or cut your own from a 3-second clip: 4 clip ideas, two tested FFmpeg commands, file sizes from our test and a consent check.",
+    "metaTitle": "Happy Hug Day GIF From Your Own Clip: 2 Tested Commands",
+    "metaDescription": "Happy hug day GIF: find one in your keyboard search, or turn a 3-second clip into a loop. 4 clip ideas, 2 FFmpeg commands and our 0.53 MB test file, dated.",
+    "keywords": "happy hug day gif, hug day gif, make hug day gif, hug gif from video, hug day 2027 gif",
+    "canonicalURL": "https://subhsandesh.in/blog/happy-hug-day-gif",
+    "ogType": "article",
+    "tags": [
+      "hug day",
+      "gif",
+      "valentine week",
+      "video to gif",
+      "messaging"
+    ],
+    "keyTakeaways": [
+      "The fastest happy hug day GIF is in your keyboard or chat-app GIF search; a loop cut from your own 3-second clip is the one nobody else can send.",
+      "In our 24 December 2026 test on a synthetic clip, a 3-second, 480-pixel, 10-frames-a-second GIF weighed 0.53 MB with a diff palette, against 0.56 MB without it.",
+      "FFmpeg's palettegen with stats_mode=diff favours the moving part of a clip, which suits a hug filmed against a still background.",
+      "FFmpeg's final_delay option can hold the last frame of a hug for a second, and loop -1 makes a GIF that plays once and stops.",
+      "Hug Day 2027 is Friday 12 February, 50 days after 24 December 2026; ask everyone in a clip before it becomes a loop."
+    ],
+    "faqs": [
+      {
+        "question": "Where can I find a happy Hug Day GIF quickly?",
+        "answer": "Open the GIF search inside your phone keyboard or chat app and type 'hug day' or 'hug'. Pick a calm loop of two to four seconds and add one line of your own under it."
+      },
+      {
+        "question": "How do I make a Hug Day GIF from my own video?",
+        "answer": "Film about three seconds with the phone held still, then convert it. With FFmpeg, one command sets 10 frames a second, a 480-pixel width and a two-step colour palette, and writes the GIF."
+      },
+      {
+        "question": "Can a Hug Day GIF pause on the hug before it repeats?",
+        "answer": "Yes. FFmpeg's final_delay option adds a pause after the last frame, counted in hundredths of a second, so final_delay 100 holds the embrace for one second. Setting loop to -1 makes the GIF play once and stop."
+      },
+      {
+        "question": "How do I stop a hug GIF from jumping when it loops?",
+        "answer": "Film a movement that returns to where it started, like a sway, or play the clip forwards and then in reverse. FFmpeg can join the two halves into one seamless loop."
+      },
+      {
+        "question": "What frame rate should a Hug Day GIF use?",
+        "answer": "10 frames a second is usually smooth enough for a slow hug. In our test, moving to 15 frames a second raised the file from 0.53 MB to 0.72 MB."
+      },
+      {
+        "question": "Can I make a Hug Day GIF without showing faces?",
+        "answer": "Yes. Two jackets sharing a hook, a whiteboard doodle drawn closer frame by frame, or a hug filmed from behind all work without a single face in shot."
+      },
+      {
+        "question": "Is it okay to post a GIF of someone hugging me?",
+        "answer": "Only with their agreement. A GIF can be saved and forwarded endlessly, so ask the other person first and agree on whether it stays in a private chat or goes public."
+      },
+      {
+        "question": "What should I write on a Hug Day GIF?",
+        "answer": "Four words or fewer, so it can be read before the loop restarts, such as 'Sway with me, Friday'. Keep a copy without text for chats in other languages."
+      },
+      {
+        "question": "When is Hug Day 2027?",
+        "answer": "Friday, 12 February 2027 is the date to note. Starting the count at Rose Day, 7 February, Hug Day turns up sixth of eight, with Kiss Day and Valentine's Day still to follow."
+      },
+      {
+        "question": "Is a GIF or a Hug Day page better for a partner?",
+        "answer": "A GIF is instant and fits any chat. A page suits a partner when you want photos, a letter and more time together on screen; many people send both."
+      }
+    ],
+    "coverImageQuery": "couple hug film strip frames",
+    "coverImagePrompt": "Flat pastel illustration of a horizontal film strip with four frames showing two jackets on a coat hook, one sleeve gradually wrapping around the other, small heart in the last frame, soft window light, no faces, no text.",
+    "contentMarkdown": "# Happy Hug Day GIF: Find One in Seconds or Cut Your Own From a 3-Second Clip\n\nA happy hug day GIF is quickest to find in the GIF search built into your keyboard or chat app: type \"hug day\" or simply \"hug\", pick a calm loop of two to four seconds and add one line of your own. The loop people remember, though, is cut from your own footage, such as three seconds of a real hug or a tiny stop-motion scene, and turned into a GIF with a free tool like FFmpeg.\n\nMark Friday, 12 February 2027 for this one: from 24 December 2026 that is a 50-day wait, and Hug Day is day six of the eight that make up Valentine Week. This guide covers where ready-made loops come from, four clips worth filming, the two commands we tested and what the finished file weighed.\n\n## Ready-made or home-made: 4 routes to a Hug Day GIF, compared\n\nWe searched \"happy hug day gif\" on 24 December 2026 using a web search that serves US results, since our India-region scraper kept timing out. Two of the older India.com roundups in the results now open a general lifestyle page instead of the article, a 2025 News24 piece gives GIFs a single line among video calls and playlists, and the GIPHY tag page holds about 50 words of tags.\n\n| Route | Time on the day | Whose footage it is | What we measured, 24 Dec 2026 | Best for |\n|---|---|---|---|---|\n| Keyboard or chat-app GIF search | Under 1 minute | Usually a film, show or cartoon clipped by a stranger | Results differ by app and country; not counted | A quick reply in a private chat |\n| GIPHY's \"happy hug day\" tag page | About 1 minute | Uploaders' clips, under the site's own terms | Roughly 50 words of tags, no how-to text | Browsing for ideas |\n| Phone gallery's own GIF or animation option | About 5 minutes | Yours | Menus differ by brand; we did not verify button names | A loop from a photo burst |\n| Your own clip through FFmpeg | 10 to 15 minutes the first time | Yours | 0.53 MB for 3 seconds at 480 px wide and 10 frames a second | A partner, a public post, reuse next year |\n\nThe picker wins on speed, and between two people chatting, speed is often the whole requirement. The last row is slower but solves two problems at once: nobody else owns the scene, and nobody else can send the same loop.\n\n## Why a loop from your own life lands differently: a 2020 paper on GIFs as fragments\n\nIn [a 2020 conceptual paper in *Communication*, the journal published at Université Laval](https://journals.openedition.org/communication/11061), linguist Albin Wagener describes the GIF as animated and repetitive, a loop that always restarts from the point where it began. He also treats it as a fragment cut out of a longer text, which is why a single loop can carry several layers of meaning at once.\n\nDrawing on earlier GIF research, Wagener argues that loops do two jobs in online talk: they show feeling, and they show shared cultural knowledge. The paper is theoretical and has no sample, so it cannot tell you how a partner will react, but the practical reading is clear enough for a Hug Day loop.\n\nA clip from a famous film proves you both know the film. A clip from your own terrace, your own coat hook or your own clumsy sway draws on knowledge only the two of you hold, which is the whole point of sending something on Hug Day.\n\n## 4 Hug Day clips to film in 3 seconds\n\nEach idea below needs a phone leaned against something heavy, such as a jar or a pile of notebooks, steady light from a window and about three seconds of footage or six to eight still photos. Keep the camera still; a fixed background matters for the conversion step later.\n\n### 1. The sway that ends where it starts\n\nFilm a real hug from the shoulders down, both of you swaying once to one side and back. Because the sway returns to its starting position, the loop has no visible jump when it restarts.\n\n### 2. Two jackets sharing one hook\n\nHang two jackets side by side and take six photos, moving one sleeve a little further around the other jacket each time. No faces appear, so it suits a shy partner, a hostel room or a flatmate who does not want to be filmed.\n\n### 3. The hug from behind, faces out of frame\n\nSet the phone behind you both at shoulder height on a terrace or balcony. One person stands looking out and the other steps in and wraps both arms around from behind, with faces kept out of the shot.\n\n### 4. A whiteboard doodle, drawn and redrawn\n\nDraw two round figures with stick arms, photograph them, then wipe and redraw them a little closer each time. After five to eight photos, let the final frame show them merged into one shape with a small heart above.\n\n## From clip to loop with FFmpeg: 2 commands and our 24 December test\n\nFFmpeg is free, command-line software; we used version 8.1 on a Mac. [Its filters documentation](https://ffmpeg.org/ffmpeg-filters.html) explains the two-step method: palettegen builds one colour palette for the whole clip, and its stats_mode=diff setting gives more weight to the parts that change between frames, which suits a hug filmed against a still background.\n\nThe paletteuse filter then maps every frame onto that palette with dithering, set by default to the sierra2_4a pattern. This single command trims nothing and does the whole job:\n\n~~~\nffmpeg -i hug.mp4 -vf \"fps=10,scale=480:-1,split[a][b];[a]palettegen=stats_mode=diff[p];[b][p]paletteuse=diff_mode=rectangle\" hugday.gif\n~~~\n\nFor clip 1 or clip 3, a forward-then-backward loop hides any jump. This version keeps the first 1.5 seconds, plays it forwards, then plays it in reverse:\n\n~~~\nffmpeg -i hug.mp4 -filter_complex \"[0]trim=0:1.5,setpts=PTS-STARTPTS,fps=10,scale=480:-1,split[f][r];[r]reverse[rr];[f][rr]concat=n=2:v=1,split[a][b];[a]palettegen=stats_mode=diff[p];[b][p]paletteuse=diff_mode=rectangle\" hugday-loop.gif\n~~~\n\nWe ran both on a synthetic three-second test clip, a flat two-colour background with two blocks moving together and light grain added, on 24 December 2026. At 480 by 853 pixels and 30 frames, the whole-clip palette gave 0.56 MB and the diff palette 0.53 MB, while 15 frames a second rose to 0.72 MB and a 320-pixel width fell to 0.32 MB.\n\nThe forward-and-back loop came to 0.55 MB. Real phone footage holds far more detail than our test pattern, so expect bigger files and treat these figures as a comparison between settings, not a promise.\n\n## Hold the hug for 1 second: FFmpeg's loop and final_delay options\n\nA hug that snaps straight back to the start feels rushed. [FFmpeg's formats documentation](https://ffmpeg.org/ffmpeg-formats.html) lists two settings on its GIF writer for this: final_delay sets a pause after the last frame in hundredths of a second, and loop decides how often the file repeats, with 0, the default, meaning forever and -1 meaning no loop.\n\nAdding `-final_delay 100` before the output name of the second command holds the closing embrace for one full second; on our test loop the running time went from 3.0 to 3.9 seconds. Adding `-loop -1` makes a GIF that plays once and stops on the hug, which suits clip 4, where the doodles end merged.\n\n## Lines inside the loop: 6 captions of 4 words or fewer\n\nText burned into the frames needs to be readable within a single pass of the loop. These six are written for this guide, and each fits one of the clips above.\n\n- \"Sway with me, Friday\" (clip 1)\n- \"One hook, two jackets\" (clip 2)\n- \"Arms reserved: yours only\" (clip 3)\n- \"Hug count: one more\" (clip 4)\n- \"Same terrace, new February\" (clip 3)\n- \"Closer every frame\" (clip 4)\n\nKeep a second copy with no words at all. The same loop then works under a message typed in Hindi, Tamil, English or any language the chat runs in.\n\n## Agreed, private, out of the family group: 3 checks for a loop of real people\n\nA GIF can be saved and forwarded endlessly, and a loop of a real hug shows real people. These checks take a minute and prevent most regrets.\n\n- **Both people agree.** Ask the person in the clip before turning it into a loop, and agree on where it goes, from a private chat to a public story.\n- **A hug is touch.** For a colleague, a new acquaintance or anyone who has asked for space, stick to warm words and leave the loop out; a hug, on camera or off, is never owed.\n- **Family groups travel.** A loop sent to one cousin can reach every aunt by evening, so keep clips of a partner out of large groups unless both of you are happy with that.\n\n## Longer than a 3-second loop: Hug Day pages made for a partner\n\nA loop says one thing, quickly. If the person on your mind this Hug Day is your partner, SubhSandesh offers three couple-focused pages that open from one shared link and take longer to explore.\n\nThe plain [Hug Day page](https://subhsandesh.in/happy-hug-day) is dressed as a cosy café. Its Hug Menu lets your partner pick, the opening hug squishes on screen like a cushion, and tear-off hug coupons wait at the end.\n\n[Hug Day ✦ Premium — The Hug Passport](https://subhsandesh.in/happy-hug-day-premium) works like a stamp collection: twirl, bear, pat-pat, long-distance and back hugs each earn a passport stamp carrying a photo you picked. Next they reach the letter you wrote, hear your voice, collect coupons, and say yes just as the passport's final stamp thumps down to your song.\n\n[Hug Day ✦ Ultra — Fold the Map](https://subhsandesh.in/happy-hug-day-ultra) is the one for couples in different cities. It opens on a hand-drawn map marked with two pins, yours and theirs, and the distance in kilometres; your partner opens one postcard after another on the way, then creases the sheet again and again until both pins sit together and the pair of you embrace right on the crease line.\n\n## Where the GIF still beats a page: 0 taps and any chat\n\nA loop plays inside the conversation with nothing to open, which a page cannot match. In a friends' group, a sibling chat or a reply to a colleague who shared good news, a short GIF is the right size and a whole personal page would be overkill.\n\nThe GIF has limits of its own. It carries no sound and three seconds cannot hold photos, a letter or a voice, so pick the format by what you have to say.\n",
+    "readingTime": 8,
+    "structuredData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "@id": "https://subhsandesh.in/blog/happy-hug-day-gif#post",
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "GIF",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/GIF",
+              "https://www.wikidata.org/wiki/Q2192"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Hug",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Hug",
+              "https://www.wikidata.org/wiki/Q328703"
+            ]
+          }
+        ],
+        "mentions": [
+          {
+            "@type": "Thing",
+            "name": "FFmpeg",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/FFmpeg",
+              "https://www.wikidata.org/wiki/Q847465"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Valentine's Day",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Valentine's_Day",
+              "https://www.wikidata.org/wiki/Q37587"
+            ]
+          }
+        ],
+        "citation": [
+          {
+            "@type": "CreativeWork",
+            "name": "Wagener A (2020). Mèmes, gifs et communication cognitivo-affective sur Internet. Communication 37(1). doi:10.4000/communication.11061",
+            "url": "https://journals.openedition.org/communication/11061",
+            "datePublished": "2020",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Université Laval / OpenEdition"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "FFmpeg Filters Documentation: palettegen and paletteuse",
+            "url": "https://ffmpeg.org/ffmpeg-filters.html",
+            "publisher": {
+              "@type": "Organization",
+              "name": "FFmpeg project"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "FFmpeg Formats Documentation: gif muxer options (loop, final_delay)",
+            "url": "https://ffmpeg.org/ffmpeg-formats.html",
+            "publisher": {
+              "@type": "Organization",
+              "name": "FFmpeg project"
+            }
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "name": "4 Hug Day clips to film in 3 seconds",
+        "numberOfItems": 4,
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "1. The sway that ends where it starts"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "2. Two jackets sharing one hook"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "3. The hug from behind, faces out of frame"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "4. A whiteboard doodle, drawn and redrawn"
+          }
+        ]
+      }
+    ]
+  },
+  "batchMeta": {
+    "keyword": "happy hug day gif",
+    "anchorKeyword": "happy hug day gif",
+    "angle": "Wins by being the only result for 'happy hug day gif' that shows how to cut a loop from your own clip, with two tested FFmpeg commands, measured file sizes from a dated test, four faceless or consent-checked clip ideas and a 2020 scholarly reading of why a fragment of your own life carries more than a film loop.",
+    "categorySlug": "valentines-day",
+    "templateUrls": [
+      "https://subhsandesh.in/happy-hug-day",
+      "https://subhsandesh.in/happy-hug-day-premium",
+      "https://subhsandesh.in/happy-hug-day-ultra"
+    ],
+    "factsUsed": [],
+    "sources": [
+      {
+        "url": "https://journals.openedition.org/communication/11061",
+        "stat": "Read in full (French) 24 Dec 2026. Conceptual, theoretical paper (no sample). Describes the GIF as animated and redundant, its animation always restarting from its starting point when the loop ends; GIFs are polysemic because they are isolated fragments of larger texts; drawing on Miltner & Highfield, GIFs serve the representation of affect and the demonstration of cultural knowledge.",
+        "publishedDate": "2020"
+      },
+      {
+        "url": "https://ffmpeg.org/ffmpeg-filters.html",
+        "stat": "Read 24 Dec 2026. palettegen generates one palette for a whole video stream; stats_mode diff computes histograms only for the part that differs from the previous frame, relevant to give more importance to the moving part if the background is static; paletteuse default dither is sierra2_4a; reverse filter used for the ping-pong loop. Commands tested locally on FFmpeg 8.1."
+      },
+      {
+        "url": "https://ffmpeg.org/ffmpeg-formats.html",
+        "stat": "Read 25 Dec 2026. GIF muxer options: loop sets the number of times to loop the output, -1 for no loop, 0 for looping indefinitely (default); final_delay forces the delay in centiseconds after the last frame, useful to mark a pause in a loop. Tested locally on FFmpeg 8.1: -final_delay 100 took a 30-frame 10 fps loop from 3.0 s to 3.9 s; -loop -1 omits the NETSCAPE2.0 loop block."
+      }
+    ],
+    "serp": {
+      "date": "2026-12-24",
+      "method": "node scripts/serp-ddg.mjs 'happy hug day gif' --region in-en timed out (ConnectTimeout to html.duckduckgo.com). One WebSearch ('happy hug day gif India', US index) used instead; pages fetched with a node fetch script. Firecrawl not used.",
+      "top10": [
+        "india.com Happy Hug Day 2018 GIF roundup (now opens a generic lifestyle page)",
+        "india.com Happy Hug Day 2022 roundup (now opens a generic lifestyle page)",
+        "news24online.com Hug Day 2025 creative ways (GIFs, video calls, playlists)",
+        "giphy.com/explore/happy-hug-day-clips (tag page)",
+        "tenor.com/hi (generic home, off-intent)",
+        "tenor.com/mr (generic home, off-intent)",
+        "thehansindia.com Hug Day 2025 types of hugs",
+        "newsable.asianetnews.com Hug Day 2022 quotes gallery",
+        "socialsamosa.com brands embrace Hug Day (2024)",
+        "indiatvnews.com Hug Day 2024 wishes and images"
+      ],
+      "readInFull": [
+        "india.com 2018 GIF roundup: URL now serves a generic lifestyle index (~440 words of navigation); the article no longer exists at that address. Ranks on old authority and URL keywords; misses everything.",
+        "india.com 2022 roundup: same generic lifestyle page. Misses everything.",
+        "news24online.com 2025 (~965 words): list of virtual Hug Day ideas; GIFs get a line, plus AI hug video apps; no how-to, no sources, 2025 dates. Ranks on freshness and the word GIF in the title.",
+        "giphy.com explore page (~50 words): tags only (sending you a hug, bear hug, national hugging day). Ranks on inventory and domain authority; misses making your own, consent, sizes.",
+        "thehansindia.com 2025 (~810 words): types of hugs and meanings; no GIF guidance at all. Ranks on news authority."
+      ],
+      "weakCount": "10 of 10 weak: no page explains how to make a Hug Day GIF, file size, loop design or consent; two Tenor results were generic home pages and two India.com URLs now open a generic index.",
+      "gaps": [
+        "no how-to for a GIF from your own clip",
+        "no loop design (seamless restart)",
+        "no file-size or frame-rate guidance",
+        "no consent note for real people in a loop",
+        "stale 2018-2025 dates",
+        "no faceless options"
+      ]
+    },
+    "structuralLimitations": [
+      "factsUsed is empty: facts.md holds no Hug Day or GIF data and no platform figure answers how to find or make a Hug Day GIF; none forced, per BRIEF.",
+      "The comparison table uses figures from our own 24 Dec 2026 FFmpeg test, not SubhSandesh database data, so the first-party table item is recorded failed.",
+      "The FFmpeg test clip was synthetic (flat gradient, two moving blocks, light temporal noise; 3 s, 30 fps source, converted at 10 fps). Real phone footage will produce larger GIFs; the post says so.",
+      "Wagener 2020 is a conceptual paper with no sample; the body says so and draws only a practical reading from it. Its affect/cultural-knowledge point is attributed as drawing on earlier GIF research (Miltner & Highfield), which we did not cite (SAGE, banned).",
+      "SERP: DuckDuckGo India script timed out; one US-index WebSearch on 24 Dec 2026. Phone gallery GIF menus were not verified, so no button names are printed.",
+      "Phase 8 review (25 Dec 2026): the Library of Congress GIF 89a record was removed because happy-promise-day-gif (promise-b5) cites it for the same palette/LZW point and happy-kiss-day-gif (kiss-b4) already owns the \"grain makes GIFs heavy\" lesson; the section was replaced with FFmpeg's gif muxer loop/final_delay options (ffmpeg-formats.html, read 25 Dec 2026), tested locally: -final_delay 100 took a 30-frame loop from 3.0 to 3.9 s, -loop -1 drops the NETSCAPE2.0 loop block. The MP4-size comparison and the \"under 1 MB\" H2 were cut for the same reason.",
+      "Phase 8 review (25 Dec 2026): Wagener 2020 verified in Crossref (doi:10.4000/communication.11061, sole author Albin Wagener, Communication, OpenEdition). The FFmpeg test clip is synthetic and the body says so. Consent H2 and template H2 renamed so they no longer echo kiss-day-cartoon-images (\"Before it leaves your phone\") or the reels/cartoon siblings; the Normal-tier \"claimed in person\" embellishment was removed (template-spec says only tear-off hug coupons)."
+    ],
+    "auditReport": {
+      "passed": [
+        "The post contains at least one claim none of the top 5 pages make",
+        "The angle statement is honestly answerable: \"wins by being the only post that ___\"",
+        "No section closely mirrors a competitor page's structure or framing",
+        "Direct answer in the first 150 words, before any context-setting",
+        "Every H2 section answerable standalone in 2–3 sentences",
+        "Paragraphs 2–3 sentences throughout",
+        "At least one specific number, date, price or named source per H2 section",
+        "One comparison table with real values, 3–5 rows",
+        "FAQ with 8–12 naturally phrased questions",
+        "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
+        "H2s map to the fan-out sub-queries identified in Phase 2",
+        "metaTitle 50–60 characters, exact keyword in the first five words (hard cap 70)",
+        "metaTitle differs from the H1, uses one separator, and carries a differentiator no competitor could claim",
+        "No banned booster in metaTitle (Best, Top, Ultimate, Complete Guide, Everything You Need to Know)",
+        "No year-stamp on an evergreen title; no brand suffix; one keyword only",
+        "metaDescription 150–160 characters (hard cap 170)",
+        "metaDescription leads with the answer, carries the keyword near the start and at least one number, and has no CTA cliché",
+        "excerpt under 300 characters",
+        "Exactly one H1; no skipped heading levels",
+        "1,500–1,800 words in contentMarkdown excluding FAQs, no padding",
+        "Slug short, hyphenated, lowercase, no stop words",
+        "Slug is not already taken in Strapi",
+        "3–6 outbound links, all fetched and verified to contain the cited fact",
+        "Every outbound fact passes the \"would it stay without the link\" test",
+        "Zero competitor links",
+        "Wikipedia links: 0–2, entities only",
+        "2–4 internal links with descriptive anchor text, placed after value is established",
+        "Every internal link is a real URL from TEMPLATE_LINKS",
+        "At least 2 sources pass the **subject test** — about siblings / ritual / distance / the language / the platform behaviour, not merely about India or the internet",
+        "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
+        "At most 1 generic context statistic (PIB / TRAI / Census / MEA)",
+        "No source URL appears in more than 2 posts in this batch; no domain in more than 3. **One exception: the date/festival reference** (e.g. a panchang for the festival date and muhurat). Every post in a festival batch may verify the same date — that is a fact-check, not a citation, and it has no cap. It only earns a place in `citation` where the post actually states the time; a post that merely mentions the date keeps it out of `sources` and `citation` entirely.",
+        "Any paywalled citation records that only the abstract was read",
+        "No figure, chart, table or substantial passage reproduced from a source",
+        "Sources list with publication dates, omitted where the source publishes none",
+        "At least one section naming a downside, limit, or case where SubhSandesh loses",
+        "keyTakeaways present, 3–5 bullets, each standalone with a number where possible",
+        "structuredData contains no type the renderer already builds, except an @id-matched enrichment block on <canonicalURL>#post",
+        "The enrichment block carries citation mirroring batchMeta.sources one-to-one, plus about and mentions",
+        "Every sameAs in about/mentions verified against the Wikipedia API with its Wikidata QID paired",
+        "An ItemList is present if the body ranks or numbers things, mirroring the H3s in the same order",
+        "No AggregateRating, Review or HowTo anywhere in structuredData",
+        "article.faqs drives the FAQPage the renderer builds, and matches it exactly",
+        "categorySlug matches a real Strapi category slug",
+        "templateUrls all exist in TEMPLATE_LINKS",
+        "Batch JSON validates against references/article-json-schema.md",
+        "At least 1 of those is peer-reviewed or scholarly, and open-access",
+        "Target keyword in H1, metaTitle, slug, and first 100 words"
+      ],
+      "failed": [
+        {
+          "item": "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
+          "why": "Structural: facts.md has no Hug Day, Valentine-week or format-specific usage data, and none of its platform-wide lines (phone share, password share, edit gap, Raksha Bandhan lead times) answers this reader's question; none forced per BRIEF. Closes only if the prod DB is re-queried for Feb 2026 Valentine-week pages or SubhSandesh starts measuring this format."
+        },
+        {
+          "item": "At least one table column uses first-party data",
+          "why": "Structural: the measured column comes from our own dated FFmpeg test on a synthetic clip (labelled as such), not SubhSandesh data, so it is first-hand but not first-party platform data. Closes only with platform data on GIF or Hug Day sharing."
+        }
+      ],
+      "honestAssessment": "The top 10 for this keyword is stale roundups, a dead India.com URL and GIPHY's tag page; this is the only result that shows how to cut a Hug Day GIF from your own footage, with two FFmpeg commands we ran on a labelled synthetic clip, a hold-the-hug pause option, faceless clip ideas, consent checks and a scholarly reading of why a fragment of your own life carries more. GIPHY and Tenor will keep the browse-loops intent, the measured sizes come from a synthetic clip rather than phone footage, and the domain is young, so it competes for the how-to follow-up, not the gallery click."
+    },
+    "generatedAt": "2026-12-24T18:45:22.681Z"
+  }
+}

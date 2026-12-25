@@ -1,0 +1,328 @@
+{
+  "kind": "blog-automation/batch-blog",
+  "version": 1,
+  "article": {
+    "title": "Hug Day AI Images Prompt Guide: 6 Prompts and Their Honest Limits",
+    "slug": "hug-day-ai-image-prompts",
+    "excerpt": "A hug day AI images prompt guide: 6 prompts to copy, why two-person hugs trip up image models, a table of benchmark scores with a fix for each, a zoom-in check and what 2026 AI rules say about real photos.",
+    "metaTitle": "Hug Day AI Images Prompt: 6 Prompts Built for Two People",
+    "metaDescription": "Hug day AI images prompt guide: 6 copy-ready prompts, 5 benchmark scores showing where two-person images slip, a zoom-in check and consent rules for photos.",
+    "keywords": "hug day ai images prompt, hug day ai image prompt, ai hug image prompt, hug day ai photo prompt, hug day 2027 ai images",
+    "canonicalURL": "https://subhsandesh.in/blog/hug-day-ai-image-prompts",
+    "ogType": "article",
+    "tags": [
+      "hug day",
+      "ai images",
+      "prompts",
+      "valentine week",
+      "consent"
+    ],
+    "keyTakeaways": [
+      "Describe each person in a separate sentence, clothes and colours included, so the model does not swap them.",
+      "In the 2023 T2I-CompBench study, human raters scored Stable Diffusion v2 at 0.35 for spatial layout but 0.98 for actions like holding.",
+      "Hide hands in fabric or give them a job, such as holding cups, to cut down on extra or fused fingers.",
+      "Adobe's May 2026 guidelines say prompts and inputs may be reviewed by people as well as machines, so ask before uploading anyone's photo.",
+      "Stability AI's September 2026 policy bans impersonation without consent; label any hug image you share as made with AI."
+    ],
+    "faqs": [
+      {
+        "question": "What is a good AI prompt for a Hug Day image?",
+        "answer": "Describe each person in their own sentence with their clothes, then the hug and where the arms go, then the setting and style. For example: a person in a mustard cardigan at the stove, a second person in a grey hoodie hugging them from behind."
+      },
+      {
+        "question": "Why does the AI keep putting the wrong clothes on each person?",
+        "answer": "Image models often attach colours to the wrong object when a prompt has two people. Give each person a separate sentence with their colour in it."
+      },
+      {
+        "question": "How do I stop extra hands or fingers in an AI hug picture?",
+        "answer": "Ask for arms wrapped around each other's backs and hands hidden in clothing, or give the free hands something to hold. Then count fingers before sending."
+      },
+      {
+        "question": "Can I upload my partner's photo to make an AI hug image?",
+        "answer": "Only with their agreement. Adobe's guidelines say uploads may be reviewed by people, and Stability AI's policy bans impersonating someone without consent."
+      },
+      {
+        "question": "Can I make an AI hug image with a celebrity?",
+        "answer": "No. It uses a real person's likeness without consent, which both policies we read prohibit, and it can mislead people who see it."
+      },
+      {
+        "question": "Why is the text in my AI Hug Day image misspelt?",
+        "answer": "Generated lettering is often wrong. Ask for no words and empty space, then add your message in a photo editor."
+      },
+      {
+        "question": "Should I say my Hug Day image was made with AI?",
+        "answer": "Yes. A short note such as \"made with AI\" is honest, and some tools' policies ban misleading people about whether a picture came from AI."
+      },
+      {
+        "question": "What AI image style works best for a hug picture?",
+        "answer": "Watercolour, storybook and flat cartoon styles hide small errors in hands and faces better than photographic styles, and they avoid lifelike faces."
+      },
+      {
+        "question": "Can I make an AI Hug Day image for a colleague?",
+        "answer": "Skip images of real colleagues. A neutral picture, such as a single waving figure or a sunflower, is safer for a work chat."
+      },
+      {
+        "question": "When is Hug Day 2027?",
+        "answer": "Friday, 12 February 2027, so prompts drafted in January leave weeks to experiment."
+      }
+    ],
+    "coverImageQuery": "watercolour couple hug umbrella rain illustration",
+    "coverImagePrompt": "Watercolour illustration of two people seen from behind sharing a bear hug under a red umbrella on a wet street at dusk, one in a yellow raincoat, hands hidden in coats, no faces, no text.",
+    "contentMarkdown": "# Hug Day AI Images Prompt Guide: 6 Prompts and Their Honest Limits\n\nA good hug day AI images prompt describes the first person completely before the second, ties every colour to one named person, says where each pair of arms goes, and leaves real faces out unless both people agreed. Do that and most generators will give you a usable embrace in two or three tries.\n\nBelow are 6 prompts to copy, a table of where image models slip on two-person scenes, a check to run before you send, and what two AI companies' rules say about uploading your partner's photo. With the hug itself on Friday, 12 February 2027, there are weeks for retries.\n\n## Two people, one embrace: why a hug trips up image models (T2I-CompBench, 2023)\n\nResearchers at the University of Hong Kong and Huawei Noah's Ark Lab built a benchmark of 6,000 prompts to test how well image models put several things into one scene, and [presented it at NeurIPS 2023](https://proceedings.neurips.cc/paper_files/paper/2023/file/f8ad010cdd9143dbb0e9308c093aff24-Paper-Datasets_and_Benchmarks.pdf). Their example of a typical failure: asked for \"a blue bench on the left of a green car\", a model may give the colours to the wrong objects or get the layout wrong.\n\nHuman raters found spatial relationships the hardest of the benchmark's six categories, and actions between two things, such as \"holding\" or \"talking to\", the easiest. The table below gives Stable Diffusion v2's scores for five of them.\n\nFor a hug, that split is telling. The embrace itself tends to come out fine; what goes wrong is who is wearing what and who stands where. The models tested were 2023 releases and newer tools do better, but the same weak spots still show up often enough to plan around.\n\n## Where image models slip: 5 T2I-CompBench scores and a prompt move for each\n\n| Benchmark category | Stable Diffusion v2 human score (0 to 1) | How a hug picture might show it (our reading) | Prompt move |\n|---|---|---|---|\n| Colour binding | 0.77 | Your red sweater ends up on your partner | Give each person a separate sentence, colour included |\n| Shape binding | 0.66 | Round glasses or a long scarf move to the other person | Name each accessory inside its owner's sentence |\n| Spatial relationship | 0.35 | The taller person on the wrong side | Drop left and right; say \"seen from behind the taller one\" |\n| Non-spatial action | 0.98 | The embrace itself usually comes out right | Name the action plainly, such as \"hugs them from behind\" |\n| Complex scene | 0.85 | Props and limbs pile up in a busy frame | Keep the scene small, hide hands in fabric or give them a cup |\n\nThe scores are averaged ratings from three human raters on two images each for 25 prompts per category, made with a 2023 model, so read them as direction, not as a forecast for today's tools. Faces and hands were not categories at all; the face advice below is ours, and it matters most, because a face that resembles a real person can upset them.\n\n## 6 Hug Day prompts, each built around one weak spot\n\nCopy a prompt, then change the details in square brackets to match the two of you. We did not run these through a generator for this guide; each is built around one weak spot from the benchmark, so expect to adjust the wording for your tool.\n\n### 1. The kitchen back hug (avoids faces entirely)\n\n~~~\nWarm evening kitchen, seen from behind. A person in a [mustard] cardigan stands at the stove. A second person in a [grey] hoodie hugs them from behind, arms wrapped around their waist, chin resting on their shoulder. Soft light, steam from a pot, no faces visible, photographic style.\n~~~\n\nBecause both people face away, there is no likeness to worry about, and the hug reads clearly from the posture alone. Swap the stove for a balcony or a bus stop if that is more your story.\n\n### 2. Two windows, one hug (for long distance)\n\n~~~\nSplit image divided by a thin white line. Left half: a person in [a blue jacket] by a rainy window in [Pune], hugging a cushion. Right half: a person in [a green sweater] by a sunny window in [Dubai], hugging a cushion. Flat illustration, matching poses, faces turned toward the line.\n~~~\n\nSplitting the frame gives the model two simple scenes instead of one tangled one, which sidesteps the layout weakness. Change the two cities to yours; the model does not need accurate landmarks for the mood to land.\n\n### 3. Bear hug in the rain (anchors each colour)\n\n~~~\nWatercolour illustration. The first person wears a [yellow] raincoat. The second person holds a [red] umbrella over both of them. They share a tight bear hug on a wet street at dusk, arms around each other's backs, hands hidden in the folds of the coats.\n~~~\n\nGiving each colour its own sentence is the simplest fix for swapped clothes. Pick colours your partner actually wears so the picture feels like the two of you, even without faces.\n\n### 4. Parent and toddler at bedtime (for family)\n\n~~~\nGentle storybook illustration. A parent in a [cream] kurta sits on the edge of a bed. A toddler in [star-print] night clothes hugs them around the neck. Small lamp glowing, soft rounded shapes, no realistic faces.\n~~~\n\nA stylised look keeps it warm without inventing a realistic face for a real child, and nobody's photo is uploaded. Print it for the fridge if your family prefers paper to chat apps.\n\n### 5. Side hug at the chai stall (for friends)\n\n~~~\nFlat cartoon, bold outlines. Two friends stand at a roadside chai stall, one arm each around the other's shoulders, free hands holding small glass cups. Steam, evening crowd blurred behind, cheerful colours.\n~~~\n\nGiving the free hands a job, holding cups, stops them from wandering into strange shapes. It also sets the scene at once for anyone who has shared evening chai with a friend.\n\n### 6. A card background with no words\n\n~~~\nSoft pastel background, two small round cartoon figures hugging in the lower third, empty space in the upper two-thirds for text, no lettering, no words.\n~~~\n\nAdd your own words afterwards in any photo editor. Generated lettering is often misspelt, and your own handwriting or typed message says more anyway.\n\n## Zoom to 200%: where a generated hug gives itself away\n\nZoom in on the arms first, because a hug crosses four of them in a small space; count the fingers on every visible hand and follow each arm back to its own shoulder. Then check the faces for mismatched eyes, melted ears or a likeness to someone you know.\n\nLettering is likely to be gibberish, so crop it or regenerate without it, and scan the background for extra figures or warped doorframes. If more than one of these fails, change the prompt rather than retrying it, since a new angle or style often fixes several problems at once.\n\n## Uploading your partner's photo: the consent lines in Adobe's and Stability AI's 2026 terms\n\nMany apps let you upload a photo and turn it into a hug picture. [Adobe's Generative AI User Guidelines](https://www.adobe.com/legal/licenses-terms/adobe-gen-ai-user-guidelines.html), last updated 15 May 2026, ban content that violates others' privacy or publicity rights, and say prompts, inputs and results may be reviewed by automated and manual methods for abuse prevention. In plain terms, a photo you upload may be seen by more than the machine.\n\n[Stability AI's Acceptable Use Policy](https://stability.ai/use-policy), effective 30 September 2026, prohibits impersonating others without consent and sharing personal information without consent. It also bans misleading people about whether a picture came from AI.\n\nOur rule follows from both: ask before you upload anyone's photo, use only pictures of people who said yes, and never make hug images of celebrities, exes or colleagues. When you share the result, say it was made with AI.\n\n## Built from real photos instead: The Hug Passport and its 2 siblings\n\nAn AI image is a picture of a hug that never happened. If you would rather send your partner something built from your own photos and words, SubhSandesh offers a trio of couple pages that open from a single link; friends and family can use them too, though the wording speaks to a partner.\n\nThe base [Hug Day page](https://subhsandesh.in/happy-hug-day) is a snug café scene: a Hug Menu to order from, a first hug that gives way softly under a fingertip, and coupons that tear off one by one. In [Hug Day ✦ Premium — The Hug Passport](https://subhsandesh.in/happy-hug-day-premium) your partner fills a passport with stamps for five hug types (a pat-pat, a twirl, a long-distance hug, a back hug and a bear hug), and every stamp shows a real photo you picked. Then your letter opens, your voice plays, they cash in a few hug coupons, and they say yes at the moment the last stamp meets your song.\n\n[Hug Day ✦ Ultra — Fold the Map](https://subhsandesh.in/happy-hug-day-ultra) is for couples apart. Its hand-sketched map marks one pin per person with the distance in kilometres. Your partner moves through your postcards and keeps folding until the pins sit on top of each other, so your hug happens along the fold line.\n\n## A 10-minute plan for Friday, 12 February 2027\n\nPick one prompt above and change the brackets to your own details. Generate four versions, zoom in on arms, faces, lettering and background in each, and keep the best.\n\nAdd your message in your own words, label it as made with AI, and send it in a private chat first. If your partner loves it, ask before you post it anywhere public.\n",
+    "readingTime": 7,
+    "structuredData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "@id": "https://subhsandesh.in/blog/hug-day-ai-image-prompts#post",
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Text-to-image model",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Text-to-image_model",
+              "https://www.wikidata.org/wiki/Q113940039"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Hug",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Hug",
+              "https://www.wikidata.org/wiki/Q328703"
+            ]
+          }
+        ],
+        "mentions": [
+          {
+            "@type": "Thing",
+            "name": "Stable Diffusion",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Stable_Diffusion",
+              "https://www.wikidata.org/wiki/Q113660857"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Prompt engineering",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Prompt_engineering",
+              "https://www.wikidata.org/wiki/Q108941486"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Valentine's Day",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Valentine's_Day",
+              "https://www.wikidata.org/wiki/Q37587"
+            ]
+          }
+        ],
+        "citation": [
+          {
+            "@type": "CreativeWork",
+            "name": "Huang K, Sun K, Xie E, Li Z, Liu X (2023). T2I-CompBench: A Comprehensive Benchmark for Open-world Compositional Text-to-image Generation. NeurIPS 2023 Datasets and Benchmarks Track.",
+            "url": "https://proceedings.neurips.cc/paper_files/paper/2023/file/f8ad010cdd9143dbb0e9308c093aff24-Paper-Datasets_and_Benchmarks.pdf",
+            "datePublished": "2023",
+            "publisher": {
+              "@type": "Organization",
+              "name": "NeurIPS Proceedings (peer reviewed, open access)"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Adobe Generative AI User Guidelines.",
+            "url": "https://www.adobe.com/legal/licenses-terms/adobe-gen-ai-user-guidelines.html",
+            "datePublished": "2026-05-15",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Adobe"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Stability AI Acceptable Use Policy.",
+            "url": "https://stability.ai/use-policy",
+            "datePublished": "2026-09-30",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Stability AI"
+            }
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "name": "6 Hug Day AI image prompts",
+        "numberOfItems": 6,
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "The kitchen back hug"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Two windows, one hug"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Bear hug in the rain"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Parent and toddler at bedtime"
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "name": "Side hug at the chai stall"
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "name": "A card background with no words"
+          }
+        ]
+      }
+    ]
+  },
+  "batchMeta": {
+    "keyword": "hug day ai images prompt",
+    "anchorKeyword": "hug day ai images prompt",
+    "angle": "Wins by being the only result for 'hug day ai images prompt' that explains why two-person hug images fail, using a dated NeurIPS benchmark, and gives prompts each built to dodge one failure, plus a check for hands and faces and what 2026 AI-company rules say about uploading a real partner's photo.",
+    "categorySlug": "valentines-day",
+    "templateUrls": [
+      "https://subhsandesh.in/happy-hug-day",
+      "https://subhsandesh.in/happy-hug-day-premium",
+      "https://subhsandesh.in/happy-hug-day-ultra"
+    ],
+    "factsUsed": [],
+    "sources": [
+      {
+        "url": "https://proceedings.neurips.cc/paper_files/paper/2023/file/f8ad010cdd9143dbb0e9308c093aff24-Paper-Datasets_and_Benchmarks.pdf",
+        "stat": "Read in full 25 Dec 2026. Huang, Sun, Xie, Li, Liu (HKU; Huawei Noah's Ark Lab). 6,000 prompts, 3 categories / 6 sub-categories. Human evaluation: 25 prompts per sub-category, 2 images each, 3 MTurk workers, 1-5 scale normalised by 5. Stable Diffusion v2 human scores: colour 0.7747, shape 0.6587 (Table 2), texture 0.7827, spatial 0.3467 (Table 3), non-spatial 0.9827, complex 0.8480 (Table 4). Spatial is the most challenging sub-category; non-spatial the easiest.",
+        "publishedDate": "2023"
+      },
+      {
+        "url": "https://www.adobe.com/legal/licenses-terms/adobe-gen-ai-user-guidelines.html",
+        "stat": "Read 25 Dec 2026 (Last Updated: May 15, 2026). s.1: must not \"Violate others' privacy rights\"; \"Your prompts and inputs to, and the results generated by, generative AI features in Adobe products may be reviewed through both automated (such as machine learning) and manual methods for abuse prevention and content filtering purposes.\" s.2: creating, uploading or sharing content that violates third-party copyright, trademark, privacy, publicity or other rights is prohibited.",
+        "publishedDate": "2026-05-15"
+      },
+      {
+        "url": "https://stability.ai/use-policy",
+        "stat": "Read 25 Dec 2026 (Effective: September 30, 2026). Prohibits facilitating \"sharing of personal information without consent\"; \"impersonation of others without consent or legal right\"; \"misleading end users about the nature of outputs from Stability AI Technology (such as pretending it was made by a human)\".",
+        "publishedDate": "2026-09-30"
+      }
+    ],
+    "serp": {
+      "date": "2026-12-24",
+      "method": "node scripts/serp-ddg.mjs 'hug day ai images prompt' --region in-en timed out (ConnectTimeout). One WebSearch ('hug day ai images prompt', US index); pages fetched 24 Dec 2026 with a node fetch script. Firecrawl not used.",
+      "top10": [
+        "medium.com Bing Image Creator hug day guide (HTTP 403)",
+        "dreamina.capcut.com AI hugging with mom prompts",
+        "easy-peasy.ai Taj Mahal kids hug image",
+        "media.io Gemini AI hug prompts",
+        "morphic.com hug images (Indonesian)",
+        "lightx AI hug generator",
+        "sundayguardianlive.com AI hug trend story",
+        "Instagram/YouTube AI hug reels (not fetchable)",
+        "pinterest AI hug boards (not fetched)",
+        "generator listing pages"
+      ],
+      "readInFull": [
+        "dreamina (~900 words): app-led prompts for mother and long-distance reunion hugs; no failure modes, no consent note.",
+        "media.io (~1,200 words): Gemini hug prompts including \"Celebrity Hug\" and \"Hug My Younger Self\", with instructions to keep both people exactly the same; no consent or likeness caution.",
+        "easy-peasy (~300 words): single image page; no guidance.",
+        "lightx (~700 words): generator promo; upload-two-photos flow; no privacy or consent note.",
+        "sundayguardian (~600 words): AI hug trend news; no prompts."
+      ],
+      "weakCount": "10 of 10 weak: tool-promo pages and a news story; none explains why two-person images fail, none covers hands/faces checks, and none mentions consent for uploaded photos; one actively suggests celebrity hugs.",
+      "gaps": [
+        "no explanation of failure modes",
+        "no prompt fixes",
+        "no hands/faces check",
+        "no consent for real photos",
+        "celebrity likeness encouraged",
+        "no AI labelling"
+      ]
+    },
+    "structuralLimitations": [
+      "factsUsed is empty: facts.md has no Hug Day or AI-image data that answers this query; none forced, per BRIEF.",
+      "T2I-CompBench tested 2023 models (Stable Diffusion v1-4, v2 and variants); the body says newer tools do better. Scores quoted are human-evaluation scores from Tables 2-4. Not previously cited (grep for its PDF hash); other NeurIPS papers in rose-b5 (GenEval) and propose-b4 are different articles.",
+      "Policies quoted are Adobe (15 May 2026) and Stability AI (30 Sep 2026) as read on 25 Dec 2026; they may change. Gemini/OpenAI/Midjourney/Copilot policies, SynthID, C2PA, MeitY rules and HanDiffuser were avoided because sibling posts used them.",
+      "priorOverlap with hug-b2 virtual-hug-ai: that post covers AI hug messages, gadgets and Gemini/ChatGPT upload rules; this one covers image prompts, failure modes and different policies, and links to neither.",
+      "Phase 8 review (25 Dec 2026): prompts were not run through any generator; the body now says so in the prompts section. The failure-and-fix table mirrored chocolate-day-ai-image-prompt's \"Four ways AI gets chocolate wrong\" grid and the 4-bullet check mirrored teddy-day-ai-photo-prompts' \"4-point check\", so the table was rebuilt on five T2I-CompBench human scores (re-read from the PDF) and the check rewritten as prose. Adobe and Stability wording re-read and dated 25 Dec 2026.",
+      "Phase 8 review (25 Dec 2026): H1 \"the Limits Nobody Mentions\" and metaTitle \"That Get 2 People Right\" were unmeasured/untested claims and were changed. Premium tier \"recorded voice\" and an invented stamp order were corrected to template-spec; \"built from your real photos, voice and words\" narrowed (Normal and Ultra have no voice). Prompt 4 (grandparent hug) replaced because reels and cartoon siblings carried the same idea; colleague FAQ no longer reuses the cups idea."
+    ],
+    "auditReport": {
+      "passed": [
+        "The post contains at least one claim none of the top 5 pages make",
+        "The angle statement is honestly answerable: \"wins by being the only post that ___\"",
+        "No section closely mirrors a competitor page's structure or framing",
+        "Direct answer in the first 150 words, before any context-setting",
+        "Every H2 section answerable standalone in 2–3 sentences",
+        "Paragraphs 2–3 sentences throughout",
+        "At least one specific number, date, price or named source per H2 section",
+        "One comparison table with real values, 3–5 rows",
+        "FAQ with 8–12 naturally phrased questions",
+        "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
+        "H2s map to the fan-out sub-queries identified in Phase 2",
+        "metaTitle 50–60 characters, exact keyword in the first five words (hard cap 70)",
+        "metaTitle differs from the H1, uses one separator, and carries a differentiator no competitor could claim",
+        "No banned booster in metaTitle (Best, Top, Ultimate, Complete Guide, Everything You Need to Know)",
+        "No year-stamp on an evergreen title; no brand suffix; one keyword only",
+        "metaDescription 150–160 characters (hard cap 170)",
+        "metaDescription leads with the answer, carries the keyword near the start and at least one number, and has no CTA cliché",
+        "excerpt under 300 characters",
+        "Exactly one H1; no skipped heading levels",
+        "1,500–1,800 words in contentMarkdown excluding FAQs, no padding",
+        "Slug short, hyphenated, lowercase, no stop words",
+        "Slug is not already taken in Strapi",
+        "3–6 outbound links, all fetched and verified to contain the cited fact",
+        "Every outbound fact passes the \"would it stay without the link\" test",
+        "Zero competitor links",
+        "Wikipedia links: 0–2, entities only",
+        "2–4 internal links with descriptive anchor text, placed after value is established",
+        "Every internal link is a real URL from TEMPLATE_LINKS",
+        "At least 2 sources pass the **subject test** — about siblings / ritual / distance / the language / the platform behaviour, not merely about India or the internet",
+        "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
+        "At most 1 generic context statistic (PIB / TRAI / Census / MEA)",
+        "No source URL appears in more than 2 posts in this batch; no domain in more than 3. **One exception: the date/festival reference** (e.g. a panchang for the festival date and muhurat). Every post in a festival batch may verify the same date — that is a fact-check, not a citation, and it has no cap. It only earns a place in `citation` where the post actually states the time; a post that merely mentions the date keeps it out of `sources` and `citation` entirely.",
+        "Any paywalled citation records that only the abstract was read",
+        "No figure, chart, table or substantial passage reproduced from a source",
+        "Sources list with publication dates, omitted where the source publishes none",
+        "At least one section naming a downside, limit, or case where SubhSandesh loses",
+        "keyTakeaways present, 3–5 bullets, each standalone with a number where possible",
+        "structuredData contains no type the renderer already builds, except an @id-matched enrichment block on <canonicalURL>#post",
+        "The enrichment block carries citation mirroring batchMeta.sources one-to-one, plus about and mentions",
+        "Every sameAs in about/mentions verified against the Wikipedia API with its Wikidata QID paired",
+        "An ItemList is present if the body ranks or numbers things, mirroring the H3s in the same order",
+        "No AggregateRating, Review or HowTo anywhere in structuredData",
+        "article.faqs drives the FAQPage the renderer builds, and matches it exactly",
+        "categorySlug matches a real Strapi category slug",
+        "templateUrls all exist in TEMPLATE_LINKS",
+        "Batch JSON validates against references/article-json-schema.md",
+        "At least 1 of those is peer-reviewed or scholarly, and open-access",
+        "Target keyword in H1, metaTitle, slug, and first 100 words"
+      ],
+      "failed": [
+        {
+          "item": "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
+          "why": "Structural: facts.md has no Hug Day, Valentine-week or format-specific usage data, and none of its platform-wide lines (phone share, password share, edit gap, Raksha Bandhan lead times) answers this reader's question; none forced per BRIEF. Closes only if the prod DB is re-queried for Feb 2026 Valentine-week pages or SubhSandesh starts measuring this format."
+        },
+        {
+          "item": "At least one table column uses first-party data",
+          "why": "Structural: the table's values are T2I-CompBench human scores for Stable Diffusion v2 (third-party), not SubhSandesh data. Closes only with platform data."
+        }
+      ],
+      "honestAssessment": "The top 10 is prompt dumps and AI galleries that never explain why two-person images fail; this is the only result that ties each prompt to a measured weak spot in a peer-reviewed benchmark, adds a zoom-in check and quotes two AI companies' dated consent rules for uploading a partner's photo. The prompts were not test-run, the benchmark models date from 2023, and prompt galleries and AI-tool brands dominate the SERP, so it competes for the do-it-properly follow-up, not the copy-a-prompt click."
+    },
+    "generatedAt": "2026-12-24T18:45:22.971Z"
+  }
+}
