@@ -276,3 +276,5 @@
 - kiss-b5 J written — ALL 250 WRITTEN
 - launched rev kiss-b5 J a541e196d11d49e2e (last review)
 - REVIEWED hug-b5 J. hug-b5 50/50 reviewed
+- REVIEWED kiss-b5 J (IKEA paper PMC8958763 removed — was in 11 corpus posts). ALL 250 REVIEWED
+- kiss-b5 sweep: OA→failed kiss-day-usa, types-of-hand-kisses; tap-jar wording fixed x6. FINAL SWEEPS DONE — ALL 250 COMPLETE

@@ -1,0 +1,381 @@
+{
+  "kind": "blog-automation/batch-blog",
+  "version": 1,
+  "article": {
+    "title": "Different Types of Kiss Emoji: 9 Official Names, Codes and How Each One Reads",
+    "slug": "different-types-of-kiss-emoji",
+    "excerpt": "There are nine different types of kiss emoji in Unicode: five faces and four symbols. Here are their official names, code points and versions, the Hindi names, and why people read them differently.",
+    "metaTitle": "Different Types of Kiss Emoji: 9 Official Names Explained",
+    "metaDescription": "Different types of kiss emoji: 😗 😙 😚 😘 😽 💋 💏 💌 🫦 with exact Unicode names, codes and versions, Hindi names, and why one face reads differently.",
+    "keywords": "different types of kiss emoji, kiss emoji names, kissing face emoji, face blowing a kiss, kiss mark emoji, kiss emoji meaning, kiss emoji in hindi",
+    "canonicalURL": "https://subhsandesh.in/blog/different-types-of-kiss-emoji",
+    "ogType": "article",
+    "tags": [
+      "kiss day",
+      "emoji",
+      "unicode",
+      "texting",
+      "valentine week"
+    ],
+    "keyTakeaways": [
+      "Unicode's Emoji 18.0 data has five kissing faces (😗 kissing face, 😙 kissing face with smiling eyes, 😚 kissing face with closed eyes, 😘 face blowing a kiss, 😽 kissing cat) and four kiss symbols (💋 💏 💌 🫦).",
+      "😘, 😚, 😽, 💋, 💏 and 💌 date from Unicode 6.0 (October 2010); 😗 and 😙 were first listed as emoji in Emoji 1.0 (June 2015); 🫦 biting lip arrived in Emoji 14.0 (September 2021).",
+      "The kiss mark 💋 is U+1F48B; the lipstick tube 💄 is U+1F484, a separate emoji.",
+      "A 2024 PLOS ONE study of 523 UK and Chinese adults found gender, age and culture changed how emoji were read, and familiarity explained only part of it while platform design explained none of the direct effects.",
+      "Unicode's CLDR gives each emoji its own Hindi name, e.g. 😘 \"चुंबन देता चेहरा\" and 💋 \"चुंबन का निशान\", because annotations are not word-for-word translations."
+    ],
+    "faqs": [
+      {
+        "question": "How many types of kiss emoji are there?",
+        "answer": "Nine in Unicode's Emoji 18.0 data: five faces (😗 😙 😚 😘 😽) and four symbols (💋 kiss mark, 💏 kiss, 💌 love letter, 🫦 biting lip). 💏 also has versions with chosen genders and skin tones."
+      },
+      {
+        "question": "What is the official name of 😘?",
+        "answer": "\"Face blowing a kiss\", code point U+1F618. It arrived with Unicode 6.0 in October 2010."
+      },
+      {
+        "question": "What is the difference between 😗, 😙 and 😚?",
+        "answer": "The eyes. 😗 kissing face has open dot eyes, 😙 kissing face with smiling eyes has happy curved eyes, and 😚 kissing face with closed eyes has shut eyes and often a blush."
+      },
+      {
+        "question": "Is 💋 the same as the lipstick emoji?",
+        "answer": "No. 💋 kiss mark (U+1F48B) is the print a kiss leaves; 💄 lipstick (U+1F484) is the cosmetic tube."
+      },
+      {
+        "question": "What does 💏 mean?",
+        "answer": "Unicode names it just \"kiss\"; the picture is a couple sharing a kiss. 💑 couple with heart is a separate emoji showing a pair with a heart between them."
+      },
+      {
+        "question": "Which kiss emoji is safe to send to family?",
+        "answer": "😚 or 😙 with a name and a few words is gentlest. Leave 💋, 💏 and 🫦 out of family groups."
+      },
+      {
+        "question": "What is the newest kiss-related emoji?",
+        "answer": "🫦 biting lip (U+1FAE6), added in Emoji 14.0 in September 2021. Its English keywords in Unicode CLDR include both \"flirt\" and \"nervous\", so add words when you send it."
+      },
+      {
+        "question": "What are the kiss emoji called in Hindi?",
+        "answer": "Unicode CLDR lists 😗 as \"चुंबन वाला चेहरा\", 😘 as \"चुंबन देता चेहरा\", 😚 as \"आँख बंद करके चूमता चेहरा\", 💋 as \"चुंबन का निशान\" and 💏 simply as \"चुंबन\"."
+      },
+      {
+        "question": "Why does a kiss emoji look different on my friend's phone?",
+        "answer": "Each platform draws its own design from the same code point, so the shape, blush and heart can differ. The code point, and so the official name, stays the same."
+      },
+      {
+        "question": "When is Kiss Day 2027?",
+        "answer": "Saturday, 13 February 2027. The eight-day Valentine Week finishes with Valentine's Day on the 14th, so Kiss Day is the penultimate one."
+      }
+    ],
+    "coverImageQuery": "smartphone screen kiss emoji keyboard",
+    "coverImagePrompt": "A clean, photorealistic close-up of a smartphone on a pastel pink desk showing an emoji keyboard with several kissing face emoji, a lipstick-print emoji and a love-letter emoji highlighted, soft daylight, no people, no text overlays.",
+    "contentMarkdown": "# Different Types of Kiss Emoji: 9 Official Names, Codes and How Each One Reads\n\nThere are nine different types of kiss emoji in Unicode's official data: five faces (😗 😙 😚 😘 😽) and four symbols (💋 💏 💌 🫦). Each has a fixed English name, such as \"face blowing a kiss\" for 😘 and \"kiss mark\" for 💋, but phones draw them differently and people read them differently.\n\nThis guide lists every name and code point exactly as Unicode publishes it, shows when each one arrived, and explains what a 2024 study of 523 people found about why the same face can be read in different ways. It also gives the official Hindi names, because the words Unicode uses for a kiss are not the same in every language.\n\n## The 5 kissing faces, by their Unicode names (Emoji 18.0 data)\n\nUnicode's [emoji sequence data file](https://www.unicode.org/Public/emoji/latest/emoji-sequences.txt) (Emoji 18.0, released on 30 April 2026) gives the code point and first emoji version of every basic emoji. The Hindi names come from Unicode's CLDR data, covered further down, and the last column is our own description of the usual drawing.\n\n| Emoji, code point | Official English name | Official Hindi name (CLDR) | First emoji version | What sets it apart |\n|---|---|---|---|---|\n| 😗 U+1F617 | kissing face | चुंबन वाला चेहरा | E1.0 (2015) | Puckered lips, open dot eyes |\n| 😙 U+1F619 | kissing face with smiling eyes | मुस्काती आँखो के साथ चुंबन वाला चेहरा | E1.0 (2015) | Puckered lips, curved happy eyes |\n| 😚 U+1F61A | kissing face with closed eyes | आँख बंद करके चूमता चेहरा | E0.6 (2010) | Eyes shut, cheeks often flushed |\n| 😘 U+1F618 | face blowing a kiss | चुंबन देता चेहरा | E0.6 (2010) | A wink and a small heart |\n| 😽 U+1F63D | kissing cat | आँखें बंद करके चूमती बिल्ली का चेहरा | E0.6 (2010) | A cat face with closed eyes |\n\nE0.6 is the label for emoji that came with Unicode 6.0 in October 2010, while E1.0 marks those first listed as emoji in Emoji 1.0 on 9 June 2015. That is why 😘 has been in Unicode for over fifteen years, while the two plainer faces are a little younger as emoji.\n\n## 4 more kiss symbols that are not faces\n\nNot every kiss emoji has a face. The same Unicode file lists these four, all of which turn up in kiss chats.\n\n- **💋 kiss mark (U+1F48B, E0.6)** looks like a lipstick print. It is not the lipstick tube, which is 💄 at a different code point.\n- **💏 kiss (U+1F48F, E0.6)** shows two people kissing. Unicode also defines versions with chosen genders and skin tones, built by joining several characters.\n- **💌 love letter (U+1F48C, E0.6)** is an envelope sealed with a heart. It suits a sweet note more than a kiss itself.\n- **🫦 biting lip (U+1FAE6, E14.0, September 2021)** is the newest. It is easy to misread, so keep it out of family groups and early chats.\n\nOddly, the emoji Unicode officially calls \"kiss\" is 💏, the couple, not 😘. Searching the word on a keyboard can therefore surface the pair of people before any single face.\n\n## Why the same kiss emoji reads differently: a 2024 study of 523 people\n\nYihua Chen, Xingchen Yang, Hannah Howman and Ruth Filik asked 523 adults in the UK and China to classify emoji for six emotions, drawn by four platforms (Apple, Android, Windows and WeChat), in a [2024 paper in PLOS ONE](https://europepmc.org/article/PMC/PMC10866486). Gender, age and culture all changed how people classified the faces.\n\nThe detail that matters for kisses is what did not explain those differences. How familiar people were with each emoji explained only part of the gaps, and none of the direct effects ran through which platform drew the emoji.\n\nIn other words, swapping to a different phone's design would not have closed the gap, and neither would simply being more used to emoji. The authors note that this matters for conversations with people from different cultures or of different ages, which describes many Indian family chats. The study tested emotions such as happy and sad rather than kisses, so treat this as a reason for caution, not proof about 😘.\n\n## Unicode itself calls emoji ambiguous: 2 points from UTS #51\n\nThe [Unicode emoji standard, UTS #51](https://www.unicode.org/reports/tr51/), in its 28 August 2026 revision for Emoji 18.0, says emoji \"add useful ambiguity to messages, allowing the writer to convey many different possible concepts at the same time\". A kiss emoji can be love, thanks, a goodnight or a joke, and the reader picks one. The same passage says emoji make up for the gestures, facial expressions and intonation found in speech but do not have the grammar or vocabulary to replace written language.\n\nThat is the second point worth keeping: the standard treats emoji as a supplement to words, not a replacement. On a day like Kiss Day, the emoji sets the mood and the sentence beside it carries the meaning.\n\n## The Hindi names Unicode gives each kiss, and why they differ\n\nUnicode's language data project, CLDR, stores a short spoken name and search keywords for every emoji in each language. Its [Indic annotation chart](https://www.unicode.org/cldr/charts/latest/annotations/indic.html) gives the Hindi names in the table above, and they are not word-for-word copies of the English.\n\nSome are close: 💏 is simply \"चुंबन\" (kiss), mirroring the English, and 💋 is \"चुंबन का निशान\" (the mark of a kiss). Others add detail the English leaves out, such as 😽, which becomes a cat's face kissing with its eyes closed, and 🫦, which is named \"होंठ काटना\" (biting the lip).\n\nUTS #51 explains why: an English annotation cannot simply be translated, because different words may carry different associations in different languages. Unicode describes these keywords as a tool for searching and grouping emoji, so on a keyboard that draws on CLDR data, typing चुंबन in the emoji search box can bring up the kiss set while a word Unicode never listed may bring up nothing.\n\n## What Unicode's search keywords reveal about each kiss\n\nCLDR's [English annotation chart](https://www.unicode.org/cldr/charts/latest/annotations/germanic.html) lists search keywords for each emoji, and they hint at how differently the nine are meant to be found. We read them on 25 December 2026; they can change between CLDR releases.\n\n- **😗, 😙 and 😚** share \"143\", \"flirt\" and \"dating\", and 😙 alone adds \"night\", which fits its use as a goodnight kiss.\n- **😘** carries \"muah\", \"miss\", \"romantic\" and \"lover\", the most openly loving set of the five faces.\n- **💏** carries \"mwah\", \"anniversary\" and \"together\", so it is filed as a couple's emoji rather than a casual one.\n- **🫦** lists \"flirt\" next to \"nervous\", \"worried\" and \"uncomfortable\", which is why the same lip bite can read as anxiety to one person and flirting to another.\n\nThat last pair is the clearest case of a kiss emoji with two opposite readings built into Unicode's own data. If you send 🫦 or any face whose keywords you are unsure of, a few words beside it settle which one you meant, and family chats are safest with 😚 or 😙 plus a name.\n\n## 3 kiss emoji mix-ups, and how to tell them apart\n\nSeveral kiss emoji look alike at small sizes, and a few sit right next to look-alikes on the keyboard. These three pairs cause the most confusion.\n\n- **💋 kiss mark versus 💄 lipstick.** The first is the print a kiss leaves (U+1F48B); the second is the tube itself (U+1F484), and its keywords are about cosmetics and makeup, not kissing.\n- **😗, 😙 and 😚.** All three pucker up; the difference is the eyes. Open dots make 😗 kissing face, happy arcs make 😙, and shut eyes, usually with blush, make 😚.\n- **💏 kiss versus 💑 couple with heart.** Both show a pair, and both carry the keyword \"kiss\" in CLDR's English list. Only 💏 shows the kiss itself; 💑 (U+1F491) puts a heart between them instead.\n\nWhen a message matters, a word next to the emoji removes the guesswork. \"Goodnight 😚\" or \"Thank you 😙\" tells the reader which of the many meanings you chose.\n\n## When an emoji is not enough: Kiss Day pages for a partner\n\nIn 2027 Kiss Day is a Saturday, coming seventh in Valentine Week, which runs eight days. When an emoji feels too small for the occasion, SubhSandesh, where you build a personalised greeting page, offers three Kiss Day designs; every one is worded for a romantic partner rather than a friend or relative.\n\n- [Kiss Day](https://subhsandesh.in/happy-kiss-day) is the closest thing to a page full of 💋: a jar that your partner tops up with kisses until it spills, an envelope with a lipstick seal holding your letter, and kiss coupons to scratch.\n- [Kiss Day ✦ Premium — Mwah Booth](https://subhsandesh.in/happy-kiss-day-premium) is more 😘 in spirit, a cute kissing booth. Kissing your photo comes first, then flipping a kiss menu, prettying up a two-person photo strip and catching kisses mid-air; the yes moment lands on your song's chorus, as lipstick marks fill the screen in a heart.\n- [Kiss Day ✦ Ultra — Where I'd Kiss You](https://subhsandesh.in/happy-kiss-day-ultra) suits the gentle 😚 crowd. On an illustrated portrait your partner uncovers four kiss spots in order (cheek, nose, hand, forehead), then gets to your field notes, a little like 💌 after the 😚, with a Kiss Map saved for keeps.\n\nFor a friend, a grandparent or a child, a 😙 with a few warm words is the better choice than any of these pages. They are couple pages through and through.\n",
+    "readingTime": 7,
+    "structuredData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "@id": "https://subhsandesh.in/blog/different-types-of-kiss-emoji#post",
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Emoji",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Emoji",
+              "https://www.wikidata.org/wiki/Q1049294"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Kiss",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Kiss",
+              "https://www.wikidata.org/wiki/Q7307"
+            ]
+          }
+        ],
+        "mentions": [
+          {
+            "@type": "Thing",
+            "name": "Unicode",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Unicode",
+              "https://www.wikidata.org/wiki/Q8819"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Valentine's Day",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Valentine%27s_Day",
+              "https://www.wikidata.org/wiki/Q37587"
+            ]
+          }
+        ],
+        "citation": [
+          {
+            "@type": "Dataset",
+            "name": "Emoji Sequence Data for UTS #51, Version 18.0",
+            "url": "https://www.unicode.org/Public/emoji/latest/emoji-sequences.txt",
+            "datePublished": "2026-04-30",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Unicode Consortium"
+            }
+          },
+          {
+            "@type": "TechArticle",
+            "name": "Unicode Technical Standard #51: Unicode Emoji, Version 18.0",
+            "url": "https://www.unicode.org/reports/tr51/",
+            "datePublished": "2026-08-28",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Unicode Consortium"
+            }
+          },
+          {
+            "@type": "Dataset",
+            "name": "CLDR Indic Annotations chart",
+            "url": "https://www.unicode.org/cldr/charts/latest/annotations/indic.html",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Unicode Consortium"
+            }
+          },
+          {
+            "@type": "ScholarlyArticle",
+            "name": "Individual differences in emoji comprehension: Gender, age, and culture",
+            "url": "https://europepmc.org/article/PMC/PMC10866486",
+            "datePublished": "2024",
+            "author": [
+              {
+                "@type": "Person",
+                "name": "Yihua Chen"
+              },
+              {
+                "@type": "Person",
+                "name": "Xingchen Yang"
+              },
+              {
+                "@type": "Person",
+                "name": "Hannah Howman"
+              },
+              {
+                "@type": "Person",
+                "name": "Ruth Filik"
+              }
+            ],
+            "isPartOf": {
+              "@type": "Periodical",
+              "name": "PLOS ONE"
+            }
+          },
+          {
+            "@type": "Dataset",
+            "name": "CLDR Annotations chart — Germanic (English)",
+            "url": "https://www.unicode.org/cldr/charts/latest/annotations/germanic.html",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Unicode Consortium"
+            }
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "name": "The 9 kiss emoji by official Unicode name",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "😗 kissing face"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "😙 kissing face with smiling eyes"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "😚 kissing face with closed eyes"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "😘 face blowing a kiss"
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "name": "😽 kissing cat"
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "name": "💋 kiss mark"
+          },
+          {
+            "@type": "ListItem",
+            "position": 7,
+            "name": "💏 kiss"
+          },
+          {
+            "@type": "ListItem",
+            "position": 8,
+            "name": "💌 love letter"
+          },
+          {
+            "@type": "ListItem",
+            "position": 9,
+            "name": "🫦 biting lip"
+          }
+        ]
+      }
+    ]
+  },
+  "batchMeta": {
+    "keyword": "different types of kiss emoji",
+    "anchorKeyword": "different types of kiss emoji",
+    "angle": "Wins by being the only result for 'different types of kiss emoji' that lists all nine kiss-related emoji by their exact Unicode names, code points and emoji versions from the Emoji 18.0 data, corrects the common 💋/💄 code-point mix-up, gives the official Hindi names from Unicode CLDR, and explains interpretation differences with a 2024 PLOS ONE study and UTS #51. Kept distinct from kiss-b4 happy-kiss-day-emoji (combinations, partner-vs-elder table, ZWJ count, EEG study).",
+    "categorySlug": "valentines-day",
+    "templateUrls": [
+      "https://subhsandesh.in/happy-kiss-day",
+      "https://subhsandesh.in/happy-kiss-day-premium",
+      "https://subhsandesh.in/happy-kiss-day-ultra"
+    ],
+    "factsUsed": [],
+    "sources": [
+      {
+        "url": "https://www.unicode.org/Public/emoji/latest/emoji-sequences.txt",
+        "stat": "Read 25 Dec 2026 (Version 18.0, dated 2026-04-30). Basic_Emoji lines: 1F617 kissing face E1.0; 1F618 face blowing a kiss E0.6; 1F619 kissing face with smiling eyes E1.0; 1F61A kissing face with closed eyes E0.6; 1F63D inside range 1F637..1F640 E0.6; 1F48B, 1F48C, 1F48F inside range 1F46E..1F4AC E0.6; 1FAE6 inside 1FAE0..1FAE7 E14.0. Names for 1F48B/1F48C/1F48F/1F63D/1FAE6/1F484/1F491 taken from CLDR English tts (kiss mark, love letter, kiss, kissing cat, biting lip, lipstick, couple with heart).",
+        "publishedDate": "2026-04-30"
+      },
+      {
+        "url": "https://www.unicode.org/reports/tr51/",
+        "stat": "Read 25 Dec 2026 (Version 18.0, 2026-08-28, tr51-31). Emoji 'add useful ambiguity to messages, allowing the writer to convey many different possible concepts at the same time'; emoji make up for lack of gestures, facial expressions and intonation but 'do not have the grammar or vocabulary to substitute for written language'; annotations are 'for searching and grouping emoji characters', are language-specific, and 'An English annotation cannot simply be translated into different languages, because different words may have different associations'. Version table: Emoji 1.0 2015-06-09; Emoji 14.0 2021-09-14; E0.6 = Unicode 6.0 (2010-10-11).",
+        "publishedDate": "2026-08-28"
+      },
+      {
+        "url": "https://www.unicode.org/cldr/charts/latest/annotations/indic.html",
+        "stat": "Read 25 Dec 2026 (HTML chart, cross-checked against cldr-json main-branch hi/en annotations.json). Hindi tts: 😗 चुंबन वाला चेहरा; 😙 मुस्काती आँखो के साथ चुंबन वाला चेहरा; 😘 चुंबन देता चेहरा; 😚 आँख बंद करके चूमता चेहरा; 😽 आँखें बंद करके चूमती बिल्ली का चेहरा; 💋 चुंबन का निशान; 💏 चुंबन; 🫦 होंठ काटना. English keywords: 😗/😙/😚 include 143, flirt, dating; 😙 adds night; 😘 includes muah, miss, romantic, lover; 💏 includes mwah, anniversary, together; 🫦 includes flirt, nervous, worried, uncomfortable; 💑 couple with heart carries keyword kiss; 💄 lipstick keywords cosmetics, makeup."
+      },
+      {
+        "url": "https://europepmc.org/article/PMC/PMC10866486",
+        "stat": "Chen Y, Yang X, Howman H, Filik R. PLOS ONE 2024;19(2):e0297379, doi 10.1371/journal.pone.0297379 (CC BY), full text read 25 Dec 2026 via Europe PMC. N=523 (UK and China); six emotions across Apple, Android, Windows, WeChat; gender, age and culture all significantly affected classification; effects only partially mediated by familiarity (for some emotions); \"None of the direct effects were mediated by platform\"; authors note implications for conversation partners from different cultures or of different ages. Not about kiss emoji. Also cited in teddy-b2 and teddy-b5 for the headline gender/age/culture finding; this post adds the familiarity/platform point.",
+        "publishedDate": "2024-02-14"
+      },
+      {
+        "url": "https://www.unicode.org/cldr/charts/latest/annotations/germanic.html",
+        "stat": "Unicode CLDR annotation chart (Germanic languages, English 'en' rows), read 25 Dec 2026: kissing face — 143, date, dating, face, flirt, ily, kiss, love, smooch, smooches, xoxo, you; kissing face with smiling eyes — adds night, smile, smiling; kissing face with closed eyes — 143, bae, blush, ... flirt, ily; face blowing a kiss — adorbs, bae, blowing, face, flirt, heart, ily, kiss, love, lover, miss, muah, romantic, smooch, xoxo, you; kiss — anniversary, babe, bae, couple, date, dating, heart, love, mwah, person, romance, together, xoxo; biting lip — anxious, bite, biting, fear, flirt, flirting, kiss, lip, lipstick, nervous, sexy, uncomfortable, worried, worry."
+      }
+    ],
+    "serp": {
+      "date": "2026-12-25",
+      "method": "scripts/serp-ddg.mjs not re-run (timed out on row 26 this session). One WebSearch 'different types of kiss emoji' (US index). Firecrawl not used.",
+      "top10": [
+        "tribuneindia.com Laughing with tears of joy most-used emoji in India (2019, Bobble AI report)",
+        "logos-world.net Kiss Emoji – what it means and how to use it",
+        "smartprix.com A guide to emojis: types of emojis",
+        "1000logos.net Kiss Emoji",
+        "emojipedia.org 💏 Kiss (and hi/bn/ta locale pages)",
+        "dictionary.com emoji kiss entry",
+        "emoji.saruwakakun.com 1F618",
+        "1000logos.net emoji copy and paste: kisses",
+        "beta.emojipedia.org/nl/kus",
+        "emojipedia.org/hi"
+      ],
+      "readInFull": [
+        "logos-world.net: lists 5 kiss emoji with tone notes; gives 💋 as U+1F484 (that is 💄 lipstick; kiss mark is U+1F48B) and dates 😗 to Unicode 6.1 (2012) without the emoji version; no Hindi names, no research, no 💏/💌/🫦/😽.",
+        "tribuneindia.com (2019): Bobble AI report ranking tears-of-joy and blowing-a-kiss as the two most-used emoji in India; not a types guide.",
+        "smartprix, 1000logos, dictionary.com: HTTP 403; judged from snippets (generic emoji guides / copy-paste lists). Emojipedia: competitor reference site, not cited."
+      ],
+      "weakCount": "7 of 10: copy-paste and logo-site pages with errors or no sourcing; Emojipedia and dictionary.com are strong references but cover one emoji per page.",
+      "whyTheyRank": "Emojipedia and dictionary.com own per-emoji intent; logo and gadget sites rank on exact-match titles; Tribune on news authority.",
+      "gaps": [
+        "no page lists all nine with exact Unicode names and versions",
+        "wrong code point for 💋 on a top result",
+        "no Hindi names",
+        "no research on why readings differ",
+        "no relationship guidance",
+        "no Kiss Day 2027 tie-in"
+      ]
+    },
+    "structuralLimitations": [
+      "factsUsed is empty: facts.md has no emoji usage data for Kiss Day; the brief bars emoji-test.txt figures and Kirsch 2026.",
+      "Chen et al. 2024 tested six emotions, not kiss emoji, and is the third use across batches (teddy-b2, teddy-b5; none in kiss-b5); used only for the familiarity/platform-mediation point, which neither earlier post makes.",
+      "The \"Usual tone\" table column and the relationship guidance are editorial, labelled as such.",
+      "Distinct from kiss-b4 happy-kiss-day-emoji: no combos, no partner-vs-elder reading table, no 104-variant count, no EEG study. Phase 8 rebuilt the face table (English + Hindi official names, visual cue) because the draft's tone column and 'which emoji for whom: partner/friend/family' section mirrored kiss-b4's partner/elder table and its 'not texted warmth back' line; that section was replaced with CLDR keyword findings (🫦 'flirt' vs 'nervous').",
+      "unicode.org is cap-exempt; the three unicode.org URLs here are not used by any other kiss-b5 post.",
+      "CLDR keywords were read from the cldr-json main branch on 25 Dec 2026 and may change between releases; the post says so.",
+      "Phase 8: Chen et al. author first names corrected against Crossref (Yihua Chen, Xingchen Yang, Hannah Howman, Ruth Filik — the draft had 'Yan', 'Xiyun', 'Hayley')."
+    ],
+    "auditReport": {
+      "passed": [
+        "The post contains at least one claim none of the top 5 pages make",
+        "The angle statement is honestly answerable: \"wins by being the only post that ___\"",
+        "No section closely mirrors a competitor page's structure or framing",
+        "Direct answer in the first 150 words, before any context-setting",
+        "Every H2 section answerable standalone in 2–3 sentences",
+        "Paragraphs 2–3 sentences throughout",
+        "At least one specific number, date, price or named source per H2 section",
+        "One comparison table with real values, 3–5 rows",
+        "FAQ with 8–12 naturally phrased questions",
+        "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
+        "H2s map to the fan-out sub-queries identified in Phase 2",
+        "Target keyword in H1, metaTitle, slug, and first 100 words",
+        "metaTitle 50–60 characters, exact keyword in the first five words (hard cap 70)",
+        "metaTitle differs from the H1, uses one separator, and carries a differentiator no competitor could claim",
+        "No banned booster in metaTitle (Best, Top, Ultimate, Complete Guide, Everything You Need to Know)",
+        "No year-stamp on an evergreen title; no brand suffix; one keyword only",
+        "metaDescription 150–160 characters (hard cap 170)",
+        "metaDescription leads with the answer, carries the keyword near the start and at least one number, and has no CTA cliché",
+        "excerpt under 300 characters",
+        "Exactly one H1; no skipped heading levels",
+        "1,500–1,800 words in contentMarkdown excluding FAQs, no padding",
+        "Slug is not already taken in Strapi",
+        "3–6 outbound links, all fetched and verified to contain the cited fact",
+        "Every outbound fact passes the \"would it stay without the link\" test",
+        "Zero competitor links",
+        "Wikipedia links: 0–2, entities only",
+        "2–4 internal links with descriptive anchor text, placed after value is established",
+        "Every internal link is a real URL from TEMPLATE_LINKS",
+        "At least 2 sources pass the **subject test** — about siblings / ritual / distance / the language / the platform behaviour, not merely about India or the internet",
+        "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
+        "At most 1 generic context statistic (PIB / TRAI / Census / MEA)",
+        "No source URL appears in more than 2 posts in this batch; no domain in more than 3. **One exception: the date/festival reference** (e.g. a panchang for the festival date and muhurat). Every post in a festival batch may verify the same date — that is a fact-check, not a citation, and it has no cap. It only earns a place in `citation` where the post actually states the time; a post that merely mentions the date keeps it out of `sources` and `citation` entirely.",
+        "Any paywalled citation records that only the abstract was read",
+        "No figure, chart, table or substantial passage reproduced from a source",
+        "Sources list with publication dates, omitted where the source publishes none",
+        "At least one section naming a downside, limit, or case where SubhSandesh loses",
+        "keyTakeaways present, 3–5 bullets, each standalone with a number where possible",
+        "structuredData contains no type the renderer already builds, except an @id-matched enrichment block on <canonicalURL>#post",
+        "The enrichment block carries citation mirroring batchMeta.sources one-to-one, plus about and mentions",
+        "Every sameAs in about/mentions verified against the Wikipedia API with its Wikidata QID paired",
+        "An ItemList is present if the body ranks or numbers things, mirroring the H3s in the same order",
+        "No AggregateRating, Review or HowTo anywhere in structuredData",
+        "article.faqs drives the FAQPage the renderer builds, and matches it exactly",
+        "categorySlug matches a real Strapi category slug",
+        "templateUrls all exist in TEMPLATE_LINKS",
+        "Batch JSON validates against references/article-json-schema.md",
+        "At least 1 of those is peer-reviewed or scholarly, and open-access"
+      ],
+      "failed": [
+        {
+          "item": "Slug short, hyphenated, lowercase, no stop words",
+          "why": "Structural: the PLAN-locked slug different-types-of-kiss-emoji keeps the stop word 'of' (BRIEF slug ruling: a slug that keeps a stop word fails this item); slugs are never renamed after planning."
+        },
+        {
+          "item": "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
+          "why": "Structural: facts.md has no emoji usage data, and the brief bars the emoji-test.txt figures; none was forced."
+        },
+        {
+          "item": "At least one table column uses first-party data",
+          "why": "Structural: the table is built from Unicode data; SubhSandesh measures no emoji usage, so no first-party column can exist."
+        }
+      ],
+      "honestAssessment": "An answer engine could cite this page for the full list of nine kiss emoji with exact Unicode names, code points and versions, a bilingual English/Hindi name table and CLDR keyword evidence that 🫦 is filed under both 'flirt' and 'nervous', none of which the analysed results combine. It has no first-party data, its one study is about emotion emoji rather than kisses (author first names corrected in Phase 8), and Emojipedia dominates per-emoji intent, so it may at best win the Hindi-name and keyword long tail; ranking is not predicted."
+    },
+    "generatedAt": "2026-12-24T19:31:10.419Z"
+  }
+}
