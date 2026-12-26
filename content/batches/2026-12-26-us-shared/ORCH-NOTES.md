@@ -12,3 +12,53 @@ caffeinate started by orchestrator (stop at the end).
 
 ## Log
 - 2026-12-26: setup; spec agent + 3 row planners launched.
+- Setup committed e05aa5e6. Rows: rows-{birthday,bouquet,sorry}.py (planner agents); bouquet-b3 red/pink/yellow/white rose
+  meaning replaced (live what-do-*-roses-mean duplicates) by hyacinth/larkspur/bluebell/tiger lily. template-spec.md by spec agent.
+- Writers running (agent ids for SendMessage resume): birthday-b1 A=a4e2397018631f083 B=ad30252ca6beaf896
+  C=ac0106e86e18358ac D=a3ceb962c2f167aa7 E=abe01a79b6a908d33 F=a4ab5f0118d3a3bc5
+- Queue: scratchpad/wt/queue.txt (next wtask per free slot). Reviews after each batch's writers finish.
+- Writer E (rows 21-25) done ~15:51. Open: capcut post factsUsed 2 (structural); row 25 linked /dedication (off-plan related, only real-voice template; 7 links = cap) — reviewer to keep if spec-accurate. Behavioral Sciences journal at cap. G launched = a60aa6b22df8833d7.
+- Writer F (26-30) done. support.apple.com at 4 posts in birthday-b1 (cap 3): reviewer of group-birthday-video-from-friends / how-to-send-free-ecard-birthday / birthday-voice-message-ideas must drop it (keep in iPhone slideshow post). PLOS ONE at 3. Audit item '2-4 template links' fails by owner rule (accepted). H launched.
+  H = abfdf0357cc9e27d4
+- Writer B (6-10) done. Reviewer flags: corporate-birthday-ecards cites jw.org (check fit/neutrality); best-free-ecard-sites only 1 topical source; birthday-ecard-with-video-message rival facts from snippets only. support.apple.com cap reportedly cleared — re-run capcheck in sweep. I launched.
+  I = a07c6f25a156934ae
+- Writer A (1-5) done. PLOS ONE at 4 posts in b1 (website-for-someone, free-ecards-no-sign-up, slideshow-songs, letter-to-yourself-ideas): reviewer drops one (prefer the latest-added non-essential). pewresearch.org at cap. /app skipped (no spec entry). J launched.
+  J = ad793c06c6e608b92
+- Writer D (16-20) done. archives.gov at 3 in b1; PMC11332216 at 2. /fireflies-ultra skipped (no spec). Row 20 priorOverlap not read -> reviewer checks overlap. birthday-b2-A launched (b1 queue empty; b1 still running C,G,H,I,J).
+  b2-A = a1ff1aeee93c5d653
+- Writer C (11-15) done. capcheck/jcheck after C: no domain/journal over cap in b1 (several FULL). Rival facts from snippets in virtual-birthday-card-money. b2-B = afe48326105a9f2c6
+- Writer G (31-35) done. J Exp Psychol Gen + Behav Sci full. Several citations abstract-only (disclosed).
+  b2-C = ad2af059ea53ed6d6
+- Writer H (36-40) done, all clean. Mem Cognit full; consumer.ftc.gov hit 4 by a sibling (H swapped to fcc.gov) — recheck in sweep.
+  b2-D = ae3b849cb4aabdf3f
+- Writer J (46-50) done. aarp.org full, BMC Public Health full. Mom post lists '2-4 internal links' as passed while others fail it — reviewer normalise. b1 only I left.
+  b2-E = a2dfba7bf597c962e
+- b2 writer A (1-5) done. b2: PNAS + PLOS ONE full; metaTitle structural on 63-char keyword row 3.
+  b2-F = aca6e6599d683bf9b
+- Writer I (41-45) done; b1 fully drafted (50). Batch check: only factsUsed<3 (13 posts, structural), no caps over, no banned. Reviews: rev-birthday-b1-*.txt; revq.txt has priority over queue.txt. Rev A=a682940a18418c4a8 B=a4abadce1cdbd5cd2
+- b2 writer B (6-10) done; only factsUsed 2 (structural). b2-6 overlaps b1 group-birthday-card-coworker by design (signer view).
+  Rev C = ab702a2ee8feeb1fc
+- Rev A done: fixed eLife misread in birthday-surprise-app-free; PNAS late-gift paper kept in online-birthday-maker (reworded). All clean.
+  Rev D = a0771de7ec370cbf7
+- Rev B done: jw.org kept (neutral, own FAQ); Brookings added; snippet-only rival claims generalised; captions FAQ renamed.
+  Rev E = a88caf8a163f47488
+- Rev C done: QR post gained MDPI phishing review; money post no scholarly (structural, searches recorded). Heikkinen dup handed to rev H.
+  Rev F = afdba790d42477910
+- Rev E done: Behav Sci misquote fixed; Chang/Algoe authorship fixed; /dedication kept (spec-accurate); dup photo-count sections cut.
+  Rev G = a0bea8f869b24fe17
+- b2 writer C (11-15) done. b2-15 boyfriends-mom: no paper read in full (Europe PMC 5xx) — b2 reviewer re-fetch PMC9936925. census.gov/pew/wikipedia full in b2.
+  Rev H = a4b2792488aade0dc
+- Rev D done: fireflies-ultra added to scrapbook (desc matches live-templates.md); Healthcare review misquote fixed; M&C study scope corrected. Repeated idea (bouquet one-line-per-flower) in 4 posts — watch in later briefs. Rev I = afd017460b75a4132
+- Rev F done: preset-song claim fixed (2 not 4); Quebec removed; dup FAQs replaced.
+  Rev J = a6b041eed0bd05e2c (last b1 review; revq empty)
+- Rev G done: Rutchick/Nawijn/Iigaya claims corrected; dup H2s renamed; '2-4 links' moved to failed.
+  b2-G = ab75c6b998ce13944; lessons appended to all queued wtasks
+- b2 writer D (16-20) done; J Marriage Fam + Children(Basel) full in b2.
+  b2-H = a5811976cef73147b
+- b2 writer E (21-25) done. b2 aunt + aunt-like-mother have only 2 outbound links (need 3) — b2 reviewer E must add one. Behav Sci full in b2.
+  b2-I = a29a6881bef5cddf5
+- Rev H done: Heikkinen reframed, Rolling Stone dup removed, Janata 2009 added; forced stats moved.
+  b2-J = a68636d1bca083cb2 (last b2 writer)
+- Rev I done: Kleinert AI-partner nuance; Houseparty date; Clifford sample; surprise-party run sheet fit to 40-min Zoom. Build a Bouquet partner flag added everywhere.
+  b3-A = aa7a2e018a7edb597; audience lesson appended to queue
+- b1 SWEEP OK (0 structural problems, 14 factsUsed<3, caps OK). REPORT.md written. Committed.

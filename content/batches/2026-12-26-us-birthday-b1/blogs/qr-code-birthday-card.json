@@ -1,0 +1,332 @@
+{
+  "kind": "blog-automation/batch-blog",
+  "version": 1,
+  "article": {
+    "title": "QR Code Birthday Card: Print a Code That Opens a Surprise",
+    "slug": "qr-code-birthday-card",
+    "excerpt": "A QR code birthday card is a paper card with a printed code that opens a video, song or surprise page. Seven build steps, Denso Wave's quiet-zone rule, the four reasons codes die, the FTC's QR-scam warning and how to make the recipient trust the scan.",
+    "metaTitle": "QR Code Birthday Card: Sizing, Test Scans, Dead-Code Traps",
+    "metaDescription": "A QR code birthday card works when the code is 1 inch+ with a 4-module quiet zone, static and test-scanned on 2 phones. 7 steps, 4 dead-code traps, what to link.",
+    "keywords": "qr code birthday card, birthday card with qr code, qr code greeting card, how to put a qr code on a birthday card, birthday card qr code video",
+    "canonicalURL": "https://subhsandesh.in/blog/qr-code-birthday-card",
+    "ogType": "article",
+    "tags": [
+      "birthday",
+      "qr code",
+      "greeting card",
+      "printable",
+      "digital surprise"
+    ],
+    "keyTakeaways": [
+      "Print the QR code at least 1 inch (2.5 cm) square and keep the blank quiet zone of four modules on every side that Denso Wave, the QR code's inventor, requires.",
+      "Use a static code that stores your page's own link; dynamic codes from some generators stop working when a subscription or trial lapses.",
+      "Test-scan the printed card with two phones, write the plain link under the code, and avoid glossy stock and the fold.",
+      "The FTC warned on December 6, 2023 that scammers hide harmful links in QR codes, and a 2026 review of 27 studies found people cannot see where a code leads before scanning, so print the URL beside it and sign your name.",
+      "SubhSandesh pages average 11.1 views each and 90.9% of started pages get published (as of September 24, 2026), so the page behind the code is often reopened."
+    ],
+    "faqs": [
+      {
+        "question": "How do I put a video on a birthday card with a QR code?",
+        "answer": "Upload the video somewhere that gives you a shareable link, such as a private or unlisted video, then turn that link into a QR code and print it on the card. Test it from a phone that is not signed in to your accounts."
+      },
+      {
+        "question": "Do QR codes on birthday cards expire?",
+        "answer": "A static QR code never expires on its own; it stops working only if the link inside it stops working. Dynamic codes from some generator services can be switched off when a trial or subscription ends."
+      },
+      {
+        "question": "What is the smallest QR code that will scan on a card?",
+        "answer": "Aim for at least 1 inch (2.5 cm) square plus a blank border four modules wide on every side. Longer links make denser codes, which need to be printed larger."
+      },
+      {
+        "question": "Do I need an app to scan a QR code on a birthday card?",
+        "answer": "Usually not. The built-in camera on current iPhones and most Android phones reads QR codes when pointed at them. Older phones may need a scanner app, so write the link under the code too."
+      },
+      {
+        "question": "Can I add a QR code to a store-bought birthday card?",
+        "answer": "Yes. Print the code on a matte sticker or a small slip of paper and attach it inside, away from the fold. Scan it again after attaching it."
+      },
+      {
+        "question": "Can a QR code play music on a birthday card?",
+        "answer": "It can open a page or playlist that plays music, but the song starts on the phone, usually after a tap, not from the paper. SubhSandesh's Happy Birthday, Birthday Surprise ✦ Premium and Digital Bouquet ✦ play a song you choose."
+      },
+      {
+        "question": "Is it safe to scan a QR code in a birthday card?",
+        "answer": "If you know who sent it, yes, but check the link that pops up before opening it, as the FTC advises for any QR code. Senders can help by signing next to the code and printing the plain link."
+      },
+      {
+        "question": "Should I use a link shortener for a birthday card QR code?",
+        "answer": "It is better not to. Use the page's own address, because a third-party shortener adds one more service that can expire or look like spam, and a longer link only means printing the code a little larger."
+      },
+      {
+        "question": "How do I make a QR code birthday card for grandparents?",
+        "answer": "Print the code large, add one line telling them to point the camera at it like taking a photo, and write the link underneath. Better still, be there when they open it the first time."
+      },
+      {
+        "question": "Can I change what the QR code opens after printing?",
+        "answer": "Not with a static code, which stores the link permanently. You can, however, edit the page the link points to, so a birthday page you can update is more flexible than a fixed video file."
+      }
+    ],
+    "coverImageQuery": "birthday card qr code phone scan",
+    "coverImagePrompt": "A photorealistic close-up of hands holding a smartphone over an open handwritten birthday card that has a small printed QR code on the inside panel, the phone screen showing a colorful birthday page opening. Soft daylight on a kitchen table with a slice of cake nearby, shallow depth of field, clean negative space at the top for a title, 16:9. No text except a small subtle \"subhsandesh.in\" watermark bottom-right.",
+    "contentMarkdown": "# QR Code Birthday Card: Print a Code That Opens a Surprise\n\nA QR code birthday card is a paper card with a printed code that opens a video, song or surprise page when scanned with a phone camera. Print the code at least 1 inch (2.5 cm) wide, keep the blank border four modules thick that QR inventor Denso Wave specifies, and test-scan the printed card before sealing it.\n\nThe paper half is the keepsake and the code is the door. What sits behind that door matters: nine in ten SubhSandesh pages that people begin end up sent (90.9%), with an average of 11.1 views apiece by our September 24, 2026 count, so a scanned card often gets opened again later. This guide covers the build, the sizing rules, the pitfalls that kill codes, and what to put behind the scan.\n\n## What is a QR code birthday card?\n\nIt is an ordinary greeting card carrying a printed QR code, a square barcode that a phone camera reads and turns into a web link. The card can be store-bought, printed at home or handwritten; the code is usually printed on a sticker or directly on the inside panel.\n\nThe appeal is the bridge between the two formats. A paper card can sit on a shelf for years, and the link can carry things paper cannot: a video, a song, a photo slideshow or an interactive page.\n\nPhones read these codes without extra apps now: the built-in camera on current iPhones and most Android phones recognizes them. Making one costs no license, either; Denso Wave says it kept the patent but chose from the start not to exercise it, so the code could be used widely ([Denso Wave, history of QR Code](https://www.qrcode.com/en/history/)). Older phones may need a scanner app, which is one reason to print the plain link as well.\n\n## How do you make a QR code birthday card?\n\nMake the digital part first, then the code, then the card. Doing it in that order means the link is final before anything is printed.\n\n1. **Build what they will see.** A birthday page, a private video or a playlist. Open it on your own phone and check every photo and the song.\n2. **Copy the full link.** Use the page's own address. A third-party link shortener adds one more service that can expire or be mistaken for spam.\n3. **Generate a static QR code.** A static code stores your link directly, so it keeps working as long as the link does.\n4. **Size it and leave a border.** At least 1 inch square, plus the blank quiet zone (details below).\n5. **Print a test copy at actual size,** on the paper you will use, and scan it with two different phones.\n6. **Write the link under the code by hand,** as a backup for anyone whose camera will not cooperate.\n7. **Scan the finished card once more** after it is folded, signed and dry.\n\nIf you are printing the card itself at home, this guide to [a printable birthday card template](https://subhsandesh.in/blog/printable-birthday-card-template-free) covers paper and fold layouts.\n\n## How big should a QR code be on a birthday card?\n\nPrint it at least 1 inch (2.5 cm) square, and larger if the link is long. Denso Wave, the company that invented the QR code, says every code needs a margin, or \"quiet zone,\" at least four modules wide on all sides, where nothing else is printed ([Denso Wave, QR code size guide](https://www.qrcode.com/en/howto/code.html)).\n\nA module is one of the small squares that make up the code. Denso Wave's worked example shows why the border matters: a 29-by-29 module code printed at 400 dpi measures about 7.4 mm across, and the required margin brings the total to about 9.4 mm. On a card, that margin is the part people crop off to fit a sticker, and it is the most common reason a code will not scan.\n\nFour more printing rules:\n\n- **Dark code on a light background.** Reversed or pastel-on-pastel codes fail on many phones.\n- **Matte, not glossy.** Glare from glossy card stock can hide modules under a lamp.\n- **Flat, not on the fold.** A code that crosses the crease will warp when the card stands open.\n- **Check it in dim light.** A code that scans beside a bright window can struggle under a restaurant table lamp, so test it in the light where it will likely be opened.\n\n## What can a QR code on a birthday card open?\n\nAlmost anything with a web address: a video, a song, a photo album or an interactive surprise page. The best choice depends on who it is for and what you want them to do after scanning.\n\n| What the code opens | Best spot on the card | What they see first | SubhSandesh data (Sep 24, 2026) |\n|---|---|---|---|\n| [Happy Birthday My Love](https://subhsandesh.in/birthday-gf) | Inside, under your message | A welcome screen, then photos, songs and games | 510 pages, 9.8% of all made |\n| [Happy Birthday](https://subhsandesh.in/happy-birthday) | Inside, next to \"make a wish\" | A wrapped gift to tug open | Not reported separately |\n| [Birthday Surprise ✦ Premium](https://subhsandesh.in/birthday-premium) | Inside back panel | A storybook cover to lift | Not reported separately |\n| [Build a Bouquet](https://subhsandesh.in/bouquet-gf) | On a flower-shaped tag or envelope | A closed bouquet that opens on tap | 1,190 pages, 22.9% of all made |\n\nHappy Birthday My Love suits a partner who loves games: there is a quiz about them, a round of Truth or Dare and a scratch-off surprise, set to five preset songs. Happy Birthday has them blow out candles, cut cake and pop balloons that hold your reasons, with a song you pick. Birthday Surprise ✦ Premium is a pop-up storybook ending in a \"birthday passport\" they stamp. All three are written for a partner, though Happy Birthday also has a best-friend option, so tone down the romantic lines for a parent.\n\nBuild a Bouquet is a hand-tied illustrated bouquet with a card and each flower's meaning, without photos or a soundtrack. For flowers plus pictures and a song, [Digital Bouquet ✦](https://subhsandesh.in/digital-bouquet) adds both, with a parcel they unwrap and flowers they water.\n\nIf the surprise is a video, [Watch](https://subhsandesh.in/watch) frames your photos as a film on a video-style page with chapters and comments, or embeds a YouTube video you link. Its copy is written for a partner.\n\n## Why do QR codes on cards stop working?\n\nMost dead codes fail for one of four reasons, and all four are avoidable before printing.\n\n- **The code was \"dynamic\" and the subscription lapsed.** Some generators route your code through their own redirect link and switch it off when a trial ends. Read the terms, or use a static code.\n- **The page behind it was deleted or made private.** A static code can only be as permanent as the link it stores.\n- **The quiet zone was trimmed,** or the code was printed too small to focus on.\n- **The video plays in an app the recipient lacks,** or needs a login. Test from a phone that is not signed in to your accounts.\n\nWrite the date you made the card on the back, small. If someone finds it years later and the link is gone, at least they will know why.\n\n## Will the recipient trust a QR code?\n\nMany people now hesitate, and with reason. In a December 6, 2023 consumer alert, the Federal Trade Commission warned that scammers hide harmful links in QR codes and advised people to inspect a URL before opening it when a code turns up somewhere unexpected ([FTC consumer alert](https://consumer.ftc.gov/consumer-alerts/2023/12/scammers-hide-harmful-links-qr-codes-steal-your-information)).\n\nResearch explains why a printed link helps. A 2026 peer-reviewed review of 27 QR-phishing studies in the Journal of Cybersecurity and Privacy found that people trust a code because of where it appears, scan out of habit, and cannot see where it leads until the phone decodes it ([Filio-Aguilar and colleagues, open access](https://www.mdpi.com/2624-800X/6/4/134)). A handwritten URL beside the code gives the recipient the preview the code itself cannot.\n\nA birthday card is expected, but the code inside is not. Make it easy to trust: write a line next to it such as \"Scan me, it's from me, not a scammer,\" sign your name below, and print the plain link so they can check where it goes. If you hand the card over in person, scan it together; that removes any doubt, and you get to see their face when the page opens.\n\n## What should you write next to the code?\n\nKeep the handwritten part short and make it tell them what is waiting. These lines are original:\n\n- **Partner:** \"The card is the appetizer. Scan for the main course.\"\n- **Best friend:** \"Paper can't hold all our bad photos. Scan for the full archive.\"\n- **Parent:** \"Point your camera here, Mom. No app needed, I promise.\"\n- **Grandparent:** \"Hold your phone over the square like you're taking its picture.\"\n- **Child:** \"Ask a grown-up to scan this. Something is hiding inside.\"\n\n## Who is better off without a QR code on their card?\n\nSkip it if the recipient does not have a smartphone or finds them frustrating; a handwritten letter folded into the card will mean more. It is also unnecessary when you can simply text the link, unless the paper keepsake is the point.\n\nAnd do not make the code carry everything. If the card would be empty without the scan, write at least two real sentences by hand. For layout ideas on the paper side, see this guide to [choosing a birthday card template](https://subhsandesh.in/blog/birthday-card-template).\n\n## Sources\n\n- Denso Wave, \"QR Code size\" how-to page (no publication date).\n- Denso Wave, \"History of QR Code\" (no publication date).\n- Federal Trade Commission, \"Scammers hide harmful links in QR codes to steal your information,\" December 6, 2023.\n- Filio-Aguilar P-D, Mil-Martínez R, López-García L. \"Quishing: A Sociotechnical Framework for Understanding QR-Code Phishing Risks and User-Centered Protection Strategies.\" Journal of Cybersecurity and Privacy, August 8, 2026. Full text read on mdpi.com (CC BY).\n",
+    "readingTime": 7,
+    "structuredData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "@id": "https://subhsandesh.in/blog/qr-code-birthday-card#post",
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "QR code",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/QR_code",
+              "https://www.wikidata.org/wiki/Q12203"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Greeting card",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Greeting_card",
+              "https://www.wikidata.org/wiki/Q915196"
+            ]
+          }
+        ],
+        "mentions": [
+          {
+            "@type": "Organization",
+            "name": "Federal Trade Commission",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Federal_Trade_Commission",
+              "https://www.wikidata.org/wiki/Q786713"
+            ]
+          },
+          {
+            "@type": "Organization",
+            "name": "Denso",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Denso",
+              "https://www.wikidata.org/wiki/Q176508"
+            ]
+          }
+        ],
+        "citation": [
+          {
+            "@type": "CreativeWork",
+            "name": "Denso Wave: QR Code size (how-to)",
+            "url": "https://www.qrcode.com/en/howto/code.html",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Denso Wave"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Denso Wave: History of QR Code",
+            "url": "https://www.qrcode.com/en/history/",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Denso Wave"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "FTC Consumer Alert (2023). Scammers hide harmful links in QR codes to steal your information",
+            "url": "https://consumer.ftc.gov/consumer-alerts/2023/12/scammers-hide-harmful-links-qr-codes-steal-your-information",
+            "datePublished": "2023-12-06",
+            "publisher": {
+              "@type": "Organization",
+              "name": "U.S. Federal Trade Commission"
+            }
+          },
+          {
+            "@type": "ScholarlyArticle",
+            "name": "Quishing: A Sociotechnical Framework for Understanding QR-Code Phishing Risks and User-Centered Protection Strategies",
+            "url": "https://www.mdpi.com/2624-800X/6/4/134",
+            "datePublished": "2026-08-08",
+            "isPartOf": {
+              "@type": "Periodical",
+              "name": "Journal of Cybersecurity and Privacy"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "MDPI"
+            }
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "name": "Seven steps to make a QR code birthday card",
+        "itemListOrder": "https://schema.org/ItemListOrderAscending",
+        "numberOfItems": 7,
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Build what they will see",
+            "description": "A birthday page, private video or playlist, checked on your phone."
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Copy the full link",
+            "description": "Use the page's own address, not a third-party shortener."
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Generate a static QR code",
+            "description": "Stores the link directly."
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Size it and leave a border",
+            "description": "At least 1 inch square plus a four-module quiet zone."
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "name": "Print a test copy at actual size",
+            "description": "On the real paper; scan with two phones."
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "name": "Write the link under the code by hand",
+            "description": "Backup for cameras that will not read it."
+          },
+          {
+            "@type": "ListItem",
+            "position": 7,
+            "name": "Scan the finished card once more",
+            "description": "After folding, signing and drying."
+          }
+        ]
+      }
+    ]
+  },
+  "batchMeta": {
+    "keyword": "qr code birthday card",
+    "anchorKeyword": "qr code birthday card",
+    "angle": "Wins by being the only result for \"qr code birthday card\" that combines a seven-step build, Denso Wave's quiet-zone rule with its worked size example, the four reasons codes die (including lapsed dynamic-code subscriptions), the FTC's QR-scam warning turned into trust tips for the recipient, and a what-to-link table with SubhSandesh usage data, where the US top 10 is QR-generator vendor blogs and UK/Australian card listings.",
+    "categorySlug": "milestone-birthdays",
+    "templateUrls": [
+      "https://subhsandesh.in/birthday-gf",
+      "https://subhsandesh.in/happy-birthday",
+      "https://subhsandesh.in/birthday-premium",
+      "https://subhsandesh.in/bouquet-gf",
+      "https://subhsandesh.in/digital-bouquet",
+      "https://subhsandesh.in/watch"
+    ],
+    "factsUsed": [
+      "90.9% of started pages are actually published and shared (4,724 of 5,199) — measured 2026-09-24",
+      "Average views per created page: 11.1 — measured 2026-09-24",
+      "#4 page type: birthday page for a partner (/birthday-gf) — 510 created, 9.8% of all pages — measured 2026-09-24",
+      "#2 page type: digital bouquet (/bouquet-gf) — 1,190 created, 22.9% of all pages — measured 2026-09-24"
+    ],
+    "sources": [
+      {
+        "url": "https://www.qrcode.com/en/howto/code.html",
+        "stat": "Fetched 26 Dec 2026: 'QR Code requires a four-module wide margin at all sides of a symbol'; worked example: 400 dpi, 4-dot modules = 0.254 mm; version 3 = 29 modules = 7.366 mm; plus margin = 9.398 mm."
+      },
+      {
+        "url": "https://www.qrcode.com/en/history/",
+        "stat": "Fetched 26 Dec 2026: Denso Wave retained the patent rights but 'declared that it would not exercise them' from the beginning of development, so the code could be used by as many people as possible; QR reading phones made the code widespread in Japan in 2002."
+      },
+      {
+        "url": "https://consumer.ftc.gov/consumer-alerts/2023/12/scammers-hide-harmful-links-qr-codes-steal-your-information",
+        "stat": "Fetched 26 Dec 2026: 'If you see a QR code in an unexpected place, inspect the URL before you open it'; scammers cover parking-meter codes and send codes by text or email.",
+        "publishedDate": "2023-12-06"
+      },
+      {
+        "url": "https://www.mdpi.com/2624-800X/6/4/134",
+        "stat": "Full text read 26 Dec 2026 on mdpi.com (CC BY 4.0; DOAJ-listed journal; peer-reviewed, review reports published). Structured literature review: 27 studies included from 71 records. User-oriented studies converged on 'contextual trust transfer' (legitimacy of the surroundings read as evidence the code is safe), automaticity (routine scanning) and constrained verification ('The destination is unavailable to unaided visual inspection before decoding'). Recommends previewing and validating the destination before navigation.",
+        "publishedDate": "2026-08-08"
+      }
+    ],
+    "serp": {
+      "query": "qr code birthday card",
+      "engine": "WebSearch (US index)",
+      "date": "2026-12-26",
+      "top10": [
+        "scanova.io/blog/qr-code-greeting-card — QR vendor blog (read, 3,481 words)",
+        "qrstuff.com digital birthday cards for employees — QR vendor service page (read)",
+        "qrcodeveloper.com/blog/greeting-card-qr-codes — QR vendor blog (read, 1,225 words)",
+        "scanova.io/blog/?p=32378 — duplicate of #1",
+        "zazzle.ca QR code 1st birthday invitation — Canadian listing",
+        "zazzle.com.au — Australian listing",
+        "apps.apple.com/ca Gift Message — Canadian App Store listing",
+        "hallmark.co.uk Interactive Forever Friends card with QR code (brother) — UK listing (her version HTTP 404)",
+        "target.com.au Hallmark video greeting card — AU listing",
+        "onlinetoolcenter.com Create a Happy Birthday QR Code — tool blog (read, 913 words)"
+      ],
+      "weakResults": "Duplicate Scanova URL, Canadian/Australian Zazzle and Target listings, a Canadian App Store page and UK Hallmark listings on a US index.",
+      "top5Read": "Scanova (what/how/benefits; 2×2 cm minimum; test before printing; pushes a free trial of paid plans for customization), QRStuff (HR birthday pages with analytics, update without reprinting), QRCodeveloper (1-inch minimum; static codes permanent, dynamic changeable; add instructions), OnlineToolCenter (3 thin steps), Hallmark UK (AR character cards). None mentions the quiet zone, none warns that dynamic codes die when a subscription lapses, none covers QR-scam distrust, none says what to write beside the code or when a QR card is the wrong choice."
+    },
+    "auditReport": {
+      "passed": [
+        "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
+        "The post contains at least one claim none of the top 5 pages make",
+        "The angle statement is honestly answerable: \"wins by being the only post that ___\"",
+        "No section closely mirrors a competitor page's structure or framing",
+        "Direct answer in the first 150 words, before any context-setting",
+        "Every H2 section answerable standalone in 2–3 sentences",
+        "Paragraphs 2–3 sentences throughout",
+        "At least one specific number, date, price or named source per H2 section",
+        "One comparison table with real values, 3–5 rows",
+        "At least one table column uses first-party data",
+        "FAQ with 8–12 naturally phrased questions",
+        "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
+        "H2s map to the fan-out sub-queries identified in Phase 2",
+        "Target keyword in H1, metaTitle, slug, and first 100 words",
+        "metaTitle 50–60 characters, exact keyword in the first five words (hard cap 70)",
+        "metaTitle differs from the H1, uses one separator, and carries a differentiator no competitor could claim",
+        "No banned booster in metaTitle (Best, Top, Ultimate, Complete Guide, Everything You Need to Know)",
+        "No year-stamp on an evergreen title; no brand suffix; one keyword only",
+        "metaDescription 150–160 characters (hard cap 170)",
+        "metaDescription leads with the answer, carries the keyword near the start and at least one number, and has no CTA cliché",
+        "excerpt under 300 characters",
+        "Exactly one H1; no skipped heading levels",
+        "1,500–1,800 words in contentMarkdown excluding FAQs, no padding",
+        "Slug short, hyphenated, lowercase, no stop words",
+        "Slug is not already taken in Strapi",
+        "3–6 outbound links, all fetched and verified to contain the cited fact",
+        "Every outbound fact passes the \"would it stay without the link\" test",
+        "Zero competitor links",
+        "Wikipedia links: 0–2, entities only",
+        "Every internal link is a real URL from TEMPLATE_LINKS",
+        "At least 2 sources pass the **subject test** — about siblings / ritual / distance / the language / the platform behaviour, not merely about India or the internet",
+        "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
+        "At most 1 generic context statistic (PIB / TRAI / Census / MEA)",
+        "No source URL appears in more than 2 posts in this batch; no domain in more than 3. **One exception: the date/festival reference** (e.g. a panchang for the festival date and muhurat). Every post in a festival batch may verify the same date — that is a fact-check, not a citation, and it has no cap. It only earns a place in `citation` where the post actually states the time; a post that merely mentions the date keeps it out of `sources` and `citation` entirely.",
+        "Any paywalled citation records that only the abstract was read",
+        "No figure, chart, table or substantial passage reproduced from a source",
+        "Sources list with publication dates, omitted where the source publishes none",
+        "At least one section naming a downside, limit, or case where SubhSandesh loses",
+        "keyTakeaways present, 3–5 bullets, each standalone with a number where possible",
+        "structuredData contains no type the renderer already builds, except an @id-matched enrichment block on <canonicalURL>#post",
+        "The enrichment block carries citation mirroring batchMeta.sources one-to-one, plus about and mentions",
+        "Every sameAs in about/mentions verified against the Wikipedia API with its Wikidata QID paired",
+        "An ItemList is present if the body ranks or numbers things, mirroring the H3s in the same order",
+        "No AggregateRating, Review or HowTo anywhere in structuredData",
+        "article.faqs drives the FAQPage the renderer builds, and matches it exactly",
+        "categorySlug matches a real Strapi category slug",
+        "templateUrls all exist in TEMPLATE_LINKS",
+        "Batch JSON validates against references/article-json-schema.md",
+        "At least 1 of those is peer-reviewed or scholarly, and open-access"
+      ],
+      "failed": [
+        {
+          "item": "2–4 internal links with descriptive anchor text, placed after value is established",
+          "why": "Owner rule, not fixable inside this batch: BRIEF §B requires all five birthday/bouquet templates once each plus the related /watch (6 template links, under the batch cap of 7) and 2 blog links, so the body carries 8 internal links against the skill's 2–4. Anchors are descriptive and placed after the section that motivates them."
+        }
+      ],
+      "honestAssessment": "QR-generator vendor blogs own this SERP and stop at 'generate, print, test'; this post adds the inventor's quiet-zone rule with real dimensions, the lapsed-subscription trap, recipient-trust advice grounded in the FTC alert and a 2026 peer-reviewed review of 27 QR-phishing studies, original lines for beside the code and a what-to-link table with first-party data. The review is about phishing, not greeting cards, so it supports only the trust section. Scanova and QRStuff have far more domain authority, so gains are most likely on long-tail questions like 'do QR codes on cards expire'."
+    },
+    "generatedAt": "2026-12-26T10:30:34.536Z"
+  }
+}

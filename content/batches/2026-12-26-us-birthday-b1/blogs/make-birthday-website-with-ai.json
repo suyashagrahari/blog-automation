@@ -1,0 +1,330 @@
+{
+  "kind": "blog-automation/batch-blog",
+  "version": 1,
+  "article": {
+    "title": "Make a Birthday Website with AI: What It Nails and What It Fakes",
+    "slug": "make-birthday-website-with-ai",
+    "excerpt": "AI builds a birthday website's layout in minutes but invents memories and breaks photos. Four AI routes compared on who can open the link, five failure points to check, three prompts that keep the AI honest, and what a 765-person US study says about telling them you used AI.",
+    "metaTitle": "Make a Birthday Website with AI: 5 Things to Fix First",
+    "metaDescription": "Make a birthday website with AI in under an hour, then fix the 5 things it gets wrong: fake memories, filler, broken photos, silent music and desktop layout.",
+    "keywords": "make a birthday website with ai, ai birthday website, birthday website chatgpt, birthday website claude, ai birthday page prompts, birthday surprise page",
+    "canonicalURL": "https://subhsandesh.in/blog/make-birthday-website-with-ai",
+    "ogType": "article",
+    "tags": [
+      "birthday",
+      "ai",
+      "birthday website",
+      "prompts",
+      "digital gifts"
+    ],
+    "keyTakeaways": [
+      "As of December 2026, ChatGPT Sites requires a Plus, Pro, Business or Enterprise account, and building or editing a Site counts toward Codex usage.",
+      "On Claude's unpaid plan, link sharing covers docs, slides and sheets, not web pages; Pro, Max and Ultra can share a page with anyone who has the link.",
+      "AI's five common birthday-page faults: invented memories, stock filler, images linked to local files, blocked autoplay music and desktop-only layouts.",
+      "A 2024 British Journal of Psychology paper (UK n=477, US n=765) found secret AI use in communication was judged less acceptable than open use when compared directly.",
+      "All three SubhSandesh birthday pages include an editable AI writing helper; 510 partner birthday pages had been made by September 24, 2026."
+    ],
+    "faqs": [
+      {
+        "question": "Can ChatGPT publish a birthday website on every plan?",
+        "answer": "ChatGPT can write the code on any plan, but publishing it as a ChatGPT Site needs a Plus, Pro, Business or Enterprise account as of December 2026. On other plans you download the HTML and host it somewhere yourself."
+      },
+      {
+        "question": "Can I share a birthday page I made with Claude?",
+        "answer": "On Pro, Max and Ultra plans you can set an artifact to \"Anyone with the link\" and send it. On the unpaid plan, link sharing covers docs, slides and sheets only, so a web page has to be exported and hosted elsewhere."
+      },
+      {
+        "question": "Why do my photos disappear after I publish an AI-made birthday page?",
+        "answer": "The AI usually linked each image by a filename on your computer. Upload the images alongside the page, or ask the AI to use the exact paths your host gives you, then open the live link on another device."
+      },
+      {
+        "question": "Why won't the music play on my AI birthday website?",
+        "answer": "Phone browsers block sound until the visitor taps the page. Add a clear start button that triggers the song, and test it on an actual phone before sending."
+      },
+      {
+        "question": "Is it rude to use AI to write a birthday message?",
+        "answer": "Not if you are open about it and keep the details real. A 2024 study with UK and US samples found people accept open AI use in communication more readily than secret use when the two are compared."
+      },
+      {
+        "question": "What should I tell the AI so it doesn't sound generic?",
+        "answer": "Give it names, the age, three real memories, the tone you want and the device the page will be opened on, and tell it not to invent any facts. Then replace at least two of its sentences with your own."
+      },
+      {
+        "question": "How long does it take to make a birthday website with AI?",
+        "answer": "Roughly 30 to 60 minutes for a simple page you then host, longer if photos or music break. Filling an AI-assisted template takes less, because the hosting and phone layout are already handled."
+      },
+      {
+        "question": "Do AI website builders work for a surprise for one person?",
+        "answer": "Many are built for party logistics such as RSVPs, registries and schedules. They can make a personal page, but you will need to describe every reveal and remove the event features yourself."
+      },
+      {
+        "question": "Can I add a password to an AI-made birthday page?",
+        "answer": "It depends on the host. Of the five SubhSandesh pages named here, two can be locked with a password: the partner birthday page with its quiz, and the flower-picking bouquet. The candle page, the storybook and the arranged bouquet cannot."
+      },
+      {
+        "question": "Can AI make a birthday page for my mom?",
+        "answer": "It can, but check the tone carefully, because AI defaults to generic sentiment. SubhSandesh's birthday pages are written for partners, crushes and close friends, so for a parent a Sweet-tone Digital Bouquet ✦ or a letter you write yourself fits better."
+      }
+    ],
+    "coverImageQuery": "laptop ai chat birthday webpage",
+    "coverImagePrompt": "A photorealistic desk scene at night: a laptop shows a chat window beside a half-built colorful birthday webpage with photo frames and confetti, a phone next to it previews the same page. Warm lamp light, a small wrapped gift and sticky notes with handwritten memories in the foreground, clean negative space at the top, 16:9. No text except a small subtle \"subhsandesh.in\" watermark bottom-right.",
+    "contentMarkdown": "# Make a Birthday Website with AI: What It Nails and What It Fakes\n\nYou can make a birthday website with AI in under an hour: describe the person, the tone and the photos to an AI builder or chatbot, then edit what it writes and share the link. As of December 2026, OpenAI's ChatGPT Sites needs a Plus, Pro, Business or Enterprise account, so check your plan first.\n\nAI is fast at layout and weak at memories. SubhSandesh records show 510 partner birthday pages created as of September 24, 2026, with 90.9% of started pages going on to be shared, which tells us the hard part was never the code. This post shows where AI helps, where it invents things, and the prompts that keep it honest.\n\n## Can AI really build a birthday website from one prompt?\n\nYes for the structure, no for the substance. One prompt reliably produces a page with a headline, a photo grid and confetti; it cannot produce the inside joke from your 2022 road trip unless you type it in.\n\nMost AI website builders ranking for this query in December 2026 are built for party logistics: RSVP forms, registries, schedules and even online stores. That suits a 40th birthday party with 60 guests. It misses the more common job, which is a page made for one person to open alone.\n\nSo decide first which page you are making. An event site serves the guests; a birthday surprise page serves the birthday person, and every choice below follows from that.\n\n## Which AI route should you use for a birthday page?\n\nPick by where the page will live and who can open it. The table compares four routes using each provider's own help pages and SubhSandesh's template documentation, read December 26, 2026.\n\n| Route | What the AI does | Who can open the link | Photos | Built-in surprise moments | SubhSandesh pages made (to Sept 24, 2026) |\n|---|---|---|---|---|---|\n| AI site builder (prompt-to-site) | Generates the whole site, often party or RSVP oriented | Anyone with the URL, once published | Varies by builder | Rarely; you have to describe them | Not applicable |\n| ChatGPT Sites | Builds and hosts the page from a chat | Public publishing on Plus, Pro, Business and Enterprise | Files you upload | Only what you ask for | Not applicable |\n| Claude artifact | Writes the page as an artifact you can share | \"Anyone with the link\" for web pages on Pro, Max and Ultra | Must be handled in code | Only what you ask for | Not applicable |\n| Partner birthday template with \"AI Magic\" | Writes the wish, message and quiz; you edit | Anyone with the link, optional password | 8 gallery slots, a cover, two polaroids, one surprise photo | Quiz, Truth or Dare, scratch card | 510 (9.8% of all pages) |\n\nOne detail trips people up: on Claude's entry-level plan, link sharing covers docs, slides and sheets, not a web page, according to [Claude's help article on sharing artifacts](https://support.claude.com/en/articles/9547008-share-artifacts). A Claude page made on that plan needs to be exported and hosted elsewhere.\n\nPrivacy deserves ten seconds too. Whatever you upload to a chatbot is processed by that company, so check its data settings before adding photos of other people, especially kids, and keep home addresses and phone numbers off a page that anyone with the link can open.\n\n[OpenAI's help page for ChatGPT Sites](https://help.openai.com/en/articles/20001339), updated in December 2026, also notes that building or editing a Site counts toward Codex usage. Big photo-heavy revisions late on the night before a birthday can hit a weekly limit.\n\n## What does AI get wrong on a birthday website?\n\nAI gets five things wrong often enough that you should check for each one before sending. These are the failure points to scan for, in the order they tend to appear.\n\n### 1. Invented memories\n\nAsk for \"a heartfelt message for my sister\" and you get beaches, sunsets and a childhood treehouse you never had. Delete any detail you did not supply.\n\n### 2. Greeting-card filler\n\nLines like \"another trip around the sun\" and \"you light up every room\" appear in thousands of pages. Replace at least two sentences with something only you would say.\n\n### 3. Photos that vanish after publishing\n\nA chatbot often links images by a local filename. The page looks perfect in preview, then shows broken icons once uploaded, so open the published link on a second device.\n\n### 4. Music that never starts\n\nPhone browsers block audio until the visitor taps something. If your page relies on a song, make sure there is a big button that starts it.\n\n### 5. A desktop layout on a phone\n\nAI previews are usually shown at laptop width. Shrink your browser window or open the page on a phone and check that text wraps and buttons are thumb-sized.\n\n## What prompts work for an AI birthday website?\n\nPrompts work when they carry facts the AI could not guess. Give it names, three real memories, the tone, the device and a rule against inventing details.\n\nCopy and adapt these:\n\n> \"Build a one-page birthday website for my best friend Jordan, turning 29 on March 3. Phone-first layout. Sections: a headline with her name, 4 photos I will upload, a letter I will paste, and a final button that reveals the line 'Brunch is on me, Saturday 11 a.m.' Do not invent any memories or facts.\"\n\n> \"Rewrite this letter so it flows better, but keep every specific detail, keep my wording where it already works, and do not add new events: [paste letter].\"\n\n> \"Check this page for anything that will break on an iPhone: autoplay audio, images linked to local files, text smaller than 16px, buttons smaller than a fingertip.\"\n\n> \"Write a six-word caption for each of these photos. I will describe them; use only what I tell you: [photo 1: the two of us soaked at the Lake Michigan beach in 2021] [photo 2: …].\"\n\nThe third prompt is the one most guides skip, and it catches the photo problem before the birthday person does. Run it after every big revision, because a fix to one section can quietly break another.\n\n## Should you tell them you used AI?\n\nIf AI wrote the words, saying so is the safer choice. In a British Journal of Psychology paper first published online in September 2024, people judged secret AI use in communication less acceptable than open use when the two were compared directly.\n\n[Purcell and colleagues ran two studies](https://europepmc.org/article/PMC/PMC13051031), one with a representative UK sample of 477 adults and one with a representative US sample of 765. They also found people expect others to lean on AI writing tools more than they would themselves.\n\nOur reading for a birthday page: let AI handle layout, spacing and code, and write the letter yourself. If you used AI to polish your words, a light line at the end (\"the robot fixed my commas, the feelings are mine\") keeps the trust intact.\n\n## Which SubhSandesh birthday template has an AI writing helper?\n\nAll three SubhSandesh birthday pages include an AI writing option, and every field it fills stays editable. That gives you AI speed without handing it the whole gift.\n\n[Happy Birthday My Love](https://subhsandesh.in/birthday-gf) has an \"AI Magic\" option in its 10-step form that drafts the birthday wish, personal message and up to 10 quiz questions. It is written for a partner, its music is a fixed set of 5 tracks, and it is the only one of the three with an optional password.\n\n[Happy Birthday](https://subhsandesh.in/happy-birthday) and [Birthday Surprise ✦ Premium](https://subhsandesh.in/birthday-premium) share a form with a \"✨ Write it for me with AI\" helper. The first has them light and blow out five candles, pop balloons holding up to 5 reasons and pick a coupon; the second opens like a pop-up book, scatters your wishes on dandelion seeds, hides up to 6 reasons in claw-machine capsules and ends with a scratch-off ticket naming the real plan. Both take up to 6 photos and a song or YouTube link, and their copy is aimed at a partner, crush or best friend rather than a parent.\n\nFor more on the link itself, see our walkthrough on how to [create a birthday wish link online](https://subhsandesh.in/blog/create-birthday-wish-link-online), or compare a [custom birthday website template for a girlfriend](https://subhsandesh.in/blog/custom-birthday-website-template-for-girlfriend). Both cover sharing and reveal timing in more depth than this AI-focused guide.\n\n## How do flowers fit into an AI-made birthday surprise?\n\nA digital bouquet makes a good second link, sent the morning after or alongside the site. On SubhSandesh, 1,190 bouquet pages had been made by September 24, 2026, more than double the partner birthday page.\n\n[Digital Bouquet ✦](https://subhsandesh.in/digital-bouquet) runs on the same AI-assisted form: you position between 3 and 15 stems yourself, slip in as many as 6 photos, and set the tone to Romantic, Sweet or Playful, so it also suits a friend. [Build a Bouquet](https://subhsandesh.in/bouquet-gf) is simpler: 6 to 10 illustrated stems, a short card and an optional Deed of Devotion certificate; its wording addresses a girlfriend, and it carries no photos or music. Neither sends real flowers.\n\n## When should you skip AI entirely?\n\nSkip AI when the message is the gift. A milestone birthday for a parent, a first birthday after a loss, or a page for someone who will read every word twice deserves sentences you wrote slowly.\n\nSkip it too if you have less than 20 minutes: debugging a generated page takes longer than filling a template. And skip the AI site builders altogether if you only need one page, since many are designed to sell plans for full websites with domains and checkouts. SubhSandesh's templates also have limits: none records your voice in the editor, and the story pages have no password.",
+    "readingTime": 7,
+    "structuredData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "@id": "https://subhsandesh.in/blog/make-birthday-website-with-ai#post",
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Website",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Website",
+              "https://www.wikidata.org/wiki/Q35127"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Generative AI",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Generative_AI",
+              "https://www.wikidata.org/wiki/Q117246174"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Birthday",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Birthday",
+              "https://www.wikidata.org/wiki/Q47223"
+            ]
+          }
+        ],
+        "mentions": [
+          {
+            "@type": "Thing",
+            "name": "ChatGPT",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/ChatGPT",
+              "https://www.wikidata.org/wiki/Q115564437"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Claude (AI)",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Claude_(AI)",
+              "https://www.wikidata.org/wiki/Q118876059"
+            ]
+          },
+          {
+            "@type": "Organization",
+            "name": "OpenAI",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/OpenAI",
+              "https://www.wikidata.org/wiki/Q21708200"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "British Journal of Psychology",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/British_Journal_of_Psychology",
+              "https://www.wikidata.org/wiki/Q15762551"
+            ]
+          }
+        ],
+        "citation": [
+          {
+            "@type": "CreativeWork",
+            "name": "Share artifacts (Claude Help Center)",
+            "url": "https://support.claude.com/en/articles/9547008-share-artifacts",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Anthropic"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Creating and using ChatGPT Sites (OpenAI Help Center)",
+            "url": "https://help.openai.com/en/articles/20001339",
+            "publisher": {
+              "@type": "Organization",
+              "name": "OpenAI"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Purcell ZA, Dong M, Nussberger AM, Köbis N, Jakesch M (2024). People have different expectations for their own versus others' use of AI-mediated communication tools. British Journal of Psychology. doi:10.1111/bjop.12727",
+            "url": "https://europepmc.org/article/PMC/PMC13051031",
+            "datePublished": "2024-09-04",
+            "publisher": {
+              "@type": "Organization",
+              "name": "John Wiley & Sons on behalf of The British Psychological Society"
+            }
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "name": "Five things AI gets wrong on a birthday website",
+        "itemListOrder": "https://schema.org/ItemListOrderAscending",
+        "numberOfItems": 5,
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Invented memories"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Greeting-card filler"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Photos that vanish after publishing"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Music that never starts"
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "name": "A desktop layout on a phone"
+          }
+        ]
+      }
+    ]
+  },
+  "batchMeta": {
+    "keyword": "make a birthday website with ai",
+    "anchorKeyword": "make a birthday website with ai",
+    "angle": "Wins by being the only result for this query that tests AI against the actual job (a page for one person, not a party RSVP site): it compares four AI routes on who can open the link using OpenAI's and Anthropic's own help pages, lists five failure points with fixes, gives honest prompts, and applies a 765-person US study on open versus secret AI use, alongside SubhSandesh's 510 partner birthday pages and 90.9% share rate.",
+    "categorySlug": "milestone-birthdays",
+    "templateUrls": [
+      "https://subhsandesh.in/birthday-gf",
+      "https://subhsandesh.in/happy-birthday",
+      "https://subhsandesh.in/birthday-premium",
+      "https://subhsandesh.in/bouquet-gf",
+      "https://subhsandesh.in/digital-bouquet"
+    ],
+    "blogLinks": [
+      "https://subhsandesh.in/blog/create-birthday-wish-link-online",
+      "https://subhsandesh.in/blog/custom-birthday-website-template-for-girlfriend"
+    ],
+    "factsUsed": [
+      "#4 page type: birthday page for a partner (/birthday-gf) — 510 created, 9.8% of all pages — measured 2026-09-24",
+      "90.9% of started pages are actually published and shared (4,724 of 5,199) — measured 2026-09-24",
+      "#2 page type: digital bouquet (/bouquet-gf) — 1,190 created, 22.9% of all pages — measured 2026-09-24"
+    ],
+    "sources": [
+      {
+        "url": "https://support.claude.com/en/articles/9547008-share-artifacts",
+        "stat": "Read 26 Dec 2026: artifacts start private; Free plan can share 'Anyone with the link' only for docs, slides and sheets (account at least 30 days old); Pro, Max and Ultra can choose 'Only people invited' or 'Anyone with the link'. Page shows 'Updated this week', no publication date."
+      },
+      {
+        "url": "https://help.openai.com/en/articles/20001339",
+        "stat": "Read 26 Dec 2026: ChatGPT Sites is available to ChatGPT Plus and Pro accounts and Business and Enterprise workspaces; building or editing a Site counts toward Codex usage; a weekly limit can apply to new Sites. Page shows 'Updated: 4 days ago', no publication date."
+      },
+      {
+        "url": "https://europepmc.org/article/PMC/PMC13051031",
+        "stat": "Full text read 26 Dec 2026 (PMC). Two studies: representative UK sample (N=477, Prolific, stratified by age, sex, ethnicity) and representative US sample (N=765). People were less accepting of secret than open AI use in communication, but only when directly compared; people believed others would use AI communication tools more than they would themselves. Scenarios included writing assistants in Gmail and video filters in FaceTime.",
+        "publishedDate": "2024-09-04"
+      }
+    ],
+    "serp": {
+      "date": "2026-12-26",
+      "method": "One WebSearch for the exact keyword (US index). Top 5 on-intent pages read in full with ctx_fetch_and_index. mobirise.com (#2) returned HTTP 404 and docsbot.ai 404, youware 403; trickle.so read as the 5th on-intent page.",
+      "top10": [
+        "emergent.sh/ai-website-builder/birthday — AI builder, RSVP/registry focus",
+        "mobirise.com birthday-wishes builder — 404 when fetched",
+        "replit.com/build/birthday-website-builder — AI builder, party-planning app",
+        "wegic.ai/ai-website-builder/birthday — AI builder, online-store template",
+        "hostsmith.net/blog/birthday-website — ChatGPT/Claude prompts + hosting guide",
+        "mobirise.com (Dutch) — translated duplicate",
+        "docsbot.ai birthday countdown prompt — 404",
+        "contra.com birthday AI product showcase — off-intent",
+        "mobirise.com (German) — translated duplicate",
+        "mobirise.com birthday templates gallery"
+      ],
+      "readInFull": [
+        "emergent.sh (~2,000 words of landing copy): RSVP, registry, payments, SEO, custom domain; comparison table vs 'traditional builders'; 7 steps. Ranks on exact-match H1 and volume of feature copy. Errors: event intent, 'designs that match your brand' boilerplate; nothing about a personal surprise or AI copy quality.",
+        "replit.com: 4-step generic flow, prompts for a party-planning app with budget tracker and vendor marketplace. Ranks on authority. Gap: not a gift page; no sharing/privacy/phone advice.",
+        "wegic.ai: birthday 'store' template (cart, checkout, pickup, membership). Ranks on keyword URL. Errors: off-intent, typos ('Elavate'), repeated phrase 'expand reach and expand reach'.",
+        "hostsmith.net (dated Dec 1, 2026): strongest — four prompts, single-HTML export, hosting, password on paid plans, FAQ. Errors/gaps: implies Claude Free can make and share a page, but Claude's help page limits Free link sharing to docs/slides/sheets; no check for AI-invented content, no guidance on disclosure, sells its host.",
+        "trickle.so template page: generic tips (use name, warm colors, test on mobile), template FAQ. Ranks on template intent. Gap: thin, no AI pitfalls, no prompts."
+      ],
+      "weakResults": "Three of ten are Mobirise duplicates (one 404, two translations); two more were unreachable.",
+      "tableStakes": "Describe the site in plain English, generate, customize, publish/share link, test on mobile.",
+      "gapsFixed": "Personal-page vs party-site distinction; who can open the link on each AI plan (sourced from OpenAI and Anthropic help pages); five AI failure points with fixes; anti-invention prompts; disclosure guidance from peer-reviewed research; when to skip AI."
+    },
+    "structuralLimitations": [],
+    "auditReport": {
+      "passed": [
+        "The post contains at least one claim none of the top 5 pages make",
+        "The angle statement is honestly answerable: \"wins by being the only post that ___\"",
+        "No section closely mirrors a competitor page's structure or framing",
+        "Direct answer in the first 150 words, before any context-setting",
+        "Every H2 section answerable standalone in 2–3 sentences",
+        "Paragraphs 2–3 sentences throughout",
+        "At least one specific number, date, price or named source per H2 section",
+        "One comparison table with real values, 3–5 rows",
+        "FAQ with 8–12 naturally phrased questions",
+        "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
+        "H2s map to the fan-out sub-queries identified in Phase 2",
+        "Target keyword in H1, metaTitle, slug, and first 100 words",
+        "metaTitle 50–60 characters, exact keyword in the first five words (hard cap 70)",
+        "metaTitle differs from the H1, uses one separator, and carries a differentiator no competitor could claim",
+        "No banned booster in metaTitle (Best, Top, Ultimate, Complete Guide, Everything You Need to Know)",
+        "No year-stamp on an evergreen title; no brand suffix; one keyword only",
+        "metaDescription 150–160 characters (hard cap 170)",
+        "metaDescription leads with the answer, carries the keyword near the start and at least one number, and has no CTA cliché",
+        "excerpt under 300 characters",
+        "Exactly one H1; no skipped heading levels",
+        "1,500–1,800 words in contentMarkdown excluding FAQs, no padding",
+        "Slug short, hyphenated, lowercase, no stop words",
+        "Slug is not already taken in Strapi",
+        "3–6 outbound links, all fetched and verified to contain the cited fact",
+        "Every outbound fact passes the \"would it stay without the link\" test",
+        "Zero competitor links",
+        "Wikipedia links: 0–2, entities only",
+        "Every internal link is a real URL from TEMPLATE_LINKS",
+        "At least 2 sources pass the **subject test** — about siblings / ritual / distance / the language / the platform behaviour, not merely about India or the internet",
+        "At least 1 of those is peer-reviewed or scholarly, and open-access",
+        "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
+        "At most 1 generic context statistic (PIB / TRAI / Census / MEA)",
+        "No source URL appears in more than 2 posts in this batch; no domain in more than 3. **One exception: the date/festival reference** (e.g. a panchang for the festival date and muhurat). Every post in a festival batch may verify the same date — that is a fact-check, not a citation, and it has no cap. It only earns a place in `citation` where the post actually states the time; a post that merely mentions the date keeps it out of `sources` and `citation` entirely.",
+        "Any paywalled citation records that only the abstract was read",
+        "No figure, chart, table or substantial passage reproduced from a source",
+        "Sources list with publication dates, omitted where the source publishes none",
+        "At least one section naming a downside, limit, or case where SubhSandesh loses",
+        "keyTakeaways present, 3–5 bullets, each standalone with a number where possible",
+        "structuredData contains no type the renderer already builds, except an @id-matched enrichment block on <canonicalURL>#post",
+        "The enrichment block carries citation mirroring batchMeta.sources one-to-one, plus about and mentions",
+        "Every sameAs in about/mentions verified against the Wikipedia API with its Wikidata QID paired",
+        "An ItemList is present if the body ranks or numbers things, mirroring the H3s in the same order",
+        "No AggregateRating, Review or HowTo anywhere in structuredData",
+        "article.faqs drives the FAQPage the renderer builds, and matches it exactly",
+        "categorySlug matches a real Strapi category slug",
+        "templateUrls all exist in TEMPLATE_LINKS",
+        "Batch JSON validates against references/article-json-schema.md",
+        "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
+        "At least one table column uses first-party data"
+      ],
+      "failed": [
+        {
+          "item": "2–4 internal links with descriptive anchor text, placed after value is established",
+          "why": "Structural, owner rule: BRIEF §B requires all 5 birthday/bouquet templates (verify.config maxLinks 7) plus 2 blog links. The related /app template was left out because template-spec.md has no entry for it, so its features could not be described from the spec."
+        }
+      ],
+      "honestAssessment": "It is the only result that treats 'birthday website with AI' as a page for one person rather than an event site, grounds plan limits in OpenAI's and Anthropic's own help pages and adds a peer-reviewed US/UK finding on disclosure (dated in Phase 8 to its September 2024 online publication). The claim that ranking AI builders skew to party logistics rests on the writer's SERP read, not a measured audit. High-authority AI-builder landing pages dominate this SERP, and plan details change often, so the table needs re-checking within months; the related /app template stays unlinked because template-spec has no entry for it."
+    },
+    "generatedAt": "2026-12-26T10:28:43.211Z"
+  }
+}
