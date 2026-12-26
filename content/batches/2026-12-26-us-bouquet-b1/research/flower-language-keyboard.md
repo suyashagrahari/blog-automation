@@ -24,15 +24,15 @@ Keyword: flower language keyboard (US). Writer F, 2026-12-26.
 | kiji.is | — | — | — | 404 at fetch |
 
 Table stakes: what the effect is; how to use it.
-Gaps fixed: cipher vs floriography (Dumont 1851; Steward 2026); comparison table with first-party column; make-your-own method with null stem; emoji route; keyboard privacy (Apple guide); sending as a gift; when it is wrong.
+Gaps fixed: cipher vs floriography (Dumont 1851; Stewart 2026); comparison table with first-party column; make-your-own method with null stem; emoji route; keyboard privacy (Apple guide); sending as a gift; when it is wrong.
 
 Scope note: the PLAN angle asked for a full A–Z table, but sibling flower-language-name-bouquet already owns "Which flower goes with each letter, A to Z?". Per the binding no-repeat rule, this post replaces the A–Z table with a system comparison table and a design method. Gutenberg 31591 (Greenaway) is at its 2-post URL cap, so Dumont (#71779, now 2 posts) was used instead, for a different point (letters vs sentiments) than flower-language-name-generator.
 
 ## Phase 3 — Sources
 - gutenberg.org/ebooks/71779 — Dumont 1851 vocabulary entries read verbatim in the text.
-- doi.org/10.46911/xstv4436 — Steward 2026, VPFJ 8.2, double-blind peer reviewed, CC BY, journal in DOAJ (ISSN 2632-4253); abstract read.
+- doi.org/10.46911/xstv4436 — Stewart 2026, VPFJ 8.2, double-blind peer reviewed, CC BY, journal in DOAJ (ISSN 2632-4253); abstract read.
 - developer.apple.com Custom Keyboard guide (updated 2017-10-19) — open-access rules.
 - unicode.org emoji list v18.0 — tulip, hyacinth in plant-flower.
-- findpapers / Europe PMC on floriography: no on-topic OA papers; Crossref surfaced Steward 2026.
+- findpapers / Europe PMC on floriography: no on-topic OA papers; Crossref surfaced Stewart 2026.
 
 First-party: 1,190 (/bouquet-gf only); 48.3% phone views; 1,182 (/love-gf).

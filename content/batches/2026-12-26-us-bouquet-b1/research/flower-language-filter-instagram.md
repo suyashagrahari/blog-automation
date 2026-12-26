@@ -33,6 +33,6 @@ Distinct from flower-language-keyboard (cipher design, app privacy, 1851 Dumont)
 - gutenberg.org/ebooks/60045 — Fontaine, Golden Wheel Dream-Book (New York: Dick & Fitzgerald, 1862); language-of-flowers entries read verbatim.
 - Buerling et al. 2026, Psychological Research (PMC13785395, CC BY) — abstract read.
 - Europe PMC searches on AR filters/self-presentation returned mainly beauty-filter/dysmorphia work and Frontiers (banned).
-- Not used: Steward 2026 (would repeat row 29's point), Dumont #71779 and Greenaway #31591 (both at the 2-post URL cap).
+- Not used: Stewart 2026 (would repeat row 29's point), Dumont #71779 and Greenaway #31591 (both at the 2-post URL cap).
 
 First-party: 1,190 (/bouquet-gf only); 48.3% phone views; 1,182 (/love-gf). Valentine's Day 2027 = Sunday, February 14, 2027 (computed).

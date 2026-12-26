@@ -11,7 +11,7 @@
 Reviewers cut facts.md figures that do not answer the reader: 1,190 is Build a Bouquet pages only (corrected from "people"/"digital bouquets" in several posts); 48.3% phone views and 38.5% password use are all-template figures and are labelled as such. Forcing a third figure into gift-card, drawing or sympathy posts would be filler.
 
 ## Process notes
-- Orchestrator fixed author spelling Steward (not Stewart, Victorian Popular Fictions DOI 10.46911/XSTV4436) in flowers-confess-feelings + 2 research briefs after reviewer F found it in flower-language-keyboard.
+- Author of the Victorian Popular Fictions paper (DOI 10.46911/XSTV4436) is Jemma Stewart per the publisher byline and recommended citation; Crossref metadata reads "Steward" (typo). A mid-run change to "Steward" was reverted in flowers-confess-feelings, flower-language-keyboard and 3 research briefs.
 - Several reviewers/writers had blocked fetches (Canva help, Met Museum 429, loc.gov 403); claims were cut or softened rather than refetched with a spoofed user-agent (auto mode blocks that; rule now in every task).
 
 ## Notable reviewer corrections
