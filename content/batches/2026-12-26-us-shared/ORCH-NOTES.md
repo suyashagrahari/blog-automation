@@ -128,3 +128,42 @@ caffeinate started by orchestrator (stop at the end).
 - 19:01 IST: WebSearch 5h limit hit ~18:30 by b4 writers B (row10 unwritten) and D (rows 19-20 unwritten); limit reset 19:00. b3 all 50 written; b4 18. b4 rev files generated. Resuming B and D via SendMessage; launching rev b3-J, b4-A, b4-C.
   Rev b3-J = ad86d7e661e4dec26; Rev b4-A = add9616c10acb9ed8; Rev b4-C = afcbafc7c695e06c6; b4-B resumed (ae1d9b7b40529b554), b4-D resumed (a8503f402b5e725e0). Running 6: b4-E, b4-B, b4-D, rev b3-J, rev b4-A, rev b4-C. Next: rev b4-B/D after their writers; writers b4-F.. from queue.
 - Rev b3-J done (all 10 b3 reviews done). Launching b4-F; sweeping b3.
+- b3 COMMITTED 9554326a (sweep clean; sweep.py reusable at wt/sweep.py). b4-B row 10 done; Rev b4-B = a1a2d80e9fcd1e654; b4-F = a6dfd7dd5bfc8f7b3. Running: b4-E, b4-D(resumed), b4-F, rev b4-A, rev b4-C, rev b4-B.
+- Rev b4-A done: USPS perfume wording fixed; Canadian/Australian samples named; b1 FAQ copies replaced.
+  b4-G = ac6e3a75b0df4a865
+- Rev b4-C done: Hansom&Guerrero group comparison corrected; army.mil column wording; Puente-Diaz scope; 510 cut.
+  b4-H = aa2461cb90dc5a0f4
+- b4-D rows 19-20 done (freebies: 8 brands verified 2026-12-26, 9 outbound links > 3-6 accepted; recheck Jan 2027). Rev b4-D = af6dba5999d1aa844
+- Rev b4-D done: 1,190 relabelled; F1000Research (T&F, banned) replaced with JMIR; freebies re-verified. Lessons appended to queued wtasks.
+  b4-I = ad84074ebe14de1d1
+- Rev b4-B done: FaceTime cross-platform fix; Chereches remote contact; Döring different finding. Zoom URL in dad post kept (different application) — accepted.
+  b4-J = aff7614ee8109738c (last b4 writer; queue head now bouquet-b1)
+- b4-E done (21-25). launching rev b4-E.
+  Rev b4-E = ab6b649cf6f27151d
+- Rev b4-E done: 5 repeated reasons rewritten; One in a Hundred claim fixed; BLS link added. Starting bouquet-b1.
+  bouquet-b1-A = aff9c9958110a8a3c
+- b4-H done (36-40); a spoofed-UA fetch was blocked by auto mode and not retried. launching rev b4-H.
+  Rev b4-H = a07076ee70533afba
+- b4-G done (31-35). launching rev b4-G.
+  Rev b4-G = a255c3cbb8b0a1097
+- b4-F done (26-30). launching rev b4-F.
+  Rev b4-F = a9e7dceb6dd5c978a
+- Rev b4-H done: January dates verified vs USNO; BMJ protocol framed; Zoom cut. bouquet-b1 rev files generated.
+  bouquet-b1-B = a655e9d9c73f232bd
+- b4-J done (46-50). bls.gov at 4 in b4 — asked rev b4-F to fix in cheap-boyfriend. launching rev b4-J.
+  Rev b4-J = a80a21989bf5c56c8
+- Rev b4-G done: predatory CCSE journal replaced (BMC Geriatrics); egg temps per foodsafety.gov; idea overlap with adults/no-money noted (outside cluster). Predatory-journal lesson appended to queued wtasks.
+  bouquet-b1-C = ac633fabf7c1f9afe
+- b4-I done (41-45); all 50 b4 written. launching rev b4-I.
+  Rev b4-I = a1da4fdb9602941b8
+- bouquet-b1-A done (1-5). launching rev bouquet-b1-A.
+  Rev bouquet-b1-A = a642f27ef4df3872f
+- Rev b4-F done: bls.gov now 2 (FRED replaces); Balzarini replaced with Muise 2019; topper chars fixed.
+  bouquet-b1-D = ac3ce33a07ba0ea28
+- Rev b4-J done: midweek/weekday de-overlapped; sentimental-mom sources swapped (b1 overlap); Japan facts verified.
+  bouquet-b1-E = ab8effe1962965148
+- Rev bouquet-b1-A done: autoplay wording per Chrome docs; competitor claims dated; QR sizes editorial; step positions fixed.
+  bouquet-b1-F = a8eabce0f04a3878f
+- Rev b4-I done (all 10 b4 reviews done): Balzarini Study 1 attribution fixed; 90.9% relabelled site-wide; Dunbar over cap fixed (husband → AEI survey). Note: friends-at-home & dinner share Dunbar point (URL within cap).
+  bouquet-b1-G = ae39915d4e2b36339. b4 sweep: 0 issues except missing research/long-distance-birthday-video-ideas.md — writer b4-A resumed to write it; commit b4 after.
+- b4 sweep clean; REPORT written; committing.
