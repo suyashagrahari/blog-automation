@@ -28,6 +28,7 @@ This batch is mostly flower-meaning and occasion etiquette; facts.md has almost 
 - ASPCA is at its 3-post domain cap; flowers-safe-cats and pet-safe-flowers-bouquets name ASPCA entries without a hyperlink.
 - Cross-batch repeats (caps are per batch): 58.5% Eklund (sympathy-flowers-etiquette ↔ us-birthday-b3/what-to-say-birthday-after-loss); PMC11387639 also in two birthday posts.
 - flowers-send-after-breakup: Riemann 2024 (PAGEPress; DOI now resolves to Elsevier) — not on the banned list, linked via Europe PMC open access; full text behind a bot wall, checked against abstract.
+- flowers-give-engagement: ranunculus sentence corrected after commit — Dumont 1851 does list "You are radiant with charms" (verified in Gutenberg #71779).
 - first-anniversary-flowers slug omits "give" (PLAN slug kept).
 - Unsourced, worded as practice: rue/rowan folk customs (protection), seasonal availability (beauty), Japanese chrysanthemum angle skipped (family).
 
