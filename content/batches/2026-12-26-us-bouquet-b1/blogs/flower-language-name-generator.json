@@ -1,0 +1,321 @@
+{
+  "kind": "blog-automation/batch-blog",
+  "version": 1,
+  "article": {
+    "title": "Flower Language Name Generator: How It Works, and a Version You Can Run by Hand",
+    "slug": "flower-language-name-generator",
+    "excerpt": "How a flower language name generator works in four steps, why its meanings depend on which floral dictionary it uses (Dumont 1851 vs Greenaway 1884), three names worked by hand, a spreadsheet formula to build your own and six checks for any result.",
+    "metaTitle": "Flower Language Name Generator: 4 Steps and 2 Dictionaries",
+    "metaDescription": "A flower language name generator maps each letter to a flower and its meaning. See how it works, why 1851 and 1884 dictionaries disagree, and run one by hand.",
+    "keywords": "flower language name generator, name to flowers generator, flower meaning name generator, what flowers spell my name, language of flowers name, flower name meaning tool",
+    "canonicalURL": "https://subhsandesh.in/blog/flower-language-name-generator",
+    "ogType": "article",
+    "tags": [
+      "flower language name generator",
+      "language of flowers",
+      "floriography",
+      "name gifts",
+      "digital bouquet"
+    ],
+    "keyTakeaways": [
+      "Every flower language name generator runs 4 steps: split the letters, look up a flower, attach its meaning, compose a message.",
+      "Dictionaries disagree: peony is 'Anger' in Dumont's 1851 Philadelphia book and 'Shame. Bashfulness.' in Greenaway's 1884 one.",
+      "Greenaway's dictionary has no U flower and only yew (sorrow) for Y, so a tool that always finds one is inventing.",
+      "A one-line Google Sheets formula (VLOOKUP over a letter table) turns any name into meanings from the dictionary you choose.",
+      "Digital Bouquet ✦ lets you write your own line on each flower, which is where a per-letter meaning fits best."
+    ],
+    "faqs": [
+      {
+        "question": "What does a flower name generator actually do with my name?",
+        "answer": "It splits the name into letters, picks a flower for each letter from a table, looks up each flower's traditional meaning and rewrites those meanings into one message."
+      },
+      {
+        "question": "Are the meanings from flower name generators accurate?",
+        "answer": "Only as accurate as the dictionary behind them, and most tools don't name one. Check any flower that lands on your name against a source such as Greenaway's 1884 Language of Flowers."
+      },
+      {
+        "question": "Why do flower meanings differ between websites?",
+        "answer": "Because 19th-century floral dictionaries disagreed. Dumont's 1851 book calls dahlia 'Elegance and dignity,' while Greenaway's 1884 book calls it 'Instability.'"
+      },
+      {
+        "question": "What does my name mean in the language of flowers?",
+        "answer": "Write out the letters, pick one flower per letter from a single dictionary, and read the meanings in order. The combined sentence is your interpretation, so word it the way you want."
+      },
+      {
+        "question": "Which flower dictionary should a generator use?",
+        "answer": "Pick one public-domain dictionary and use it for every letter. Greenaway's 1884 book and Dumont's 1851 Philadelphia book are both free on Project Gutenberg; mixing them is how a dahlia ends up meaning both elegance and instability."
+      },
+      {
+        "question": "Can I make my own flower name generator?",
+        "answer": "Yes. Build a three-column sheet of letter, flower and meaning, then use a VLOOKUP formula over the name's letters to list the meanings in order."
+      },
+      {
+        "question": "Can an AI tool write the flower meaning message for me?",
+        "answer": "It can, but check that each quality in the sentence matches a flower in the list. If the message praises something no flower stands for, the tool made it up."
+      },
+      {
+        "question": "Can I send a generated flower name as a digital bouquet?",
+        "answer": "Yes. Build a Bouquet lists each flower and its meaning for the recipient, and Digital Bouquet ✦ lets you add your own line to every flower."
+      },
+      {
+        "question": "Can a generator stick to flowers my florist has?",
+        "answer": "Only if it lets you swap flowers. Ask the florist what is in stock first, choose from those for each letter, then look up each one in the dictionary you picked."
+      },
+      {
+        "question": "How long should the name be?",
+        "answer": "Up to about ten letters works well. For longer names, use the first name, a nickname or initials so the code stays readable."
+      }
+    ],
+    "coverImageQuery": "vintage flower dictionary book flowers",
+    "coverImagePrompt": "A photorealistic still life of an open antique floral dictionary with botanical illustrations, a laptop showing a simple spreadsheet beside it, and four single stems (nasturtium, olive sprig, ranunculus, aster) on a wooden desk. Warm daylight, muted sage and terracotta tones, negative space at the top for a title, 16:9. No readable text except a small subtle \"subhsandesh.in\" watermark bottom-right.",
+    "contentMarkdown": "# Flower Language Name Generator: How It Works, and a Version You Can Run by Hand\n\nA flower language name generator turns each letter of a name into a flower and joins the flowers' meanings into one message. Few tools say which flower dictionary they draw on, and it changes the answer: Henrietta Dumont's 1851 Philadelphia dictionary says peony means \"Anger,\" while Kate Greenaway's 1884 book says \"Shame. Bashfulness.\"\n\nSo the result you get depends less on the name than on the source table behind the tool. This guide shows the four steps every generator runs, where the meanings come from, three names worked through by hand and a checklist for judging any generator's output.\n\n## How does a flower language name generator work?\n\nEvery version, from a spreadsheet to an AI tool, runs the same four steps. Seeing them makes it easy to spot where a result went wrong.\n\n1. **Split the name into letters.** \"Nora\" becomes N, O, R, A. Repeated letters can reuse one flower.\n2. **Look up one flower per letter.** The tool holds a table such as A = aster, N = nasturtium. A good one offers two or three choices per letter.\n3. **Attach each flower's meaning.** This is where the dictionary matters, because one flower can carry different meanings in different books.\n4. **Compose the message.** The meanings are rewritten into a sentence. That sentence is interpretation, not translation, and the better tools let you edit it.\n\nSteps 2 and 3 are where most errors creep in. A tool that invents a flower for a hard letter, or quietly picks a flattering meaning, gives you a result no dictionary would back.\n\n## Where do flower meanings in a generator come from?\n\nFrom 19th-century floral dictionaries, usually without saying which one. Two of them are free to read online: Dumont's [*The Language of Flowers*](https://www.gutenberg.org/ebooks/71779), published in Philadelphia in 1851, and Greenaway's [*Language of Flowers*](https://www.gutenberg.org/ebooks/31591), first published in 1884.\n\nThey agree on many flowers and disagree sharply on others:\n\n| Flower | Dumont, 1851 | Greenaway, 1884 | Agree? |\n|---|---|---|---|\n| Peony | \"Anger\" | \"Shame. Bashfulness.\" | No |\n| Dahlia | \"Elegance and dignity\" | \"Instability.\" | No |\n| Sunflower | \"False riches\" | Dwarf: \"Adoration.\"; tall: \"Haughtiness.\" | No |\n| Pansy | \"Think of me\" | \"Thoughts.\" | Close |\n| Lilac | \"First emotions of love\" | Purple: \"First emotions of love.\" | Yes |\n| Marigold | \"Grief\" | \"Grief.\" | Yes |\n\nThe pattern matters for any name: a dahlia for D reads as a compliment in one book and an insult in the other. If a generator doesn't name its source, assume it blended several and check the flowers that land on your name.\n\nDumont's book appeared 33 years before Greenaway's, in Philadelphia rather than London, so neither is the official version. Treat each as one author's reading, and pick one book for the whole name so the meanings stay consistent.\n\n## Run a flower language name generator by hand: 3 worked names\n\nYou can do what a generator does in about five minutes with one dictionary. Here are three names worked through with Greenaway's 1884 meanings, followed by the combined message we wrote for each.\n\n**Nora**\n\n- N — Nasturtium: \"Patriotism.\"\n- O — Olive: \"Peace.\"\n- R — Ranunculus: \"You are radiant with charms.\"\n- A — Aster (China): \"Variety. Afterthought.\"\n\nCombined message: \"Loyal, calm, radiant and never the same two days running.\" Patriotism became \"loyal\" because a love note rarely wants politics in it.\n\n**James**\n\n- J — Jasmine: \"Amiability.\"\n- A — Aster (China): \"Variety. Afterthought.\"\n- M — Myrtle: \"Love.\"\n- E — Everlasting: \"Never-ceasing remembrance.\"\n- S — Snowdrop: \"Hope.\"\n\nCombined message: \"Easy to like, full of surprises, loved, unforgettable and always hopeful.\" Snowdrop's \"Hope.\" falls on the last letter, so the sentence ends on its best word.\n\n**Lucy**\n\n- L — Lilac, purple: \"First emotions of love.\"\n- U — no flower in Greenaway's dictionary\n- C — Camellia, white: \"Perfected loveliness.\"\n- Y — Yew only, meaning \"Sorrow\"\n\nLucy is the case most generators handle badly. An honest result says two letters have no good flower and offers fixes: fern or eucalyptus as a stand-in, explained on the card, or spelling a nickname with easier letters.\n\nAcross the three names, 11 of 13 letters found a flower with a usable meaning. Two gaps in 13 letters sounds small, but a tool that never reports a gap is hiding them somewhere, which is why a hand check is worth five minutes.\n\n## Can you build your own generator in a spreadsheet?\n\nYes, in about 15 minutes, and it is the only way to know exactly which meanings you are using. Make a sheet called Table with three columns: the letter, your chosen flower and its meaning copied from one dictionary.\n\nThen type the name in cell A1 of a second sheet and use this formula in Google Sheets:\n\n`=JOIN(\", \", ARRAYFORMULA(VLOOKUP(MID(UPPER(A1), SEQUENCE(LEN(A1)), 1), Table!A:C, 3, FALSE)))`\n\nIt returns each letter's meaning in order, separated by commas. In Excel 365, the same idea works with TEXTJOIN in place of JOIN and without ARRAYFORMULA.\n\nLeave a blank or a note such as \"no flower\" for U and Y rows, so gaps show up instead of being papered over. Change the 3 in the formula to a 2 if you want the flower names rather than the meanings.\n\n## Can a generator handle colors, nicknames and long names?\n\nOnly if the table behind it does. Color is the big one: Greenaway lists a plain rose as \"Love,\" but she gives separate entries for many rose varieties, and a tool that treats \"rose\" as one flower loses that detail.\n\nNicknames are the easiest fix for hard letters, so try both versions of a name. For names longer than about ten letters, run only the first name or the initials, because a 14-stem code is hard to read and expensive to buy.\n\n## How can you tell if a generator's result is trustworthy?\n\nRun six checks on any output before you buy flowers or share it. If a tool fails more than two, rebuild the result by hand.\n\n- **It names its dictionary.** Without a source, you cannot check a single meaning.\n- **It separates colors.** A red tulip is \"Declaration of love\" in Greenaway; a yellow one is \"Hopeless love.\"\n- **It flags negative meanings.** Hydrangea is \"A boaster. Heartlessness.\" in Greenaway, and a good tool warns you.\n- **It admits gaps.** Greenaway has no U flower; a tool that always finds one is inventing.\n- **It lets you swap.** You should be able to trade a flower your florist can't get for another with the same letter.\n- **It shows the raw meanings.** You want each flower's meaning as written, not only the polished sentence.\n\nFor a fuller lookup of individual blooms, our [flower meaning chart](https://subhsandesh.in/blog/flower-meaning-chart) collects floral symbols in one place. The [language of flowers](https://subhsandesh.in/blog/language-of-flowers) guide explains what common bouquets say.\n\n## How do you turn the result into a bouquet you can send?\n\nPick a bouquet page whose flowers cover your letters, then put the combined message in the card. SubhSandesh has two, and they handle meanings differently.\n\n[Build a Bouquet](https://subhsandesh.in/bouquet-gf) has 12 flowers and shows a \"What's in your bouquet\" list with each flower's name and meaning, using the page's own wording rather than an 1800s dictionary. It holds 6 to 10 stems, has an optional password and is written for a girlfriend; SubhSandesh users had built 1,190 of them when we counted on September 24, 2026.\n\n[Digital Bouquet ✦](https://subhsandesh.in/digital-bouquet) has 16 flowers and lets you write your own line on each flower, which is where a generator's per-letter meaning fits best. It takes 3 to 15 stems, so short names work, and its Sweet tone suits friends and family.\n\nWhen the name belongs to a partner with a birthday coming up, [Happy Birthday My Love](https://subhsandesh.in/birthday-gf) can carry the combined message as its personal message. To pair the name with photos, [Love You Forever](https://subhsandesh.in/love-gf) attaches a letter to each of its gallery photos. To make a floral name page online, see our [name bouquet maker online](https://subhsandesh.in/blog/name-bouquet-maker-online) post.\n\n## Why do AI flower name generators get meanings wrong?\n\nBecause language models fill gaps with text that sounds right, and they rarely show a source. In a 2024 *Journal of Medical Internet Research* study, [39.6% of GPT-3.5's references, 28.6% of GPT-4's and 91.4% of Bard's were hallucinated](https://europepmc.org/article/PMC/PMC11153973) when the chatbots were asked to find papers for 11 published systematic reviews.\n\nThat study tested medical references, not flower dictionaries, so it gives no error rate for flower meanings. It does show the same failure in a form you can check: a confident answer with nothing behind it, which is why \"it names its dictionary\" is the first test above.\n\n## When should you skip the generator?\n\nSkip it when the name has two or more hard letters, when the recipient doesn't care for symbolism, or when you would have to accept a meaning you dislike to complete the word. A plain bouquet with one honest sentence beats a forced code.\n\nBe careful, too, with tools that compose the message for you. If the sentence praises qualities that no flower in the list carries, it was written by the tool, not derived from the dictionary, and you are better off writing your own.\n",
+    "readingTime": 7,
+    "structuredData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "@id": "https://subhsandesh.in/blog/flower-language-name-generator#post",
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Language of flowers",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Language_of_flowers",
+              "https://www.wikidata.org/wiki/Q862550"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Personal name",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Personal_name",
+              "https://www.wikidata.org/wiki/Q1071027"
+            ]
+          }
+        ],
+        "mentions": [
+          {
+            "@type": "Thing",
+            "name": "Kate Greenaway",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Kate_Greenaway",
+              "https://www.wikidata.org/wiki/Q204936"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Acrostic",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Acrostic",
+              "https://www.wikidata.org/wiki/Q173287"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Bouquet",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Bouquet",
+              "https://www.wikidata.org/wiki/Q346023"
+            ]
+          }
+        ],
+        "citation": [
+          {
+            "@type": "CreativeWork",
+            "name": "Dumont H. The Language of Flowers: The Floral Offering (Philadelphia: H. C. Peck & Theo. Bliss, 1851), Project Gutenberg eBook #71779",
+            "url": "https://www.gutenberg.org/ebooks/71779",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Project Gutenberg"
+            },
+            "datePublished": "1851"
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Greenaway K. Language of Flowers (George Routledge and Sons, 1884), Project Gutenberg eBook #31591",
+            "url": "https://www.gutenberg.org/ebooks/31591",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Project Gutenberg"
+            },
+            "datePublished": "1884"
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Chelli M, Descamps J, Lavoué V, et al. Hallucination Rates and Reference Accuracy of ChatGPT and Bard for Systematic Reviews: Comparative Analysis (Journal of Medical Internet Research, 2024)",
+            "url": "https://europepmc.org/article/PMC/PMC11153973",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Journal of Medical Internet Research (JMIR Publications), via Europe PMC"
+            },
+            "datePublished": "2024-05-22"
+          }
+        ]
+      }
+    ]
+  },
+  "batchMeta": {
+    "keyword": "flower language name generator",
+    "anchorKeyword": "flower language name generator",
+    "angle": "Wins by being the only flower language name generator page that explains the four steps every generator runs, proves with two public-domain dictionaries (Dumont 1851 vs Greenaway 1884) that the meaning depends on the source table, works three names by hand including a gap case, and gives a spreadsheet formula to build a sourced generator yourself.",
+    "categorySlug": "virtual-bouquets",
+    "templateUrls": [
+      "https://subhsandesh.in/bouquet-gf",
+      "https://subhsandesh.in/digital-bouquet",
+      "https://subhsandesh.in/birthday-gf",
+      "https://subhsandesh.in/love-gf"
+    ],
+    "factsUsed": [
+      "#2 page type: digital bouquet (/bouquet-gf) — 1,190 created, 22.9% of all pages — measured 2026-09-24"
+    ],
+    "sources": [
+      {
+        "url": "https://www.gutenberg.org/ebooks/71779",
+        "stat": "Public-domain American floral dictionary; entries read in the Gutenberg text: Peony (Anger), Dahlia (Elegance and dignity), Sunflower (False riches), Pansy (Think of me), Lilac (First emotions of love), Marigold (Grief). Full text read.",
+        "publishedDate": "1851"
+      },
+      {
+        "url": "https://www.gutenberg.org/ebooks/31591",
+        "stat": "Public-domain floral dictionary; for comparison: Peony 'Shame. Bashfulness.', Dahlia 'Instability.', Sunflower Dwarf 'Adoration' / Tall 'Haughtiness', Pansy 'Thoughts.', Lilac Purple 'First emotions of love.', Marigold 'Grief.'; worked names use Nasturtium, Olive, Ranunculus, Aster (China), Jasmine, Myrtle, Everlasting, Snowdrop, Lilac, Camellia (white), Yew; no U entry. Full text read.",
+        "publishedDate": "1884"
+      },
+      {
+        "url": "https://europepmc.org/article/PMC/PMC11153973",
+        "stat": "Chelli et al., J Med Internet Res 2024: ChatGPT (GPT-3.5, GPT-4) and Bard given the inclusion criteria of 11 rotator-cuff systematic reviews (33 prompts, 471 references); hallucination rates 39.6% (55/139) GPT-3.5, 28.6% (34/119) GPT-4, 91.4% (95/104) Bard. Abstract and full text (Europe PMC XML) read.",
+        "publishedDate": "2024-05-22"
+      }
+    ],
+    "serp": {
+      "date": "2026-12-26",
+      "method": "One WebSearch 'flower language name generator' (US index). Results are mostly random/business name generators; only two tools (an AI name-into-flowers image tool and an AI bouquet-naming tool) mention flower meanings. Read in full: dzine.ai, musely.ai, thestoryshack.com, fungenerators.com, namestation.com. All competitors; none cited.",
+      "top10": [
+        "story-shack.pages.dev flower-name-generator (mirror)",
+        "thestoryshack.com/tools/flower-name-generator (invented flower names)",
+        "fungenerators.com scientific-flower-name (binomial generator)",
+        "wix.com flower shop business name generator",
+        "namestation.com flower-names (domain names)",
+        "ahrefs.com flower shop name generator",
+        "shopify.com flower shop name generator",
+        "howtostartanllc.com flower shop names",
+        "1800flowers.com how to say flower in 50 languages",
+        "dzine.ai/tools/name-into-flowers (AI image of name in flowers)"
+      ],
+      "top5Read": [
+        {
+          "url": "https://www.dzine.ai/tools/name-into-flowers/",
+          "structure": "AI image tool landing page: steps, use cases (wallpaper, prints), FAQ",
+          "whyRanks": "Exact 'name into flowers' intent, trend-driven, long FAQ",
+          "errors": "Claims 'flower language accuracy' but says letters are matched 'based on common trends'; names no dictionary; no meanings shown; no handling of missing letters"
+        },
+        {
+          "url": "https://musely.ai/tools/bouquet-flowers-name-generator",
+          "structure": "AI form: bouquet description, occasion, style, main flowers, color, season, name style; 3-step how-to",
+          "whyRanks": "'bouquet flowers name generator' match",
+          "errors": "Names a bouquet product, not a person; no meanings source; paywalled advanced settings"
+        },
+        {
+          "url": "https://thestoryshack.com/tools/flower-name-generator",
+          "structure": "Random invented flower names for fiction; updated 2026-10-14",
+          "whyRanks": "Domain authority for generators",
+          "errors": "Invented names, no language of flowers at all"
+        },
+        {
+          "url": "https://fungenerators.com/random/name/scientific-flower-name",
+          "structure": "Random Latin binomials; explains Linnaeus 1753 naming",
+          "whyRanks": "Generator authority",
+          "errors": "Off-intent: botanical Latin, no meanings or names"
+        },
+        {
+          "url": "https://www.namestation.com/names/flower-names",
+          "structure": "Flower-themed business/domain names with availability checks",
+          "whyRanks": "'flower names generator' match",
+          "errors": "Off-intent: brand names"
+        }
+      ],
+      "tableStakes": [
+        "enter a name, get flowers",
+        "quick result",
+        "occasion/style options"
+      ],
+      "gaps": [
+        "no tool names its dictionary",
+        "no explanation of how letters map to flowers",
+        "no evidence meanings vary by source",
+        "no handling of U/Y gaps",
+        "no worked examples with raw meanings",
+        "no way to build a sourced generator yourself",
+        "no path from result to a sendable bouquet"
+      ]
+    },
+    "auditReport": {
+      "passed": [
+        "The post contains at least one claim none of the top 5 pages make",
+        "The angle statement is honestly answerable: \"wins by being the only post that ___\"",
+        "No section closely mirrors a competitor page's structure or framing",
+        "Direct answer in the first 150 words, before any context-setting",
+        "Every H2 section answerable standalone in 2–3 sentences",
+        "Paragraphs 2–3 sentences throughout",
+        "At least one specific number, date, price or named source per H2 section",
+        "One comparison table with real values, 3–5 rows",
+        "FAQ with 8–12 naturally phrased questions",
+        "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
+        "H2s map to the fan-out sub-queries identified in Phase 2",
+        "Target keyword in H1, metaTitle, slug, and first 100 words",
+        "metaTitle 50–60 characters, exact keyword in the first five words (hard cap 70)",
+        "metaTitle differs from the H1, uses one separator, and carries a differentiator no competitor could claim",
+        "No banned booster in metaTitle (Best, Top, Ultimate, Complete Guide, Everything You Need to Know)",
+        "No year-stamp on an evergreen title; no brand suffix; one keyword only",
+        "metaDescription 150–160 characters (hard cap 170)",
+        "metaDescription leads with the answer, carries the keyword near the start and at least one number, and has no CTA cliché",
+        "excerpt under 300 characters",
+        "Exactly one H1; no skipped heading levels",
+        "1,500–1,800 words in contentMarkdown excluding FAQs, no padding",
+        "Slug short, hyphenated, lowercase, no stop words",
+        "Slug is not already taken in Strapi",
+        "3–6 outbound links, all fetched and verified to contain the cited fact",
+        "Every outbound fact passes the \"would it stay without the link\" test",
+        "Zero competitor links",
+        "Wikipedia links: 0–2, entities only",
+        "Every internal link is a real URL from TEMPLATE_LINKS",
+        "At least 2 sources pass the **subject test** — about siblings / ritual / distance / the language / the platform behaviour, not merely about India or the internet",
+        "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
+        "At most 1 generic context statistic (PIB / TRAI / Census / MEA)",
+        "No source URL appears in more than 2 posts in this batch; no domain in more than 3. **One exception: the date/festival reference** (e.g. a panchang for the festival date and muhurat). Every post in a festival batch may verify the same date — that is a fact-check, not a citation, and it has no cap. It only earns a place in `citation` where the post actually states the time; a post that merely mentions the date keeps it out of `sources` and `citation` entirely.",
+        "Any paywalled citation records that only the abstract was read",
+        "No figure, chart, table or substantial passage reproduced from a source",
+        "Sources list with publication dates, omitted where the source publishes none",
+        "At least one section naming a downside, limit, or case where SubhSandesh loses",
+        "keyTakeaways present, 3–5 bullets, each standalone with a number where possible",
+        "structuredData contains no type the renderer already builds, except an @id-matched enrichment block on <canonicalURL>#post",
+        "The enrichment block carries citation mirroring batchMeta.sources one-to-one, plus about and mentions",
+        "Every sameAs in about/mentions verified against the Wikipedia API with its Wikidata QID paired",
+        "An ItemList is present if the body ranks or numbers things, mirroring the H3s in the same order",
+        "No AggregateRating, Review or HowTo anywhere in structuredData",
+        "article.faqs drives the FAQPage the renderer builds, and matches it exactly",
+        "categorySlug matches a real Strapi category slug",
+        "templateUrls all exist in TEMPLATE_LINKS",
+        "Batch JSON validates against references/article-json-schema.md"
+      ],
+      "failed": [
+        {
+          "item": "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
+          "why": "Structural: only 1 fact answers this reader (1,190 Build a Bouquet pages). No first-party data on name-generator use exists; closes if the site logs which flowers creators pick per letter."
+        },
+        {
+          "item": "At least one table column uses first-party data",
+          "why": "Structural: the comparison table sets two public-domain dictionaries side by side; no first-party metric applies to flower meanings. Closes with per-flower usage data."
+        },
+        {
+          "item": "2–4 internal links with descriptive anchor text, placed after value is established",
+          "why": "Structural (owner rule): 4 template links (2 mandatory bouquet pages + 2 related) and 3 /blog/ links exceed 2–4; the batch BRIEF requires both bouquet pages and 2–3 blogLinks, which overrides this item."
+        },
+        {
+          "item": "At least 1 of those is peer-reviewed or scholarly, and open-access",
+          "why": "Partial: the one peer-reviewed open-access paper (Chelli et al., JMIR 2024, LLM reference hallucination) is about AI tools inventing sources, which the post's AI-generator section uses, not about the language of flowers itself. Phase 8 swapped out the own-name EEG paper because flower-bouquet-with-name owns that point. Europe PMC searches for 'language of flowers' and 'floriography' returned no on-topic peer-reviewed OA paper; closes when one is found in a DOAJ-listed journal."
+        }
+      ],
+      "honestAssessment": "US results are random-name generators and AI tools that claim flower-language accuracy without naming a source; this is the only page that shows the four steps, proves from two primary dictionaries (Dumont 1851, Greenaway 1884, quotes re-checked verbatim) that peony, dahlia and sunflower change meaning by source, and gives a working formula. It is a guide, not an interactive tool, so click-to-generate pages keep that intent, and its one peer-reviewed paper (AI reference hallucination) supports the AI section rather than floriography itself; the realistic win is answer-engine citation for 'are flower name generator meanings accurate' and 'how does it work'."
+    },
+    "generatedAt": "2026-12-26T14:58:29.445Z"
+  }
+}

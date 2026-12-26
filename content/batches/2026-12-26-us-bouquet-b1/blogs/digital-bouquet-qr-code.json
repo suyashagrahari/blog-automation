@@ -1,0 +1,316 @@
+{
+  "kind": "blog-automation/batch-blog",
+  "version": 1,
+  "article": {
+    "title": "Digital Bouquet With QR Code: Print It on a Card, Tag or Cake Topper",
+    "slug": "digital-bouquet-qr-code",
+    "excerpt": "How to print a QR code that opens a digital bouquet: static vs dynamic codes, DENSO WAVE's size and margin math, a placement table for cards, flower tags and cake toppers, five reasons codes fail, and which bouquet page to put behind it.",
+    "metaTitle": "Digital Bouquet With QR Code: Sizes, Margins and Placement",
+    "metaDescription": "A digital bouquet with QR code needs a static code and a 4-module margin; we suggest printing it about 1 inch wide. See sizes for cards, tags and toppers.",
+    "keywords": "digital bouquet with qr code, digital bouquet qr code, qr code for digital flowers, print qr code on card, qr code cake topper, qr code gift tag bouquet",
+    "canonicalURL": "https://subhsandesh.in/blog/digital-bouquet-qr-code",
+    "ogType": "article",
+    "tags": [
+      "digital bouquet",
+      "qr code",
+      "gift ideas",
+      "virtual flowers",
+      "printing"
+    ],
+    "keyTakeaways": [
+      "Use a static QR code that stores the bouquet link itself; a dynamic code works only while the generator keeps its redirect alive.",
+      "DENSO WAVE requires a quiet zone four modules wide around every code; its worked example needs a 9.398 mm square at 400 dpi, a floor, not a target.",
+      "Editorial sizing, not a standard: print about 1 inch (2.5 cm) wide inside a card and 1.5 inches (4 cm) on a cake topper, on matte stock, dark on light.",
+      "Anyone who scans the code can open the link: Build a Bouquet has an optional password, Digital Bouquet ✦ has none, and 38.5% of SubhSandesh creators lock their pages.",
+      "On an iPhone, the Camera app in Photo mode reads the code; the recipient taps the link at the bottom of the screen (Apple iPhone User Guide)."
+    ],
+    "faqs": [
+      {
+        "question": "How do I make a QR code for a digital bouquet?",
+        "answer": "Publish the bouquet, copy its share link and paste that link into any QR generator. Choose a static code, download it at the largest size and print a test copy before the real one."
+      },
+      {
+        "question": "What size should a QR code be on a card?",
+        "answer": "Our editorial suggestion: about 1 inch (2.5 cm) square works inside a greeting card held at arm's length. Go larger for anything viewed from farther away, and always keep the white border."
+      },
+      {
+        "question": "Should I use a static or dynamic QR code for a gift?",
+        "answer": "Static. It stores the link directly and keeps working as long as the bouquet page does. A dynamic code depends on the generator's redirect staying active."
+      },
+      {
+        "question": "Can I put a QR code on real flowers?",
+        "answer": "Yes, on a tag made of synthetic paper or a laminated card, since fresh flowers get misted and water ruins cardstock. Keep the tag flat so the code doesn't curve."
+      },
+      {
+        "question": "Does a QR code on a cake topper actually scan?",
+        "answer": "It can if it is big enough (around 1.5 inches), matte and upright. Test it standing in the cake under the room's lighting, because glare and the angle are what usually break it."
+      },
+      {
+        "question": "Do they need an app to scan the code?",
+        "answer": "Usually not. iPhone's Camera app reads QR codes in Photo mode, and most recent Android camera apps or Google Lens do the same."
+      },
+      {
+        "question": "Can strangers open the bouquet if they scan my tag?",
+        "answer": "Yes, anyone with the code can open the link. Use a page with a password, like Build a Bouquet, or keep the code inside a card instead of on an outside tag."
+      },
+      {
+        "question": "What should I write next to the QR code?",
+        "answer": "One instruction and your name, for example 'Point your camera here, then tap the link. From Jordan.' It removes the guesswork and tells them the code is safe."
+      },
+      {
+        "question": "Why does my QR code scan on screen but not on paper?",
+        "answer": "Printing shrinks the modules, textured or glossy paper blurs or reflects them, and trimming can cut off the margin. Reprint larger on matte stock with the full border."
+      },
+      {
+        "question": "Is a QR code better than texting the bouquet link?",
+        "answer": "Only when you hand over something physical. If you are not there in person, texting the link is simpler than asking them to scan a code from a screen."
+      }
+    ],
+    "coverImageQuery": "greeting card qr code flowers",
+    "coverImagePrompt": "A warm, photorealistic close-up of an open cream greeting card with a small printed QR code and a handwritten line beside it, a smartphone above it showing an illustrated bouquet, and a few real tulips and a kraft gift tag on a wooden table. Soft daylight, blush and green tones, clean negative space at the top for a title, 16:9. No text except a small subtle \"subhsandesh.in\" watermark bottom-right.",
+    "contentMarkdown": "# Digital Bouquet With QR Code: Print It on a Card, Tag or Cake Topper\n\nTo send a digital bouquet with QR code delivery, build the bouquet, copy its share link, turn that link into a static QR code and print it on matte paper, about 1 inch (2.5 cm) wide by our editorial suggestion. Leave a blank border around it: DENSO WAVE's QRcode.com guide requires a quiet zone four modules wide on every side.\n\nThe code turns something physical, like a card, a gift tag or the top of a cake, into a door to the bouquet. This guide covers the setup, size math, a placement table, why codes fail, how the recipient scans it and when a plain text link beats the whole idea.\n\n## How do you turn a digital bouquet into a QR code?\n\nMake the bouquet first, then encode its link; the QR code is only a printed version of the URL. The whole job takes about 15 minutes plus printing.\n\n1. **Build and preview the bouquet** on your own phone until it is exactly right.\n2. **Copy the share link** the page gives you when you publish.\n3. **Paste it into a QR generator** and choose a static code, which stores the link itself.\n4. **Download the image** as PNG or SVG at the largest size offered.\n5. **Print one test copy** on the paper you plan to use and scan it from arm's length.\n\nStatic versus dynamic is the choice people miss. A dynamic code points to the generator's own short link, which then forwards to your bouquet, so it keeps working only as long as that service keeps the redirect alive.\n\n## How big should a printed QR code be?\n\nBigger than you think, and never without its margin. A code that scans from a laptop screen can fail once it is printed small on textured card.\n\nDENSO WAVE's own [worked example on QRcode.com](https://www.qrcode.com/en/howto/code.html) encodes 50 alphanumeric characters at error-correction level M in a Version 3 symbol, 29 modules across. Printed at 400 dpi, each module is 0.254 mm, so the code plus its required four-module margin needs a square 9.398 mm on each side.\n\nThat figure is a printer calculation, not a target for a phone held by someone who has just opened a present. Our suggestion of about 1 inch for a card, and more for anything viewed from farther away, is editorial guidance with room to spare, not a DENSO WAVE rule.\n\nKeep the link short, too. A longer URL needs more modules, which makes each square smaller at the same printed size and harder for a phone camera to resolve.\n\n## Where should you put the QR code for a digital bouquet?\n\nPut it where the recipient will look naturally and where it stays flat and dry. Here are the common spots, with our editorial size and finish suggestions (not a published standard) as of December 26, 2026.\n\n| Placement | Suggested printed size | Paper or finish | Works best for |\n|---|---|---|---|\n| Inside a folded greeting card | 1 in (2.5 cm) | Matte cardstock | Any recipient; the card explains the code |\n| Tag tied to real flowers | 1–1.25 in (2.5–3 cm) | Synthetic paper or laminated card | Pairing a real bunch with the digital one |\n| Cake topper on a stick | 1.5 in (4 cm) | Stiff matte card, kept away from frosting | Birthday reveals at a table |\n| Framed print or photo mat | 1.5–2 in (4–5 cm) | Matte photo paper | A keepsake the bouquet lives behind |\n| Sticker on a gift box lid | 1.25 in (3 cm) | Matte vinyl sticker | Packages you hand over in person |\n\nThe cake topper is the trickiest spot. A topper leans, sits at an angle to the camera and catches overhead light, so give it extra size and test it standing up in the cake, not flat on a desk.\n\nTags on fresh flowers face water instead of glare. For a bunch that will be misted or rained on, use synthetic paper or skip the tag.\n\n## Why won't a printed QR code scan?\n\nUsually one of five things: it is too small, it lost its margin, the contrast is weak, the surface shines, or the surface curves. Each has a quick fix you can check before the day.\n\n- **Too small or too dense:** reprint larger, or shorten the link so the code needs fewer modules.\n- **Margin trimmed off:** keep the white border; cropping a card edge close to the code is the classic mistake.\n- **Low contrast:** print a dark code on a light background, and skip pastel-on-pastel designs.\n- **Glare:** glossy paper and lamination reflect lamps, so choose matte or angle it away from the light.\n- **Curves and creases:** a code wrapped around a jar or folded across a card's spine distorts, so keep it on a flat panel.\n\nDENSO WAVE builds error correction into every code, which lets a symbol recover when part of it is smudged. It cannot rescue a code that is simply too small for the camera.\n\n## How does the recipient scan the code?\n\nWith the phone's camera, in most cases. No separate app is needed on a recent iPhone or most Android phones.\n\nApple's [iPhone User Guide](https://support.apple.com/guide/iphone/scan-a-qr-code-iphe8bda8762/ios) says to open Camera, position the phone so the code sits inside the frame in Photo mode, then tap the link that appears at the bottom of the screen. There is also a Scan Code control for Control Center, and Apple suggests tapping the flashlight for more light.\n\nWrite one short line next to the code so nobody has to guess: \"Point your camera here, then tap the link.\" Adding your name (\"From Jordan\") also tells them the code is yours and safe to open.\n\n## Which bouquet should the QR code open?\n\nPick the page by who might see the printed code, because anyone who scans it can open the link. A code on a card is private; a code on a tag in an office lobby is not.\n\n[Build a Bouquet](https://subhsandesh.in/bouquet-gf) has an optional password, which suits a code that strangers could photograph. Our September 24, 2026 count found 1,190 of these bouquets, each one a hand-tied arrangement of six to ten sketched stems above a short card and a flower-meaning key. The wording is addressed to a girlfriend, which makes a partner the right recipient.\n\n[Digital Bouquet ✦](https://subhsandesh.in/digital-bouquet) is the richer reveal: a parcel they tap open, a bouquet that blooms stem by stem with your line on each flower, up to six photos and a letter. It has no password, though, so put its code inside a card rather than on a public tag. Its default tone is Romantic; switch to Sweet for a friend or a parent.\n\nLocking is common on SubhSandesh: 2,000 of 5,199 creators, or 38.5% in our September 24, 2026 data, set a password first. If the message is personal and the code will be visible, follow their lead.\n\n## Can you put a birthday surprise behind the code?\n\nYes, and a cake topper is the natural place for one. Choose the birthday page by relationship, since both options below are written for people close to you.\n\nTabs organize [Happy Birthday My Love](https://subhsandesh.in/birthday-gf): home with your wish, photos, songs, a quiz plus Truth or Dare, and finally a surprise they scratch to reveal. A password is optional, and the romantic title fits a boyfriend, girlfriend or spouse.\n\n[Happy Birthday](https://subhsandesh.in/happy-birthday) hands them a cake with five candles to light and blow out (pressing and holding does it, though puffing at the microphone is more fun), a slice to cut and balloons hiding the things you adore about them. Its audience picker covers a love, a crush or a bestie, and it has no password, so keep the topper at a family table rather than an office party.\n\n## Does it matter when and where they scan?\n\nMore than most senders plan for. Scanning is a moment in a real place, and the place shapes what happens next.\n\nIn a 2025 Scientific Reports study, Ren and colleagues analyzed [more than 134,000 scan records from 25 product brands](https://europepmc.org/article/PMC/PMC12749004) in 2023 and found scanning behavior varied substantially by time period and venue type, from residential zones to dining areas to nightlife districts. Their data came from product packaging, not gifts, but the lesson carries: people scan where they are, in whatever state they are in.\n\nSo hand over the card when they can sit with it. A bouquet opened at a quiet dinner table lands differently from one scanned in a noisy hallway between meetings.\n\n## When is a QR code the wrong way to send a digital bouquet?\n\nWhen you aren't there in person, or when the recipient doesn't scan codes. A QR code only earns its place when it is printed on something you hand them.\n\nIf they live far away, text the link instead; asking someone to scan a code from a photo on their own phone is a puzzle, not a gift. For that route, read how to [send a flower surprise link](https://subhsandesh.in/blog/send-a-flower-surprise-link), and the [digital bouquet basics](https://subhsandesh.in/blog/digital-bouquet) explain the pages themselves.\n\nIf you are planning a themed version, see our [Rose Day QR code](https://subhsandesh.in/blog/rose-day-qr-code) walkthrough. Printing ahead for Valentine's Day, which falls on Sunday, February 14, 2027? Run your test print a week early so there is time to reprint.\n",
+    "readingTime": 7,
+    "structuredData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "@id": "https://subhsandesh.in/blog/digital-bouquet-qr-code#post",
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Bouquet",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Bouquet",
+              "https://www.wikidata.org/wiki/Q346023"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "QR code",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/QR_code",
+              "https://www.wikidata.org/wiki/Q12203"
+            ]
+          }
+        ],
+        "mentions": [
+          {
+            "@type": "Thing",
+            "name": "Greeting card",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Greeting_card",
+              "https://www.wikidata.org/wiki/Q915196"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Cake",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Cake",
+              "https://www.wikidata.org/wiki/Q13276"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Printing",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Printing",
+              "https://www.wikidata.org/wiki/Q11034"
+            ]
+          }
+        ],
+        "citation": [
+          {
+            "@type": "CreativeWork",
+            "name": "Points for setting the code area (QRcode.com)",
+            "url": "https://www.qrcode.com/en/howto/code.html",
+            "publisher": {
+              "@type": "Organization",
+              "name": "DENSO WAVE"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Scan a QR code with your iPhone camera (iPhone User Guide)",
+            "url": "https://support.apple.com/guide/iphone/scan-a-qr-code-iphe8bda8762/ios",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Apple"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Ren Q, Xia X, Wang C, Ma Y, Wang C. Spatiotemporal analysis of consumer scanning behavior using integrated QR code and POI data (Scientific Reports, 2025)",
+            "url": "https://europepmc.org/article/PMC/PMC12749004",
+            "datePublished": "2025-11-27",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Scientific Reports (Nature Portfolio), via Europe PMC"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "batchMeta": {
+    "keyword": "digital bouquet with qr code",
+    "anchorKeyword": "digital bouquet with qr code",
+    "angle": "Wins by being the only digital bouquet with QR code post written for senders rather than florists: it gives DENSO WAVE's margin and size math (9.398 mm floor at 400 dpi), a placement table for cards, tags and cake toppers, five failure fixes, Apple's scan steps, and which bouquet page to put behind a visible code (password vs none; 38.5% of SubhSandesh creators lock pages).",
+    "categorySlug": "virtual-bouquets",
+    "templateUrls": [
+      "https://subhsandesh.in/bouquet-gf",
+      "https://subhsandesh.in/digital-bouquet",
+      "https://subhsandesh.in/birthday-gf",
+      "https://subhsandesh.in/happy-birthday"
+    ],
+    "factsUsed": [
+      "#2 page type: digital bouquet (/bouquet-gf) — 1,190 created, 22.9% of all pages — measured 2026-09-24",
+      "38.5% of creators password-protect their page before sharing it (2,000 of 5,199) — measured 2026-09-24"
+    ],
+    "sources": [
+      {
+        "url": "https://www.qrcode.com/en/howto/code.html",
+        "stat": "QR Code requires a four-module-wide margin (quiet zone) on all sides; worked example: 50 alphanumeric characters, level M → Version 3 (29 modules); at 400 dpi with 4 dots/module, 0.254 mm/module → 7.366 mm symbol, 9.398 mm square including margin. Companion page recommends printing as large as possible within the available area."
+      },
+      {
+        "url": "https://support.apple.com/guide/iphone/scan-a-qr-code-iphe8bda8762/ios",
+        "stat": "Open Camera, position iPhone so the code appears in the frame in Photo mode, tap the link at the bottom of the screen; or use the Scan Code control in Control Center; tip: tap the flashlight to add more light."
+      },
+      {
+        "url": "https://europepmc.org/article/PMC/PMC12749004",
+        "stat": "Over 134,000 QR scan records from 25 product brands in 2023, combined with POI data; substantial heterogeneity in behavior across time periods and venue types (residential zones, dining areas, nightlife districts). Abstract read.",
+        "publishedDate": "2025-11-27"
+      }
+    ],
+    "serp": {
+      "date": "2026-12-26",
+      "method": "One WebSearch 'digital bouquet with qr code' (US index). Pages read via node fetch to scratch; floristsreview.com returned 502, link.morphe.com 404, designed.cad.rit.edu 404, Product Hunt 403. VidDay, Livstick, The Knot and Joy are product/vendor pages (VidDay banned). Prior overlap rose-day-qr-code (FTC alert, DENSO error-correction table) deliberately not mirrored: no FTC source, no error-correction table.",
+      "top10": [
+        "floristsreview.com ?p=886323 (502)",
+        "retaildive.com 1-800-Flowers AR for Jason Wu bouquets (June 10, 2020)",
+        "marketingdive.com same story (2020)",
+        "link.morphe.com dynamic QR codes for flower shops (404)",
+        "producthunt.com/p/thebouquet (403)",
+        "qrcodechimp.com QR codes in flower shops (updated Aug 12, 2024)",
+        "vidday.com video messages with flower deliveries",
+        "producthunt.com theBouquet reviews (403)",
+        "qrcodepress.com personalized videos in holiday bouquets (Dec 22, 2014)",
+        "vulcanpost.com 50Gram video bouquet (June 16, 2016)"
+      ],
+      "top5Read": [
+        {
+          "url": "https://www.retaildive.com/news/1-800-flowers-unveils-ar-experience-for-jason-wu-bouquets/579577/",
+          "structure": "Trade news brief + insight",
+          "whyRanks": "Publisher authority",
+          "errors": "2020 retail AR story; nothing a sender can use"
+        },
+        {
+          "url": "https://www.qrcodechimp.com/Increase-Customer-Engagement-and-Sales-with-QR-Codes-in-Flower-Shops/",
+          "structure": "Florist marketing guide, FAQ; ~2,000 words",
+          "whyRanks": "QR-vendor authority",
+          "errors": "Written for shop owners (care-instruction PDFs, payments); 2024; no size or placement specs"
+        },
+        {
+          "url": "https://www.qrcodepress.com/qr-codes-bring-personalized-videos-holiday-flower-arrangements/8529154/",
+          "structure": "Short news post",
+          "whyRanks": "Exact topical match",
+          "errors": "2014, 12 years stale; florist video service"
+        },
+        {
+          "url": "https://vulcanpost.com/578373/malaysia-startup-50gram-video-bouquet",
+          "structure": "Startup profile",
+          "whyRanks": "Unique story",
+          "errors": "2016 Malaysia; prices in RM; real bouquets with video, not digital bouquets"
+        },
+        {
+          "url": "https://codedoceblogs.pages.dev/QRMax.Blog/use-cases--qr-codes-for-florists",
+          "structure": "Use-case list + practical tips (Mar 26, 2026)",
+          "whyRanks": "Fresh, keyword match",
+          "errors": "Unsourced figures ('2cm x 2cm', '15-20cm', '95%+ of scans'); written for florists"
+        }
+      ],
+      "tableStakes": [
+        "QR code links to a personal message",
+        "attach to a card or tag",
+        "recipient scans with a phone",
+        "waterproof tags for real flowers"
+      ],
+      "gaps": [
+        "no sender-side walkthrough",
+        "no static vs dynamic warning",
+        "no sourced size/margin math",
+        "no placement guidance for cards, toppers, frames",
+        "no failure checklist",
+        "no privacy advice for visible codes",
+        "stale dates (2014–2020)"
+      ]
+    },
+    "auditReport": {
+      "passed": [
+        "The post contains at least one claim none of the top 5 pages make",
+        "The angle statement is honestly answerable: \"wins by being the only post that ___\"",
+        "No section closely mirrors a competitor page's structure or framing",
+        "Direct answer in the first 150 words, before any context-setting",
+        "Every H2 section answerable standalone in 2–3 sentences",
+        "Paragraphs 2–3 sentences throughout",
+        "At least one specific number, date, price or named source per H2 section",
+        "One comparison table with real values, 3–5 rows",
+        "FAQ with 8–12 naturally phrased questions",
+        "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
+        "H2s map to the fan-out sub-queries identified in Phase 2",
+        "Target keyword in H1, metaTitle, slug, and first 100 words",
+        "metaTitle 50–60 characters, exact keyword in the first five words (hard cap 70)",
+        "metaTitle differs from the H1, uses one separator, and carries a differentiator no competitor could claim",
+        "No banned booster in metaTitle (Best, Top, Ultimate, Complete Guide, Everything You Need to Know)",
+        "No year-stamp on an evergreen title; no brand suffix; one keyword only",
+        "metaDescription 150–160 characters (hard cap 170)",
+        "metaDescription leads with the answer, carries the keyword near the start and at least one number, and has no CTA cliché",
+        "excerpt under 300 characters",
+        "Exactly one H1; no skipped heading levels",
+        "1,500–1,800 words in contentMarkdown excluding FAQs, no padding",
+        "Slug short, hyphenated, lowercase, no stop words",
+        "Slug is not already taken in Strapi",
+        "3–6 outbound links, all fetched and verified to contain the cited fact",
+        "Every outbound fact passes the \"would it stay without the link\" test",
+        "Zero competitor links",
+        "Wikipedia links: 0–2, entities only",
+        "Every internal link is a real URL from TEMPLATE_LINKS",
+        "At least 2 sources pass the **subject test** — about siblings / ritual / distance / the language / the platform behaviour, not merely about India or the internet",
+        "At least 1 of those is peer-reviewed or scholarly, and open-access",
+        "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
+        "At most 1 generic context statistic (PIB / TRAI / Census / MEA)",
+        "No source URL appears in more than 2 posts in this batch; no domain in more than 3. **One exception: the date/festival reference** (e.g. a panchang for the festival date and muhurat). Every post in a festival batch may verify the same date — that is a fact-check, not a citation, and it has no cap. It only earns a place in `citation` where the post actually states the time; a post that merely mentions the date keeps it out of `sources` and `citation` entirely.",
+        "Any paywalled citation records that only the abstract was read",
+        "No figure, chart, table or substantial passage reproduced from a source",
+        "Sources list with publication dates, omitted where the source publishes none",
+        "At least one section naming a downside, limit, or case where SubhSandesh loses",
+        "keyTakeaways present, 3–5 bullets, each standalone with a number where possible",
+        "structuredData contains no type the renderer already builds, except an @id-matched enrichment block on <canonicalURL>#post",
+        "The enrichment block carries citation mirroring batchMeta.sources one-to-one, plus about and mentions",
+        "Every sameAs in about/mentions verified against the Wikipedia API with its Wikidata QID paired",
+        "An ItemList is present if the body ranks or numbers things, mirroring the H3s in the same order",
+        "No AggregateRating, Review or HowTo anywhere in structuredData",
+        "article.faqs drives the FAQPage the renderer builds, and matches it exactly",
+        "categorySlug matches a real Strapi category slug",
+        "templateUrls all exist in TEMPLATE_LINKS",
+        "Batch JSON validates against references/article-json-schema.md"
+      ],
+      "failed": [
+        {
+          "item": "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
+          "why": "Structural: only 2 facts answer this reader (1,190 Build a Bouquet pages; 38.5% password use, relevant because a printed code can be scanned by anyone). No first-party QR data exists; closes if the site logs QR-originated visits."
+        },
+        {
+          "item": "At least one table column uses first-party data",
+          "why": "Structural: the placement table gives print sizes and finishes; no first-party metric applies. Closes with QR-scan referral data."
+        },
+        {
+          "item": "2–4 internal links with descriptive anchor text, placed after value is established",
+          "why": "Structural (owner rule): 4 template links (2 mandatory bouquet pages + 2 related) and 3 /blog/ links exceed 2–4; the batch BRIEF requires both bouquet pages and 2–3 blogLinks, which overrides this item."
+        }
+      ],
+      "honestAssessment": "The ranking pages are florist marketing and 2014–2020 news; this is the only one written for the sender, with DENSO WAVE's margin and size math, a placement table, failure fixes, Apple's scan steps and advice on which page belongs behind a visible code. Review removed a 'production-line scanner' framing and a 'same guide recommends' attribution the QRcode.com page does not support; every print size is now labelled editorial guidance, not a lab test, and the scan-behavior study covers product packaging rather than gifts. Florist and QR-generator domains carry far more authority, so the post may not outrank them."
+    },
+    "generatedAt": "2026-12-26T14:31:40.235Z"
+  }
+}
