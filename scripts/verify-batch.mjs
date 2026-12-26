@@ -277,7 +277,10 @@ for (const f of files) {
   // the ✦ Premium mention and one other. Every other post stays at 2–4.
   const WEEK_DAYS = ["rose", "propose", "chocolate", "teddy", "promise", "hug", "kiss", "valentines"].map((d) => `/happy-${d}-day`);
   const linksWholeWeek = WEEK_DAYS.every((d) => bodyInternal.includes(d));
-  const maxLinks = linksWholeWeek ? 10 : 4;
+  // Owner rule (2026-12-26): topic batches that must link every template of their
+  // topic (e.g. all birthday tiers + both bouquets) declare their own cap in
+  // verify.config.json as {"maxLinks": N}. Default stays 4.
+  const maxLinks = linksWholeWeek ? 10 : (Number(CFG.maxLinks) || 4);
   if (bodyInternal.length < 2 || bodyInternal.length > maxLinks) P(slug, `${bodyInternal.length} internal links in body, need 2-${maxLinks}: ${bodyInternal.join(" ")}`);
   for (const p of internal) {
     if (DEAD.includes(p)) P(slug, `links REMOVED redirect slug ${p}`);
