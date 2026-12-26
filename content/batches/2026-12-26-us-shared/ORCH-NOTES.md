@@ -62,3 +62,35 @@ caffeinate started by orchestrator (stop at the end).
 - Rev I done: Kleinert AI-partner nuance; Houseparty date; Clifford sample; surprise-party run sheet fit to 40-min Zoom. Build a Bouquet partner flag added everywhere.
   b3-A = aa7a2e018a7edb597; audience lesson appended to queue
 - b1 SWEEP OK (0 structural problems, 14 factsUsed<3, caps OK). REPORT.md written. Committed.
+- b2 writer F (26-30) done. b2 review files written (G-J notes empty, add later). revq: b2 B-F; launching rev b2-A.
+  Rev b2-A = a65500c3277d2eea9
+- Rev b2-A done: Matz 2026 misreport fixed; Hawaii TZ fixed; cut 510/1,190 popularity counts (factsUsed now 1-2 on several).
+  Rev b2-B = a08e61f3cfd2465e5
+- b2 writer H (36-40) done; cdc.gov full in b2. rev b2-H queued.
+  Rev b2-C = afb7138fc206623aa
+- b2 writer I (41-45) done; factsUsed 1 each (structural); 988lifeline/hhs/J Gerontol B full.
+  Rev b2-D = a97cc381d65fcc687
+- Rev b2-B done: FINRA 3220 corrected; copied b1 lines rewritten; factsUsed now 0 on boss/client/mentor (cut forced).
+  Rev b2-E = ae18ffd75fcde3455
+- Rev b2-D done: Hornstra misread fixed; Zhao sample scope; invented '12 kind ones' cut; step posts de-mirrored.
+  Rev b2-F = af0ebd5772cd17a3e
+- b2 writer G (31-35) done. Auto mode blocked a browser-UA refetch attempt by G (not retried). /challan /flags no spec.
+- Rev b2-H = ac9eaf2180186403a. Rev b2-C done: Kenya income caveat; boyfriends-mom PMC9936925 read in full (Czech sample); /happy-birthday not partner-only fixed.
+  Rev b2-I = a01697dd69b3e633f; revq left: G (J pending writer)
+- b2 writer J (46-50) done; b2 fully drafted. revq: J
+  Rev b2-G = a2a856d22e3e9eaff
+- b3 writer A (1-5 heavenly birthday) done. b3 review note: first-birthday-in-heaven-message links /hold-my-hand (partner page) beside baby loss — check tone/spec, drop if unfit.
+  Rev b2-J = a5b65e6aab786edfd (last b2 review)
+- Rev b2-I done: 1,190 mislabelled as Digital Bouquet in all 5 -> cut (factsUsed []); BLS figure fixed. Lesson appended to queue.
+  b3-C = a713a266e0e9cf132
+- b3 writer B (6-10) done. b3 review notes: happy-heavenly-birthday-son cites Compassionate Friends candle lighting Dec 13 2026 — already past (today 2026-12-26); next is 2nd Sunday Dec 2027 = Dec 12, 2027. Leaune PMC11040749 refetch.
+  b3-D = a9d2fe9a3a90942f7; date lesson appended
+- Rev b2-E done: aunt posts now 3 outbound; Mansfield Park non-quote confirmed; Kuperminc/Hessel/AARP fixed; factsUsed 0 all 5.
+  b3-E = ada99c36c7e4add67
+- Rev b2-H done: Esposito overclaim fixed; facts cut (0-1).
+  b3-F = ad715f3e687b70ef5
+- Rev b2-F done: Spanish fixes (su sonrisa, usted), Irish/Haitian fixes, KJV checked.
+  b3-G = a9c5de1a8d86c7b45
+- Rev b2-J done: Jin 2024 read backwards fixed; Gray&DeSteno/Algoe reworded; milestone gained DOAJ paper; quotes all verified. b2 waiting on Rev G.
+  b3-H = a13cfb94b39277eaf
+- Rev b2-G done. b2 SWEEP OK (0 structural, 49 factsUsed<3, caps OK). REPORT.md. Committed. b3-I = af51970847a8347e0
