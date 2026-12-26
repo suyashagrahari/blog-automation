@@ -94,3 +94,37 @@ caffeinate started by orchestrator (stop at the end).
 - Rev b2-J done: Jin 2024 read backwards fixed; Gray&DeSteno/Algoe reworded; milestone gained DOAJ paper; quotes all verified. b2 waiting on Rev G.
   b3-H = a13cfb94b39277eaf
 - Rev b2-G done. b2 SWEEP OK (0 structural, 49 factsUsed<3, caps OK). REPORT.md. Committed. b3-I = af51970847a8347e0
+- b3 writer E (21-25) done. mkrev.py generic review generator; b3 rev files written; revq: b3 B,E; launching b3 A review.
+  Rev b3-A = a01fc508a8a08b9e2
+- b3 writer C (11-15) done. PLOS ONE reportedly hit 4 in b3 via 25th-birthday-ideas (writer D) — check at sweep.
+  Rev b3-B = a2337d0f90b330579
+- b3 writer D (16-20) done.
+  Rev b3-E = a8c77af16b08c388a
+- b3 writer F (26-30) done.
+  Rev b3-C = aff973407c42bfbc3
+- b3 writer G (31-35) done; abstract-only scholarship in 4 posts (PMC failing).
+  Rev b3-D = ad5e96876eaa85952
+- Rev b3-C done: Wikidata ids all verified; Dutch study claim fixed; tables de-duplicated.
+  Rev b3-F = a546145730ab170da
+- Rev b3-A done: /hold-my-hand dropped from baby-loss post; Smith&Ehlers corrected; Innovation in Aging cap fixed (Villaveces NatMed).
+  Rev b3-G = a01fa6ea8e749dc23
+- b3 writer H (36-40) done. launching rev b3-H.
+  Rev b3-H = ad82617d00a12ace8 (7 agents running momentarily: writer b3-I + reviews B,D,E,F,G,H — hold next launch until 2 finish)
+- Rev b3-B done: candle lighting -> Dec 12 2027; Pitman sample fixed; Leaune read in full. Now 6 running; next launch (b3-J writer) on next completion.
+- Rev b3-F done: Blanchflower framing; BLS leisure figure added; Zoom claim cut (unverifiable); StoryCorps replaces Wikipedia.
+  b3-J = a690685a7c612b2e1 (last b3 writer)
+- Rev b3-D done: Pew age-group mixup fixed; license tip cut; PLoS role-play (not letter) corrected.
+  b4-A = aa74dd010db453a0a (birthday-b4 started)
+- Rev b3-E done: Rojaka replaced (Bhattacharya RSOS); Zoom cut; 988 now via NIMH; Balzarini (Arch Sex Behav, abstract) added to 30th-husband for relational-boredom point — flag in REPORT, kept.
+  b4-B = ae1d9b7b40529b554
+- Rev b3-H done: White House form takes children 1-17 too (fixed); USPS/DOL table verified; Zoom cut from 80th.
+  b4-C = a4c1453872ba6ea73
+- Rev b3-G done: Pew 52/42 reversal fixed; multi-contributor Digital Bouquet claim removed (lesson appended to all queued wtasks).
+  b4-D = a8503f402b5e725e0
+- b3 writer I (41-45) done; launching rev b3-I.
+  Rev b3-I = a831c3ff05e91e033 (6 running: b3-J writer, b4 A-D writers, rev b3-I)
+- Rev b3-I done: FDA glitter page found (subject test passes); diamond row fixed; NCES 27 states+DC; capsule added to son-from-mom.
+  b4-E = abe50fbe6262241fa
+- 19:01 IST: WebSearch 5h limit hit ~18:30 by b4 writers B (row10 unwritten) and D (rows 19-20 unwritten); limit reset 19:00. b3 all 50 written; b4 18. b4 rev files generated. Resuming B and D via SendMessage; launching rev b3-J, b4-A, b4-C.
+  Rev b3-J = ad86d7e661e4dec26; Rev b4-A = add9616c10acb9ed8; Rev b4-C = afcbafc7c695e06c6; b4-B resumed (ae1d9b7b40529b554), b4-D resumed (a8503f402b5e725e0). Running 6: b4-E, b4-B, b4-D, rev b3-J, rev b4-A, rev b4-C. Next: rev b4-B/D after their writers; writers b4-F.. from queue.
+- Rev b3-J done (all 10 b3 reviews done). Launching b4-F; sweeping b3.
