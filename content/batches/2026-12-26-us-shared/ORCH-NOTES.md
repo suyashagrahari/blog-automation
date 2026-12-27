@@ -442,3 +442,35 @@ caffeinate started by orchestrator (stop at the end).
   sorry-b4-E = a36897d5778451b2c
 - Rev sorry-b3-J done (doleō gloss; 🙏 keywords; Kimmelman abstract-only; voice apology per spec). ALL 10 b3 reviews done. Cross-batch: emoji post papers also in bouquet-b1 flower-bouquet-emoji-copy-paste. Launching next b4 writer; sweeping b3.
   sorry-b4-F = a18fc330f02feb16f. NCI PDQ verified (20-30 min, 6mo-2y, complicated grief) — father post OK.
+- Rev sorry-b4-A done (OSU 755 scope; CDC exact; 'no peer-reviewed validation found'). why-cant-apologize now 46/4 (OA item). Wiley at 4 via good-gift-to-say-im-sorry (writer E) — messaged E. Launching next b4 writer.
+  sorry-b4-G = a36ada2ad7b24efbf
+- sorry-b4-B done (6-10). launching rev sorry-b4-B.
+  Rev sorry-b4-B = af37c099a405ae7a6
+- sorry-b4-C done (11-15). Sci Rep at 4 (gift post, writer E) — messaged E. launching rev sorry-b4-C.
+  Rev sorry-b4-C = a3de819717cceb9e3
+- sorry-b4-D done (16-20). doi.org at 4 (who-first) and competitor-verified Frantz claim — to rev D. launching rev sorry-b4-D.
+  Rev sorry-b4-D = a31da4481e441baf5
+- Rev sorry-b4-C done (Luchies narrowed; PNAS 37/74 fix; REACH names exact; hooponopono steps now from Meyer 1995 narf.org). 2/10 b4 reviews. Launching next b4 writer.
+  sorry-b4-H = ae4642740834f1d38
+- Rev sorry-b4-D done (doi.org→Guilford, now 3; Frantz removed — not verifiable without competitor/banned; Pew exact). 3/10 b4 reviews. Launching next b4 writer.
+  sorry-b4-I = a7b39dd86a7245daf
+- sorry-b4-F done (26-30). launching rev sorry-b4-F.
+  Rev sorry-b4-F = a9644959a04ba74af
+- Rev sorry-b4-B done (quotes exact; Clinton added; 59-66 day scope; Deed thumbprint). Orchestrator fixed non-apology-examples 2.5h paragraph ('drafts sit' inference removed; median wording, ngram 0). 4/10 b4 reviews. Launching LAST b4 writer (J).
+  sorry-b4-J = a6538ff85409ce496 (LAST writer of the run)
+- sorry-b4-E done (21-25; Wiley+Sci Rep swapped). launching rev sorry-b4-E.
+  Rev sorry-b4-E = a3773928aa56bc994
+- sorry-b4-G done (31-35). launching rev sorry-b4-G.
+  Rev sorry-b4-G = a49d5d23bb29980e2
+- Rev sorry-b4-F done (Puente-Díaz different finding; FDA exact; Pew 3.6h; Moorman meeting abstract). Hybrid-journal CC BY free copies (JMFT, Arch Sex Behav) accepted as open access (reader can open). 5/10 b4 reviews. Queue empty.
+- Rev sorry-b4-E done (USDA/FDA exact; Greenaway 'book points to'; Hampes-contradicting ideas cut; /challan added per PLAN, 6 template links OK). 6/10 b4 reviews.
+- Rev sorry-b4-G done (Stewart 'no audience' wording; FMLA exact; Hansom citation fixed). OPEN: Lev-Ari 'effort reads as sincere' also in sorry-b1/how-to-say-sorry-again (sister-batch same point) — REPORT note. 7/10 b4 reviews.
+- sorry-b4-H done (36-40). launching rev sorry-b4-H.
+  Rev sorry-b4-H = a5c04ad198ba972f2
+- Rev sorry-b4-H done (I'm Sorry→Apology Dashboard top-type error fixed; Julle-Danière close friends; CDC cognitive). OPEN: apology-card PNAS reputation point overlaps sorry-b2 headline; Forster point overlaps birthday-b4 — REPORT notes. 8/10 b4 reviews.
+- sorry-b4-I done (41-45). launching rev sorry-b4-I.
+  Rev sorry-b4-I = aaba7c8a7c8ea5be5
+- Rev sorry-b4-I done (instagram 3rd source loveisrespect; make-him-cry metaTitle 60; Baumeister abstract; poets.org exact; 988 added). 9/10 b4 reviews. Waiting on writer J.
+- sorry-b4-J done (46-50). ALL 600 WRITTEN. launching rev sorry-b4-J (last review).
+  Rev sorry-b4-J = a96f805caf80ad1b7
+- sorry-b4 final: sweep clean; FTC qid fixed; wife 2.5h fixed. Committing.
