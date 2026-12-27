@@ -400,3 +400,45 @@ caffeinate started by orchestrator (stop at the end).
   sorry-b3-E = a287731d4e4bedb3a
 - Rev sorry-b2-J done (CBE-LSE 1,478 misreport fixed; FERPA/NYC exact; 2.5h cut from 4 posts). ALL 10 b2 reviews done. Launching sorry-b3-F; running sweep.
   sorry-b3-F = ab85b55d577615b3a
+- sorry-b3-A done (1-5, condolence; 0 templates by design, verifier internal-links fail accepted). launching rev sorry-b3-A.
+  Rev sorry-b3-A = a0cfd1afba9f6084a
+- sorry-b3-B done (6-10). launching rev sorry-b3-B.
+  Rev sorry-b3-B = aa2ecb4295f1dc6b2
+- Rev sorry-b3-A done (Hayward 77% misread fixed; Aoun 2013 interviews; McGill survey not interview). Launching next writer.
+  sorry-b3-G = a3cc65ae3df8bea41
+- Rev sorry-b3-B done (Israeli study 244 bereaved of 423; IRS exact; NCI PDQ added as 3rd source). Behav Sci + PLoS One FULL in b3. Launching next writer.
+  sorry-b3-H = a2985a76bed22e461
+- sorry-b3-E done (21-25). launching rev sorry-b3-E.
+  Rev sorry-b3-E = a82abb12a8c1df0ee
+- sorry-b3-D done (16-20). launching rev sorry-b3-D.
+  Rev sorry-b3-D = ad159938274c419b5
+- sorry-b3-C done (11-15). launching rev sorry-b3-C.
+  Rev sorry-b3-C = a3ee08849c3ff4d63
+- sorry-b3-F done (26-30). launching rev sorry-b3-F.
+  Rev sorry-b3-F = a6f3476cdecb7ce86
+- Rev sorry-b3-E done (SSA POMS eligibility added; Candle Lighting Dec 12 2027; miscarriage ACOG attribution). Tambellini PMC13553083 same point in husband + belated (URL cap 2) — REPORT note. Launching next writer.
+  sorry-b3-I = a453a93024bed9b78
+- Rev sorry-b3-D done (mother 244 bereaved fix; USPS $0.82 eff Oct 4 2026; pandemic 'particularly stressful'). OPEN: father post NCI '20-30 min' grief-burst figure unverified (cancer.gov DNS fail) — retry before commit; rev B read page and confirmed grief bursts + 6mo-2y lines. Launching next writer.
+  sorry-b3-J = ac38c6b792d937870 (last sorry-b3 writer)
+- Rev sorry-b3-C done (Oregon 4-week rule; 5 CFR exact; Pew 'half team' fixed). Cross-batch repeats with birthday-b3 (Swedish anniversary PMC13017226; Grief Coach PMC13352718) — REPORT note. 4/10 b3 reviews done. Launching first sorry-b4 writer.
+  sorry-b4-A = a28f6fb488d137509
+- Rev sorry-b3-F done (Kogan quote not in paper fixed; Wu&Song misread fixed; Nicolai intro-vs-results). 6/10 b3 reviews. Launching next b4 writer.
+  sorry-b4-B = ad851daa1ab3a0591
+- sorry-b3-G done (31-35, language posts). launching rev sorry-b3-G.
+  Rev sorry-b3-G = aa2a2bd8805f5dd61
+- sorry-b3-H done (36-40). doi.org at 4 in b3 (japanese/korean/chinese by writer I + lo-siento) — messaged writer I to swap. launching rev sorry-b3-H.
+  Rev sorry-b3-H = a24319f767ae49b68
+- Rev sorry-b3-G done (Census 62% wording; perdonáme removed; Crusca not peer-reviewed; Priberam added). doi.org 4 pending writer I swap. 7/10 b3 reviews. Launching next b4 writer.
+  sorry-b4-C = af39218195877cd65
+- Rev sorry-b3-H done (Rathmayr name; Harb exact; partner flag). Template-language wording: G posts hedge 'no language setting listed, expect English prompts'; H posts say 'type your language into fields' — consistent, both within spec. 8/10 b3 reviews. Launching next b4 writer.
+  sorry-b4-D = aba27e1dd406bee5b
+- sorry-b3-I done (41-45, Asian languages; doi.org swapped). launching rev sorry-b3-I.
+  Rev sorry-b3-I = a3dac081bc237d192. doi.org now 1 post (lo-siento).
+- sorry-b3-J done (46-50). All 50 b3 written. launching rev sorry-b3-J.
+  Rev sorry-b3-J = a6c8484304dde9554
+- sorry-b4-A done (1-5). launching rev sorry-b4-A.
+  Rev sorry-b4-A = aa10e6cf9c8259a47
+- Rev sorry-b3-I done (1,396 relabelled; pinyin/jyutping added; tôi etymology exact; Vietnamese glosses fixed). 9/10 b3 reviews. Launching next b4 writer.
+  sorry-b4-E = a36897d5778451b2c
+- Rev sorry-b3-J done (doleō gloss; 🙏 keywords; Kimmelman abstract-only; voice apology per spec). ALL 10 b3 reviews done. Cross-batch: emoji post papers also in bouquet-b1 flower-bouquet-emoji-copy-paste. Launching next b4 writer; sweeping b3.
+  sorry-b4-F = a18fc330f02feb16f. NCI PDQ verified (20-30 min, 6mo-2y, complicated grief) — father post OK.
