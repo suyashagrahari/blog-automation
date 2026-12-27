@@ -474,3 +474,4 @@ caffeinate started by orchestrator (stop at the end).
 - sorry-b4-J done (46-50). ALL 600 WRITTEN. launching rev sorry-b4-J (last review).
   Rev sorry-b4-J = a96f805caf80ad1b7
 - sorry-b4 final: sweep clean; FTC qid fixed; wife 2.5h fixed. Committing.
+- us-sorry-b4 committed 26ccbd84; PR #46 opened (not merged). caffeinate 19907 stopped.
