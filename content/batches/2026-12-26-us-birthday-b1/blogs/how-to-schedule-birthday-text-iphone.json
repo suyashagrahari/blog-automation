@@ -1,0 +1,332 @@
+{
+  "kind": "blog-automation/batch-blog",
+  "version": 1,
+  "article": {
+    "title": "How to Schedule a Birthday Text on iPhone (iOS 18 and Older)",
+    "slug": "how-to-schedule-birthday-text-iphone",
+    "excerpt": "Schedule a birthday text on iPhone with iOS 18's Send Later in about 30 seconds, or with a Shortcuts automation on older iOS and for Android friends. Plus the time-zone math for a midnight text, the Monthly-repeat trap, and original lines by relationship.",
+    "metaTitle": "How to Schedule a Birthday Text on iPhone: Time Zones Too",
+    "metaDescription": "How to schedule a birthday text on iPhone: on iOS 18, tap +, Send Later, pick a time. iOS 17 or Android friends need a 2-minute Shortcuts automation instead.",
+    "keywords": "how to schedule a birthday text on iphone, schedule text iphone, send later iphone, schedule birthday message, iphone shortcuts schedule text",
+    "canonicalURL": "https://subhsandesh.in/blog/how-to-schedule-birthday-text-iphone",
+    "ogType": "article",
+    "tags": [
+      "birthday",
+      "iphone",
+      "texting",
+      "ios 18",
+      "reminders"
+    ],
+    "keyTakeaways": [
+      "On iOS 18 or later, Messages' Send Later (tap +, then Send Later) schedules a birthday text in about 30 seconds.",
+      "Send Later is reported to work only in iMessage chats; for green-bubble Android friends or iOS 17, a Shortcuts Time of Day automation takes about 2 minutes.",
+      "A Monthly Shortcuts automation fires again next month, so delete it the day after the birthday.",
+      "Your phone schedules in its own time zone: midnight Pacific from New York means a 3:00 a.m. Eastern send time.",
+      "Reminders improve time-based memory (Tsai and Gilbert, 2025), but trusting them fully can weaken it when they fail (Dupre and Ball, 2026, N=320)."
+    ],
+    "faqs": [
+      {
+        "question": "Why don't I see Send Later on my iPhone?",
+        "answer": "You need iOS 18 or later. Check Settings, General, Software Update. If you're updated, tap the plus button in Messages and scroll down or tap More to find it."
+      },
+      {
+        "question": "Can I schedule a birthday text to an Android phone from my iPhone?",
+        "answer": "Not with Send Later, which works in iMessage chats. Use a Shortcuts Time of Day automation with Run Immediately turned on, or set a reminder and send it yourself."
+      },
+      {
+        "question": "How do I know my scheduled text is set?",
+        "answer": "It shows in the conversation with a dashed outline until it sends. Once it goes out, it looks like any other sent message."
+      },
+      {
+        "question": "Does my iPhone have to be on for a scheduled text to send?",
+        "answer": "For a Shortcuts automation, yes, since it runs on your phone. For Send Later, keeping the phone charged and online that night is the safe bet."
+      },
+      {
+        "question": "How do I cancel a scheduled text on iPhone?",
+        "answer": "Press and hold the queued message and tap Delete. To change only the time, tap Edit above it and pick a new time."
+      },
+      {
+        "question": "What's the best time to send a birthday text?",
+        "answer": "Midnight in their time zone for a partner or best friend who stays up; 8 or 9 a.m. for parents, coworkers or anyone who sleeps with sound on."
+      },
+      {
+        "question": "Can I schedule a text with a photo or link?",
+        "answer": "Yes. Add the photo or paste the link before you tap send, and it goes out with the scheduled message."
+      },
+      {
+        "question": "Will a Shortcuts automation send the birthday text every month?",
+        "answer": "If you set it to repeat Monthly, yes. Delete the automation the day after the birthday so it doesn't fire again."
+      },
+      {
+        "question": "Can I schedule a birthday text a year in advance on iPhone?",
+        "answer": "A Monthly Shortcuts automation can be set well ahead, but a year out it's easier to add their birthday to Contacts so Calendar reminds you, then schedule the text that week."
+      },
+      {
+        "question": "Is a scheduled birthday text rude?",
+        "answer": "Not if it sounds like you and you follow up. Mention something specific from this year and call or reply later in the day."
+      }
+    ],
+    "coverImageQuery": "iphone messages scheduled text night",
+    "coverImagePrompt": "A warm, photorealistic close-up of an iPhone on a nightstand showing a messages conversation with a queued text, a small wrapped gift and a lamp glowing softly beside it. Late-evening light, shallow depth of field, clean negative space at the top for a title overlay, 16:9. No text except a small subtle \"subhsandesh.in\" watermark bottom-right.",
+    "contentMarkdown": "# How to Schedule a Birthday Text on iPhone (iOS 18 and Older)\n\nTo schedule a birthday text on iPhone running iOS 18 or later, open the chat in Messages, tap **+**, choose **Send Later**, pick the date and time, type your message and tap the send arrow. Apple added scheduling to Messages in iOS 18, announced June 10, 2024. On older iOS, or for green-bubble SMS chats, use a Shortcuts automation instead.\n\nA Monthly Shortcuts automation repeats, so the cleanup step matters as much as the setup. This guide covers the steps for each iPhone version, the Android trap, the right send time across US time zones, and what to write.\n\n## How do you schedule a birthday text with Send Later on iOS 18?\n\nSend Later lives in the Messages app's **+** menu and takes about 30 seconds. [Apple's iOS 18 announcement](https://www.apple.com/newsroom/2024/06/ios-18-makes-iphone-more-personal-capable-and-intelligent-than-ever/) of June 10, 2024 describes it simply: compose a message and schedule it to send later.\n\n1. Open **Messages** and the conversation with the birthday person.\n2. Tap **+** to the left of the text box and tap **Send Later**. (If you don't see it, scroll down the list or tap **More**.)\n3. Tap the blue time bubble above the text box and set the day and time.\n4. Type your birthday message, add a photo or link if you like, and tap the up arrow.\n\nThe message appears in the chat with a dashed outline. That outline is your proof it's queued and has not gone out yet.\n\n## How do you edit or cancel a scheduled birthday text?\n\nTap **Edit** above the queued message to change its time, or press and hold the message to edit its text or delete it. You can make changes any time before it sends, which matters if their plans for the day shift.\n\nCheck the queued bubble once the night before. A typo in their name at 12:00 a.m. is avoidable with a five-second glance at 9 p.m.\n\n## Why won't Send Later work for an Android friend?\n\nGuides updated through late 2026 report that Send Later works only in iMessage chats, the blue bubbles between Apple devices. Since iOS 18, Apple's Messages app also supports RCS for contacts without an Apple device, per the same June 2024 announcement, but that doesn't extend Send Later to those chats.\n\nSo if their bubble is green, use the Shortcuts method below or set yourself a reminder and send it by hand. The same applies if they've switched off iMessage on their end.\n\n## How do you schedule a birthday text on iOS 17 or older?\n\nOn iOS 17 and earlier there's no built-in scheduler, but the Shortcuts app, preinstalled on modern iPhones, can send a text at a set time. Setup takes about two minutes:\n\n1. Open **Shortcuts**, tap **Automation**, then **+** or **New Automation**.\n2. Choose **Time of Day**, set the time, and under Repeat choose **Monthly** with their birthday date.\n3. Add the **Send Message** action, type your text and choose the recipient.\n4. Set the automation to **Run Immediately** (older versions call this turning off **Ask Before Running**).\n\nTwo cautions none of the quick guides stress enough. First, a Monthly automation fires again next month, so delete it the morning after the birthday. Second, it runs on your phone, so leave it charged and connected that night.\n\n## What time should a scheduled birthday text go out?\n\nYour phone schedules in its own time zone, not theirs. If you're in New York and they're in Los Angeles, a text set for 12:00 a.m. arrives at 9:00 p.m. their time, the evening before their birthday.\n\nDo the math before you set it. The continental US spans four main zones, so a midnight Pacific message from Eastern time needs a 3:00 a.m. send time; Hawaii sits five hours behind Eastern in winter and six in summer, since it skips daylight saving time.\n\nMidnight isn't always kind. For a partner or best friend who stays up, 12:00 a.m. says \"I was thinking of you first.\" For a parent, coworker or anyone who sleeps with sound on, 8:00 or 9:00 a.m. is the respectful choice.\n\n## How do the scheduling methods compare?\n\nHere's how the options stack up as of December 2026. The right one depends on your iOS version and their phone:\n\n| Method | Needs | Works for green bubbles? | Sends on its own? | Setup time |\n|---|---|---|---|---|\n| Send Later (Messages) | iOS 18 or later | No, iMessage only | Yes | About 30 seconds |\n| Shortcuts Time of Day automation | Shortcuts app; Run Immediately on | Yes | Yes, if your phone is on and connected | About 2 minutes |\n| Calendar alert, then send by hand | Their birthday in Contacts or Calendar | Yes | No | About 1 minute |\n| Google Messages schedule (Android senders) | Long-press the send arrow | Yes | Yes | About 30 seconds |\n\nIf you are on iOS 18 texting another iPhone, Send Later wins outright. For everyone else, the Shortcuts route is the reliable second choice.\n\n## Will scheduling the text make you forget the birthday?\n\nIt might make you stop thinking about it, which is mostly the point. In a 2025 Memory & Cognition study, Tsai and Gilbert found that [using reminders improved accuracy on time-based tasks](https://europepmc.org/article/PMC/PMC12589243), and people offloaded more as delays grew longer.\n\nThere's a catch. A 2026 Psychonomic Bulletin & Review study of 320 students by Dupre and Ball found that after people learned to [trust a reliable reminder, they thought about the task less](https://europepmc.org/article/PMC/PMC13486017) and did worse when the reminder unexpectedly vanished.\n\nThe practical lesson: a scheduled text handles the moment, but it shouldn't be your only plan. Put the birthday in Contacts so Calendar's birthday list shows it every year, and still call or reply when they write back.\n\n## What should a scheduled birthday text say?\n\nA scheduled text reads best when it doesn't sound scheduled. Mention something from this year, and avoid \"Happy birthday!!\" with nothing after it. These original lines work by relationship:\n\n- **Partner:** \"It's officially your day. I wanted to be the first one to say it, and the last thing you read before you sleep in.\"\n- **Best friend:** \"Another year of you answering my 2 a.m. texts. Happy birthday, I owe you dinner and an apology for most of 2026.\"\n- **Parent:** \"Good morning and happy birthday, Mom. Call me when you're up, I want to hear what you're doing today.\"\n- **Coworker:** \"Happy birthday! Hope the inbox is quiet and the cake is good.\"\n- **Long-distance friend:** \"It's already your birthday here and I couldn't wait for your time zone. Have the best day.\"\n\nOur guide to [scheduling midnight birthday emails](https://subhsandesh.in/blog/how-to-schedule-automated-midnight-love-emails-on-birthday-l) covers the email version, with more on time-zone traps.\n\n## Can you schedule a link to a birthday page instead?\n\nYes. Paste the page link into the scheduled text and it goes out with everything else, so the person wakes up to something they can open rather than a single line. Of pages people start on SubhSandesh, 90.9% get published and shared (measured September 24, 2026), so building one ahead of time is realistic.\n\nExpect them to open it on a phone: in the September 24, 2026 count, phones delivered 48.3% of SubhSandesh page views, with 11.1 views per page on average. Preview the link yourself before you queue it.\n\nFor a partner, the three birthday pages are the natural fit. [Happy Birthday My Love](https://subhsandesh.in/birthday-gf), with 510 made, ends with a scratch card that reveals \"Happy Birthday\" and their name.\n\nOn [Happy Birthday](https://subhsandesh.in/happy-birthday) they light and blow out a cake's five candles, then burst balloons that each hold a reason, and [Birthday Surprise ✦ Premium](https://subhsandesh.in/birthday-premium) is a pop-up storybook that ends on a stamped birthday passport. The copy on all three speaks to a partner or a very close friend, so skip them for your manager.\n\nFlowers fit the same link. [Build a Bouquet](https://subhsandesh.in/bouquet-gf), made 1,190 times, lets you pick 6 to 10 illustrated stems and a card; the [Digital Bouquet ✦](https://subhsandesh.in/digital-bouquet) adds photos and music.\n\nIf you want the text to feel like an event, [Caller ID](https://subhsandesh.in/call), another partner-themed page, opens as a playful incoming call whose message arrives as a live text transcript. For more ideas on timing the reveal, see [how to surprise someone at midnight](https://subhsandesh.in/blog/how-to-surprise-someone-at-midnight).\n\n## When is a scheduled text the wrong move?\n\nWhen the relationship expects your voice. A partner, a parent turning 70 or a friend going through a hard year will notice that you set it and forgot it, so schedule the text as a placeholder and call later that day.\n\nScheduled texts can also feel thin in a group chat, where a dozen people post the same line at 8 a.m.; there, a reply with a photo of the two of you does more than a queued message.\n\nIt also fails when plans move. If they're traveling across time zones on their birthday, your carefully timed 12:00 a.m. text may land mid-flight; a morning send after they land is safer.\n\n## Sources\n\n- Apple Newsroom (2024, June 10). iOS 18 makes iPhone more personal, capable, and intelligent than ever.\n- Tsai, P.-C., & Gilbert, S. J. (2025). Strategic reminder setting for time-based intentions: Influence of metacognition, delay length, and cue visibility. Memory & Cognition.\n- Dupre, C., & Ball, B. H. (2026). Let it go: How trusted reminders alter intention maintenance. Psychonomic Bulletin & Review.\n",
+    "readingTime": 7,
+    "structuredData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "@id": "https://subhsandesh.in/blog/how-to-schedule-birthday-text-iphone#post",
+        "about": [
+          {
+            "@type": "SoftwareApplication",
+            "name": "iOS 18",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/IOS_18",
+              "https://www.wikidata.org/wiki/Q126392721"
+            ]
+          }
+        ],
+        "mentions": [
+          {
+            "@type": "SoftwareApplication",
+            "name": "Messages (Apple)",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Messages_(Apple)",
+              "https://www.wikidata.org/wiki/Q1801742"
+            ]
+          },
+          {
+            "@type": "SoftwareApplication",
+            "name": "Shortcuts (Apple)",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Shortcuts_(Apple)",
+              "https://www.wikidata.org/wiki/Q30602204"
+            ]
+          },
+          {
+            "@type": "SoftwareApplication",
+            "name": "iMessage",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/IMessage",
+              "https://www.wikidata.org/wiki/Q290267"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Rich Communication Services",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Rich_Communication_Services",
+              "https://www.wikidata.org/wiki/Q1710059"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Prospective memory",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Prospective_memory",
+              "https://www.wikidata.org/wiki/Q916150"
+            ]
+          }
+        ],
+        "citation": [
+          {
+            "@type": "CreativeWork",
+            "name": "iOS 18 makes iPhone more personal, capable, and intelligent than ever",
+            "url": "https://www.apple.com/newsroom/2024/06/ios-18-makes-iphone-more-personal-capable-and-intelligent-than-ever/",
+            "datePublished": "2024-06-10",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Apple Newsroom"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Strategic reminder setting for time-based intentions: Influence of metacognition, delay length, and cue visibility",
+            "url": "https://europepmc.org/article/PMC/PMC12589243",
+            "datePublished": "2025-04-16",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Memory & Cognition"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Let it go: How trusted reminders alter intention maintenance",
+            "url": "https://europepmc.org/article/PMC/PMC13486017",
+            "datePublished": "2026-08-18",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Psychonomic Bulletin & Review"
+            }
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "name": "Schedule a birthday text with Send Later",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Open Messages and the birthday person's conversation"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Tap + and choose Send Later"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Set the day and time in the time bubble"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Type the message and tap the up arrow"
+          }
+        ]
+      }
+    ]
+  },
+  "batchMeta": {
+    "keyword": "how to schedule a birthday text on iphone",
+    "angle": "Wins by being the only post that pairs current iOS 18 Send Later steps with the fixes the stale 2023 guides miss (green-bubble limits, the Monthly-repeat trap, US time-zone math for midnight) and reminder research, using SubhSandesh's 48.3% phone-view share and 11.1 views per page.",
+    "categorySlug": "milestone-birthdays",
+    "templateUrls": [
+      "https://subhsandesh.in/birthday-gf",
+      "https://subhsandesh.in/happy-birthday",
+      "https://subhsandesh.in/birthday-premium",
+      "https://subhsandesh.in/bouquet-gf",
+      "https://subhsandesh.in/digital-bouquet",
+      "https://subhsandesh.in/call"
+    ],
+    "factsUsed": [
+      "48.3% of shared pages are opened on a phone (27,725 of 57,456 views) — measured 2026-09-24",
+      "Average views per created page: 11.1 — measured 2026-09-24",
+      "90.9% of started pages are actually published and shared (4,724 of 5,199) — measured 2026-09-24",
+      "#4 page type: birthday page for a partner (/birthday-gf) — 510 created, 9.8% of all pages — measured 2026-09-24",
+      "#2 page type: digital bouquet (/bouquet-gf) — 1,190 created, 22.9% of all pages — measured 2026-09-24"
+    ],
+    "sources": [
+      {
+        "url": "https://www.apple.com/newsroom/2024/06/ios-18-makes-iphone-more-personal-capable-and-intelligent-than-ever/",
+        "stat": "iOS 18 Messages: users can compose a message and schedule it to send at a later time; Messages supports RCS for contacts without an Apple device",
+        "publishedDate": "2024-06-10"
+      },
+      {
+        "url": "https://europepmc.org/article/PMC/PMC12589243",
+        "stat": "Use of reminders improved accuracy on a time-based intention task; participants offloaded more at longer delays, partly driven by metacognitive beliefs. Abstract read",
+        "publishedDate": "2025-04-16"
+      },
+      {
+        "url": "https://europepmc.org/article/PMC/PMC13486017",
+        "stat": "N=320 students; after experiencing 100%-reliable reminders, participants had fewer intention-related thoughts and lower prospective-memory retrieval when reminders were unexpectedly withdrawn. Abstract read",
+        "publishedDate": "2026-08-18"
+      }
+    ],
+    "serp": {
+      "searchedOn": "2026-12-26",
+      "engine": "WebSearch (US index)",
+      "top10": [
+        "cellphoneplans.androidauthority.com guide (403)",
+        "laptopmag.com how-to-schedule-a-text-message-on-iphone (Mar 10, 2023)",
+        "twilio.com/en-us/blog/how-to-schedule-a-text-message (Nov 23, 2026)",
+        "asurion.com/connect/tech-tips/schedule-text-iphone",
+        "tomsguide.com/how-to/how-to-schedule-a-text-on-iphone (Mar 22, 2023)",
+        "cultofmac.com schedule-text-message-iphone",
+        "digitaltrends.com how-to-schedule-a-text-message-on-iphone",
+        "androidauthority.com schedule-a-text-on-iphone",
+        "files.constantcontact.com PDF (spam)",
+        "howtogeek.com how-to-schedule-text-messages-on-iphone"
+      ],
+      "top5Read": [
+        "laptopmag.com (Shortcuts only, 2023)",
+        "twilio.com (current, iPhone + Android table)",
+        "asurion.com (iOS 18 + Shortcuts)",
+        "tomsguide.com (Shortcuts only, 2023)",
+        "cellphoneplans.androidauthority.com blocked (403); howtogeek/cultofmac not fetched"
+      ],
+      "weakResults": "Two of the top five (Laptop Mag, Tom's Guide) predate iOS 18 and teach only the Shortcuts workaround; a Constant Contact PDF ranks; none is birthday-specific.",
+      "errorsFixed": [
+        "Laptop Mag and Tom's Guide (2023) omit Send Later entirely",
+        "No page does time-zone math for a midnight birthday text",
+        "Only Twilio flags that a Monthly automation must be deleted; others leave a monthly repeat running",
+        "No page offers birthday wording by relationship",
+        "No page addresses over-reliance on reminders",
+        "Asurion states Send Later messages go out from Apple servers with the phone off, without an Apple source"
+      ]
+    },
+    "blogLinks": [
+      "how-to-schedule-automated-midnight-love-emails-on-birthday-l",
+      "how-to-surprise-someone-at-midnight"
+    ],
+    "auditReport": {
+      "passed": [
+        "The post contains at least one claim none of the top 5 pages make",
+        "The angle statement is honestly answerable: \"wins by being the only post that ___\"",
+        "No section closely mirrors a competitor page's structure or framing",
+        "Direct answer in the first 150 words, before any context-setting",
+        "Every H2 section answerable standalone in 2–3 sentences",
+        "Paragraphs 2–3 sentences throughout",
+        "At least one specific number, date, price or named source per H2 section",
+        "One comparison table with real values, 3–5 rows",
+        "FAQ with 8–12 naturally phrased questions",
+        "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
+        "H2s map to the fan-out sub-queries identified in Phase 2",
+        "Target keyword in H1, metaTitle, slug, and first 100 words",
+        "metaTitle 50–60 characters, exact keyword in the first five words (hard cap 70)",
+        "metaTitle differs from the H1, uses one separator, and carries a differentiator no competitor could claim",
+        "No banned booster in metaTitle (Best, Top, Ultimate, Complete Guide, Everything You Need to Know)",
+        "No year-stamp on an evergreen title; no brand suffix; one keyword only",
+        "metaDescription 150–160 characters (hard cap 170)",
+        "metaDescription leads with the answer, carries the keyword near the start and at least one number, and has no CTA cliché",
+        "excerpt under 300 characters",
+        "Exactly one H1; no skipped heading levels",
+        "1,500–1,800 words in contentMarkdown excluding FAQs, no padding",
+        "Slug short, hyphenated, lowercase, no stop words",
+        "Slug is not already taken in Strapi",
+        "3–6 outbound links, all fetched and verified to contain the cited fact",
+        "Every outbound fact passes the \"would it stay without the link\" test",
+        "Zero competitor links",
+        "Wikipedia links: 0–2, entities only",
+        "Every internal link is a real URL from TEMPLATE_LINKS",
+        "At least 2 sources pass the **subject test** — about siblings / ritual / distance / the language / the platform behaviour, not merely about India or the internet",
+        "At least 1 of those is peer-reviewed or scholarly, and open-access",
+        "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
+        "At most 1 generic context statistic (PIB / TRAI / Census / MEA)",
+        "No source URL appears in more than 2 posts in this batch; no domain in more than 3. **One exception: the date/festival reference** (e.g. a panchang for the festival date and muhurat). Every post in a festival batch may verify the same date — that is a fact-check, not a citation, and it has no cap. It only earns a place in `citation` where the post actually states the time; a post that merely mentions the date keeps it out of `sources` and `citation` entirely.",
+        "Any paywalled citation records that only the abstract was read",
+        "No figure, chart, table or substantial passage reproduced from a source",
+        "Sources list with publication dates, omitted where the source publishes none",
+        "At least one section naming a downside, limit, or case where SubhSandesh loses",
+        "keyTakeaways present, 3–5 bullets, each standalone with a number where possible",
+        "structuredData contains no type the renderer already builds, except an @id-matched enrichment block on <canonicalURL>#post",
+        "The enrichment block carries citation mirroring batchMeta.sources one-to-one, plus about and mentions",
+        "Every sameAs in about/mentions verified against the Wikipedia API with its Wikidata QID paired",
+        "An ItemList is present if the body ranks or numbers things, mirroring the H3s in the same order",
+        "No AggregateRating, Review or HowTo anywhere in structuredData",
+        "article.faqs drives the FAQPage the renderer builds, and matches it exactly",
+        "categorySlug matches a real Strapi category slug",
+        "templateUrls all exist in TEMPLATE_LINKS",
+        "Batch JSON validates against references/article-json-schema.md"
+      ],
+      "failed": [
+        {
+          "item": "At least one table column uses first-party data",
+          "why": "The table compares phone scheduling methods; SubhSandesh has no data on how texts are scheduled. Would close only with send-time analytics on shared links."
+        },
+        {
+          "item": "2–4 internal links with descriptive anchor text, placed after value is established",
+          "why": "Structural by owner rule: the post must link all five mandatory birthday and bouquet templates plus a related template (6 template links) plus 2 live blog posts, so internal links total 8. Closes only if the owner relaxes the all-templates rule."
+        },
+        {
+          "item": "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
+          "why": "Five facts appear, but none in the first 150 words since the Phase 8 review: the 48.3% phone-view and 11.1-views figures describe web pages, not texts, so they were moved from the opening to the section on scheduling a page link, where they answer the reader. Closes only with first-party data on scheduled or timed sends of shared links."
+        }
+      ],
+      "honestAssessment": "It is the only result that combines current iOS 18 steps with the green-bubble limit, the Monthly-repeat trap and US time-zone math for a midnight birthday send, plus two reminder studies, which is birthday-specific detail the generic how-to pages lack. Apple's own support page and large tech publishers will still outrank it on authority; the iMessage-only and phone-online points rest on secondary reports, not an Apple source the post can cite; and the opening carries no first-party figure because none fits a text-scheduling question."
+    },
+    "generatedAt": "2026-12-26T10:54:03.781Z"
+  }
+}

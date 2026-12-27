@@ -1,0 +1,331 @@
+{
+  "kind": "blog-automation/batch-blog",
+  "version": 1,
+  "article": {
+    "title": "How to Make a Birthday Website for Someone: 6 Steps, One Evening",
+    "slug": "how-to-make-birthday-website-for-someone",
+    "excerpt": "Five ways to build a birthday website for someone, from a no-code template to a forked code repo, with build-time estimates, a six-step walkthrough, phone and contrast checks, send-time advice across US time zones and original lines for a partner, friend or parent.",
+    "metaTitle": "How to Make a Birthday Website for Someone, by Route",
+    "metaDescription": "How to make a birthday website for someone: 5 routes compared on skill and build time, a 6-step template walkthrough, phone checks and lines by relationship.",
+    "keywords": "how to make a birthday website for someone, birthday website for someone, make a birthday page, birthday surprise website, birthday website template, digital bouquet birthday",
+    "canonicalURL": "https://subhsandesh.in/blog/how-to-make-birthday-website-for-someone",
+    "ogType": "article",
+    "tags": [
+      "birthday",
+      "birthday website",
+      "digital gifts",
+      "how to",
+      "templates"
+    ],
+    "keyTakeaways": [
+      "A template build takes six steps and roughly 25–40 minutes once photos and a letter are ready; coding one from a repository can take 2–6 hours.",
+      "Phones carried 48.3% of SubhSandesh page views (September 24, 2026), and MDN notes a phone may render an unoptimized page 980px wide and shrink it, so test with your thumb before sending.",
+      "WCAG 2.2 sets 4.5:1 as the minimum text contrast; keep words off busy photos if the page goes to older relatives.",
+      "On SubhSandesh, 510 partner birthday pages and 1,190 bouquet pages were created by September 24, 2026, and 90.9% of started pages get shared.",
+      "None of SubhSandesh's three birthday pages is written for parents; the Sweet tone of Digital Bouquet ✦ is the closer fit for a mom or dad."
+    ],
+    "faqs": [
+      {
+        "question": "How long does it take to make a birthday website for someone?",
+        "answer": "With a no-code template and your photos and letter ready, plan on 25 to 40 minutes. An AI-written page you host yourself is closer to an hour or more, and a site coded from a repository can take an afternoon."
+      },
+      {
+        "question": "Do I need to know how to code to make a birthday website?",
+        "answer": "No. Templates and drag-and-drop builders need no code. Coding only makes sense when you want full control or the recipient will appreciate the code itself, like a developer friend."
+      },
+      {
+        "question": "How many photos should I put on a birthday website?",
+        "answer": "Three to six is the sweet spot: one recent, one old and one silly. SubhSandesh's story-style birthday pages take up to 6, and the partner page holds up to 8 in its gallery plus a cover, two polaroids and a surprise photo."
+      },
+      {
+        "question": "Can I make a birthday website for my mom or dad?",
+        "answer": "Yes, but pick the copy carefully. All three SubhSandesh birthday pages speak to a partner, a crush or a close friend. For a parent, a bouquet page set to its Sweet tone or a simple self-built page with a letter fits better."
+      },
+      {
+        "question": "Can I password-protect a birthday website?",
+        "answer": "Some routes allow it. Two SubhSandesh pages, the partner birthday page and Build a Bouquet, offer an optional password; Happy Birthday, Birthday Surprise ✦ Premium and Digital Bouquet ✦ do not. Self-hosted pages depend on your host."
+      },
+      {
+        "question": "What time should I send the birthday website link?",
+        "answer": "Send it at their local midnight or with their breakfast. If you are on Eastern time and they are on Pacific time, your midnight is their 9 p.m., so schedule the text for 3 a.m. Eastern."
+      },
+      {
+        "question": "Will a birthday website work on an iPhone and an Android phone?",
+        "answer": "A well-built page opens in any modern phone browser through a link, with nothing to install. Always preview it on a phone yourself, because hover effects and tiny buttons that work on a laptop often fail on a touchscreen."
+      },
+      {
+        "question": "Can I add music to a birthday website?",
+        "answer": "Usually. On SubhSandesh, Happy Birthday and Birthday Surprise ✦ Premium let you pick a song or paste a YouTube link that plays as audio; Happy Birthday My Love uses a fixed set of five tracks. You cannot upload an MP3 to the story pages."
+      },
+      {
+        "question": "Can I add flowers to the birthday surprise?",
+        "answer": "Yes. A digital bouquet can sit alongside the birthday page or replace it. Build a Bouquet uses 6 to 10 illustrated stems with a card, and Digital Bouquet ✦ lets you arrange 3 to 15 stems with photos and a line per flower. No real flowers are delivered."
+      },
+      {
+        "question": "Should I use AI to write the birthday message?",
+        "answer": "Use it for a first draft at most. A 2013 PLOS ONE study found the best gift choices came from people interested in what the recipient had said they wanted, so specific lines beat polish. Swap at least one AI sentence for a real memory."
+      }
+    ],
+    "coverImageQuery": "smartphone birthday surprise webpage",
+    "coverImagePrompt": "A warm, photorealistic close-up of a hand holding a smartphone that shows a colorful birthday webpage with polaroid photos and confetti, on a kitchen table beside a small cake with candles. Soft morning light, shallow depth of field, clean negative space at the top for a title overlay, 16:9. No text except a small subtle \"subhsandesh.in\" watermark bottom-right.",
+    "contentMarkdown": "# How to Make a Birthday Website for Someone: 6 Steps, One Evening\n\nTo make a birthday website for someone, choose a route (a ready-made template, a site builder or AI-written code), add three to six photos and a short letter, plan one reveal moment, test the page on a phone, then text the link. Phones carried 48.3% of SubhSandesh page views as of September 24, 2026, so build phone-first.\n\nOn SubhSandesh, 510 partner birthday pages had been created by September 24, 2026, and 90.9% of all pages people start get published and shared. This guide covers every route, a template walkthrough and the details that make the page land.\n\n## What do you need before you build a birthday website?\n\nYou need four things gathered before you open any editor: 3 to 6 photos, a letter of a few hundred words, three or four specific memories, and a send time. Collect them in a phone note first and the build itself shrinks to minutes.\n\nPick photos where their face is clear at thumbnail size; a tiny group shot turns into a smudge on a 6-inch screen. Write the letter in your notes app before you see the form, so a character counter doesn't trim your best sentence.\n\n- **Photos:** one recent, one old, one silly. Crop out exes and strangers.\n- **Memories:** a place, a joke only you two get, a thing they did that you still think about.\n- **Send time:** their local midnight, breakfast, or the minute their shift ends.\n\n## Which way of making a birthday website fits you?\n\nThere are five realistic routes in December 2026, and they trade control for time. Build times are our estimates for a first-time builder with photos and letter ready, not measured averages.\n\n| Route | Skills needed | Build time (estimate) | Photos | Password option | Created on SubhSandesh (to Sept 24, 2026) |\n|---|---|---|---|---|---|\n| Partner birthday template (5 tabs, quiz, scratch card) | None | 25–40 min | Up to 8 in the gallery, plus cover and 2 polaroids | Yes, optional | 510 pages (9.8% of all) |\n| Cake-and-candles story template | None | 15–25 min | Up to 6 | No | Not measured separately |\n| AI chat writes HTML, you host it | Copy, paste, upload a ZIP | 45–90 min | Limited by your host | Depends on host | Not applicable |\n| Drag-and-drop site builder | Basic layout sense | 1–3 hours | Plenty | Varies by builder and plan | Not applicable |\n| Fork a code repository | HTML, CSS, Git | 2–6 hours | Unlimited | Only if you configure it | Not applicable |\n\nOur opinion: if the person is not a programmer, a hand-built site impresses you more than it impresses them. Code earns its place when the code itself is the joke, like a developer friend's 30th.\n\n## How do you make a birthday website with a template, step by step?\n\nA template build takes six steps and roughly half an hour. Here is the order that avoids rework, based on the 10-step form behind SubhSandesh's partner birthday page.\n\n### 1. Pick the template for the relationship\n\nPartner, best friend and parent pages need different copy, so choose by who is reading. The next section maps each page to a relationship.\n\n### 2. Enter names and the birthday wish\n\nUse the name they answer to. A nickname beats a legal first name.\n\n### 3. Upload and crop the photos\n\nCrop each photo to the face before you upload. Add a caption of six words or fewer to each one.\n\n### 4. Write the letter and the small lines\n\nPaste the letter you drafted earlier, then fill the short fields such as balloon reasons or quiz questions. Several pages offer an AI helper; treat its text as a first draft and swap in one real memory.\n\n### 5. Preview on your own phone\n\nOpen the preview on a phone, not a laptop. Check every crop and every button.\n\n### 6. Send the link with one line of context\n\nSend it by text with a short line such as \"open this when you have five quiet minutes.\" A bare link with no context reads like spam.\n\n## Which birthday template suits a partner, a friend or a parent?\n\nMatch the page to the person, because the copy built into each one assumes a relationship. SubhSandesh has three birthday pages, and their wording differs more than their looks.\n\nFor a partner who likes games, [Happy Birthday My Love](https://subhsandesh.in/birthday-gf) opens into five tabs: Home, Gallery, Songs, Games and Surprise. You can write up to 10 quiz questions, add Truth or Dare cards and hide a surprise photo under a scratch card, with an optional password; the music is a fixed set of 5 preset tracks, so you can't pick your own song.\n\nFor a best friend or crush, [Happy Birthday](https://subhsandesh.in/happy-birthday) walks them through tugging a bow, lighting and blowing out five candles, popping up to 5 balloons with your reasons, claiming one of up to 4 coupons and earning a crown certificate. Its copy is romantic or cute, and it is not written for parents.\n\nFor a partner when you want a bigger set piece, [Birthday Surprise ✦ Premium](https://subhsandesh.in/birthday-premium) is a pop-up storybook with dandelion wishes, up to 5 milestones on a hot-air balloon ride, up to 6 reasons won from a claw machine, and a scratch-off golden ticket hiding the actual present or plan. If your partner lives online, two playful formats work as the birthday page itself. [Us](https://subhsandesh.in/us) recreates a photo-sharing profile with up to 18 posts and a DM thread you write, and [Searched](https://subhsandesh.in/searched) is a parody search engine where their name is the logo and every result is yours.\n\nFor a parent, be honest with yourself: none of these birthday pages is written for a mom or dad. A short handwritten-style letter, or a bouquet page set to its Sweet tone (below), fits better than a page that asks them on a date.\n\n## What should the birthday website say?\n\nSay one specific thing per screen, in your own voice, drawn from what they have actually told you. In three studies at Tilburg University published in PLOS ONE in 2013, gift-picking accuracy tracked interest in other people more than empathy scores.\n\n[Pollmann and van Beest scored choices against what each recipient had said they wanted](https://europepmc.org/article/PMC/PMC3873259), so the useful habit is listening, then quoting it back. Original lines to adapt: \n\n**For a partner**\n- \"Year three of you stealing the left side of the bed. I'd lose it all over again.\"\n- \"You turned a rainy Tuesday in March into my favorite memory. Happy birthday.\"\n\n**For a best friend**\n- \"Fifteen years of voice memos that start with 'okay so.' Never stop.\"\n- \"You're officially old enough to complain about knees. I'll bring the ice pack.\"\n\n**For a parent**\n- \"Every recipe I cook wrong is still yours. Happy birthday, Mom.\"\n- \"You taught me to drive in a parking lot and never once raised your voice. Thank you, Dad.\"\n\n## How do you make it readable on a phone and for older relatives?\n\nDesign for a 6-inch screen and for tired eyes. The W3C's WCAG 2.2 guidance sets 4.5:1 as the minimum contrast ratio for body text, chosen to offset the contrast loss of roughly 20/40 vision.\n\nIf you build your own, keep text dark on light, at least 16px, and never put a sentence over a busy photo. The [W3C's understanding note on contrast (updated November 16, 2026)](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html) explains how the threshold was set.\n\nPhones also expose desktop habits. [MDN's viewport documentation](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/meta/name/viewport) notes that a phone may draw a page in a 980px-wide virtual window and shrink it to fit, which turns your letter into fine print.\n\nTemplates handle this for you; a hand-built page needs a viewport tag set to the device width, and hover effects fail on touch. Test with your thumb before you send.\n\n## When should you send the link, and how do you keep it a surprise?\n\nSend it at the recipient's local moment, not yours. If you are in New York and they are in Los Angeles, your midnight is their 9 p.m., so schedule the text for 3 a.m. Eastern or send it with breakfast.\n\nKeep the surprise by not previewing the page in shared spaces: a family iPad, a joint Google account, a group chat. If privacy matters, the partner birthday page above supports an optional password; the story-style pages do not. A password you can type in under 10 seconds, such as a shared nickname plus a year, keeps out snoopers without frustrating the birthday person.\n\nFor a deeper walk-through of the partner version, see our guide on [surprising your partner with a custom webpage](https://subhsandesh.in/blog/surprise-online-partner-with-custom-webpage). It covers the reveal in more depth.\n\n## Can you add flowers to a birthday website?\n\nYes, a digital bouquet works as a birthday add-on or as the whole gift when a full site feels like too much. Bouquets rank second among SubhSandesh page types: 1,190 made by September 24, 2026, or 22.9% of everything created.\n\nWith [Build a Bouquet](https://subhsandesh.in/bouquet-gf) you choose 6 to 10 stems among 12 illustrated blooms with a short card and an optional password; its copy speaks to a girlfriend, and it has no photos or music. On [Digital Bouquet ✦](https://subhsandesh.in/digital-bouquet) you place anywhere from 3 to 15 stems, picked among 16 flower types, write a line for each flower, tuck in up to 6 photos and choose a Romantic, Sweet or Playful tone; it has no friend or parent setting, but Sweet (\"just because\") is the closest fit for one. Neither delivers real flowers.\n\n## When is a birthday website the wrong gift?\n\nA birthday website is the wrong choice when the person dislikes screens, distrusts links, or would rather hear your voice. None of the three SubhSandesh birthday pages lets you record your voice in the editor; the partner page only plays an audio file you upload.\n\nIt is also wrong when the relationship is new and a five-tab site would feel heavy, or when your recipient is 80 and has never opened a texted link. In those cases a phone call, a printed photo or a card in the mail wins. If you still want a template, compare options in our [roundup of birthday website templates](https://subhsandesh.in/blog/birthday-website-template-free) or the [birthday wish website maker guide](https://subhsandesh.in/blog/free-birthday-wish-website-maker).\n\n## Sources\n\n- Pollmann M. M. H., van Beest I. \"Women Are Better at Selecting Gifts than Men.\" PLOS ONE, December 26, 2013.\n- W3C Web Accessibility Initiative. \"Understanding Success Criterion 1.4.3: Contrast (Minimum),\" updated November 16, 2026.\n- Mozilla. \"<meta name=\\\"viewport\\\">\" reference, MDN Web Docs.\n- SubhSandesh first-party data, measured September 24, 2026.",
+    "readingTime": 8,
+    "structuredData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "@id": "https://subhsandesh.in/blog/how-to-make-birthday-website-for-someone#post",
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Website",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Website",
+              "https://www.wikidata.org/wiki/Q35127"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Birthday",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Birthday",
+              "https://www.wikidata.org/wiki/Q47223"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Gift",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Gift",
+              "https://www.wikidata.org/wiki/Q184303"
+            ]
+          }
+        ],
+        "mentions": [
+          {
+            "@type": "Thing",
+            "name": "Web Content Accessibility Guidelines",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Web_Content_Accessibility_Guidelines",
+              "https://www.wikidata.org/wiki/Q5364439"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Smartphone",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Smartphone",
+              "https://www.wikidata.org/wiki/Q22645"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Website builder",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Website_builder",
+              "https://www.wikidata.org/wiki/Q1625990"
+            ]
+          }
+        ],
+        "citation": [
+          {
+            "@type": "CreativeWork",
+            "name": "Pollmann MMH, van Beest I (2013). Women are better at selecting gifts than men. PLOS ONE 8(12):e81643. doi:10.1371/journal.pone.0081643",
+            "url": "https://europepmc.org/article/PMC/PMC3873259",
+            "datePublished": "2013-12-26",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Public Library of Science"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Understanding Success Criterion 1.4.3: Contrast (Minimum), WCAG 2.2",
+            "url": "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html",
+            "publisher": {
+              "@type": "Organization",
+              "name": "W3C Web Accessibility Initiative"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "<meta name=\"viewport\"> (MDN Web Docs)",
+            "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/meta/name/viewport",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Mozilla"
+            }
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "name": "Six steps to make a birthday website with a template",
+        "itemListOrder": "https://schema.org/ItemListOrderAscending",
+        "numberOfItems": 6,
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Pick the template for the relationship"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Enter names and the birthday wish"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Upload and crop the photos"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Write the letter and the small lines"
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "name": "Preview on your own phone"
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "name": "Send the link with one line of context"
+          }
+        ]
+      }
+    ]
+  },
+  "batchMeta": {
+    "keyword": "how to make a birthday website for someone",
+    "anchorKeyword": "how to make a birthday website for someone",
+    "angle": "Wins by being the only result for this query that compares all five build routes on skill and build time, maps each template to a partner, friend or parent (admitting none of the birthday pages suits a parent), and adds phone, contrast and US time-zone send checks, backed by SubhSandesh's 510 partner birthday pages and 90.9% share rate.",
+    "categorySlug": "milestone-birthdays",
+    "templateUrls": [
+      "https://subhsandesh.in/birthday-gf",
+      "https://subhsandesh.in/happy-birthday",
+      "https://subhsandesh.in/birthday-premium",
+      "https://subhsandesh.in/bouquet-gf",
+      "https://subhsandesh.in/digital-bouquet",
+      "https://subhsandesh.in/us",
+      "https://subhsandesh.in/searched"
+    ],
+    "blogLinks": [
+      "https://subhsandesh.in/blog/surprise-online-partner-with-custom-webpage",
+      "https://subhsandesh.in/blog/birthday-website-template-free",
+      "https://subhsandesh.in/blog/free-birthday-wish-website-maker"
+    ],
+    "factsUsed": [
+      "48.3% of shared pages are opened on a phone (27,725 of 57,456 views) — measured 2026-09-24",
+      "#4 page type: birthday page for a partner (/birthday-gf) — 510 created, 9.8% of all pages — measured 2026-09-24",
+      "90.9% of started pages are actually published and shared (4,724 of 5,199) — measured 2026-09-24",
+      "#2 page type: digital bouquet (/bouquet-gf) — 1,190 created, 22.9% of all pages — measured 2026-09-24"
+    ],
+    "sources": [
+      {
+        "url": "https://europepmc.org/article/PMC/PMC3873259",
+        "stat": "Full text read 26 Dec 2026 (PLOS ONE, CC BY). Three studies with Tilburg University students (e.g. 188 and 74 participants); gift-selection quality was scored against the preferences recipients/targets had stated themselves; differences in interpersonal interest (AQ), not interpersonal reactivity (IRI, an empathy measure), mediated the gender difference in selection quality. Post uses only the interest-over-empathy point, not the gender framing.",
+        "publishedDate": "2013-12-26"
+      },
+      {
+        "url": "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html",
+        "stat": "Read 26 Dec 2026: 4.5:1 is the level AA contrast threshold for text, chosen to compensate for contrast-sensitivity loss of approximately 20/40 vision; page states 'Updated 16 November 2026' (a modification date, so no datePublished)."
+      },
+      {
+        "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/meta/name/viewport",
+        "stat": "Read 26 Dec 2026: some mobile devices render pages in a virtual viewport wider than the screen and shrink the result; e.g. a 640px-wide screen might render a 980px virtual viewport; the viewport meta element mitigates this. No publication date shown."
+      }
+    ],
+    "serp": {
+      "date": "2026-12-26",
+      "method": "One WebSearch for the exact keyword (US index). Top 5 on-intent pages fetched in full with ctx_fetch_and_index; codepal.ai code-generator pages and Fiverr gigs judged off-intent or thin.",
+      "top10": [
+        "github.com/itsmarmot/hbd — code repo (fork and edit a customize.json)",
+        "codepal.ai chat query — AI code generator output (thin)",
+        "github.com/amoossssss/birthday_webpage — Vue.js birthday SPA repo",
+        "framer.com Many Happy Returns — group birthday site template",
+        "replit.com/build/birthday-website-builder — AI builder landing page",
+        "nicepage.com/k/birthday-website-builder — template gallery",
+        "codepal.ai code generator (JS animation) — thin",
+        "fiverr.com custom birthday website gig — on hold",
+        "codepal.ai code generator — thin",
+        "hostsmith.net/blog/birthday-website — ChatGPT/Claude prompts plus hosting guide"
+      ],
+      "readInFull": [
+        "hostsmith.net (strongest guide, ~2,500 words, dated December 1, 2026): direct answer up top, 4 AI prompts, countdown, export to one HTML file, upload ZIP, password on paid plans, FAQ, price table. Ranks on freshness and a live example. Gaps: written to sell its own host; nothing on what to write, relationship fit, phone accessibility for older relatives, or send timing across time zones; assumes AI route only.",
+        "replit.com builder page: 4-step generic flow (describe, generate, customize, launch) aimed at party-planning apps with budget trackers. Ranks on domain authority and exact-match H1. Error: party-planning intent, not a gift page for one person; no photos, letter or sharing advice.",
+        "framer.com Many Happy Returns: template description — countdown cover, sealed letters, guest wish wall, RSVP, CMS collections. Ranks on brand and exact template intent. Gap: no how-to, assumes Framer skills and a group of 20+ contributors.",
+        "github.com/amoossssss/birthday_webpage: Vue.js SPA README ('Programmers should celebrate... in a programmer's way'). Ranks on GitHub authority. Gap: developer-only, no guidance for non-coders, no phone testing or privacy note.",
+        "nicepage.com builder page: long gallery of generic templates with navigation boilerplate. Ranks on keyword-matched URL. Error: mostly navigation and template thumbnails; no birthday-specific steps."
+      ],
+      "weakResults": "Four of ten are thin code-generator outputs or a paused gig; only one result is an actual how-to.",
+      "tableStakes": "Routes (template, builder, AI, code); photos and message; sharing as a link; privacy/password.",
+      "gapsFixed": "Relationship fit including parents; build-time comparison across all routes; one-step-per-heading template walkthrough; phone and contrast checks; US time-zone send timing; when a website is the wrong gift; original lines by relationship."
+    },
+    "structuralLimitations": [],
+    "auditReport": {
+      "passed": [
+        "The post contains at least one claim none of the top 5 pages make",
+        "The angle statement is honestly answerable: \"wins by being the only post that ___\"",
+        "No section closely mirrors a competitor page's structure or framing",
+        "Direct answer in the first 150 words, before any context-setting",
+        "Every H2 section answerable standalone in 2–3 sentences",
+        "Paragraphs 2–3 sentences throughout",
+        "At least one specific number, date, price or named source per H2 section",
+        "One comparison table with real values, 3–5 rows",
+        "FAQ with 8–12 naturally phrased questions",
+        "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
+        "H2s map to the fan-out sub-queries identified in Phase 2",
+        "Target keyword in H1, metaTitle, slug, and first 100 words",
+        "metaTitle 50–60 characters, exact keyword in the first five words (hard cap 70)",
+        "metaTitle differs from the H1, uses one separator, and carries a differentiator no competitor could claim",
+        "No banned booster in metaTitle (Best, Top, Ultimate, Complete Guide, Everything You Need to Know)",
+        "No year-stamp on an evergreen title; no brand suffix; one keyword only",
+        "metaDescription 150–160 characters (hard cap 170)",
+        "metaDescription leads with the answer, carries the keyword near the start and at least one number, and has no CTA cliché",
+        "excerpt under 300 characters",
+        "Exactly one H1; no skipped heading levels",
+        "1,500–1,800 words in contentMarkdown excluding FAQs, no padding",
+        "Slug short, hyphenated, lowercase, no stop words",
+        "Slug is not already taken in Strapi",
+        "3–6 outbound links, all fetched and verified to contain the cited fact",
+        "Every outbound fact passes the \"would it stay without the link\" test",
+        "Zero competitor links",
+        "Wikipedia links: 0–2, entities only",
+        "Every internal link is a real URL from TEMPLATE_LINKS",
+        "At least 2 sources pass the **subject test** — about siblings / ritual / distance / the language / the platform behaviour, not merely about India or the internet",
+        "At least 1 of those is peer-reviewed or scholarly, and open-access",
+        "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
+        "At most 1 generic context statistic (PIB / TRAI / Census / MEA)",
+        "No source URL appears in more than 2 posts in this batch; no domain in more than 3. **One exception: the date/festival reference** (e.g. a panchang for the festival date and muhurat). Every post in a festival batch may verify the same date — that is a fact-check, not a citation, and it has no cap. It only earns a place in `citation` where the post actually states the time; a post that merely mentions the date keeps it out of `sources` and `citation` entirely.",
+        "Any paywalled citation records that only the abstract was read",
+        "No figure, chart, table or substantial passage reproduced from a source",
+        "Sources list with publication dates, omitted where the source publishes none",
+        "At least one section naming a downside, limit, or case where SubhSandesh loses",
+        "keyTakeaways present, 3–5 bullets, each standalone with a number where possible",
+        "structuredData contains no type the renderer already builds, except an @id-matched enrichment block on <canonicalURL>#post",
+        "The enrichment block carries citation mirroring batchMeta.sources one-to-one, plus about and mentions",
+        "Every sameAs in about/mentions verified against the Wikipedia API with its Wikidata QID paired",
+        "An ItemList is present if the body ranks or numbers things, mirroring the H3s in the same order",
+        "No AggregateRating, Review or HowTo anywhere in structuredData",
+        "article.faqs drives the FAQPage the renderer builds, and matches it exactly",
+        "categorySlug matches a real Strapi category slug",
+        "templateUrls all exist in TEMPLATE_LINKS",
+        "Batch JSON validates against references/article-json-schema.md",
+        "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
+        "At least one table column uses first-party data"
+      ],
+      "failed": [
+        {
+          "item": "2–4 internal links with descriptive anchor text, placed after value is established",
+          "why": "Structural, owner rule: BRIEF §B requires all 5 birthday/bouquet templates plus the row's 2 related templates (7 template links, verify.config maxLinks 7) and 3 blog links. Anchors are descriptive and none sits in the opening paragraph; closes only if the owner lowers the mandatory set."
+        }
+      ],
+      "honestAssessment": "It is the only page for this query that answers the how-to for non-coders across all five routes, fits templates to the relationship (with the plain parent caveat) and adds phone, contrast and time-zone checks; the ranking results are mostly code repos and tool landing pages. Phase 8 split four paragraphs that broke the 2–3 sentence rule and replaced an unverified claim that builders charge for passwords with 'varies by builder and plan'. Hostsmith's dated, example-backed guide and GitHub/Replit's domain authority remain hard to displace, and the build times are labeled estimates, not measurements."
+    },
+    "generatedAt": "2026-12-26T10:22:35.153Z"
+  }
+}

@@ -1,0 +1,365 @@
+{
+  "kind": "blog-automation/batch-blog",
+  "version": 1,
+  "article": {
+    "title": "Pixel Art Flower Bouquet: Grid Sizes, Palettes and a Card to Send",
+    "slug": "pixel-art-flower-bouquet",
+    "excerpt": "How to make a pixel art flower bouquet: which canvas size to pick (32x32 for a first try), a ten-color palette plan, six drawing steps, pixel recipes for tulips, daisies and roses, and how to export and send the finished piece.",
+    "metaTitle": "Pixel Art Flower Bouquet: 32x32 Grid, 10 Colors, 6 Steps",
+    "metaDescription": "A pixel art flower bouquet fits a 32x32 grid with about 10 colors. Get a canvas-size table, palette plan, six steps, flower recipes and ways to send it.",
+    "keywords": "pixel art flower bouquet, pixel flower bouquet, 8-bit flower bouquet, pixel art flowers, how to draw pixel flowers, pixel art bouquet tutorial",
+    "canonicalURL": "https://subhsandesh.in/blog/pixel-art-flower-bouquet",
+    "ogType": "article",
+    "tags": [
+      "pixel art",
+      "digital bouquet",
+      "drawing tutorial",
+      "flowers",
+      "digital art"
+    ],
+    "keyTakeaways": [
+      "Start a pixel art flower bouquet on a 32x32 canvas: 1,024 squares hold three to five readable blooms.",
+      "Plan about ten colors: three shades per flower color, two greens, one outline tone and one background; PICO-8 caps you at 16.",
+      "Shade from one light source, keep line steps even (1-1-1, not 1-2-1) and delete orphan squares before export.",
+      "Export as PNG at a whole-number scale such as 400% or 10x; JPEG smears the hard edges.",
+      "A 2026 JMIR Mental Health scoping review of 47 studies found reports of lower performance anxiety with digital art tools, but no established clinical effect."
+    ],
+    "faqs": [
+      {
+        "question": "How big should my pixel bouquet canvas be?",
+        "answer": "Use 32x32 pixels for a first bouquet. That is 1,024 squares, enough for three to five readable flowers, and a beginner can usually finish it in one to two hours. Go to 48x48 when you want a visible wrap and ribbon."
+      },
+      {
+        "question": "How many colors do I need for pixel flowers?",
+        "answer": "Around ten works well: three shades for each flower color, two greens for stems and leaves, one outline tone and a background. The PICO-8 palette shows that 16 colors are plenty for a full scene."
+      },
+      {
+        "question": "What is the easiest flower to draw in pixel art?",
+        "answer": "A tulip. It is a U-shaped cup about five squares wide with a small notch at the top, and it stays recognizable even on a 16x16 canvas. Daisies are a close second."
+      },
+      {
+        "question": "How do you draw a pixel rose?",
+        "answer": "Draw a round blob about six squares wide in the base red, then add a single curl of a darker red spiraling toward the center. Put one or two highlight squares on the top-left edge."
+      },
+      {
+        "question": "Why does my pixel art look blurry when I share it?",
+        "answer": "It was probably scaled by a fractional amount or saved as JPEG. Export as PNG and resize only in whole steps, such as 400% or 1000%, so each square becomes an exact block."
+      },
+      {
+        "question": "Can I make pixel art on my phone?",
+        "answer": "Yes. Any drawing app with a pencil tool and a grid will do, as long as you turn off smoothing or anti-aliasing so edges stay hard. Piskel runs in a web browser, so there is nothing to install."
+      },
+      {
+        "question": "Can I animate a pixel bouquet blooming?",
+        "answer": "Yes. Draw the closed buds on frame one, then open the petals a square or two per frame across four to six frames. Piskel and Aseprite both export animated GIFs."
+      },
+      {
+        "question": "Can I put my pixel art inside a SubhSandesh bouquet?",
+        "answer": "Partly. Digital Bouquet ✦ accepts up to 6 photos tucked between its illustrated stems, so your PNG can be one of them. Neither bouquet page uses a pixel file as the flowers themselves, and Build a Bouquet takes no photos."
+      },
+      {
+        "question": "Is pixel art relaxing?",
+        "answer": "Many people find it so, and a 2026 JMIR Mental Health scoping review found reports of reduced performance anxiety with digital art tools. The same review said the evidence is too limited to call it a treatment."
+      },
+      {
+        "question": "Is a pixel bouquet a good gift for my mom?",
+        "answer": "It can be, especially if she likes retro games or handmade gifts. Send it inside Digital Bouquet ✦ with the Sweet tone, since Build a Bouquet is written for a girlfriend."
+      }
+    ],
+    "coverImageQuery": "pixel art flowers screen retro",
+    "coverImagePrompt": "A crisp pixel art bouquet of a red rose, two pink tulips and white daisies wrapped in kraft paper, shown on a smartphone screen resting on a wooden desk beside a drawing tablet. Bright, clean light, limited retro palette visible on screen, clean negative space at the top for a title, 16:9. No text except a small subtle \"subhsandesh.in\" watermark bottom-right.",
+    "contentMarkdown": "# Pixel Art Flower Bouquet: Grid Sizes, Palettes and a Card to Send\n\nA pixel art flower bouquet is a bunch of flowers built one square at a time on a small grid, usually 32x32 pixels, with 8 to 16 colors. Set three blooms in a triangle, give each one a shadow and a highlight shade, gather dark stems under a wrap, then export at 10x so the squares stay crisp.\n\nThe 16-color [PICO-8 palette on Lospec](https://lospec.com/palette-list/pico-8), downloaded more than 67,000 times as of December 2026, shows how far a tiny palette goes. Below you will find canvas sizes, a palette plan, six drawing steps and the flowers that survive being shrunk to a few squares.\n\nPlan for where the finished piece will be seen. In our September 24, 2026 count, phone screens accounted for 48.3% of every view our shared pages received, and a small bouquet scaled up in whole steps looks clean on that screen.\n\n## What grid size should a pixel art flower bouquet use?\n\nStart with 32x32. It holds three to five readable blooms, which 16x16 cannot, and a beginner can finish it in an evening, which 64x64 rarely allows.\n\nEvery size step multiplies the work. A 32x32 canvas has 1,024 squares, while 64x64 has 4,096, so doubling the width means roughly four times the decisions.\n\n| Canvas | Total pixels | Blooms that read clearly | Colors to plan | Beginner time (our estimate) | Good for |\n|---|---|---|---|---|---|\n| 16x16 | 256 | 1–2 | 4–6 | 20–40 minutes | A single tulip sticker |\n| 32x32 | 1,024 | 3–5 | 8–12 | 1–2 hours | A first bouquet or profile picture |\n| 48x48 | 2,304 | 5–7 | 12–16 | 2–4 hours | Card art with a wrap and ribbon |\n| 64x64 | 4,096 | 7–10 | 16 or more | 4 hours and up | A detailed piece for a small print |\n\nThe pixel totals are plain arithmetic. The bloom counts and times are our editorial estimates for someone new to the craft, not measured figures, so treat them as a starting point.\n\n## How many colors does a pixel bouquet need?\n\nAbout ten. Plan three shades per flower color (shadow, base, highlight), two greens, one outline tone and one background.\n\nA short palette looks deliberate rather than muddy. PICO-8 caps you at 16 colors, from pure black (#000000) through a warm pink (#FF77A8) to a cream (#FFF1E8), and that limit is why so many artists borrow it.\n\nTwo habits keep a small palette lively:\n\n- **Shift the hue, not just the brightness.** Push shadows toward purple and highlights toward yellow, so a red rose does not turn brown in the dark parts.\n- **Outline petals in a darker petal color.** A pure black edge around every bloom flattens the bouquet, so save the darkest tone for the stems and the gaps between flowers.\n\n## How do you draw a pixel art flower bouquet step by step?\n\nWork from big shapes to single squares, with one light source, ideally top-left. The six steps below take a 32x32 canvas from blank to export.\n\n### 1. Block in the silhouette\n\nFill a rough cone with a mid-tone: a wide top for the flowers, narrowing to the wrap at the bottom third. If the shape reads as a bouquet when you squint, the rest will follow.\n\n### 2. Place the focal bloom\n\nPut the largest flower slightly off center, about six to eight squares across. This is usually the rose, because its spiral gives the eye somewhere to land.\n\n### 3. Add supporting flowers in a triangle\n\nSet two smaller blooms below and beside the focal one so the three centers form a triangle. Fill the gaps with tiny filler, such as two-square buds or single white dots.\n\n### 4. Draw stems and the wrap\n\nRun stems one square wide, angling them so they cross at a single tie point. Draw the wrap as a triangle with one fold line, then add a two-square ribbon at the tie.\n\n### 5. Shade from one light source\n\nAdd highlights on the top-left edge of every bloom and shadows on the bottom-right. Keep line steps even (1-1-1 or 2-2-2), because a 1-2-1 run produces jagged edges that pixel artists call jaggies.\n\n### 6. Clean up and export\n\nDelete orphan squares that touch nothing, then export as PNG, never JPEG, which smears hard edges. The [Aseprite exporting guide](https://www.aseprite.org/docs/exporting/) describes a Resize field on the export dialog for this, with 400% as its example for social sites; scale only in whole steps such as 400% or 1000%.\n\n## Which flowers are easiest to draw in pixels?\n\nTulips and daisies, because their shapes survive at five or six squares. Roses take a little longer but anchor the bouquet.\n\nHere is a recipe for each, sized for a 32x32 canvas:\n\n- **Tulip:** a U-shaped cup five squares wide, with a one-square notch in the top edge and a highlight on one side.\n- **Daisy:** white petals in a plus shape around a 2x2 yellow center; add diagonal petals at 48x48.\n- **Rose:** a six-square round blob with a single curl of the shadow shade spiraling inward.\n- **Sunflower:** a ring of yellow around a 4x4 brown center, darker squares on the lower half.\n- **Lavender:** a one-square column alternating two purples, five or six squares tall.\n- **Baby's breath:** scattered single white squares on thin dark twigs, used only as filler.\n\nIf you would rather practice with a pencil first, our [rose drawing prompts for Rose Day](https://subhsandesh.in/blog/rose-day-drawing-ideas) cover the spiral on paper. The same curl, reduced to one row of squares, becomes your pixel rose.\n\n## Which tools can you use to make pixel art?\n\nAny editor with a pencil tool, a grid and nearest-neighbor scaling works. Two are worth naming, one in the browser and one installed.\n\n[Piskel is an open-source editor](https://github.com/piskelapp/piskel) that runs in a web browser and is licensed under Apache 2.0. Its build includes a GIF library, so it can animate a bouquet opening frame by frame.\n\nAseprite is a paid desktop app built for sprites, layers and animation. Phone apps work too, but turn off any smoothing setting so the squares stay sharp.\n\n## Does making pixel art do anything for your mood?\n\nPossibly, though the research is early. A 2026 scoping review in JMIR Mental Health mapped 47 studies of technology-integrated art therapy and found reports of reduced performance-related anxiety and more creative exploration.\n\nThe [JMIR Mental Health review on digital art therapy](https://europepmc.org/article/PMC/PMC13747317) tied those reports to digital features such as editing and layering. It also said the evidence was too limited and varied to establish clinical effectiveness, so treat any calm you feel as a bonus, not a treatment.\n\nPixel art leans hard on those same features. Undo, layers and a grid make each mistake a single square to fix, which lowers the stakes for someone who thinks they cannot draw.\n\n## How do you turn a pixel bouquet into something you can send?\n\nText the PNG for a quick hello, or put it inside a page that gives it a story. Which page fits depends on who is receiving it.\n\n[Digital Bouquet ✦](https://subhsandesh.in/digital-bouquet) lets you hand-arrange an illustrated bouquet of 3 to 15 stems and tuck up to 6 photos between them, so your exported pixel piece can sit there as one of the photos. It adds a letter in an envelope and music; its default tone is romantic, but the tone picker includes a Sweet \"just because\" mode for a friend or a parent.\n\n[Build a Bouquet](https://subhsandesh.in/bouquet-gf) is the choice when you would rather not draw at all. You choose between six and ten stems drawn from a dozen illustrated flower types, switch to black and white if you like, write a card and add an optional password, but it takes no photo uploads and its copy is written for a girlfriend.\n\nPeople do use it: 1,190 Build a Bouquet pages existed as of September 24, 2026. For more styling ideas, see our guides to [aesthetic bouquets you can build online](https://subhsandesh.in/blog/aesthetic-flower-bouquet-online) and [cute bouquet ideas](https://subhsandesh.in/blog/cute-flower-bouquet-online).\n\nWhen a partner's birthday is coming, the [Happy Birthday My Love](https://subhsandesh.in/birthday-gf) page holds up to 8 gallery photos with captions. [Love You Forever](https://subhsandesh.in/love-gf) attaches a separate letter to every gallery photo, up to 10 of them, which suits a series of pixel blooms drawn one per memory. Both are written for a romantic partner.\n\n## When is a pixel bouquet the wrong choice?\n\nWhen the recipient needs something to hold, or when you have ten minutes instead of two hours. A 32x32 file opened at its native size is also about the size of an emoji, so it can disappoint if a mail app does not scale it.\n\nSome occasions call for real flowers: a hospital room, a funeral, a first date. A drawn bouquet says you spent an evening on someone, which is lovely, but it does not fill a vase.\n\nSubhSandesh has limits here too. Neither bouquet page imports a pixel file as the flowers themselves, Build a Bouquet takes no photos, and Digital Bouquet ✦ has no password option.\n\n## Quick checklist before you share\n\nRun through these five points, which take about two minutes:\n\n1. Canvas is 32x32 or 48x48, with three blooms forming a triangle.\n2. Palette has roughly ten colors, with hue-shifted shadows.\n3. Light comes from one side only.\n4. No orphan squares or 1-2-1 jagged steps remain.\n5. Export is PNG at a whole-number scale such as 10x.\n",
+    "readingTime": 7,
+    "structuredData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "@id": "https://subhsandesh.in/blog/pixel-art-flower-bouquet#post",
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Pixel art",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Pixel_art",
+              "https://www.wikidata.org/wiki/Q811179"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Bouquet",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Bouquet",
+              "https://www.wikidata.org/wiki/Q346023"
+            ]
+          }
+        ],
+        "mentions": [
+          {
+            "@type": "Thing",
+            "name": "PICO-8",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/PICO-8",
+              "https://www.wikidata.org/wiki/Q28456260"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Sprite (computer graphics)",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Sprite_(computer_graphics)",
+              "https://www.wikidata.org/wiki/Q1333015"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Palette (computing)",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Palette_(computing)",
+              "https://www.wikidata.org/wiki/Q2357944"
+            ]
+          }
+        ],
+        "citation": [
+          {
+            "@type": "CreativeWork",
+            "name": "PICO-8 Palette (Lospec palette list)",
+            "url": "https://lospec.com/palette-list/pico-8",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Lospec"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Aseprite Docs: Exporting",
+            "url": "https://www.aseprite.org/docs/exporting/",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Aseprite (Igara Studio)"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Piskel: a simple web-based tool for spriting and pixel art (GitHub)",
+            "url": "https://github.com/piskelapp/piskel",
+            "publisher": {
+              "@type": "Organization",
+              "name": "piskelapp / Julian Descottes"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Goldner L, Szyfer Lipinsky A, Salomon-Gimmon M. Technology-Integrated Art Therapy: Scoping Review of Outcomes and Processes (JMIR Mental Health, 2026)",
+            "url": "https://europepmc.org/article/PMC/PMC13747317",
+            "datePublished": "2026-11-09",
+            "publisher": {
+              "@type": "Organization",
+              "name": "JMIR Mental Health, via Europe PMC"
+            }
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "name": "Six steps to draw a pixel art flower bouquet",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Block in the silhouette"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Place the focal bloom"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Add supporting flowers in a triangle"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Draw stems and the wrap"
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "name": "Shade from one light source"
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "name": "Clean up and export"
+          }
+        ]
+      }
+    ]
+  },
+  "batchMeta": {
+    "keyword": "pixel art flower bouquet",
+    "anchorKeyword": "pixel art flower bouquet",
+    "angle": "Wins by being the only pixel art flower bouquet page that teaches the craft (canvas-size table with pixel totals, a ten-color palette plan, six steps and per-flower pixel recipes) and then shows how to export and send the piece, instead of selling AI images or asset packs; grounded in the 48.3% phone-open rate for shared SubhSandesh pages.",
+    "categorySlug": "virtual-bouquets",
+    "templateUrls": [
+      "https://subhsandesh.in/bouquet-gf",
+      "https://subhsandesh.in/digital-bouquet",
+      "https://subhsandesh.in/birthday-gf",
+      "https://subhsandesh.in/love-gf"
+    ],
+    "factsUsed": [
+      "48.3% of shared pages are opened on a phone (27,725 of 57,456 views) — measured 2026-09-24",
+      "#2 page type: digital bouquet (/bouquet-gf) — 1,190 created, 22.9% of all pages — measured 2026-09-24"
+    ],
+    "sources": [
+      {
+        "url": "https://lospec.com/palette-list/pico-8",
+        "stat": "PICO-8 palette page: Number of colors 16; Downloads 67536 (as fetched 2026-12-26); hex values include #000000, #FF77A8, #FFF1E8; PICO-8 described as a virtual console by Lexaloffle Games."
+      },
+      {
+        "url": "https://www.aseprite.org/docs/exporting/",
+        "stat": "File > Export dialog contains a Resize field to save a copy at another scale, e.g. 400% of the original sprite size for social networks; exports .gif or .png sequences."
+      },
+      {
+        "url": "https://github.com/piskelapp/piskel",
+        "stat": "Web-based tool for spriting and pixel art, built in JavaScript/HTML/CSS, licensed under Apache License 2.0; uses gif.js to generate animated GIFs."
+      },
+      {
+        "url": "https://europepmc.org/article/PMC/PMC13747317",
+        "stat": "Scoping review of 47 empirical studies (2016–Aug 2026); qualitative/mixed studies reported reduced performance-related anxiety, agency, emotional expression and creative exploration; digital affordances such as editing and layering associated with iterative meaning-making; evidence too limited and heterogeneous to establish clinical effectiveness. Abstract read.",
+        "publishedDate": "2026-11-09"
+      }
+    ],
+    "serp": {
+      "date": "2026-12-26",
+      "method": "One WebSearch 'pixel art flower bouquet' (US index). SERP is dominated by AI image generators, product/trend posts and asset-pack listings; no step-by-step bouquet tutorial ranks. pixie.haus and fontbundles returned 403, opengameart timed out.",
+      "top10": [
+        "chatgpt.com/ask/images/create-a-flower-in-pixel-art (AI prompt landing page)",
+        "trendhunter.com/trends/8-bit-flower-bouquet (2011 product post)",
+        "easy-peasy.ai simplistic-yellow-flower-bouquet-pixel-art (AI image page)",
+        "yankodesign.com 8-Bit Bouquet vase (2025 product design post)",
+        "easy-peasy.ai vivid-yellow-pixel-art-bouquet (AI image)",
+        "origin.pixie.haus vibrant floral bouquet (AI pixel image; 403)",
+        "icons8.com kit-bouquet (illustration listing)",
+        "easy-peasy.ai pixel-art-yellow-flowers-bouquets (AI image)",
+        "itch.io free flowers pixel-art tag (asset listing)",
+        "opengameart.org pixel-flower-icons (asset pack; timed out)"
+      ],
+      "top5Read": [
+        {
+          "url": "https://chatgpt.com/ask/images/create-a-flower-in-pixel-art/267402523628/",
+          "structure": "Landing page: upload/log in/create; three prompt cards (shape, colors, detail level); sample images",
+          "whyRanks": "Domain authority; exact phrase in alt text",
+          "errors": "No method; sends the reader to generate an image rather than draw; no grid size, palette or export guidance"
+        },
+        {
+          "url": "https://www.trendhunter.com/trends/8-bit-flower-bouquet",
+          "structure": "Short product blurb (Feb 3, 2011) about a ThinkGeek 8-bit bouquet; trend bullets",
+          "whyRanks": "Old exact-match title, strong domain",
+          "errors": "Stale (2011), product no longer central; calls the gift \"cheap\"; nothing on making one"
+        },
+        {
+          "url": "https://easy-peasy.ai/ai-image-generator/images/simplistic-yellow-flower-bouquet-pixel-art-display",
+          "structure": "AI image page with the prompt text and a CTA to generate",
+          "whyRanks": "Programmatic exact-match pages",
+          "errors": "Thin; AI-generated filler description; no technique"
+        },
+        {
+          "url": "https://www.yankodesign.com/2025/08/24/8-bit-bouquet-is-a-pixelated-vase-that-blends-retro-gaming-with-modern-design/",
+          "structure": "Design-news article on Alex Hao’s 8-Bit Bouquet concept vase (25x25 lens grid)",
+          "whyRanks": "Exact-match title, design authority",
+          "errors": "Off-intent for makers: a lens vase, not pixel art; concept render only"
+        },
+        {
+          "url": "https://origin.pixie.haus/pixelart/298350/vibrant-floral-bouquet-folk-art-style",
+          "structure": "AI pixel image page (snippet only; 403 on fetch)",
+          "whyRanks": "Exact-match title",
+          "errors": "Unreadable to fetch; no method in snippet"
+        }
+      ],
+      "tableStakes": [
+        "example images of pixel bouquets",
+        "limited/flat background advice",
+        "retro-game nostalgia framing"
+      ],
+      "gaps": [
+        "no step-by-step method",
+        "no canvas-size guidance with numbers",
+        "no palette plan",
+        "no export/scaling advice (blurry upscales)",
+        "no per-flower pixel recipes",
+        "no way to send the finished piece",
+        "stale 2011 product post ranking"
+      ]
+    },
+    "auditReport": {
+      "passed": [
+        "The post contains at least one claim none of the top 5 pages make",
+        "The angle statement is honestly answerable: \"wins by being the only post that ___\"",
+        "No section closely mirrors a competitor page's structure or framing",
+        "Direct answer in the first 150 words, before any context-setting",
+        "Every H2 section answerable standalone in 2–3 sentences",
+        "Paragraphs 2–3 sentences throughout",
+        "At least one specific number, date, price or named source per H2 section",
+        "One comparison table with real values, 3–5 rows",
+        "FAQ with 8–12 naturally phrased questions",
+        "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
+        "H2s map to the fan-out sub-queries identified in Phase 2",
+        "Target keyword in H1, metaTitle, slug, and first 100 words",
+        "metaTitle 50–60 characters, exact keyword in the first five words (hard cap 70)",
+        "metaTitle differs from the H1, uses one separator, and carries a differentiator no competitor could claim",
+        "No banned booster in metaTitle (Best, Top, Ultimate, Complete Guide, Everything You Need to Know)",
+        "No year-stamp on an evergreen title; no brand suffix; one keyword only",
+        "metaDescription 150–160 characters (hard cap 170)",
+        "metaDescription leads with the answer, carries the keyword near the start and at least one number, and has no CTA cliché",
+        "excerpt under 300 characters",
+        "Exactly one H1; no skipped heading levels",
+        "1,500–1,800 words in contentMarkdown excluding FAQs, no padding",
+        "Slug short, hyphenated, lowercase, no stop words",
+        "Slug is not already taken in Strapi",
+        "3–6 outbound links, all fetched and verified to contain the cited fact",
+        "Every outbound fact passes the \"would it stay without the link\" test",
+        "Zero competitor links",
+        "Wikipedia links: 0–2, entities only",
+        "Every internal link is a real URL from TEMPLATE_LINKS",
+        "At least 2 sources pass the **subject test** — about siblings / ritual / distance / the language / the platform behaviour, not merely about India or the internet",
+        "At least 1 of those is peer-reviewed or scholarly, and open-access",
+        "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
+        "At most 1 generic context statistic (PIB / TRAI / Census / MEA)",
+        "No source URL appears in more than 2 posts in this batch; no domain in more than 3. **One exception: the date/festival reference** (e.g. a panchang for the festival date and muhurat). Every post in a festival batch may verify the same date — that is a fact-check, not a citation, and it has no cap. It only earns a place in `citation` where the post actually states the time; a post that merely mentions the date keeps it out of `sources` and `citation` entirely.",
+        "Any paywalled citation records that only the abstract was read",
+        "No figure, chart, table or substantial passage reproduced from a source",
+        "Sources list with publication dates, omitted where the source publishes none",
+        "At least one section naming a downside, limit, or case where SubhSandesh loses",
+        "keyTakeaways present, 3–5 bullets, each standalone with a number where possible",
+        "structuredData contains no type the renderer already builds, except an @id-matched enrichment block on <canonicalURL>#post",
+        "The enrichment block carries citation mirroring batchMeta.sources one-to-one, plus about and mentions",
+        "Every sameAs in about/mentions verified against the Wikipedia API with its Wikidata QID paired",
+        "An ItemList is present if the body ranks or numbers things, mirroring the H3s in the same order",
+        "No AggregateRating, Review or HowTo anywhere in structuredData",
+        "article.faqs drives the FAQPage the renderer builds, and matches it exactly",
+        "categorySlug matches a real Strapi category slug",
+        "templateUrls all exist in TEMPLATE_LINKS",
+        "Batch JSON validates against references/article-json-schema.md"
+      ],
+      "failed": [
+        {
+          "item": "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
+          "why": "Structural: only 2 facts answer this reader (48.3% phone opens, relevant to export scale; 1,190 Build a Bouquet pages). No first-party data exists on pixel art or image uploads; closes if photo-upload usage per template is measured."
+        },
+        {
+          "item": "At least one table column uses first-party data",
+          "why": "Structural: the canvas-size table is arithmetic plus editorial estimates; no first-party metric applies to canvas sizes."
+        },
+        {
+          "item": "2–4 internal links with descriptive anchor text, placed after value is established",
+          "why": "Structural (owner rule): 4 template links (2 mandatory bouquet pages + 2 related) and 3 /blog/ links exceed 2–4; the batch BRIEF requires both bouquet pages and 2–3 blogLinks, which overrides this item."
+        }
+      ],
+      "honestAssessment": "After Phase 8 review (December 26, 2026), every claim was re-checked against its page: Lospec (16 colors, 67,537 downloads), Aseprite export Resize at 400%, Piskel (browser-based, Apache 2.0, gif.js) and the JMIR scoping review abstract; the 48.3% figure is labelled all-pages and 1,190 as Build a Bouquet only. The SERP has no real tutorial (AI image pages, a 2011 blurb, a concept vase), so canvas arithmetic, a palette plan, six steps and export rules answer what rankers dodge; but chatgpt.com and image galleries hold far more authority, there are no step images, and only 2 first-party facts fit, so any gain will be slow and is not assured."
+    },
+    "generatedAt": "2026-12-26T15:03:14.058Z"
+  }
+}

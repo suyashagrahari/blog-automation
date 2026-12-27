@@ -1,0 +1,358 @@
+{
+  "kind": "blog-automation/batch-blog",
+  "version": 1,
+  "article": {
+    "title": "Slack Happy Birthday Message Lines for Every Channel and Teammate",
+    "slug": "slack-happy-birthday-message",
+    "excerpt": "Thirty original Slack birthday lines sorted by relationship (peer, senior, direct report, work friend) and channel, plus which emoji reactions to use, what US research says about emoji at work, and how to schedule or automate the post.",
+    "metaTitle": "Slack Happy Birthday Message: 30 Lines by Channel and Role",
+    "metaDescription": "Slack happy birthday message lines for coworkers, bosses, reports and work friends: 30 originals, which channel to post in, safe emoji and how to schedule.",
+    "keywords": "slack happy birthday message, slack birthday message for coworker, birthday message slack channel, slack birthday emoji, slack birthday bot",
+    "canonicalURL": "https://subhsandesh.in/blog/slack-happy-birthday-message",
+    "ogType": "article",
+    "tags": [
+      "birthday",
+      "slack",
+      "workplace",
+      "birthday messages",
+      "emoji"
+    ],
+    "keyTakeaways": [
+      "Open with the @mention, name one specific thing about the person and keep it under 30 words.",
+      "Post in the team channel before 10 a.m. in the birthday person's time zone, or DM anyone private or senior.",
+      "In a 2023 JAMA Network Open study of a US hospital's chat, 61% of emoji expressed feeling with no sign they caused confusion.",
+      "Use emoji freely with peers and sparingly upward; a 2026 JAMIA Open study found hierarchy makes people more cautious.",
+      "Schedule one-off posts with Slack's schedule icon; switch to a birthday bot with an opt-out command at about 15 people."
+    ],
+    "faqs": [
+      {
+        "question": "How do I wish someone happy birthday on Slack?",
+        "answer": "Post in your team channel starting with their @mention, add one specific line and one or two emoji. If a birthday post already exists, reply in its thread instead."
+      },
+      {
+        "question": "Is it unprofessional to use emoji in a birthday message at work?",
+        "answer": "Not among peers. Keep it to one emoji or none when writing to someone much more senior."
+      },
+      {
+        "question": "What time should I post a Slack birthday message?",
+        "answer": "Before 10 a.m. in the birthday person's own time zone. Scheduling the message handles that if you work in a different zone."
+      },
+      {
+        "question": "Should I reply in the thread or post a new message?",
+        "answer": "Reply in the thread under the first birthday post. Separate posts from 15 people bury the channel's actual work."
+      },
+      {
+        "question": "What is a short Slack birthday message for a coworker?",
+        "answer": "Something like \"@Name happy birthday! Hope today has fewer meetings and more cake than usual.\" Add a specific detail if you have one."
+      },
+      {
+        "question": "Can a Slack bot post birthday messages automatically?",
+        "answer": "Yes. Birthday bots in the Slack Marketplace collect dates, post on the day and handle weekends; pick one that lets people opt out themselves."
+      },
+      {
+        "question": "What should I write to my boss on Slack for their birthday?",
+        "answer": "A short thank-you tied to something real, such as support on a deadline. Skip jokes and keep emoji to one."
+      },
+      {
+        "question": "Is it okay to DM a birthday wish instead of posting publicly?",
+        "answer": "Yes, and it is the better choice for private people or anyone who has said they dislike attention. A DM also allows inside jokes."
+      },
+      {
+        "question": "Which emoji should I react with on a birthday post?",
+        "answer": "The tada, birthday cake, partying face, balloon and cake emoji are the safe set. A reaction is enough once the thread already has many replies."
+      },
+      {
+        "question": "Should birthday jokes mention age?",
+        "answer": "No. Age jokes are the most common way a work birthday post turns awkward, so keep the humor about work."
+      }
+    ],
+    "coverImageQuery": "laptop chat app birthday emoji desk",
+    "coverImagePrompt": "A laptop on a tidy desk showing a generic team chat window filled with colorful birthday emoji reactions under a single message, a cupcake with one candle beside the laptop. Bright, modern office light, shallow depth of field, photorealistic, 16:9, with clean space at the top for a title. No readable brand logos and no text except a small subtle \"subhsandesh.in\" watermark bottom-right.",
+    "contentMarkdown": "# Slack Happy Birthday Message Lines for Every Channel and Teammate\n\nA good Slack happy birthday message is one or two lines that @mention the person, name one specific thing about them, and use one or two emoji. Post it in the team channel before 10 a.m. in their time zone, or send a DM if they keep birthdays private.\n\nEmoji are rarely a professionalism problem among peers. In a 2023 JAMA Network Open study of a US hospital's clinical chat, 61% of emoji conveyed the sender's feelings, with no sign they caused confusion.\n\nPhones shape the format, too: phones carried 48.3% of the views on our own pages as of September 24, 2026, so lead with the words that fit a lock-screen preview. Below are 30 copy-ready lines sorted by relationship and channel, a guide to reactions, and how to schedule or automate the post.\n\n## What makes a Slack birthday message work?\n\nSpecific, short and tagged. The @mention sends the person a notification, the specific detail proves you wrote it yourself, and keeping it under 30 words means it reads well in a busy channel.\n\nThree formatting habits help:\n\n- Start with the @mention so the notification preview shows their name first.\n- Put the emoji at the end, not between words, so screen readers read the sentence cleanly.\n- Reply in the thread under the first birthday post instead of starting a new one, which keeps the channel readable.\n\nFront-load the wish, because a phone notification preview can cut a long message short. If the first line works on its own, the rest is a bonus.\n\n## Which Slack channel should the birthday message go in?\n\nUse the team channel for most people, a thread for replies, and a DM for anyone private or senior. The table compares the four options.\n\n| Where | Who sees it | Best for | Emoji level |\n|---|---|---|---|\n| Team channel post | Whole team (5–50 people) | Peers who like attention | 1–3 emoji |\n| Thread reply | People who open the thread | Everyone after the first post | 1 emoji or a reaction |\n| Direct message | Only the person | Close friends, private people | Any |\n| Company-wide channel | Hundreds | Milestones, if the person agrees | 1 emoji |\n\nDefault to the smallest audience that still feels like a celebration. A birthday post in a 900-person general channel can feel more like an announcement than a wish.\n\n## Slack birthday messages for a coworker in the team channel\n\nThese work for peers you work with every week. Swap the details in brackets for something true.\n\n- \"@Name happy birthday! The team is better with your [spreadsheet wizardry] in it 🎂\"\n- \"Happy birthday @Name. Thanks for always being the one who answers the 4:58 p.m. question 🎉\"\n- \"@Name another lap around the sun, and somehow you still remember everyone's coffee order. Have a great one 🥳\"\n- \"Birthday shout-out to @Name, who made [the launch] feel calm when it absolutely was not 🎈\"\n- \"@Name happy birthday! Hope today has fewer meetings and more cake than usual 🍰\"\n- \"It's @Name's birthday, so please send your best GIFs below 👇🎉\"\n- \"Happy birthday @Name. Your code reviews are kind, fast and correct, which is rarer than you think 🎂\"\n- \"@Name wishing you a quiet inbox and a loud celebration tonight 🥳\"\n- \"Happy birthday to the person who names every file properly. We see you, @Name 🎉\"\n- \"@Name hope this year brings you the long weekend you keep talking about 🌴\"\n\nFor lines that also work outside Slack, our list of [birthday wishes for a colleague](https://subhsandesh.in/blog/birthday-wishes-for-colleague) groups messages by how close you are. Borrow from it when a teammate deserves more than one line.\n\n## Slack birthday messages for your manager or someone senior\n\nKeep these warm but plain, with one emoji at most. A thread reply often lands better than a new post for someone senior.\n\n- \"Happy birthday @Name. Thanks for backing the team on [the Q3 deadline].\"\n- \"@Name happy birthday, and thank you for always making time for questions 🎂\"\n- \"Wishing you a great birthday, @Name. Hope you actually take the afternoon off.\"\n- \"Happy birthday @Name. Working with you this year has taught me a lot about [running clean meetings].\"\n- \"@Name hope your birthday is relaxing, with zero status updates 🎉\"\n\nOur guide to [birthday wishes for a senior](https://subhsandesh.in/blog/birthday-wishes-for-senior) has longer versions for a card or email. In Slack itself, two lines is the ceiling for someone senior.\n\n## Slack birthday messages from a manager to a direct report\n\nA manager's message should credit something real. Generic praise from a boss reads as automated.\n\n- \"Happy birthday @Name. Your work on [the onboarding docs] saved every new hire hours this year 🎉\"\n- \"@Name happy birthday! Please log off early today, that's an order 🎂\"\n- \"Happy birthday @Name. I'm glad you're on this team, and I don't say that enough.\"\n- \"@Name hope today is all yours. Nothing on your plate can't wait until tomorrow 🎈\"\n- \"Happy birthday @Name. Thanks for being the steady one when plans change at 5 p.m.\"\n\n## Birthday DMs for a close work friend\n\nDMs allow more personality, inside jokes and as many emoji as the friendship supports. Still keep it to what you would be fine seeing screenshotted, since a work DM lives on a company account.\n\n- \"HAPPY BIRTHDAY. Lunch is on me, and yes, the good place 🎂🎂🎂\"\n- \"Another year of you being the only reason I survive Mondays. Happy birthday 🥳\"\n- \"Happy birthday! I put a 15-minute 'cake' block on your calendar, accept it 🍰\"\n- \"You're officially a year wiser, so I'm forwarding you all my hard questions now. Happy birthday 🎉\"\n- \"Happy birthday to my favorite person to complain about the printer with 🖨️💛\"\n\n## Funny Slack birthday messages that stay safe at work\n\nHumor works when it is about work, not about age, looks or personal life. Age jokes are the easiest way to make a birthday post uncomfortable.\n\n- \"@Name happy birthday! Per company policy, today you may reply 'per my last message' with zero consequences 🎉\"\n- \"Happy birthday @Name. Your gift is that I will not schedule a meeting with you today 🎁\"\n- \"@Name birthday status: out of office, emotionally 🌴\"\n- \"Reminder: @Name's birthday is not a valid reason to skip standup. Unless they want it to be 🎂\"\n- \"Happy birthday @Name! The Wi-Fi promised to behave for you today 📶\"\n\n## Which emoji reactions work for a Slack birthday post?\n\nThe safe five are 🎉 `:tada:`, 🎂 `:birthday:`, 🥳 `:partying_face:`, 🎈 `:balloon:` and 🍰 `:cake:`. A reaction is the right response when you have nothing to add beyond the first few replies.\n\nContext decides the rest. A 2026 focus-group study of 29 clinicians in JAMIA Open found emoji were seen as more acceptable among peers with established relationships, while power hierarchies and sensitive contexts made people more cautious ([Halverson et al., 2026](https://europepmc.org/article/PMC/PMC13441171)). In practice: emoji freely with peers, sparingly upward.\n\nThe earlier finding is reassuring for teams worried about looking unprofessional. In 1,319 sampled threads from a Midwestern US hospital's secure texting system, 7% contained an emoji, 61% of those expressed feeling and 32% opened, kept going or closed a conversation, with no sign they caused confusion ([Halverson et al., 2023](https://europepmc.org/article/PMC/PMC10265294)). Both studies are about clinicians, so read them as a direction for workplace chat, not a rule for every company.\n\n## How do you schedule or automate Slack birthday messages?\n\nSchedule one-off messages yourself and use a bot only when you have 15 or more people. In Slack, type the message, then click the schedule icon next to send on desktop, or tap and hold the paper-plane icon on mobile ([Slack Help Center](https://slack.com/help/articles/1500012915082-Schedule-messages-to-send-later)).\n\nScheduled posts solve time zones. Set it for 9 a.m. in the birthday person's zone, which is 6 a.m. Pacific if they work in New York.\n\nFor larger teams, the birthday bots listed in the Slack Marketplace typically handle five jobs: collecting dates, posting on the day, moving weekend birthdays to Friday or Monday, grouping same-day birthdays, and letting anyone opt out. Check that the opt-out is a command anyone can run without asking HR.\n\nAutomated posts are a floor, not the whole celebration. Reply in the bot's thread with a line of your own; otherwise the post reads like a calendar alert.\n\n## Can you send a birthday page through Slack?\n\nYes, any link pastes into Slack and unfurls as a preview, but be careful which page you choose for a coworker. The birthday pages we make were designed with sweethearts and best friends as the audience, never coworkers.\n\nFor a peer who is also a real friend, [Happy Birthday](https://subhsandesh.in/happy-birthday) has a \"My bestie\" setting and playful scenes: a gift to unwrap, candles to light and blow out, a cake to cut. [Digital Bouquet ✦](https://subhsandesh.in/digital-bouquet) can be set to its Sweet tone, meant for \"just because\" flowers, with a line per flower, so each flower could carry a note from one teammate.\n\nKeep the others out of work Slack. [Happy Birthday My Love](https://subhsandesh.in/birthday-gf), [Birthday Surprise ✦ Premium](https://subhsandesh.in/birthday-premium) and [Build a Bouquet](https://subhsandesh.in/bouquet-gf) all use romantic wording, which belongs with your partner, not in #general. If you do make one for someone in your personal life, a page earns an average of 11.1 views (September 24, 2026), so expect it to be reopened later.\n\n## When should a birthday message skip the public channel?\n\nSkip the channel when the person has opted out, is on leave for a hard reason, or has had a loss recently. A private one-line DM is enough in any of those cases, or nothing at all.\n\nAlso skip it when a bot already posted and the thread has 20 replies. A reaction says the same thing without adding notification noise.\n\n## Sources\n\n- Halverson, C.M.E., Donnelly, C.E., Weiner, M. and Lee, J.L. (June 1, 2023). \"Content Analysis of Emoji and Emoticon Use in Clinical Texting Systems.\" JAMA Network Open. Abstract read via Europe PMC.\n- Halverson, C.M.E., Echols, H., Kang, L., Vershaw, S. and Lee, J.L. (August 5, 2026). \"Emoji in clinical messaging: results of a focus group study.\" JAMIA Open. Abstract read via Europe PMC.\n- Slack Help Center. \"Send, schedule and draft messages.\" Read December 26, 2026.\n",
+    "readingTime": 7,
+    "structuredData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "@id": "https://subhsandesh.in/blog/slack-happy-birthday-message#post",
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Slack (software)",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Slack_(software)",
+              "https://www.wikidata.org/wiki/Q17130715"
+            ]
+          }
+        ],
+        "mentions": [
+          {
+            "@type": "Thing",
+            "name": "Emoji",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Emoji",
+              "https://www.wikidata.org/wiki/Q1049294"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Birthday",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Birthday",
+              "https://www.wikidata.org/wiki/Q47223"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Remote work",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Remote_work",
+              "https://www.wikidata.org/wiki/Q1135326"
+            ]
+          }
+        ],
+        "citation": [
+          {
+            "@type": "CreativeWork",
+            "name": "Content Analysis of Emoji and Emoticon Use in Clinical Texting Systems",
+            "url": "https://europepmc.org/article/PMC/PMC10265294",
+            "datePublished": "2023-06-01",
+            "publisher": {
+              "@type": "Organization",
+              "name": "JAMA Network Open"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Emoji in clinical messaging: results of a focus group study",
+            "url": "https://europepmc.org/article/PMC/PMC13441171",
+            "datePublished": "2026-08-05",
+            "publisher": {
+              "@type": "Organization",
+              "name": "JAMIA Open"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Send, schedule and draft messages",
+            "url": "https://slack.com/help/articles/1500012915082-Schedule-messages-to-send-later",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Slack Help Center"
+            }
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "@id": "https://subhsandesh.in/blog/slack-happy-birthday-message#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How do I wish someone happy birthday on Slack?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Post in your team channel starting with their @mention, add one specific line and one or two emoji. If a birthday post already exists, reply in its thread instead."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is it unprofessional to use emoji in a birthday message at work?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Not among peers. Keep it to one emoji or none when writing to someone much more senior."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What time should I post a Slack birthday message?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Before 10 a.m. in the birthday person's own time zone. Scheduling the message handles that if you work in a different zone."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Should I reply in the thread or post a new message?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Reply in the thread under the first birthday post. Separate posts from 15 people bury the channel's actual work."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is a short Slack birthday message for a coworker?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Something like \"@Name happy birthday! Hope today has fewer meetings and more cake than usual.\" Add a specific detail if you have one."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can a Slack bot post birthday messages automatically?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Birthday bots in the Slack Marketplace collect dates, post on the day and handle weekends; pick one that lets people opt out themselves."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What should I write to my boss on Slack for their birthday?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A short thank-you tied to something real, such as support on a deadline. Skip jokes and keep emoji to one."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is it okay to DM a birthday wish instead of posting publicly?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, and it is the better choice for private people or anyone who has said they dislike attention. A DM also allows inside jokes."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which emoji should I react with on a birthday post?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The tada, birthday cake, partying face, balloon and cake emoji are the safe set. A reaction is enough once the thread already has many replies."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Should birthday jokes mention age?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Age jokes are the most common way a work birthday post turns awkward, so keep the humor about work."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "batchMeta": {
+    "keyword": "slack happy birthday message",
+    "angle": "This post wins by being the only result for this keyword that actually supplies original Slack birthday lines sorted by relationship and channel (the top 10 are all bots and automation templates), backed by two US studies on emoji in workplace chat, using SubhSandesh's 48.3% phone-view share to justify lock-screen-first wording.",
+    "categorySlug": "milestone-birthdays",
+    "templateUrls": [
+      "https://subhsandesh.in/birthday-gf",
+      "https://subhsandesh.in/happy-birthday",
+      "https://subhsandesh.in/birthday-premium",
+      "https://subhsandesh.in/bouquet-gf",
+      "https://subhsandesh.in/digital-bouquet"
+    ],
+    "factsUsed": [
+      "48.3% of shared pages are opened on a phone (27,725 of 57,456 views) — measured 2026-09-24",
+      "Average views per created page: 11.1 — measured 2026-09-24"
+    ],
+    "sources": [
+      {
+        "url": "https://europepmc.org/article/PMC/PMC10265294",
+        "stat": "Of 1,319 sampled threads (80 hospitalists, Midwestern US hospital, July 2020–March 2021), 7% contained an emoji/emoticon; 61% functioned emotively, 32% opened, maintained or closed communication; no evidence they caused confusion or were seen as inappropriate (abstract read).",
+        "publishedDate": "2023-06-01"
+      },
+      {
+        "url": "https://europepmc.org/article/PMC/PMC13441171",
+        "stat": "Focus groups with 29 clinicians: emoji seen as clarifying tone and building rapport; appropriateness depended on power hierarchies and familiarity; more acceptable among peers with established relationships (abstract read).",
+        "publishedDate": "2026-08-05"
+      },
+      {
+        "url": "https://slack.com/help/articles/1500012915082-Schedule-messages-to-send-later",
+        "stat": "Desktop: click the schedule icon next to the send icon; mobile: tap and hold the paper-plane icon to schedule."
+      }
+    ],
+    "serp": {
+      "searchedOn": "2026-12-26",
+      "index": "US (WebSearch, standard)",
+      "top10": [
+        "coda.io automated birthday and anniversary Slack posts (doc)",
+        "slack.com/marketplace Confetti Bot",
+        "ifttt.com applet: annual birthday message on Slack",
+        "api.slack.com/marketplace Billy the birthday bot",
+        "zapier.com template: personalized birthday messages and gifts in Slack",
+        "slack.com/marketplace Billy the birthday bot (duplicate)",
+        "makerpad.zapier.com automated birthday messages",
+        "zapier.com GoCo integration",
+        "zapier.com/de GoCo integration (German duplicate)",
+        "linen-slack.kedro.org 'happy birthday' thread"
+      ],
+      "weakResults": "The entire top 10 is automation tooling; none supplies message wording beyond 'Happy birthday, @name! 🎉'. Billy appears twice (api.slack.com and slack.com), Zapier's GoCo page appears in English and German, and a random open-source community Slack thread ranks.",
+      "top5Read": [
+        "coda.io (one template line, Coda automation at 8 a.m. Pacific)",
+        "Confetti Bot marketplace page (features: weekend handling, grouping, /confetti optout)",
+        "Billy marketplace page (opt-out, weekend handling, date collection)",
+        "zapier.com template (thin, one paragraph)",
+        "dev.to tutorial (build a bot with bolt + Notion; random wishes list)"
+      ]
+    },
+    "auditReport": {
+      "passed": [
+        "The post contains at least one claim none of the top 5 pages make",
+        "The angle statement is honestly answerable: \"wins by being the only post that ___\"",
+        "No section closely mirrors a competitor page's structure or framing",
+        "Direct answer in the first 150 words, before any context-setting",
+        "Every H2 section answerable standalone in 2–3 sentences",
+        "Paragraphs 2–3 sentences throughout",
+        "At least one specific number, date, price or named source per H2 section",
+        "One comparison table with real values, 3–5 rows",
+        "FAQ with 8–12 naturally phrased questions",
+        "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
+        "H2s map to the fan-out sub-queries identified in Phase 2",
+        "Target keyword in H1, metaTitle, slug, and first 100 words",
+        "metaTitle 50–60 characters, exact keyword in the first five words (hard cap 70)",
+        "metaTitle differs from the H1, uses one separator, and carries a differentiator no competitor could claim",
+        "No banned booster in metaTitle (Best, Top, Ultimate, Complete Guide, Everything You Need to Know)",
+        "No year-stamp on an evergreen title; no brand suffix; one keyword only",
+        "metaDescription 150–160 characters (hard cap 170)",
+        "metaDescription leads with the answer, carries the keyword near the start and at least one number, and has no CTA cliché",
+        "excerpt under 300 characters",
+        "Exactly one H1; no skipped heading levels",
+        "1,500–1,800 words in contentMarkdown excluding FAQs, no padding",
+        "Slug short, hyphenated, lowercase, no stop words",
+        "Slug is not already taken in Strapi",
+        "3–6 outbound links, all fetched and verified to contain the cited fact",
+        "Every outbound fact passes the \"would it stay without the link\" test",
+        "Zero competitor links",
+        "Wikipedia links: 0–2, entities only",
+        "Every internal link is a real URL from TEMPLATE_LINKS",
+        "At least 2 sources pass the **subject test** — about siblings / ritual / distance / the language / the platform behaviour, not merely about India or the internet",
+        "At least 1 of those is peer-reviewed or scholarly, and open-access",
+        "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
+        "At most 1 generic context statistic (PIB / TRAI / Census / MEA)",
+        "No source URL appears in more than 2 posts in this batch; no domain in more than 3. **One exception: the date/festival reference** (e.g. a panchang for the festival date and muhurat). Every post in a festival batch may verify the same date — that is a fact-check, not a citation, and it has no cap. It only earns a place in `citation` where the post actually states the time; a post that merely mentions the date keeps it out of `sources` and `citation` entirely.",
+        "Any paywalled citation records that only the abstract was read",
+        "No figure, chart, table or substantial passage reproduced from a source",
+        "Sources list with publication dates, omitted where the source publishes none",
+        "At least one section naming a downside, limit, or case where SubhSandesh loses",
+        "keyTakeaways present, 3–5 bullets, each standalone with a number where possible",
+        "structuredData contains no type the renderer already builds, except an @id-matched enrichment block on <canonicalURL>#post",
+        "The enrichment block carries citation mirroring batchMeta.sources one-to-one, plus about and mentions",
+        "Every sameAs in about/mentions verified against the Wikipedia API with its Wikidata QID paired",
+        "An ItemList is present if the body ranks or numbers things, mirroring the H3s in the same order",
+        "No AggregateRating, Review or HowTo anywhere in structuredData",
+        "article.faqs drives the FAQPage the renderer builds, and matches it exactly",
+        "categorySlug matches a real Strapi category slug",
+        "templateUrls all exist in TEMPLATE_LINKS",
+        "Batch JSON validates against references/article-json-schema.md"
+      ],
+      "failed": [
+        {
+          "item": "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
+          "why": "Only 2 facts.md lines answer a Slack wording reader (phone-view share, average views); partner-page and bouquet counts do not, and the 90.9% completion rate says nothing about Slack posts. The second fact sits in the template section, not the first 150 words. Structural; re-check if facts.md gains workplace or link-sharing-channel data."
+        },
+        {
+          "item": "At least one table column uses first-party data",
+          "why": "SubhSandesh does not measure Slack posts, so no channel-comparison column can carry its data. Structural."
+        },
+        {
+          "item": "2–4 internal links with descriptive anchor text, placed after value is established",
+          "why": "Owner rule requires all 5 birthday/bouquet templates linked once each plus 2 blog links, so the body carries 7 internal links, above the checklist's 2–4. Structural by design; closes only if the owner rule changes."
+        }
+      ],
+      "honestAssessment": "The top 10 is all bots and automation templates, so this is the only result that answers what to write: 30 original lines by relationship and channel, a channel table and two cited studies on emoji at work. Both studies are of clinicians and were read as abstracts, so the emoji advice is a direction, not a rule. Slack Marketplace and Zapier pages carry far more authority, and Google may keep reading the intent as a tool search."
+    },
+    "generatedAt": "2026-12-26T10:45:37.830Z"
+  }
+}
