@@ -54,3 +54,50 @@ User request 2026-12-31: research 600 India wedding keywords (all religions/regi
   writer b2-G = a89e3d012745bf533
 - rev b1-J done. ALL 50 b1 reviewed. launching writer b2-H; running b1 sweep.
   writer b2-H = a38a50b223d05eda2
+- b2-F done (26-30). rev b2-F launching.
+  rev b2-F = aa0f9fc86e5e3d8a0
+- b2-E done (21-25; Gupte 1911 Prabhu source). rev b2-E launching.
+  rev b2-E = aa55418e1bc07be5d
+- b2-C done (11-15). rev b2-C launching; writer b2-I launching (slot).
+  rev b2-C = a95cb81a9e67705f0 (b2-I NOT launched: 6 running; returned to queue)
+- b2-G done (31-35). rev b2-G launching.
+  rev b2-G = ab8d8196210425d4e
+- b2-D done (16-20). rev b2-D launching.
+  rev b2-D = a5c96c8d5966c36c8
+- b2-H done (36-40). PLAN FIX: marathi template removed from mandatory on non-Marathi b2 rows (11,12,14-19,29-46,49,50); BRIEF note added; reviewers C,D,F,G messaged; rev b2-H launching.
+  rev b2-H = ad0fc846f9b766ba8
+- rev b2-E done (Gupte quotes/pages verified, 'among Prabhus in 1911' framing; 'most guests' → about half). Gupte cited in 5 posts, different pages (archive.org exempt) — note in REPORT. launching writer b2-I.
+  writer b2-I = a45515cf558398458
+- rev b2-C done (marathi link removed rows 11,12,14,15; akshata date moved to a real window; voice-note claim fixed). launching writer b2-J.
+  writer b2-J = a11a32f2d7f5f46cb
+- rev b2-G done (marathi link removed 31-35; Royal = sandstone gateway w/ jaali per spec; Census/Gold exact). launching writer b3-A.
+  writer b3-A = ad35f93358dedb5e2
+- rev b2-H done (marathi link removed 36-40; ₹259 removed; Pantano abstract exact). launching writer b3-B.
+  writer b3-B = a164737be713ef484
+- rev b2-F done (kelvan Palghar paper → Gupte p.11; reception now SMA s.12(2) + Maharashtra Reg Act s.6; rituals order sourced Gupte pp.15-16; marathi link removed 29,30). Gupte now 7 b2 posts (different pages, archive.org exempt) — REPORT note. launching writer b3-C.
+  writer b3-C = add17274a07c4418f
+- rev b2-D done (marathi link removed 16-19; Raj cut from sagai → Pandya 2015; Speed Post ₹47 corrected; 4 pheras + saptapadi distinct; thalassemia caste freqs dropped). launching writer b3-D.
+  writer b3-D = aaeb6c24e3c227caa
+- b3-A done (1-5 Odia/Nepali). rev b3-A launching.
+  rev b3-A = a08369aff35687273
+- b2-I done (41-45). rev b2-I launching.
+  rev b2-I = a8e30772209449883
+- b3-C done (11-15). rev b3-C launching.
+  rev b3-C = ac4b09286778e75b9
+- b3-B done (6-10 dates/video). rev b3-B launching.
+  rev b3-B = adb77c51d5dbf8149
+- b3-D done (16-20). rev b3-D launching.
+  rev b3-D = aae15c9539fb476df
+- rev b3-A done (PRS bill not 'official'; Sukhili fix; Odisha IGR Form V added as 3rd source). launching writer b3-E.
+  writer b3-E = accfaa68a19c9ab55
+- rev b2-I done (Speed Post ₹19 local/₹47 other per PIB; Mäder 27 interviews; Garlough/UNESCO exact; kankotri labelled common usage). launching writer b3-F.
+  writer b3-F = acd9ce17dfdf266b2
+- b2-J done (46-50). ALL 50 b2 written. rev b2-J launching.
+  rev b2-J = adee74e957e57af95
+- rev b3-C done (YouTube Unlisted exact; 3 template-spec errors fixed in bhojpuri; Glotto claim narrowed; Bihar Museum Kohbar added). PMC8519446 used in b2 mameru + b3 bihari card (cross-batch, different points). launching writer b3-G.
+  writer b3-G = ac78856ae543ec0ab
+- rev b3-D done (Gaenszle paraphrase fixed; 700-char limit corrected — lesson 14 added to remaining tasks). launching writer b3-H.
+  writer b3-H = a87832acb86c593cf
+- rev b3-B done (Drik in top10 for odia/bengali dates → rebuilt on PanchangBodh; pre-dawn 10→2; devuthani re-angled w/ Crooke 1896). panchangbodh at cap in b3. launching writer b3-I.
+  writer b3-I = afd83fba3f0e6d103
+- rev b2-J done. ALL 50 b2 reviewed. launching writer b3-J; b2 sweep.
