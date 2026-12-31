@@ -1,0 +1,279 @@
+{
+  "kind": "blog-automation/batch-blog",
+  "version": 1,
+  "article": {
+    "title": "Assamese Wedding Invitation Video: Biya Naam, Assamese Letters and a One-Tap Link",
+    "slug": "assamese-wedding-invitation-video",
+    "excerpt": "Plan an Assamese wedding invitation video: five frames under a minute, a family-recorded biya naam as the soundtrack, the sorai with pan-tamul as the opening shot, the Assamese letters ৰ and ৱ that editing apps swap, and original Roman Assamese lines.",
+    "metaTitle": "Assamese Wedding Invitation Video: Biya Naam and ৰ Checks",
+    "metaDescription": "An Assamese wedding invitation video runs 45–60 seconds: five frames, a family biya naam recording, Roman Assamese lines and the 4 letters editing apps swap.",
+    "keywords": "assamese wedding invitation video, assamese biya invitation video, biya nimontron video, assamese e invite, assamese wedding video invite whatsapp, biya naam invitation video",
+    "canonicalURL": "https://subhsandesh.in/blog/assamese-wedding-invitation-video",
+    "ogType": "article",
+    "tags": [
+      "assamese wedding",
+      "wedding invitation video",
+      "biya",
+      "e-invite",
+      "india"
+    ],
+    "keyTakeaways": [
+      "An Assamese wedding invitation video works best as five frames of 10 to 12 seconds, with no more than 12 words on screen at a time.",
+      "Record your own family singing biya naam, upload it to YouTube as unlisted and paste it as the page's song link; no SubhSandesh template accepts an MP3.",
+      "Assamese needs ৰ (U+09F0) and ৱ (U+09F1); a Bengali keyboard swaps in র (U+09B0), a spelling mistake elders spot at once.",
+      "A 2023 cancer-research commentary in the South Asian Journal of Cancer notes, in passing, that pan-tamul on a sorai is a longstanding Assamese welcome with a prominent place in marriage ceremonies.",
+      "48.3% of SubhSandesh views come from phones, so test Assamese text and the embedded film on a phone before sharing."
+    ],
+    "faqs": [
+      {
+        "question": "How many frames fit in an Assamese invitation clip under a minute?",
+        "answer": "Five. At 10 to 12 seconds each, they cover the welcome, the couple, the families, the functions and the reply link in 50 to 60 seconds."
+      },
+      {
+        "question": "Can I use a biya naam song from YouTube?",
+        "answer": "Use your own family's recording if you can. Upload it to YouTube as an unlisted video and paste that link as the page's song, so the voices are yours and nobody else's recording is borrowed."
+      },
+      {
+        "question": "If I type ৰ into the invitation box, will it display?",
+        "answer": "Yes. The page shows the characters you type unchanged, ৰ (U+09F0) included. Only the template's own labels are limited to English or Hindi, so preview it on a phone first."
+      },
+      {
+        "question": "Why does my video show র instead of ৰ?",
+        "answer": "Your keyboard or app is set to Bengali. Assamese ra is a separate character, U+09F0, so switch to an Assamese keyboard or a font that supports it."
+      },
+      {
+        "question": "Where do guests send their headcount after watching?",
+        "answer": "On the wedding page around the film. Guests answer yes, maybe or no for each function and add how many are coming, and the couple sees the replies by email and on a dashboard; a forwarded video file collects nothing."
+      },
+      {
+        "question": "Can the page greet each Assamese household by name?",
+        "answer": "Yes. After publishing, create a ?to=Name link per household and the page opens with that name. Each link is typed separately; no list can be imported."
+      },
+      {
+        "question": "Should juron and tel diya appear in the clip?",
+        "answer": "Only if your families hold them. Juron, tel diya, the biya and a reception are common, each with date and time, but customs differ between families and districts, so confirm with elders first."
+      },
+      {
+        "question": "Can guests keep a still image of the invitation?",
+        "answer": "Only on two pages. Guests of the reception page or the Animated Shaadi Card can keep a PNG of the invite, 1080×1350 pixels; the three main wedding pages offer no image, PDF or print file."
+      },
+      {
+        "question": "Who should be invited in person rather than by link?",
+        "answer": "Grandparents, your family priest and any elder who would expect you at the door. The link suits the wider circle of relatives and friends, especially those outside Assam."
+      },
+      {
+        "question": "Can I keep the video private?",
+        "answer": "Yes. Upload the film as unlisted on YouTube and set an optional password on the wedding page, so only people with the link and password can watch."
+      }
+    ],
+    "coverImageQuery": "assamese wedding sorai betel welcome",
+    "coverImagePrompt": "A warm, photorealistic close-up of a brass sorai plate holding betel leaves and areca nut on a white-and-red gamosa, with an Assamese bride in a golden mekhela chador softly out of focus behind it. Soft morning light through a window, calm festive mood, clean negative space at the top for a title, 16:9. No readable text except a small subtle \"subhsandesh.in\" watermark bottom-right.",
+    "contentMarkdown": "# Assamese Wedding Invitation Video: Biya Naam, Assamese Letters and a One-Tap Link\n\nAn Assamese wedding invitation video is a 45 to 60 second clip that names the couple, both families and every function, ideally carrying a family recording of biya naam and a link guests can reply on. [Census 2011](https://censusindia.gov.in/nada/index.php/catalog/42458/download/46089/C-16_25062018.pdf) counted 1,53,11,351 Assamese speakers in India, many with relatives in Delhi, Bengaluru or overseas.\n\nPhones decide how this clip is seen. Across SubhSandesh, 27,725 of 57,456 recorded views (48.3%, counted on 24 September 2026) came from a phone, and 2,000 of 5,199 page makers (38.5%) set a password before sending, which matters when a clip shows the bride at home.\n\nBelow you will find what sets an Assamese clip apart, how to use biya naam without borrowing a stranger's recording, the four letters to check in editing apps, frame-by-frame text, original lines in Roman Assamese, and the cases where paper still wins. Template details reflect the pages as they work in December 2026.\n\n## What makes an Assamese invitation video different?\n\nThree things separate it from a generic wedding reel: the sound, the welcome and the script. The sound is biya naam, the wedding songs that women in many Assamese families sing through the rituals; the welcome is the sorai with pan-tamul; the script is Assamese, which shares a Unicode block with Bengali but not every letter.\n\nThe welcome has a documented meaning. A 2023 cancer-research commentary in the *South Asian Journal of Cancer*, by the oncologist Amol Patel and colleagues, notes in passing that in Assam it is \"a longstanding tradition to offer pan-tamul\" to guests, served on a brass plate with stands called a sorai or batha, and that it holds \"a prominent place during religious and marriage ceremonies\" ([Patel et al., 2023](https://europepmc.org/article/PMC/PMC11076091)). A shot of the family sorai is an honest opening frame.\n\nTreat that paper for what it is: its subject is the cancer risk of chewing betel nut, and it mentions the wedding custom only as background. Cite it for the welcome and nothing more, and let the sorai on screen stand for hospitality rather than an invitation to chew.\n\n## How do you use biya naam in the video?\n\nRecord your own family. Ask two or three aunts or the bride's friends to sing a short biya naam at home, capture 30 to 40 seconds on a phone held close, and you have a soundtrack nobody else owns.\n\nThat recording also solves the music question on the wedding page. The three main SubhSandesh wedding templates offer a soft synthesised tune or whatever YouTube address you paste in, and none takes an MP3, so upload the family recording to YouTube as unlisted and paste that link. Guests hear your aunts' voices behind the invitation instead of a film song.\n\nKeep the singing under the speaking parts, not over them. If the clip has a spoken welcome from the bride's father, cut the song's volume by half for those 10 seconds.\n\n## Which Assamese letters break in video editors?\n\nAssamese uses two letters that Bengali does not, and a keyboard or caption tool set to Bengali offers র and ব in their place. The [Unicode Bengali chart](https://www.unicode.org/charts/PDF/U0980.pdf) lists them as \"Additions for Assamese\" and notes that in Assam the script's preferred name is Asamiya or Assamese.\n\nThe table compares the letters to check before you export. Code points and names are copied from the chart.\n\n| Letter | Code point | Unicode name (note) | What to check |\n|---|---|---|---|\n| ৰ | U+09F0 | BENGALI LETTER RA WITH MIDDLE DIAGONAL (= Assamese letter ra) | Every Assamese \"r\" should use this letter |\n| র | U+09B0 | BENGALI LETTER RA | The Bengali \"r\"; wrong in Assamese words |\n| ৱ | U+09F1 | BENGALI LETTER RA WITH LOWER DIAGONAL (= Assamese letter wa) | Needed in words with the Assamese \"wa\" |\n| ব | U+09AC | BENGALI LETTER BA (= Bengali va, wa) | Looks close to ৱ; easy to pick by mistake |\n\nIf your editing app shows boxes or the Bengali \"r\" in place of ৰ, switch to a font that supports Assamese or keep the script line short and put the Roman Assamese beneath it. Elders notice a wrong ৰ in a surname at once, and a video cannot be corrected after it has been forwarded.\n\n## What should each frame of the video say?\n\nFive frames of 10 to 12 seconds each cover the essentials in under a minute. Put no more than 12 words on any frame, because small text softens when a clip is compressed for chat apps.\n\n1. **Welcome:** the sorai with pan-tamul and the words \"Xubho Biya\".\n2. **The couple:** both names, with the spelling the families have agreed on.\n3. **The families:** both sets of parents, and grandparents if they wish to be named.\n4. **The functions:** juron, tel diya, the biya and the reception, each with a date and time.\n5. **The reply:** \"Venue details and RSVP on the link below\" with the city name.\n\nRitual practice varies between families and districts, and the vendor pages that rank for Assamese weddings do not agree with one another on details such as how many days before the wedding juron falls. Ask the elders on both sides how your families do it, then write only the function names and timings on screen.\n\n## Which Roman Assamese lines fit the title frames?\n\nEvery line here is new, drafted for this page in Roman Assamese and paired with an English gloss. No native Assamese speaker has reviewed them, so ask a grandparent to read each one aloud before you record or publish it.\n\n**From the bride's parents**\n\n- \"Amar zi [Name]-r xubho biyat apunak sadore nimontron korisu.\" Meaning: We warmly invite you to our daughter [Name]'s wedding.\n- \"Apunar upoxthiti amar babe xorbotkoi dangor axirbad.\" Meaning: Your presence will be our greatest blessing.\n\n**From the couple**\n\n- \"Ami duyu notun jatra arombho korisu, apuni loge thakok.\" Meaning: We two are setting out together; please be with us.\n\n**For relatives outside Assam**\n\n- \"Dur-te thakileo, ei link-er pora amar anondot bhag looa.\" Meaning: Even from far away, share our joy through this link.\n\nShow one line at a time with its English meaning under it. Guests who read only English, or only Assamese, can then follow every frame.\n\n## Where should the finished clip live so guests can reply?\n\nA YouTube clip on its own cannot hold an RSVP form, a map or a function list, so place it inside a wedding page. Each of the three main templates has a pre-wedding film field that embeds your YouTube link on the page.\n\nThe [Wedding Invitation ✦ Premium — Every Function, One Link](https://subhsandesh.in/wedding-invitation-premium) suits most Assamese weddings: up to 5 functions, a 20-photo album and RSVP per function. For a bigger gathering, the [Royal Wedding Invitation ✦ — The Palace Experience](https://subhsandesh.in/royal-wedding-invitation) carries 8 functions and 40 photos behind a palace-gate opening. The [Pampas & Peony Wedding Invitation ✦ — Boho Floral, Every Function](https://subhsandesh.in/floral-wedding-invitation) opens from a wax-sealed envelope and is the softer, pastel option.\n\nTheir built-in labels come in English and Hindi only. Assamese typed into the invitation box is displayed unchanged, so preview it on a phone; its surrounding captions are not translated into Assamese.\n\nA personal `?to=Name` link has to be typed for each household separately and then shared through any chat app or by email, with no bulk import and no open tracking. Each RSVP lands in the couple's mailbox and as a row in a downloadable CSV guest list, never as a WhatsApp message.\n\nIf the second day is a reception only, the [Luxury Reception Night](https://subhsandesh.in/reception) manages up to 4 parts of an evening and lets guests save the invite as a 1080×1350 image. The [Animated Shaadi Card](https://subhsandesh.in/shaadi-card) embeds a film as well, but the image it produces always carries a Ganesh line.\n\nA few weeks out, a [romantic wedding-day countdown link](https://subhsandesh.in/blog/romantic-countdown-link-creator-for-upcoming-wedding-day) reminds everyone how many days remain. Afterwards, relatives can post blessings on a [wedding wish page](https://subhsandesh.in/blog/wedding-wish-page-online).\n\n## When should you skip the video?\n\nSkip it for anyone who should receive the invitation in person: grandparents, the family priest and the elders who expect to be invited with a visit. A clip forwarded to them can feel like a shortcut, however well it is made.\n\nSubhSandesh also has gaps for this job. You cannot download a video file, PDF or printable sheet from any of these templates, Assamese headings are not available, and the shared [Royal Indian Wedding](https://subhsandesh.in/wedding-shaadi) link carries neither film nor music nor a reply form. For a printed keepsake, a designer or press is still the right call.\n\nFinally, think about privacy before you film at home. A password on the page keeps a clip of the bride's room among invited guests, and across every page type on SubhSandesh 38.5% of makers already add one.\n\nAfter the vidaai, an [aesthetic beige memory wall](https://subhsandesh.in/blog/aesthetic-beige-wedding-memory-wall-builder) can hold the best photos from all four days. Relatives who missed the day can scroll through it in a few minutes.\n\n## Sources\n\n- Registrar General of India, Census 2011 statement on speakers of scheduled and other languages (C-16), released 2018.\n- Patel A, Patel M, Tshering P, et al. \"Chewing Doma (Fermented Betel Nut): Culture versus Cancer?\" *South Asian Journal of Cancer* 13(1), 2024; published online 10 April 2023.\n- The Unicode Consortium. *Bengali code chart, Range 0980–09FF*.\n",
+    "readingTime": 7,
+    "structuredData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "@id": "https://subhsandesh.in/blog/assamese-wedding-invitation-video#post",
+        "isAccessibleForFree": true,
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Wedding invitation",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Wedding_invitation",
+              "https://www.wikidata.org/wiki/Q1192278"
+            ]
+          },
+          {
+            "@type": "Language",
+            "name": "Assamese",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Assamese_language",
+              "https://www.wikidata.org/wiki/Q29401"
+            ]
+          }
+        ],
+        "mentions": [
+          {
+            "@type": "Place",
+            "name": "Assam",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Assam",
+              "https://www.wikidata.org/wiki/Q1164"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Areca nut",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Areca_nut",
+              "https://www.wikidata.org/wiki/Q1816679"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Assamese alphabet",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Assamese_alphabet",
+              "https://www.wikidata.org/wiki/Q191272"
+            ]
+          }
+        ],
+        "citation": [
+          {
+            "@type": "Dataset",
+            "name": "Census of India 2011, Language: India, States and Union Territories (Paper 1 of 2018), C-16",
+            "url": "https://censusindia.gov.in/nada/index.php/catalog/42458/download/46089/C-16_25062018.pdf",
+            "datePublished": "2018-06-26",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Office of the Registrar General & Census Commissioner, India"
+            }
+          },
+          {
+            "@type": "ScholarlyArticle",
+            "name": "Patel A et al. (2023) Chewing Doma (Fermented Betel Nut): Culture versus Cancer? South Asian Journal of Cancer 13(1):1-3",
+            "url": "https://europepmc.org/article/PMC/PMC11076091",
+            "datePublished": "2023-04-10",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Thieme Medical Publishers"
+            }
+          },
+          {
+            "@type": "WebPage",
+            "name": "Unicode code chart: Bengali, Range 0980–09FF",
+            "url": "https://www.unicode.org/charts/PDF/U0980.pdf",
+            "publisher": {
+              "@type": "Organization",
+              "name": "The Unicode Consortium"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "batchMeta": {
+    "keyword": "assamese wedding invitation video",
+    "anchorKeyword": "assamese wedding invitation video",
+    "angle": "Wins by being the only page for this query that plans an Assamese invitation video frame by frame, shows how to use a family biya naam recording as the page's soundtrack, flags the Assamese letters ৰ and ৱ that Bengali keyboards swap (with Unicode code points), sources the sorai and pan-tamul welcome to a peer-reviewed paper, and states exactly what a one-link page can and cannot do, for SubhSandesh's 48.3% phone readership; the current results are old Dailymotion uploads and fashion-retailer ritual guides.",
+    "categorySlug": "big-fat-weddings",
+    "templateUrls": [
+      "https://subhsandesh.in/wedding-invitation-premium",
+      "https://subhsandesh.in/royal-wedding-invitation",
+      "https://subhsandesh.in/floral-wedding-invitation",
+      "https://subhsandesh.in/wedding-shaadi",
+      "https://subhsandesh.in/reception",
+      "https://subhsandesh.in/shaadi-card"
+    ],
+    "blogLinks": [
+      "wedding-wish-page-online",
+      "aesthetic-beige-wedding-memory-wall-builder",
+      "romantic-countdown-link-creator-for-upcoming-wedding-day"
+    ],
+    "factsUsed": [
+      "48.3% of shared pages are opened on a phone (27,725 of 57,456 views) — measured 2026-09-24",
+      "38.5% of creators password-protect their page before sharing it (2,000 of 5,199) — measured 2026-09-24"
+    ],
+    "sources": [
+      {
+        "url": "https://censusindia.gov.in/nada/index.php/catalog/42458/download/46089/C-16_25062018.pdf",
+        "stat": "Assamese: 1,53,11,351 speakers in India (1.26%), of whom 1,48,16,414 returned Assamese as mother tongue (Statement 1 and Statement 4)",
+        "publishedDate": "2018-06-26"
+      },
+      {
+        "url": "https://europepmc.org/article/PMC/PMC11076091",
+        "stat": "Full text read (Europe PMC, CC BY-NC-ND); a cancer-research commentary on betel-nut chewing, cited only for the custom: in Assam it is 'a longstanding tradition to offer pan-tamul' to guests, served in a brass plate with stands (Sorai or Batha); 'Among the Assamese, it also has a prominent place during religious and marriage ceremonies, as a symbol of fertility'",
+        "publishedDate": "2023-04-10"
+      },
+      {
+        "url": "https://www.unicode.org/charts/PDF/U0980.pdf",
+        "stat": "Bengali block 0980–09FF: 'In Assam, the preferred name of the script is Asamiya or Assamese'; Additions for Assamese: 09F0 ৰ = Assamese letter ra, 09F1 ৱ = Assamese letter wa; 09B0 র Bengali letter ra; 09AC ব Bengali letter ba (= Bengali va, wa)"
+      }
+    ],
+    "serp": {
+      "query": "assamese wedding invitation video",
+      "engine": "WebSearch (US index served; India not selectable)",
+      "date": "2026-12-31",
+      "top10": [
+        "1–5 dailymotion.com x23fml7, x23fmt7, x23fmle, x23fmnq, x23fmls — old uploaded wedding clips (2014-era IDs), no guidance; not fetched as text",
+        "6 videobabylon.ca — Canadian videographer page; off-intent (wedding film editing, not invitations)",
+        "7 zola.com couple event page — banned, off-intent",
+        "8 yourstory.com 2019 Assamese couple asks for books instead of gifts (and Kannada edition) — fetch 403",
+        "9 perniaspopupshop.com wedding encyclopedia, Assam (2026) — read; fashion retailer ritual guide (juran diya, tel diya, pani tula, dora aaha); no invitation or video content",
+        "10 weddingwire.in Assamese wedding customs — read; banned vendor; juron 'two days before', groom's mother puts betel on forehead at tel diya; conflicts with peachmode.com (read, retailer: oil dripped thrice through a ring, juron 'a day or two before'); azafashions guide 2026 fetch 403; wedmegood Udaipur feature banned"
+      ]
+    },
+    "auditReport": {
+      "passed": [
+        "The post contains at least one claim none of the top 5 pages make",
+        "The angle statement is honestly answerable: \"wins by being the only post that ___\"",
+        "No section closely mirrors a competitor page's structure or framing",
+        "Direct answer in the first 150 words, before any context-setting",
+        "Every H2 section answerable standalone in 2–3 sentences",
+        "Paragraphs 2–3 sentences throughout",
+        "At least one specific number, date, price or named source per H2 section",
+        "One comparison table with real values, 3–5 rows",
+        "FAQ with 8–12 naturally phrased questions",
+        "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
+        "H2s map to the fan-out sub-queries identified in Phase 2",
+        "Target keyword in H1, metaTitle, slug, and first 100 words",
+        "metaTitle 50–60 characters, exact keyword in the first five words (hard cap 70)",
+        "No banned booster in metaTitle (Best, Top, Ultimate, Complete Guide, Everything You Need to Know)",
+        "No year-stamp on an evergreen title; no brand suffix; one keyword only",
+        "metaDescription 150–160 characters (hard cap 170)",
+        "metaDescription leads with the answer, carries the keyword near the start and at least one number, and has no CTA cliché",
+        "excerpt under 300 characters",
+        "Exactly one H1; no skipped heading levels",
+        "1,500–1,800 words in contentMarkdown excluding FAQs, no padding",
+        "Slug short, hyphenated, lowercase, no stop words",
+        "Slug is not already taken in Strapi",
+        "3–6 outbound links, all fetched and verified to contain the cited fact",
+        "Every outbound fact passes the \"would it stay without the link\" test",
+        "Zero competitor links",
+        "Wikipedia links: 0–2, entities only",
+        "Every internal link is a real URL from TEMPLATE_LINKS",
+        "At least 2 sources pass the **subject test** — about siblings / ritual / distance / the language / the platform behaviour, not merely about India or the internet",
+        "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
+        "At most 1 generic context statistic (PIB / TRAI / Census / MEA)",
+        "No source URL appears in more than 2 posts in this batch; no domain in more than 3. **One exception: the date/festival reference** (e.g. a panchang for the festival date and muhurat). Every post in a festival batch may verify the same date — that is a fact-check, not a citation, and it has no cap. It only earns a place in `citation` where the post actually states the time; a post that merely mentions the date keeps it out of `sources` and `citation` entirely.",
+        "Any paywalled citation records that only the abstract was read",
+        "No figure, chart, table or substantial passage reproduced from a source",
+        "Sources list with publication dates, omitted where the source publishes none",
+        "At least one section naming a downside, limit, or case where SubhSandesh loses",
+        "keyTakeaways present, 3–5 bullets, each standalone with a number where possible",
+        "structuredData contains no type the renderer already builds, except an @id-matched enrichment block on <canonicalURL>#post",
+        "The enrichment block carries citation mirroring batchMeta.sources one-to-one, plus about and mentions",
+        "Every sameAs in about/mentions verified against the Wikipedia API with its Wikidata QID paired",
+        "An ItemList is present if the body ranks or numbers things, mirroring the H3s in the same order",
+        "No AggregateRating, Review or HowTo anywhere in structuredData",
+        "article.faqs drives the FAQPage the renderer builds, and matches it exactly",
+        "categorySlug matches a real Strapi category slug",
+        "templateUrls all exist in TEMPLATE_LINKS",
+        "Batch JSON validates against references/article-json-schema.md",
+        "metaTitle differs from the H1, uses one separator, and carries a differentiator no competitor could claim"
+      ],
+      "failed": [
+        {
+          "item": "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
+          "why": "Structural (accepted): two platform facts genuinely apply (48.3% phone views and 38.5% password use, both in the first 150 words, the password figure reused in the privacy section). facts.md has no wedding, video or Assamese measurement (BRIEF §C)."
+        },
+        {
+          "item": "At least one table column uses first-party data",
+          "why": "Structural: the table lists Unicode code points for Assamese and Bengali letters; no first-party figure measures script or language use."
+        },
+        {
+          "item": "2–4 internal links with descriptive anchor text, placed after value is established",
+          "why": "Structural, owner rule: three mandatory and three related wedding templates plus three blog links (9 internal links) exceed 2–4; all sit after the frames and lines sections."
+        },
+        {
+          "item": "At least 1 of those is peer-reviewed or scholarly, and open-access",
+          "why": "Structural: the only open-access scholarly item is Patel et al. 2023, a cancer-research commentary on betel-nut chewing (South Asian Journal of Cancer) that documents the pan-tamul/sorai welcome only in passing; it is not a peer-reviewed paper about Assamese weddings, biya naam or invitations, and the post cites it for that custom alone. Searches of DOAJ, Europe PMC and Crossref (\"biya naam\", \"biyanaam\", \"Assamese wedding\", \"Assam marriage ritual folk song\", 31 Dec 2026) found only non-DOAJ or questionable journals. Closes when a DOAJ-indexed paper on Assamese wedding songs or rites is found."
+        }
+      ],
+      "honestAssessment": "The five pages analysed are old Dailymotion clips and fashion-retailer ritual guides that contradict each other, so this is the only page that plans the clip frame by frame, uses a family biya naam recording as the page soundtrack, and gives the ৰ/ৱ vs র/ব check with Unicode names copied exactly from the chart. Phase 8 reframed the Patel et al. source as what it is, a cancer-research commentary cited only for the pan-tamul/sorai welcome, cut its unrelated case–control detail, removed an unsourced sindoor claim, and moved the scholarly OA item to failed. Still weak: the biya naam description itself rests on no citable source, the Roman Assamese lines had no native-speaker review, there is no on-subject Assamese-wedding paper in DOAJ or Europe PMC, and a young domain will take months to compete."
+    },
+    "generatedAt": "2026-12-31T14:10:32.729Z"
+  }
+}

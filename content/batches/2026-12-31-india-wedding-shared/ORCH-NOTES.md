@@ -101,3 +101,27 @@ User request 2026-12-31: research 600 India wedding keywords (all religions/regi
 - rev b3-B done (Drik in top10 for odia/bengali dates → rebuilt on PanchangBodh; pre-dawn 10→2; devuthani re-angled w/ Crooke 1896). panchangbodh at cap in b3. launching writer b3-I.
   writer b3-I = afd83fba3f0e6d103
 - rev b2-J done. ALL 50 b2 reviewed. launching writer b3-J; b2 sweep.
+- b3-F done (26-30). PLAN FIX: b3 r30 tamil removed (biyer~iyer); b5 r19 tamil removed (muhurtham), b5 r39/46/49/50 malayalam removed (konkani/goa); build-plan tamil regex fixed. rev b3-F launching.
+  rev b3-F = a7228f271b56d198c
+- b3-E done (21-25). rev b3-E launching.
+  rev b3-E = a2374bada05c42b15
+- b3-H done (36-40). rev b3-H launching.
+  rev b3-H = a9d6cf62b3967e25a
+- rev b3-F done (Tamil removed r30; HMA quote shortened for ngram; tel-baan community claims cut). b3-G done (31-35). 429 limit hit ~; resumed b3-I, b3-J writers and rev E, H via SendMessage. rev b3-G launching.
+  rev b3-G = a47af0fb1bf4e26b7; launching writer b4-A.
+  writer b4-A = ad8d296acfb373d9e
+- rev b3-E done (shankh rarity ratio fixed to 1 in 6¼ million; NIMHANS audio figure context; contrast ratios verified). launching writer b4-B.
+  writer b4-B = a0e2ca3632a05b1b7
+- rev b3-H done (₹2,172 from #3 SERP retailer cut; six→five blocks; gamosa GI details verified). launching writer b4-C.
+  writer b4-C = a2e402afb5cd780dd
+- b3-I done (41-45). rev b3-I launching.
+  rev b3-I = a9871aa9aea25afa7
+- b3-J done (46-50). ALL 50 b3 written. rev b3-J launching.
+  rev b3-J = a399469a9ad11e21a
+- rev b3-G done (Islam metadata fixed; cgculture.in added as 3rd source; gaye holud table added + scholarly moved to failed). Parry MAS via LSE OA copy accepted as readable OA. launching writer b4-D.
+  writer b4-D = ad966aa34c5f866b4
+- rev b3-I done (assamese letter '5 letters' → 3 letters + 4 notes; Padavali 1979 archive.org copy copyright unclear — nothing quoted, link kept, REPORT note; HMA quote paraphrased). launching writer b4-E.
+  writer b4-E = a85833fc60b394b0b
+- rev b3-J done (IndiaMART #9 SERP prices cut; Rising Nepal quote credited to designer; aiburobhat/boubhat sourced). ALL 50 b3 reviewed. launching writer b4-F; b3 sweep.
+  writer b4-F = ae9a8d669cb697c60
+- b3 sweep: STRUCTURE 0, LINK 0, factsUsed<3 42, verify ✗ 0, capcheck none banned, jcheck clean; qids 162 pairs OK.

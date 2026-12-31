@@ -37,7 +37,7 @@ B = {
  12: ('Planning & etiquette: reception, RSVP, save the date, NRI, dates', ['/wedding-invitation', '/wedding-invitation-premium', '/reception'], ['/shaadi-card', '/royal-wedding-invitation'], 'wedding guest etiquette India invitation timing'),
 }
 ROW_T = [  # keyword pattern -> template that must also be linked (added to mandatory)
- (r'tamil|kalyana pathirikai|thirumana|iyer|iyengar|chettinad|nadar|nalangu|muhurtham|nichayathartham', '/tamil-wedding-invitation'),
+ (r'tamil|kalyana pathirikai|thirumana|\biyer\b|iyengar|chettinad|nadar|nalangu|nichayathartham', '/tamil-wedding-invitation'),
  (r'telugu|pelli|nischitartham|pellikuthuru|pellikoduku', '/telugu-wedding-invitation'),
  (r'kannada|maduve|lagna patrike|kodava|mangalore', '/kannada-wedding-invitation'),
  (r'malayalam|kerala|syro|knanaya', '/malayalam-wedding-invitation'),
