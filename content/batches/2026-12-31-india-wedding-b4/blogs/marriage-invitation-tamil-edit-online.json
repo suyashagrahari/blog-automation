@@ -1,0 +1,301 @@
+{
+  "kind": "blog-automation/batch-blog",
+  "version": 1,
+  "article": {
+    "title": "Marriage Invitation in Tamil Edit Online: Keep the Script Intact",
+    "slug": "marriage-invitation-tamil-edit-online",
+    "excerpt": "How to edit a marriage invitation in Tamil online so the script survives every phone: Unicode typing, the vowel signs that render left of their letter, a line-by-line checklist, a table of which formats can be corrected after sending, and original Tamil lines in transliteration.",
+    "metaTitle": "Marriage Invitation in Tamil Edit Online | Script-Safe Steps",
+    "metaDescription": "Edit a marriage invitation in Tamil online without broken letters: Unicode typing, 3 left-side vowel signs, a line checklist and formats you can fix later.",
+    "keywords": "marriage invitation in tamil edit online, tamil wedding invitation edit, tamil invitation text editing, thirumana azhaippithazh online, tamil e-invite editor",
+    "canonicalURL": "https://subhsandesh.in/blog/marriage-invitation-tamil-edit-online",
+    "ogType": "article",
+    "tags": [
+      "tamil wedding",
+      "wedding invitation",
+      "tamil script",
+      "e-invite",
+      "big fat weddings"
+    ],
+    "keyTakeaways": [
+      "Type the invitation in Unicode Tamil (block U+0B80–U+0BFF); text pasted from old DTP fonts turns into junk on guests' phones.",
+      "Check ெ, ே and ை on every line: Unicode stores them after the consonant but draws them on its left, so broken editors split them.",
+      "Only a link-based page can be corrected after sending; an image or video keeps circulating with the old details.",
+      "On SubhSandesh, 48.3% of views are on phones and the median gap between first save and last edit on apology pages is 2.5 hours (measured 24 September 2026; no wedding figure exists).",
+      "The Tamil Kalyanam template switches headings to Tamil script, takes up to 700 characters of Tamil text, and never translates what you type."
+    ],
+    "faqs": [
+      {
+        "question": "Why does my Tamil invitation text show as boxes or English letters on some phones?",
+        "answer": "It was probably typed or pasted in a legacy Tamil font rather than Unicode. Retype it with a Unicode Tamil keyboard such as Gboard's Tamil layout, then check it on a second phone before sending."
+      },
+      {
+        "question": "Can I change the invitation after I have sent the link?",
+        "answer": "Yes, on a link-based page. SubhSandesh wedding templates allow editing after publishing, and the same link shows the new details. A forwarded image or video cannot be changed once it leaves your phone."
+      },
+      {
+        "question": "Does the EN/Tamil toggle translate what I typed?",
+        "answer": "No. The toggle changes the fixed headings, buttons, RSVP form and month names into Tamil script, but your own text stays exactly as typed. Type the Tamil version yourself in the optional Tamil box."
+      },
+      {
+        "question": "How long can the Tamil text be?",
+        "answer": "The optional Tamil invitation box on the Tamil Kalyanam template takes up to 700 characters, and the English invitation takes 20 to 1,500 characters. Short sentences are easier to proofread on a phone."
+      },
+      {
+        "question": "What is the உ symbol at the top of Tamil wedding cards?",
+        "answer": "It is the piḷḷaiyār-cuḻi, which the Tamil Lexicon describes as the mark உ drawn as an auspicious sign when beginning to write. Many families still expect it on a patrikai."
+      },
+      {
+        "question": "Can I make the invitation open in Tamil first?",
+        "answer": "Yes. Tick the option to open the invitation in Tamil and guests see Tamil headings first, with an EN/Tamil toggle to switch. Function names and venues still show exactly as you typed them."
+      },
+      {
+        "question": "Should I write the date in Tamil numerals?",
+        "answer": "Ordinary digits are safer. Unicode encodes Tamil numerals, but most guests, especially younger ones and non-Tamil friends, read 7.30 am faster than a Tamil numeral."
+      },
+      {
+        "question": "Can the AI writer fill in the Tamil text for me?",
+        "answer": "It can draft the Tamil box, but the output is not guaranteed to be accurate, so have a Tamil-reading elder read it aloud before you publish."
+      },
+      {
+        "question": "How do I tell guests the invitation changed?",
+        "answer": "Send a one-line note on WhatsApp saying what changed and that the link is updated. Guests who open the same link again will see the corrected page."
+      },
+      {
+        "question": "Can I download the edited invitation as a PDF or image?",
+        "answer": "Not from the Tamil Kalyanam page: it has no PDF, PNG or print file. If you need printed cards, give your press the final wording separately."
+      }
+    ],
+    "coverImageQuery": "editing tamil wedding invitation phone",
+    "coverImagePrompt": "A warm, photorealistic scene of a young Tamil woman and her grandmother sitting together on a swing, the granddaughter editing a wedding invitation in Tamil script on a smartphone while the grandmother points at the screen, jasmine and a brass lamp nearby. Soft afternoon light, shallow depth of field, clean negative space at the top for a title overlay, 16:9. No readable text except a small subtle \"subhsandesh.in\" watermark bottom-right.",
+    "contentMarkdown": "# Marriage Invitation in Tamil Edit Online: Keep the Script Intact\n\nAny marriage invitation in Tamil edit online follows three rules: type every line in Unicode Tamil rather than an old font, check the vowel signs that sit left of their letter, and choose a page you can still change after sending. Unicode keeps Tamil in its own block, U+0B80 to U+0BFF, so text survives across phones.\n\nEditing matters more than design here, because the invitation is read on a phone and corrected more than once. On SubhSandesh, 48.3% of page views came from phones and 90.9% of started pages were published (measured 24 September 2026). On the most-made page type, apology pages, the middle value for time from first save to final edit was 2.5 hours (n = 1,396); there is no wedding-only figure.\n\n## How do you type Tamil so it doesn't break on guests' phones?\n\nUse a Unicode Tamil keyboard (Gboard's Tamil layout, or the phone's built-in Tamil input) and paste nothing from an old DTP file. Text typed in a legacy font looks fine on your laptop and turns into Latin junk on a guest's phone. Many older DTP fonts store Tamil shapes on Latin letter codes, so if the press sent you a Word file, retype the Tamil instead of copying it.\n\n[Chapter 12 of Unicode 16.0](https://www.unicode.org/versions/Unicode16.0.0/core-spec/chapter-12/) shows why Tamil is fussier than English. The vowel signs ெ, ே and ை are stored after the consonant but drawn to its left, and the two-part vowels split around it. A broken editor shows \"கெ\" as two separate pieces, so zoom in on every ெ and ை before saving.\n\nTwo more checks catch most of the remaining errors:\n\n- **Puḷḷi (the dot):** Unicode calls it the virama; in Tamil it marks a consonant with no vowel. A missing dot turns திருமணம் into nonsense.\n- **Numbers:** write dates in ordinary digits. Unicode also encodes Tamil numerals, including old signs for ten, hundred and thousand, but most guests read 7.30 faster.\n\n## What should you change in a template, line by line?\n\nChange the names, the hosts, the functions and the contact last, after both families have signed off. Editing in that order means one round of corrections instead of four.\n\n| Line on the card | What to check | Common slip |\n|---|---|---|\n| The \"உ\" at the top | Keep it if the family uses it | Deleting it as a \"stray letter\" |\n| Heading: Thirumana Azhaippithazh | Spelling in Tamil and English | Mixing \"Thirumanam\" and \"Kalyanam\" in one card |\n| Hosts | Initials before the given name, as many Tamil families write them | Putting the initial at the end, Western style |\n| Functions | One line each, with a time window | Copying the template's sample date |\n| Venue | Hall name plus a map link | Only the city |\n| Contact | One number from each side | Only the groom's side |\n\nThat first symbol is older than any template. The [Tamil Lexicon](https://dsal.uchicago.edu/cgi-bin/app/tamil-lex_query.py?qs=%E0%AE%AA%E0%AE%BF%E0%AE%B3%E0%AF%8D%E0%AE%B3%E0%AF%88%E0%AE%AF%E0%AE%BE%E0%AE%B0%E0%AF%8D%E0%AE%9A%E0%AF%81%E0%AE%B4%E0%AE%BF&searchhws=yes) defines piḷḷaiyār-cuḻi as the mark \"உ\" drawn as an auspicious sign when one begins to write. Many families still expect it at the top of a patrikai, typed or printed.\n\n## Image editor, video maker or one-link page: which edit survives sending?\n\nOnly a link-based page lets you fix a mistake after guests have it. An image or video, once forwarded, keeps circulating with the old time, and no edit reaches those copies.\n\n| Format | Tamil typing | Can you fix it after sending? | What guests receive |\n|---|---|---|---|\n| Photo-card editor (JPG/PDF) | Depends on the editor's fonts | No; you send a second file | A picture |\n| Video invitation maker | Often limited to the template's text boxes | No; you re-render and resend | A video file |\n| Typed WhatsApp message | Your phone keyboard | No; you send a correction | Plain text |\n| One-link invitation page | Your phone keyboard | Yes; the same link updates | A web page |\n\nThe word for the card itself says something about this shift. The Tamil Lexicon's [pattirikai entry](https://dsal.uchicago.edu/cgi-bin/app/tamil-lex_query.py?qs=%E0%AE%AA%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AE%BF%E0%AE%B0%E0%AE%BF%E0%AE%95%E0%AF%88&searchhws=yes) runs from \"letter, ola\" to \"printed paper\", a word that has already outlived the palm leaf.\n\n## How do you edit the Tamil template step by step?\n\nStart from the template built for a Tamil wedding and edit inside it, rather than recreating a printed design. The [Tamil Kalyanam Wedding Invitation 🪔 — Tamil Wedding, Every Function](https://subhsandesh.in/tamil-wedding-invitation) is set up for this: its card heading is Thirumana Azhaippithazh, \"wedding invitation\", and it prints Thirukkural 45 in Tamil with an English rendering.\n\n1. **Fill the English box first** (20 to 1,500 characters). It stays visible in both language modes, so it carries the facts for non-Tamil guests.\n2. **Type the Tamil box** labelled \"தமிழில் (optional)\", up to 700 characters. The page shows it side by side with the English, exactly as typed.\n3. **Rename the functions** if you want Tamil titles. Presets arrive romanised (Nichayathartham, Muhurtham, Nalangu), and the page never translates what you type.\n4. **Tick \"Open the invitation in Tamil\"** if most guests read Tamil first. Guests can still switch with the EN/Tamil toggle.\n5. **Publish, then keep editing.** Changes after publishing go to the same link, so anyone reopening the link sees the corrected time.\n\nThe toggle changes headings, buttons, the RSVP form and the month names into Tamil script; it does not translate your sentences. If a Tamil line has a typo, the page shows the typo.\n\nPreview the page twice before publishing, once in English mode and once in Tamil mode. In Tamil mode the month and weekday names switch script too, so confirm the date against the calendar your priest gave you. Then open it on a second phone, ideally an older Android handset, to see whether your Tamil box renders the way it does on yours.\n\n## What Tamil text can you paste and adapt?\n\nUse short sentences; long Tamil paragraphs are where the vowel-sign errors hide. Each line below is original, and the Tamil is given in transliteration with its meaning so you can type it yourself.\n\n**Parents inviting (transliterated Tamil):**\n\n> *Engal magan Arun-ukkum Kavya-vukkum nadaipera ulla thirumanathirku thangalai anbudan azhaikkirom.* (Meaning: \"We lovingly invite you to the wedding of our son Arun and Kavya.\")\n\n**Asking for blessings:**\n\n> *Thangal varugaiyum aasiyum engalukku perum magizhchi.* (Meaning: \"Your presence and blessings are our great joy.\")\n\n**English line for colleagues:**\n\n> Arun and Kavya are getting married in Madurai. The muhurtham is between [time window] on [date], and the reception follows that evening.\n\n**One-line correction to send when you edit the time:**\n\n> Small change: the muhurtham now starts at [new time]. The link is updated, so please open it again.\n\nThe [aḻaippu entry](https://dsal.uchicago.edu/cgi-bin/app/tamil-lex_query.py?qs=%E0%AE%85%E0%AE%B4%E0%AF%88%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AF%81&searchhws=yes) in the same dictionary lists aḻaippu-p-pattiram as \"letter of invitation\", the plain old word if you want an alternative heading. No native Tamil speaker has reviewed these lines for this post, so read them aloud to a Tamil-reading elder first.\n\n## Who should proofread before you send it?\n\nTwo people: an elder who reads Tamil, and the youngest person who will forward it. One catches the script; the other catches the link that does not open.\n\nIn a 2026 BMC Geriatrics paper on elder care and social support, based on 33 interviews in [Chengalpattu, Tamil Nadu](https://europepmc.org/article/PMC/PMC13191972), researchers found that rural elders' digital engagement was frequently mediated by younger relatives, particularly grandchildren. So when you send the edited invitation to grandparents, send it through the grandchild who will open it with them, and ask the elder to read the Tamil aloud on that screen.\n\nThen make the personal links. Once the page is live, enter a family's name and the studio returns a \"?to=Name\" link with \"Copy link\" and \"Send on WhatsApp\" buttons; there is no bulk upload, so a 50-family list takes a while.\n\n## Which other templates fit, and where editing online falls short\n\nIf the bride's family is Telugu, the [Telugu Pelli Wedding Invitation 🌺 — Telugu Wedding, Every Function](https://subhsandesh.in/telugu-wedding-invitation) works the same way with Telugu headings and an optional Telugu box. A Kannada side can use the [Kannada Maduve Wedding Invitation 🌸 — Kannada Wedding, Every Function](https://subhsandesh.in/kannada-wedding-invitation), which switches its headings to Kannada script.\n\nFor a temple look without Tamil text, the [Lotus Temple Wedding Invitation ✦ — Lotus Pond, Gopuram & Brass Lamps](https://subhsandesh.in/lotus-wedding-invitation) shows a gopuram and brass lamps but edits in English and Hindi only. The [Wedding Invitation ✦ Premium — Every Function, One Link](https://subhsandesh.in/wedding-invitation-premium) is English with an optional Hindi version, holding up to 5 functions, so it suits a cosmopolitan guest list more than Tamil-reading grandparents.\n\nThe limits are real. None of these pages exports a PDF or print file, so a press still sets your printed cards separately, and RSVP replies come to your email and dashboard, never to WhatsApp. The AI writer can draft the Tamil box, but its Tamil has no guaranteed accuracy, so check it the same way you would check your own typing.\n\nFor the basics of link-based cards, read [what a digital invitation is](https://subhsandesh.in/blog/what-is-a-digital-invitation). If guests want to send wishes back, a [wedding wish page](https://subhsandesh.in/blog/wedding-wish-page-online) is the companion, and a [wedding-day countdown link](https://subhsandesh.in/blog/romantic-countdown-link-creator-for-upcoming-wedding-day) fills the weeks before.\n",
+    "readingTime": 7,
+    "structuredData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "@id": "https://subhsandesh.in/blog/marriage-invitation-tamil-edit-online#post",
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Wedding invitation",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Wedding_invitation",
+              "https://www.wikidata.org/wiki/Q1192278"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Tamil script",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Tamil_script",
+              "https://www.wikidata.org/wiki/Q26803"
+            ]
+          }
+        ],
+        "mentions": [
+          {
+            "@type": "Thing",
+            "name": "Tamil language",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Tamil_language",
+              "https://www.wikidata.org/wiki/Q5885"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Tamil Nadu",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Tamil_Nadu",
+              "https://www.wikidata.org/wiki/Q1445"
+            ]
+          }
+        ],
+        "citation": [
+          {
+            "@type": "TechArticle",
+            "name": "The Unicode Standard, Version 16.0, Chapter 12: South and Central Asia-I (§12.6 Tamil)",
+            "url": "https://www.unicode.org/versions/Unicode16.0.0/core-spec/chapter-12/",
+            "datePublished": "2024-09-10",
+            "publisher": {
+              "@type": "Organization",
+              "name": "The Unicode Consortium"
+            }
+          },
+          {
+            "@type": "WebPage",
+            "name": "Tamil Lexicon: piḷḷaiyār-cuḻi (p. 2714)",
+            "url": "https://dsal.uchicago.edu/cgi-bin/app/tamil-lex_query.py?qs=%E0%AE%AA%E0%AE%BF%E0%AE%B3%E0%AF%8D%E0%AE%B3%E0%AF%88%E0%AE%AF%E0%AE%BE%E0%AE%B0%E0%AF%8D%E0%AE%9A%E0%AF%81%E0%AE%B4%E0%AE%BF&searchhws=yes",
+            "datePublished": "1924",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Tamil Lexicon, University of Madras (1924–1936), via Digital Dictionaries of South Asia"
+            }
+          },
+          {
+            "@type": "WebPage",
+            "name": "Tamil Lexicon: pattirikai (p. 2465)",
+            "url": "https://dsal.uchicago.edu/cgi-bin/app/tamil-lex_query.py?qs=%E0%AE%AA%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AE%BF%E0%AE%B0%E0%AE%BF%E0%AE%95%E0%AF%88&searchhws=yes",
+            "datePublished": "1924",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Tamil Lexicon, University of Madras (1924–1936), via Digital Dictionaries of South Asia"
+            }
+          },
+          {
+            "@type": "WebPage",
+            "name": "Tamil Lexicon: aḻaippu and aḻaippu-p-pattiram (p. 166)",
+            "url": "https://dsal.uchicago.edu/cgi-bin/app/tamil-lex_query.py?qs=%E0%AE%85%E0%AE%B4%E0%AF%88%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AF%81&searchhws=yes",
+            "datePublished": "1924",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Tamil Lexicon, University of Madras (1924–1936), via Digital Dictionaries of South Asia"
+            }
+          },
+          {
+            "@type": "ScholarlyArticle",
+            "name": "Sivakumar SP, Palanisamy B, Sree S. Lived experiences of older adults and caregivers on social networks, social support from Chengalpattu, Tamil Nadu. BMC Geriatrics 26:710 (2026)",
+            "url": "https://europepmc.org/article/PMC/PMC13191972",
+            "datePublished": "2026-04-10",
+            "publisher": {
+              "@type": "Organization",
+              "name": "BMC (Springer Nature)"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "batchMeta": {
+    "keyword": "marriage invitation in tamil edit online",
+    "anchorKeyword": "marriage invitation in tamil edit online",
+    "angle": "Wins by being the only post that treats \"edit online\" as a Tamil-script problem, using Unicode 16.0 chapter 12 (left-side vowel signs, puḷḷi, Grantha letters) and Tamil Lexicon entries (piḷḷaiyār-cuḻi, pattirikai, aḻaippu-p-pattiram) to give a line-by-line checklist and a which-format-can-be-fixed-after-sending table, where the ranking pages are template galleries and video makers that only say \"adjust fonts\"; framed by SubhSandesh's 48.3% phone-view rate and 2.5-hour median edit gap (apology pages, disclosed).",
+    "categorySlug": "big-fat-weddings",
+    "templateUrls": [
+      "https://subhsandesh.in/tamil-wedding-invitation",
+      "https://subhsandesh.in/lotus-wedding-invitation",
+      "https://subhsandesh.in/wedding-invitation-premium",
+      "https://subhsandesh.in/reception",
+      "https://subhsandesh.in/telugu-wedding-invitation",
+      "https://subhsandesh.in/kannada-wedding-invitation",
+      "https://subhsandesh.in/malayalam-wedding-invitation"
+    ],
+    "factsUsed": [
+      "48.3% of shared pages are opened on a phone (27,725 of 57,456 views) — measured 2026-09-24",
+      "90.9% of started pages are actually published and shared (4,724 of 5,199) — measured 2026-09-24",
+      "Median gap between a page's first save and its last edit: 2.5 hours — sampled on apology dashboard (/apology-dashboard), n=1,396 — measured 2026-09-24"
+    ],
+    "sources": [
+      {
+        "url": "https://www.unicode.org/versions/Unicode16.0.0/core-spec/chapter-12/",
+        "stat": "§12.6 Tamil, U+0B80–U+0BFF: the vowels U+0BC6 ெ, U+0BC7 ே and U+0BC8 ை \"are reordered in front of the consonant to which they are applied\" and rendered to its left; two-part vowels flank the consonant; the virama is called puḷḷi in Tamil; Tamil \"also has distinct numerals for ten, one hundred, and one thousand at U+0BF0..U+0BF2 used for historical numbers\". Read 2026-12-31. The sibling tamil-wedding-invitation-maker-online-free-without-watermark uses the same chapter only for the fewer-consonants/Grantha point, which Phase 8 removed from this post.",
+        "publishedDate": "2024-09-10"
+      },
+      {
+        "url": "https://dsal.uchicago.edu/cgi-bin/app/tamil-lex_query.py?qs=%E0%AE%AA%E0%AE%BF%E0%AE%B3%E0%AF%8D%E0%AE%B3%E0%AF%88%E0%AE%AF%E0%AE%BE%E0%AE%B0%E0%AF%8D%E0%AE%9A%E0%AF%81%E0%AE%B4%E0%AE%BF&searchhws=yes",
+        "stat": "பிள்ளையார்சுழி piḷḷaiyār-cuḻi (p. 2714): \"எழுதத் தொடங்குங்கால் மங்கலமாக வரையப்படும் 'உ' என்ற குறி\" — the mark உ drawn auspiciously when beginning to write. Read 2026-12-31.",
+        "publishedDate": "1924"
+      },
+      {
+        "url": "https://dsal.uchicago.edu/cgi-bin/app/tamil-lex_query.py?qs=%E0%AE%AA%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AE%BF%E0%AE%B0%E0%AE%BF%E0%AE%95%E0%AF%88&searchhws=yes",
+        "stat": "பத்திரிகை pattirikai (p. 2465), from patrikā: \"1. Letter, ola ... 2. Leaf ... 3. Printed paper; newspaper; journal; pamphlet ... 5. Notice, advertisement\". Read 2026-12-31.",
+        "publishedDate": "1924"
+      },
+      {
+        "url": "https://dsal.uchicago.edu/cgi-bin/app/tamil-lex_query.py?qs=%E0%AE%85%E0%AE%B4%E0%AF%88%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AF%81&searchhws=yes",
+        "stat": "அழைப்பு aḻaippu (p. 166): \"1. Invitation, call\"; அழைப்புப்பத்திரம் aḻaippu-p-pattiram: \"1. Letter of invitation\". Read 2026-12-31.",
+        "publishedDate": "1924"
+      },
+      {
+        "url": "https://europepmc.org/article/PMC/PMC13191972",
+        "stat": "Full text read 2026-12-31 (CC BY-NC-ND). BMC Geriatrics qualitative study of older adults' social networks and support (Convoy Model), 33 in-depth interviews (22 older adults, 11 caregivers), rural and urban Chengalpattu, Tamil Nadu: \"Digital engagement in rural settings was frequently mediated by younger family members, particularly grandchildren, rather than through independent use.\" Used here only for that finding; the sibling tamil-brahmin-wedding-invitation-online uses the basic-calling finding.",
+        "publishedDate": "2026-04-10"
+      }
+    ],
+    "serp": {
+      "query": "marriage invitation in tamil edit online",
+      "engine": "WebSearch (US index served; India not selectable; query already Tamil-specific)",
+      "date": "2026-12-31",
+      "top10": [
+        "1 blog.1invites.com tamil-wedding-invitations-designs-ideas-and-tips — invitation maker (banned); read for row 6",
+        "2 craftyartapp.com/create/tamil-wedding-invitation-video — read (~3,750 words): video maker gallery, 5-step how-to, WhatsApp sharing; banned maker",
+        "3 blog.1invites.com/tamil-wedding-invitation-templates — read (~590 words): gallery, \"adjust fonts, colors, and layouts\"; banned",
+        "4 party.alibaba.com asset — off-intent",
+        "5 pi.dhil.lib.sfu.ca video/231 — Photoshop tutorial mirror (Tamil, YouTube), off-intent",
+        "6 capcut.com Tamil video templates — banned content farm",
+        "7 template.net/invitations/marriage — read (~1,100 words): generic gallery + FAQ (size, print, file formats); no Tamil detail",
+        "8 nithramatrimony.net types — read for row 6",
+        "9 capcut.com (second page) — banned",
+        "10 seemymarriage.com — matrimony/aggregator; also craftyartapp reception-in-Tamil (read, ~3,600 words: dual-language Tamil/English mention, no script guidance) and adobe.com/in/express (read, ~890 words: \"Design in Hindi, Bengali and Tamil\" heading, PDF/JPG/PNG download)"
+      ],
+      "notes": "Every on-intent result is a maker gallery. Errors/gaps: none explains how to type Tamil so it survives on phones (legacy fonts, left-side vowel signs, puḷḷi, Grantha); \"adjust fonts\" is the only editing advice; none separates edits that survive sending (a link) from those that do not (image, video); no Tamil sample lines; no proofreading advice for elders; Crafty Art pages pad with repeated headings; Adobe's Tamil claim is a heading with no detail."
+    },
+    "auditReport": {
+      "passed": [
+        "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
+        "The post contains at least one claim none of the top 5 pages make",
+        "The angle statement is honestly answerable: \"wins by being the only post that ___\"",
+        "No section closely mirrors a competitor page's structure or framing",
+        "Direct answer in the first 150 words, before any context-setting",
+        "Every H2 section answerable standalone in 2–3 sentences",
+        "Paragraphs 2–3 sentences throughout",
+        "At least one specific number, date, price or named source per H2 section",
+        "One comparison table with real values, 3–5 rows",
+        "FAQ with 8–12 naturally phrased questions",
+        "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
+        "H2s map to the fan-out sub-queries identified in Phase 2",
+        "Target keyword in H1, metaTitle, slug, and first 100 words",
+        "metaTitle 50–60 characters, exact keyword in the first five words (hard cap 70)",
+        "metaTitle differs from the H1, uses one separator, and carries a differentiator no competitor could claim",
+        "No banned booster in metaTitle (Best, Top, Ultimate, Complete Guide, Everything You Need to Know)",
+        "No year-stamp on an evergreen title; no brand suffix; one keyword only",
+        "metaDescription 150–160 characters (hard cap 170)",
+        "metaDescription leads with the answer, carries the keyword near the start and at least one number, and has no CTA cliché",
+        "excerpt under 300 characters",
+        "Exactly one H1; no skipped heading levels",
+        "1,500–1,800 words in contentMarkdown excluding FAQs, no padding",
+        "Slug short, hyphenated, lowercase, no stop words",
+        "Slug is not already taken in Strapi",
+        "3–6 outbound links, all fetched and verified to contain the cited fact",
+        "Every outbound fact passes the \"would it stay without the link\" test",
+        "Zero competitor links",
+        "Wikipedia links: 0–2, entities only",
+        "Every internal link is a real URL from TEMPLATE_LINKS",
+        "At least 2 sources pass the **subject test** — about siblings / ritual / distance / the language / the platform behaviour, not merely about India or the internet",
+        "At least 1 of those is peer-reviewed or scholarly, and open-access",
+        "At most 1 generic context statistic (PIB / TRAI / Census / MEA)",
+        "No source URL appears in more than 2 posts in this batch; no domain in more than 3. **One exception: the date/festival reference** (e.g. a panchang for the festival date and muhurat). Every post in a festival batch may verify the same date — that is a fact-check, not a citation, and it has no cap. It only earns a place in `citation` where the post actually states the time; a post that merely mentions the date keeps it out of `sources` and `citation` entirely.",
+        "Any paywalled citation records that only the abstract was read",
+        "No figure, chart, table or substantial passage reproduced from a source",
+        "Sources list with publication dates, omitted where the source publishes none",
+        "At least one section naming a downside, limit, or case where SubhSandesh loses",
+        "keyTakeaways present, 3–5 bullets, each standalone with a number where possible",
+        "structuredData contains no type the renderer already builds, except an @id-matched enrichment block on <canonicalURL>#post",
+        "The enrichment block carries citation mirroring batchMeta.sources one-to-one, plus about and mentions",
+        "Every sameAs in about/mentions verified against the Wikipedia API with its Wikidata QID paired",
+        "An ItemList is present if the body ranks or numbers things, mirroring the H3s in the same order",
+        "No AggregateRating, Review or HowTo anywhere in structuredData",
+        "article.faqs drives the FAQPage the renderer builds, and matches it exactly",
+        "categorySlug matches a real Strapi category slug",
+        "templateUrls all exist in TEMPLATE_LINKS",
+        "Batch JSON validates against references/article-json-schema.md"
+      ],
+      "failed": [
+        {
+          "item": "At least one table column uses first-party data",
+          "why": "Structural: both tables (line-by-line checks; formats and after-send edits) describe card wording and format behaviour, which no SubhSandesh figure measures. The first-party figures (phone share, publish rate, the 2.5-hour edit gap on apology pages) sit in the prose. Closes if facts.md gains a wedding-template or edit-after-publish measurement."
+        },
+        {
+          "item": "2–4 internal links with descriptive anchor text, placed after value is established",
+          "why": "Structural, owner rule: the 3 mandatory templates plus 2 related ones (Telugu Pelli, Kannada Maduve) make 5 template links, plus 3 blog links. None sits in the opening paragraph. Closes only if the owner rule changes."
+        },
+        {
+          "item": "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
+          "why": "Partly: the Chengalpattu study is also cited in the sibling tamil-brahmin-wedding-invitation-online (there only for rural elders limiting phones to basic calls; here only for grandchildren mediating digital use), and Unicode chapter 12 in tamil-wedding-invitation-maker-online-free-without-watermark (there for missing consonants/Grantha; here for left-side vowels, puḷḷi and numerals). The three Tamil Lexicon entries are specific to this post."
+        }
+      ],
+      "honestAssessment": "An answer engine has a reason to quote this over the pages read: every ranking page is a template gallery that says only \"adjust fonts\", while this post explains from Unicode 16.0 chapter 12 why Tamil vowel signs and the puḷḷi break in editors, gives a line-by-line edit table, and separates formats that can be corrected after sending from those that cannot. It cannot outrank Adobe, Template.net or Crafty Art on authority; the 2.5-hour edit gap is from apology pages and is labelled so; the Chengalpattu paper is an elder-care study used only for who opens links for rural elders; and the Tamil lines have had no native-speaker review."
+    },
+    "generatedAt": "2026-12-31T16:29:14.000Z"
+  }
+}

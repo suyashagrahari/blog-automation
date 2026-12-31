@@ -125,3 +125,41 @@ User request 2026-12-31: research 600 India wedding keywords (all religions/regi
 - rev b3-J done (IndiaMART #9 SERP prices cut; Rising Nepal quote credited to designer; aiburobhat/boubhat sourced). ALL 50 b3 reviewed. launching writer b4-F; b3 sweep.
   writer b4-F = ae9a8d669cb697c60
 - b3 sweep: STRUCTURE 0, LINK 0, factsUsed<3 42, verify ✗ 0, capcheck none banned, jcheck clean; qids 162 pairs OK.
+- b3 committed a3c43ad5 + pushed.
+- b4-B done (6-10). rev b4-B launching (no slot for new writer; 6 running after).
+  rev b4-B = ab0b02129089ba0d2
+- b4-A done (1-5). rev b4-A launching.
+  rev b4-A = a6461a4377f5e7a40
+- b4-C done (11-15). rev b4-C launching.
+  rev b4-C = a848a9f9d479d4031
+- rev b4-B done (WeddingWire card prices + Picsart price cut; Chi./Sow. and lakkinam dupes with row 11 cut). launching writer b4-G.
+  writer b4-G = a152be00c30ea9977
+- rev b4-A done (MDPI claim rewritten to abstract; forced 38.5%% cut in 2 posts → factsUsed 1; row 5 sample date de-duplicated; shastras 'not Vedic' claim cut). ta.wikisource at 3 posts (cap-exempt anyway). launching writer b4-H.
+  writer b4-H = a21183a3f8de58aa1
+- b4-D done (16-20). rev b4-D launching.
+  rev b4-D = ac8e9aba5807b287e
+- rev b4-C done (ICTACT dropped from row 13; forced facts cut; PNG claims scoped — verified correct vs spec: of linked pages only /reception has PNG). b4-E done (21-25). rev b4-E + writer b4-I launching.
+  rev b4-E = a83a4245e9daf6084; writer b4-I = ab7adda5c83a92100
+- rev b4-D done (livestream window fixed vs spec; forced facts cut; gendered joke replaced; 'is SubhSandesh an app' FAQ limited to spec). launching writer b4-J.
+  writer b4-J = a8b9adc6e88bd514d
+- b4-F done (26-30). rev b4-F launching.
+  rev b4-F = a59558c17eff50404
+- rev b4-E done (Sri Lanka census report replaces Wikipedia; Iyengar acharya pairing softened; reception limits per spec). PLoS One at 3 in b4 (full, not over). launching writer b5-A.
+  writer b5-A = ae9a82e5d8665df42
+- rev b4-F done (HMA s.7 paraphrased; forwarded-link name behaviour per spec; engagement sample Lines column fixed; forced facts cut). launching writer b5-B.
+  writer b5-B = ad6e913df1ef401c8
+- b4-G done (31-35). rev b4-G launching.
+  rev b4-G = a6f3335852b98f9a9
+- b4-H done (36-40). Writer reported H-build.mjs scratch collision (may have overwritten another agent's builder). rev b4-H launching.
+  rev b4-H = a25ba9a48b3e709eb
+- b4-I done (41-45). caps checked by orchestrator: SAMAJ 8309 ×2, 9727 ×1, ICTACT ×2, PMC10445885 ×2 cited (row 35 mentions only in audit), Divya PDF ×2. rev b4-I launching.
+  rev b4-I = a1de59c44eae5420d
+- rev b4-G done (Drik not in own top 10, kept; livestream timing per spec; nalangu metaTitle 13→14 lines; ritual specifics softened). launching writer b5-C.
+  writer b5-C = a935d9452b5c8a3c8
+- b4-J done (46-50). ALL 50 b4 written. rev b4-J launching.
+  rev b4-J = ad930e336c1f96399
+- rev b4-H done (H-build collision harmless — all 5 JSONs own content; RGD fees re-checked; songs/indian tables cut to 5 rows; forced fact cut). launching writer b5-D.
+  writer b5-D = a6c43b0710798898d
+- rev b4-I done (s.7A named as TN Amendment Act 1967, no link, not legal advice; duplicate Lexicon points cut; Dowry Act s.2 via Wikisource). Open: muhurthakkaal Lexicon gloss in both row 8 and row 42 — accepted (dictionary, different posts' angles), REPORT note. launching writer b5-E.
+  writer b5-E = a44c3f54de340c491
+- rev b4-J done. ALL 50 b4 reviewed. launching writer b5-F; b4 sweep.
