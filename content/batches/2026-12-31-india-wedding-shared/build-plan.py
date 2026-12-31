@@ -162,6 +162,7 @@ for n, (theme, mand0, rel0, phen) in B.items():
     open(D + 'REMEDIATE.md', 'w').write(open(SH + 'remediate-template.md').read().replace('{ID}', ID).replace('{CATEGORY}', 'big-fat-weddings'))
     cfg = json.load(open(SCAF + 'verify.config.json'))
     cfg['mandatoryLinks'] = []
+    cfg['capExemptDomains'] = [d for d in cfg['capExemptDomains'] if 'drikpanchang' not in d] + ['indiacode.gov.in', 'www.indiacode.gov.in', 'indiacode.nic.in', 'www.indiacode.nic.in']
     cfg.pop('oneOfLinks', None)
     cfg['maxLinks'] = 7
     cfg['_why'] = f'{ID} (2026-12-31): owner rule — every post links all related wedding templates (row PLAN `mandatory`, checked per row in the orchestrator sweep) + related; body template links capped at 7.'
