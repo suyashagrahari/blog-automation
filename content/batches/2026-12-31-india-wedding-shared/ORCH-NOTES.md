@@ -345,3 +345,34 @@ User request 2026-12-31: research 600 India wedding keywords (all religions/regi
 - rev b9-B done (phone-study misread corrected: 11 of 101 people, 11 of 57 women; tilak table replaced; forced 48.3 cut; rokka 3rd link). launching writer b9-H.
   writer b9-H = ad7fbe58e07b8b159
 - rev b8-J done (Satyarth Prakash non-marriage quotes removed; swayamvara misframing fixed; own validity 'Yes' removed; Rajput→Rajasthani). ALL 50 b8 reviewed. b8 sweep; launching writer b9-I.
+- b8 committed 96a5f249 + pushed. writer b9-I = a24e39c1c30f818b5. (b9–b12 capcheck patches will go in with their batches)
+- b9-D done (16-20). rev b9-D launching.
+  rev b9-D = a3bc1ba3ac764c59c
+- b9-E done (21-25). rev b9-E launching.
+  rev b9-E = a0ddfb8451917eab1
+- b9-F done (26-30). rev b9-F launching.
+  rev b9-F = aa801c8d229af0747 (capcheck b9: no OVER CAP at launch)
+- rev b9-D done (forced 48.3 cut; duplicate sample names replaced; Noise Rules quoted via bare indiacode host; muh dikhai gender-role claims removed; Pampas livestream line corrected). PLoS One at 3 b9 posts (cap). launching writer b9-J.
+  writer b9-J = a29339a1002326c8b (last b9 writer)
+- rev b9-E done (Pakistani studies labelled; 26-line count made true; film-song echo removed; livestream timing corrected; duplicate samples replaced). launching writer b10-A.
+  writer b10-A = ad59708785223e53d
+- rev b9-F done (EthnoAnthropoZoom cut from groom post — same paper on two hosts = 4 posts; Afrin&Hasan not DOAJ → scholarly failed; Tripodos wording fixed). Writer b9-G told to drop it from haldi-invitation-card-background. launching writer b10-B.
+  writer b10-B = a343051724f9c6a0d
+- b9-H done (36-40). rev b9-H launching.
+  rev b9-H = a21858d2ab7522f67
+- b9-G done (31-35; EthnoAnthropoZoom removed from haldi background → paper now 2 posts). rev b9-G launching.
+  rev b9-G = afb582f5e88339c08
+- b9-I done (41-45). rev b9-I launching.
+  rev b9-I = aab92c587408f86ff
+- rev b9-H done (unlinked sources → 3+ inline links in all 5; Lohri date confirmed; no Lohri template said plainly; capacities per spec). NOTE: spec line 16 says the 3-template engine (Premium/Pampas/Garden) allows edit after publishing — lesson 16c ('only Holy Matrimony') was about the Christian pair; omissions by writer G are harmless. launching writer b10-C.
+  writer b10-C = a27aa451b75b9a8b8
+- rev b9-G done (contrast ratios verified; Kumar 2023 = flower drying, Taluja 2026 = phone-access survey, neither health; duplicate sample names/dates moved; black-henna H2 cut, one safety line kept). launching writer b10-D.
+  writer b10-D = afbae8c7110e30a94
+- rev b9-I done (Mehmood cut; order framed as one common N. Indian order; HMA/Dowry Act/Noise Rules quoted from India Code; 3rd links added; dates moved off b3 collisions). 45/50 b9 reviewed; waiting writer b9-J. launching writer b10-E.
+  writer b10-E = a895f696b5e6beda2
+- b9-J done (46-50). ALL 50 b9 written. rev b9-J launching.
+  rev b9-J = a457ef84550d929b7
+- b10-A done (1-5). rev b10-A launching.
+  rev b10-A = a4b12686191253308
+- b10-B done (6-10). rev b10-B launching.
+  rev b10-B = a53119535cf84ee56
