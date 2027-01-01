@@ -1,0 +1,283 @@
+{
+  "kind": "blog-automation/batch-blog",
+  "version": 1,
+  "article": {
+    "title": "Wedding Invitation with Google Map and RSVP: A Setup That Holds Up",
+    "slug": "wedding-invitation-google-map-rsvp",
+    "excerpt": "Give every function its own hand-dropped map pin, ask who is coming to which event and how many, and plan a lock day, since answers keep arriving after the stated deadline.",
+    "metaTitle": "Wedding Invitation with Google Map and RSVP — Pins & Counts",
+    "metaDescription": "Wedding invitation with Google map and RSVP: one pin per function, a per-function head count capped at 1–10 per reply, and a lock day 10 days before.",
+    "keywords": "wedding invitation with google map and rsvp, wedding invite with map link, rsvp wedding invitation india, plus code wedding venue, per function rsvp",
+    "canonicalURL": "https://subhsandesh.in/blog/wedding-invitation-google-map-rsvp",
+    "ogType": "article",
+    "tags": [
+      "wedding invitations",
+      "rsvp",
+      "google maps",
+      "indian wedding",
+      "digital invitation"
+    ],
+    "keyTakeaways": [
+      "Put one Google Maps pin on every function card; Google's help says a directions link can be copied and pasted anywhere.",
+      "For farmhouses and halls on unnamed roads, a Plus Code works as a digital address where street addresses don't exist.",
+      "Cap guests per reply (1–10) at the size you actually invited, so the caterer gets real numbers.",
+      "Guests see the deadline as a sentence only and can still answer afterwards, so choose your own lock day about 10 days out.",
+      "A Banaras Hindu University review notes that India's government has flagged food waste at weddings (citing the Compulsory Food Waste Reduction Bill 2018), one more reason to ask for a head count per function."
+    ],
+    "faqs": [
+      {
+        "question": "Where do I paste the map link for each function?",
+        "answer": "Drop a pin at the venue gate in Google Maps, tap Share and copy the link, then paste it into each function's map field. Test it from a phone that has never searched for the venue."
+      },
+      {
+        "question": "When is a Plus Code better than a dropped pin?",
+        "answer": "When the hall sits on an unnamed road or the building has no number. Google's Open Location Code project describes Plus Codes as short codes that work as digital addresses where street addresses don't exist, and a longer code marks a smaller area."
+      },
+      {
+        "question": "Does the reply form split numbers by function?",
+        "answer": "Yes. When a page lists more than one event, guests mark the ones they plan to join, and your dashboard splits heads event by event."
+      },
+      {
+        "question": "Which inbox do the guest replies land in?",
+        "answer": "Your account email, one message per reply or an hourly digest when more than 10 arrive within an hour, plus the dashboard with CSV export. None of it comes through WhatsApp."
+      },
+      {
+        "question": "What happens to replies sent after our deadline?",
+        "answer": "They still come in. The date shows as 'Kindly reply by…' but the form stays open, so take your final count on a lock day you choose."
+      },
+      {
+        "question": "What if a guest's plans change after they reply?",
+        "answer": "Yes, from the same phone. Each device keeps a token, so the guest taps 'Change my response' and edits the same reply."
+      },
+      {
+        "question": "How big a party can one reply cover?",
+        "answer": "You choose the limit, from one to ten people per answer. Match it to how many people each card or link actually invites."
+      },
+      {
+        "question": "Is there a meal question for Jain or vegetarian guests?",
+        "answer": "Yes, where the meal question is available you switch it on and guests choose vegetarian, non-veg or Jain. It is off on the Elegant Invite until you turn it on."
+      },
+      {
+        "question": "How do I chase families who have not answered yet?",
+        "answer": "Compare the dashboard with your own list. There is no uploaded guest list to match against, so the page cannot flag missing families for you."
+      },
+      {
+        "question": "Which template should I use for just a reception?",
+        "answer": "The ballroom reception page covers an evening of at most four parts, always shows its reply form and opens an embedded map on tap. For a multi-day wedding pick a page with more functions."
+      }
+    ],
+    "coverImageQuery": "phone showing wedding invitation with map pin and rsvp",
+    "coverImagePrompt": "Close-up of a hand holding a smartphone showing a pastel Indian wedding invitation page with a small map card, a red map pin and a row of three reply buttons, a blurred marigold-decorated farmhouse gate in the background at dusk, no readable text.",
+    "contentMarkdown": "# Wedding Invitation with Google Map and RSVP: A Setup That Holds Up\n\nA wedding invitation with Google map and RSVP works best as one link: each function gets its own map pin, and each guest answers per function with a head count. Google's Maps help explains that a copied directions link can be pasted anywhere, and that is the pin you want on every event card.\n\nThe hard parts are not the buttons. They are picking the right pin for a hall with no street number, and setting a reply form that tells the caterer something useful two weeks out.\n\n## Why does a map link beat a printed route map?\n\nA printed map shows the way; a Google Maps link starts the navigation on the guest's own phone. Google's help page on sharing directions says that after you choose a route you can click Share, then \"Copy link\" and paste it where you want ([Google Maps Help](https://support.google.com/maps/answer/7101463?hl=en)).\n\nThat matters for Indian weddings because the venue is rarely one place. A haldi at home, a sangeet at a farmhouse and pheras at a gurdwara-adjacent hall each need their own pin, and a map on the back of a card can show only one of them.\n\nOlder relatives often forward the link to the cab driver directly. One clean pin per event saves the \"bhaiya, kahan aana hai?\" (\"brother, where do I come?\") phone calls on the wedding morning.\n\n## Which pin should guests follow when the hall has no street number?\n\nDrop the pin yourself at the gate guests should use, not at the building's listed centre. For farmhouses and new banquet halls on unnamed roads, a Plus Code gives a short, shareable location.\n\nGoogle's Open Location Code project describes Plus Codes as short codes \"that can be used as digital addresses where street addresses don't exist\"; its README adds that they are meant for places where buildings aren't numbered or streets aren't named ([Open Location Code on GitHub](https://github.com/google/open-location-code)). The README also notes that a code represents an area, not a point, so a longer code is more precise.\n\nFollow this routine for every function before you build the invitation:\n\n- **Stand at the entrance** on a recce visit, open Google Maps and long-press to drop a pin.\n- **Copy the share link** from that pin, not from a search result with a similar name.\n- **Test it from another phone** outside the family, ideally one with no saved history.\n- **Write one landmark line** (\"second gate after the petrol pump\") for the note field.\n\nFor our sample couple, Ruhani and Chaitanya in Hoshiarpur, the sangeet farmhouse had two gates 400 metres apart. The search result pointed to the wrong one; the hand-dropped pin did not.\n\n## What must a wedding reply form find out?\n\nAsk three things: will you come, to which functions, and how many of you. Everything else, from meal choice to a note, is optional and should be switched on only if someone will read it.\n\nHere is how the reply forms on our templates compare, based on how each page is built:\n\n| Template | Functions | RSVP switch | Map per function | Extra guest fields |\n|---|---|---|---|---|\n| Elegant Invite (classic tier) | Five events max | Optional | Directions button plus a venue card with a tap-to-load map | Meal (if on), note up to 300 characters |\n| Premium Lake Terrace | Five events max | Cannot be hidden | Directions button per function | Meal (if on), note |\n| Shaadi card (marigold) | Eight events max | Optional | Maps link checked when saved | Optional phone number, meal (if on), note |\n| Ballroom reception | Four parts max | Cannot be hidden | Maps link per part plus an embedded map | Meal (if on), note |\n\nAll four let you decide how many people one answer may cover, anywhere from a single guest to ten. Answers travel to your inbox and into a downloadable spreadsheet view; WhatsApp is never part of the route.\n\n## How do replies reach the couple, and what does the dashboard show?\n\nEvery answer sends you a mail showing the tally so far. When more than 10 replies arrive within an hour, the page switches to a digest email, sent at most once an hour, so a busy evening does not flood the inbox.\n\nThe dashboard lists responses, attending, maybe and declined, plus heads with and without the maybes. It also shows a head count per function, meal counts, a search box and an Export CSV button that caterers can open in a spreadsheet.\n\nFor the full sequence in action, see how the [Wedding Invitation — Elegant Invite with RSVP](https://subhsandesh.in/wedding-invitation) runs: a jharokha opening, then events with directions, then the reply form. Its meal question is off until you switch it on.\n\nIf you would rather nobody could skip the reply step, the [Wedding Invitation ✦ Premium — Every Function, One Link](https://subhsandesh.in/wedding-invitation-premium) keeps its form on at all times. Lost guests can also ring any of four relatives you list, or message them on WhatsApp, straight from the page.\n\n## Why does the head count matter more than the \"yes\"?\n\nBecause the caterer plans plates per function, and a \"yes\" with no number is useless to them. An unasked question becomes a guessed buffer, and guessed buffers are where food goes to waste.\n\nIndia's own food-waste debate already names weddings. A review of food-waste management in India by Sahoo and colleagues at Banaras Hindu University notes that the Indian government has expressed concern about food waste in restaurants, hotels and weddings, citing the Compulsory Food Waste Reduction Bill 2018 ([Sahoo et al., Environmental Science and Pollution Research](https://europepmc.org/article/PMC/PMC10239724)). A per-function head count is the simplest tool a family has against that waste.\n\nSo set the guests-per-reply cap to match your real invitation. If a card names \"Sharma family\" and you mean four people, cap it at four, not the default that lets a household enter ten.\n\n## What are the traps in a reply-by date?\n\nYour deadline appears to guests as a polite sentence, nothing more, and replies keep coming in after it passes. That is kind to late relatives, but it means your final count must be taken on a day you choose, not the day the form \"closes\".\n\nPlan three dates instead of one:\n\n1. **Reply-by date (printed on the page):** about four weeks before the first function.\n2. **Reminder day:** a week later, send a short nudge in the family group.\n3. **Lock day:** ten days before, export the CSV and send numbers to the caterer.\n\nGuests can still tap \"Change my response\" from the same phone after you lock, so check the dashboard once more two days out. For Ruhani and Chaitanya, with a wedding on Sunday, 19 March 2028, that meant a reply-by of 19 February, a nudge on 26 February and a lock on 9 March.\n\n## How many events can each map-and-RSVP template hold?\n\nCount your events first, then pick a look. The [Animated Shaadi Card](https://subhsandesh.in/shaadi-card) fits eight of them in a marigold-and-haldi style, and when no map link is added guests still get directions to the typed venue address.\n\nFor long celebrations in a watercolour style, the [Mughal Garden Wedding Invitation ✦ — Gazebos, Peacocks & Every Function](https://subhsandesh.in/garden-wedding-invitation) and the [Pampas & Peony Wedding Invitation ✦ — Boho Floral, Every Function](https://subhsandesh.in/floral-wedding-invitation) both stretch to eight events and forty pictures. Neither shows a calendar button or downloadable card on the live page, so guests save the link itself.\n\nA cocktail or reception on its own suits the [Luxury Reception Night](https://subhsandesh.in/reception), with a map that loads only when tapped. It caps at 4 parts, so skip it when the celebrations run from haldi to vidaai over three days.\n\n## Where does this setup fall short?\n\nYou cannot load a contact list into any of these pages, and none of them records opens. You make personal links by adding `?to=Name`, one family at a time, and a guest who never replies simply does not appear in the dashboard.\n\nReplies also never reach you on WhatsApp, which some families expect. If your elders want to see the count, share the CSV or read totals out, rather than promising live WhatsApp alerts.\n\nThe embedded map on the Elegant Invite's venue card loads only when a guest taps it, and the Animated Shaadi Card checks each map link when you save it. Neither step tells you whether the pin sits on the right gate, so the test from an outsider's phone still matters.\n\n## Copy-ready lines for the map and RSVP\n\nKeep the sending message short and put the ask in it. These lines are original to this post.\n\n> Sat Sri Akal Taya ji! Ruhani and Chaitanya's wedding is on 19 March 2028 in Hoshiarpur. Each function has its own map pin on this page, and the reply button takes ten seconds: [link]. Please reply by 19 February.\n\n> Reminder from the wedding desk: 41 families have replied, and we would love yours. Tap \"Joyfully accepts\" or \"Regretfully declines\", either helps the halwai plan.\n\nRelatives who must decline can borrow wording from our [polite regrets for missing a wedding](https://subhsandesh.in/blog/sorry-message-not-attending-wedding). If you want a countdown before the day, try the [romantic countdown link creator for an upcoming wedding day](https://subhsandesh.in/blog/romantic-countdown-link-creator-for-upcoming-wedding-day).\n",
+    "readingTime": 7,
+    "structuredData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "@id": "https://subhsandesh.in/blog/wedding-invitation-google-map-rsvp#post",
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Wedding invitation",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Wedding_invitation",
+              "https://www.wikidata.org/wiki/Q1192278"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "RSVP",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/RSVP",
+              "https://www.wikidata.org/wiki/Q311679"
+            ]
+          }
+        ],
+        "mentions": [
+          {
+            "@type": "Thing",
+            "name": "Google Maps",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Google_Maps",
+              "https://www.wikidata.org/wiki/Q12013"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Open Location Code",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Open_Location_Code",
+              "https://www.wikidata.org/wiki/Q23582265"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Hindu wedding",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Hindu_wedding",
+              "https://www.wikidata.org/wiki/Q945237"
+            ]
+          }
+        ],
+        "citation": [
+          {
+            "@type": "CreativeWork",
+            "name": "Share, send, or print directions from Google Maps",
+            "url": "https://support.google.com/maps/answer/7101463?hl=en",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Google"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Open Location Code (Plus Codes) — project repository and README",
+            "url": "https://github.com/google/open-location-code",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Google"
+            }
+          },
+          {
+            "@type": "ScholarlyArticle",
+            "name": "Sahoo A, Dwivedi A, Madheshiya P, Kumar U, Sharma RK, Tiwari S (2024). Insights into the management of food waste in developing countries: with special reference to India. Environmental Science and Pollution Research 31(12)",
+            "url": "https://europepmc.org/article/PMC/PMC10239724",
+            "datePublished": "2024-03",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Springer"
+            }
+          }
+        ],
+        "isAccessibleForFree": true
+      }
+    ]
+  },
+  "batchMeta": {
+    "keyword": "wedding invitation with google map and rsvp",
+    "anchorKeyword": "wedding invitation with google map and rsvp",
+    "angle": "Wins by being the only post that treats map and RSVP as logistics: how to drop a correct pin for unnamed roads (Plus Codes), what a reply form must ask, how replies actually reach the couple, and why the reply-by date needs a separate lock day, with a food-waste finding to show why head counts matter.",
+    "categorySlug": "big-fat-weddings",
+    "templateUrls": [
+      "https://subhsandesh.in/wedding-invitation",
+      "https://subhsandesh.in/wedding-invitation-premium",
+      "https://subhsandesh.in/shaadi-card",
+      "https://subhsandesh.in/garden-wedding-invitation",
+      "https://subhsandesh.in/floral-wedding-invitation",
+      "https://subhsandesh.in/reception"
+    ],
+    "factsUsed": [],
+    "sources": [
+      {
+        "url": "https://support.google.com/maps/answer/7101463?hl=en",
+        "stat": "Read 2 January 2027: 'Share directions with others… Choose a route. Click Share… To copy the link: Click Copy link then paste it where you want to share the directions'; also 'Embed a map' for web pages."
+      },
+      {
+        "url": "https://github.com/google/open-location-code",
+        "stat": "Read 2 January 2027: repository description (GitHub API) — Plus Codes are short codes \"that can be used as digital addresses where street addresses don't exist\"; README: \"designed to produce codes that can be used as a replacement for street addresses, especially in places where buildings aren't numbered or streets aren't named\"; \"Plus Codes represent an area, not a point… a long code is more precise than a short code\"."
+      },
+      {
+        "url": "https://europepmc.org/article/PMC/PMC10239724",
+        "stat": "Full text read via Europe PMC 2 January 2027 (review, Banaras Hindu University; Environmental Science and Pollution Research 31(12), 2024; doi:10.1007/s11356-023-27901-6): \"The Indian government has expressed concern about food waste in restaurants, hotels, and weddings; it has yet to expressly address concerns about retail sector food waste (The Compulsory Food Waste Reduction Bill 2018).\"",
+        "publishedDate": "2024-03"
+      }
+    ],
+    "serp": {
+      "query": "wedding invitation with google map and rsvp India",
+      "engine": "WebSearch (US index served; 'India' added for relevance)",
+      "date": "2027-01-02",
+      "top10": [
+        "1 manus.im marketplace Indian wedding invite & RSVP (Hindi) template",
+        "2 manus.im/id same template (Indonesian locale)",
+        "3 paperlesspost.com Indian wedding card group (banned maker)",
+        "4 digitalvows.onrender.com (invite startup, page failed to render)",
+        "5 bridy-ct2.pages.dev (invite maker, € pricing)",
+        "6 weddingwire.in invitation etiquette (banned portal)",
+        "7 paperlesspost.com Indian category (banned)",
+        "8 evite.com Indian wedding invitations (maker)",
+        "9 paperlesspost.com card 39260 (banned)",
+        "10 paperlesspost.com blog Indian wedding invitation wording (banned)"
+      ],
+      "alsoSeen": [
+        "zola.com couple FAQ pages",
+        "peerlist.io Invitima project",
+        "urbancompany.com RSVP wording blog"
+      ],
+      "top5Read": [
+        "manus.im/marketplace/templates/indian-wedding-invite-rsvp",
+        "bridy-ct2.pages.dev",
+        "weddingwire.in/wedding-tips/wedding-invitation-etiquette--c3579",
+        "paperlesspost.com/blog/indian-wedding-invitation-wording/",
+        "digitalvows.onrender.com (fetched; no readable content)"
+      ],
+      "weakResults": "Page one is product pages, mostly US makers. WeddingWire's etiquette page suggests a small printed map on the back of the card and an RSVP 'name and contact number', with no per-function logic; Manus routes replies into a pre-written WhatsApp message; Bridy is euro-priced and Western (tables, registries); Paperless Post wording uses US addresses. None explains picking a pin for an unnamed road, what the reply form should ask, where replies land, or that a reply-by date does not close anything."
+    },
+    "auditReport": {
+      "passed": [
+        "The post contains at least one claim none of the top 5 pages make",
+        "The angle statement is honestly answerable: \"wins by being the only post that ___\"",
+        "No section closely mirrors a competitor page's structure or framing",
+        "Direct answer in the first 150 words, before any context-setting",
+        "Every H2 section answerable standalone in 2–3 sentences",
+        "Paragraphs 2–3 sentences throughout",
+        "At least one specific number, date, price or named source per H2 section",
+        "One comparison table with real values, 3–5 rows",
+        "FAQ with 8–12 naturally phrased questions",
+        "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
+        "H2s map to the fan-out sub-queries identified in Phase 2",
+        "Target keyword in H1, metaTitle, slug, and first 100 words",
+        "metaTitle 50–60 characters, exact keyword in the first five words (hard cap 70)",
+        "metaTitle differs from the H1, uses one separator, and carries a differentiator no competitor could claim",
+        "No banned booster in metaTitle (Best, Top, Ultimate, Complete Guide, Everything You Need to Know)",
+        "No year-stamp on an evergreen title; no brand suffix; one keyword only",
+        "metaDescription 150–160 characters (hard cap 170)",
+        "metaDescription leads with the answer, carries the keyword near the start and at least one number, and has no CTA cliché",
+        "excerpt under 300 characters",
+        "Exactly one H1; no skipped heading levels",
+        "1,500–1,800 words in contentMarkdown excluding FAQs, no padding",
+        "Slug short, hyphenated, lowercase, no stop words",
+        "Slug is not already taken in Strapi",
+        "3–6 outbound links, all fetched and verified to contain the cited fact",
+        "Every outbound fact passes the \"would it stay without the link\" test",
+        "Zero competitor links",
+        "Wikipedia links: 0–2, entities only",
+        "Every internal link is a real URL from TEMPLATE_LINKS",
+        "At least 2 sources pass the **subject test** — about siblings / ritual / distance / the language / the platform behaviour, not merely about India or the internet",
+        "At least 1 of those is peer-reviewed or scholarly, and open-access",
+        "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
+        "At most 1 generic context statistic (PIB / TRAI / Census / MEA)",
+        "No source URL appears in more than 2 posts in this batch; no domain in more than 3. **One exception: the date/festival reference** (e.g. a panchang for the festival date and muhurat). Every post in a festival batch may verify the same date — that is a fact-check, not a citation, and it has no cap. It only earns a place in `citation` where the post actually states the time; a post that merely mentions the date keeps it out of `sources` and `citation` entirely.",
+        "Any paywalled citation records that only the abstract was read",
+        "No figure, chart, table or substantial passage reproduced from a source",
+        "Sources list with publication dates, omitted where the source publishes none",
+        "At least one section naming a downside, limit, or case where SubhSandesh loses",
+        "keyTakeaways present, 3–5 bullets, each standalone with a number where possible",
+        "structuredData contains no type the renderer already builds, except an @id-matched enrichment block on <canonicalURL>#post",
+        "The enrichment block carries citation mirroring batchMeta.sources one-to-one, plus about and mentions",
+        "Every sameAs in about/mentions verified against the Wikipedia API with its Wikidata QID paired",
+        "An ItemList is present if the body ranks or numbers things, mirroring the H3s in the same order",
+        "No AggregateRating, Review or HowTo anywhere in structuredData",
+        "article.faqs drives the FAQPage the renderer builds, and matches it exactly",
+        "categorySlug matches a real Strapi category slug",
+        "templateUrls all exist in TEMPLATE_LINKS",
+        "Batch JSON validates against references/article-json-schema.md"
+      ],
+      "failed": [
+        {
+          "item": "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
+          "why": "Structural: facts.md has no RSVP, map or wedding figure. The draft's one platform-wide line (48.3% phone views) was cut in Phase 8 review because it did not answer a map-and-RSVP question, so factsUsed is now empty rather than forced. Closes when facts.md carries a measured share of wedding pages with RSVP switched on, or map links per wedding page."
+        },
+        {
+          "item": "At least one table column uses first-party data",
+          "why": "Structural: the comparison table describes how each template's reply form is built; no first-party figure measures RSVP or map use. Closes with a measured RSVP-enabled share of wedding pages."
+        },
+        {
+          "item": "2–4 internal links with descriptive anchor text, placed after value is established",
+          "why": "Structural, owner rule: all six row templates (3 mandatory + 3 related) are linked once each, plus 2 blog links, exceeding 2–4 by design."
+        }
+      ],
+      "honestAssessment": "It is the only result that explains the logistics behind both features in the keyword: pin choice for unnamed roads (Google's Maps help and the Open Location Code project), what the reply form must ask, where replies go and the reply-by-date trap. The Gulf food-waste review that a sibling also cited was replaced with an India-focused peer-reviewed review, which supports only a policy-level point about wedding food waste; no first-party figure is used, the Punjabi greeting and Hindi phrase have had no native-speaker review, and product pages from larger makers dominate the SERP, so no outcome is predicted."
+    },
+    "generatedAt": "2027-01-01T19:10:05.017Z"
+  }
+}

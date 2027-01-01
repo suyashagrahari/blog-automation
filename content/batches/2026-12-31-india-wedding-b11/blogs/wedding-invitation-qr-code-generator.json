@@ -1,0 +1,310 @@
+{
+  "kind": "blog-automation/batch-blog",
+  "version": 1,
+  "article": {
+    "title": "Wedding Invitation QR Code Generator: How to Pick One That Still Works After the Wedding",
+    "slug": "wedding-invitation-qr-code-generator",
+    "excerpt": "How to choose a wedding invitation QR code generator for an Indian card: why a static code holding your invitation's own address outlives dynamic redirects, what to check before downloading, which file to send the printer, and which SubhSandesh templates already show a QR code on the published page.",
+    "metaTitle": "Wedding Invitation QR Code Generator: Static vs Dynamic",
+    "metaDescription": "A wedding invitation QR code generator should give a static code holding your own link. Dynamic redirects can die, as goo.gl links did in 2025. What to check.",
+    "keywords": "wedding invitation qr code generator, qr code for wedding card, static vs dynamic qr code wedding, shaadi card qr code, wedding qr code svg",
+    "canonicalURL": "https://subhsandesh.in/blog/wedding-invitation-qr-code-generator",
+    "ogType": "article",
+    "tags": [
+      "wedding invitations",
+      "qr code",
+      "indian weddings",
+      "wedding card printing",
+      "digital invitations"
+    ],
+    "keyTakeaways": [
+      "Pick a static code: it holds your invitation's own address and needs no account to keep working.",
+      "Dynamic codes route through the generator's redirect; Google stopped serving goo.gl links that had been inactive in late 2024 after 25 August 2025.",
+      "Scan before downloading: if the preview shows an unfamiliar short domain, you have been given a dynamic code.",
+      "Send the printer an SVG, or a PNG of 1,000 pixels or more; a 2.5 cm code at 300 dpi needs about 295 pixels.",
+      "On Animated Shaadi Card and Luxury Reception Night, the published page's share bar already carries a scannable code, so no generator is needed."
+    ],
+    "faqs": [
+      {
+        "question": "Which QR code generator is best for a wedding invitation?",
+        "answer": "Any generator that gives a plain static code, lets you check the link inside it, and exports SVG or a large PNG. The brand matters less than what the code contains."
+      },
+      {
+        "question": "What is the difference between a static and a dynamic QR code?",
+        "answer": "A static code stores your link itself. A dynamic code stores the generator's short link, which redirects to yours, so you can change the destination but the card depends on that service."
+      },
+      {
+        "question": "Do wedding QR codes expire?",
+        "answer": "The pattern itself never expires. A dynamic code stops working if the generator's redirect ends, for example when your generator account lapses or the service shuts down."
+      },
+      {
+        "question": "How do I know if my generator gave me a dynamic code?",
+        "answer": "Scan it with your phone camera and read the preview. If it shows the generator's own short domain instead of your invitation's address, it is dynamic."
+      },
+      {
+        "question": "What file format should I give the card printer?",
+        "answer": "SVG is best because it scales without blurring. Otherwise use a PNG of at least 1,000 pixels across. Avoid JPG, which smudges the edges of the squares."
+      },
+      {
+        "question": "Can I put our monogram in the middle of the QR code?",
+        "answer": "You can, because error correction rebuilds hidden data, but it uses up part of that safety margin. Keep the logo small and test the printed proof with several phones."
+      },
+      {
+        "question": "Which SubhSandesh wedding templates have a built-in QR code?",
+        "answer": "The published pages of Animated Shaadi Card and of Luxury Reception Night each have a share bar with a scannable code and a 1080×1350 PNG card. For the other wedding templates, put the published link into a static generator."
+      },
+      {
+        "question": "Should I make the QR code before or after publishing the invitation?",
+        "answer": "After. A SubhSandesh page gets its share link only once you sign in and publish, and the couple can keep editing the page later, so the printed code keeps working."
+      },
+      {
+        "question": "Can a QR code open a password-protected invitation?",
+        "answer": "Yes, but guests will see a password box first. Mention on the card that the family will share the password, and share it by phone."
+      },
+      {
+        "question": "How many phones should test a generated code?",
+        "answer": "Print one proof at the real size on the real paper, try it on three phones, one of them a few years old, and check it opens on mobile data without a login."
+      }
+    ],
+    "coverImageQuery": "wedding card qr code printing proof",
+    "coverImagePrompt": "A photorealistic flat-lay of an Indian wedding invitation proof on a designer's desk: cream card with a deep maroon border and a crisp dark QR code panel, a smartphone beside it scanning the code, a pencil and printer colour swatches. Soft daylight from a window, marigold petals scattered at one corner, clear space at the top for a title. No readable text except a small subtle \"subhsandesh.in\" watermark bottom-right.",
+    "contentMarkdown": "# Wedding Invitation QR Code Generator: How to Pick One That Still Works After the Wedding\n\nA wedding invitation QR code generator turns your invitation link into a printable square, and the one choice that matters is static or dynamic. A static code stores your link itself; a dynamic code stores the generator's redirect, which stops working if that service or your plan ends. Google's own goo.gl shortener stopped serving its inactive links after 25 August 2025.\n\nCards outlive weddings. Families keep them in a steel trunk for years, and a code that opens an error page on the first anniversary is a small, avoidable sadness.\n\n## What happens inside a QR code generator?\n\nIt encodes text, usually a web address, into the pattern of black and white squares defined by the QR Code standard. Any decent generator produces a code every phone can read, because the format itself is open.\n\nThe open-source [QR Code generator library by Project Nayuki](https://www.nayuki.io/page/qr-code-generator-library) shows how little magic is involved. It supports all 40 code versions and all 4 error-correction levels of the QR Code Model 2 standard, is released under the MIT licence, and runs a live demo in the browser.\n\nSo the generator's logo and templates are decoration. What you are really choosing is what the code contains, how it is exported, and whether a company sits between the printed card and your invitation.\n\n## Static or dynamic: which should a wedding card use?\n\nStatic, in most cases. A static code contains your invitation's own address, so it works for as long as that page exists, with no account to renew.\n\nA dynamic code contains a short link on the generator's domain, which then redirects to your page. You can change the destination after printing and see scan counts, but the card now depends on that redirect staying alive.\n\nThat dependency is not theoretical. Google announced in July 2024 that [goo.gl short links would stop working](https://developers.googleblog.com/en/google-url-shortener-links-will-no-longer-be-available/) after 25 August 2025, then updated the plan on 1 August 2025 to preserve actively used links while deactivating those that showed no activity in late 2024.\n\nA wedding code is the textbook inactive link. It gets scanned heavily for two months, then sits quietly in albums, which is exactly the pattern that shutdown targeted.\n\n## Which type of generator suits which couple?\n\nHere is how the main routes compare, judged by what the printed code contains. The second column matters more than any design feature.\n\n| Route | What the code holds | Change destination after printing? | Works if an account lapses? | Scan counts |\n|---|---|---|---|---|\n| Static code from any web generator | Your page's own address | No | Yes | No |\n| Dynamic code from an account-based generator | The generator's short link | Yes | No, the redirect can stop | Yes, totals only |\n| Open-source library or its browser demo | Your page's own address | No | Yes | No |\n| QR button on the invitation page itself | The published page's address | Edit the page instead | Yes, while the page is live | No |\n\nThe last row is often overlooked. If the invitation page itself can be edited after publishing, a static code to that page gives you most of what dynamic codes promise without a middleman.\n\n## What should you check before trusting a generator?\n\nFive things, all visible before you create any account. If a generator hides any of them, pick another.\n\n- It offers a plain static code, not only \"dynamic\" ones behind an account\n- The code it makes contains your exact link, which you can confirm by scanning and reading the preview\n- It exports SVG or a high-resolution PNG, so the printer does not enlarge a blurry image\n- It lets you choose the error-correction level, ideally Q for cards that get handled\n- It does not add an expiry date, watermark or trial limit to the code itself\n\nScan the result before you download it. If the preview shows an unfamiliar short domain instead of your invitation's address, you have been given a dynamic code.\n\n## Which file should you send to the printer?\n\nSVG first, then a large PNG. An SVG is drawn from shapes, so the press can scale it to any size without blurring the edges of the squares.\n\nIf the generator only offers PNG, do the pixel sum. Printers commonly work at 300 dots per inch, so a 2.5 cm code needs about 295 pixels across just to print sharp at that size; downloading 1,000 pixels or more leaves room for the designer to resize. Avoid JPG, which smudges the hard edges between black and white.\n\nAsk the designer to place the file as supplied, without recolouring or stretching it. A code squeezed into a rectangle to fit a border can fail even though it looked fine on screen.\n\n## Can you add colours, a logo or a monogram?\n\nCarefully. Dark squares on a light background are what readers expect, so a maroon or deep green code on cream usually works, while gold on maroon or a reversed light-on-dark code often does not.\n\nA monogram in the centre works only because error correction can rebuild hidden data, and it spends part of that safety margin. On a card that will be handled, creased and scanned in dim mandap lighting, keep any logo small or leave it out.\n\n## Why does the address inside the code matter to guests?\n\nBecause an unfamiliar link is exactly what security researchers worry about. A 2026 study in Scientific Reports by researchers at Qassim University, Saudi Arabia, notes that [malicious QR codes are often persuasive as legitimate code](https://europepmc.org/article/PMC/PMC13102963), that URLs inside them are a prime target, and that traditional blacklists are increasingly inadequate.\n\nThe study builds a detection model; it does not survey wedding guests. Still, when a relative's phone preview shows a random redirect domain, it looks much like the links those systems are built to flag, while your own page's address looks like what it is.\n\nThat is another small argument for static codes. The preview a guest sees should name your invitation, not a stranger's server.\n\n## How do SubhSandesh wedding pages fit with a generator?\n\nPublish first, then generate. A SubhSandesh page gets its share link only after you sign in and publish, so make the code from that published link.\n\n[Wedding Invitation — Elegant Invite with RSVP](https://subhsandesh.in/wedding-invitation) has no built-in QR or download, so paste its published link into a static generator. Each of its as many as five functions can carry its own RSVP, and the couple can keep editing after publishing, which is why a static code to it rarely needs replacing.\n\n[Wedding Invitation ✦ Premium — Every Function, One Link](https://subhsandesh.in/wedding-invitation-premium) works the same way, with its RSVP always switched on and room for 20 photos. The code stays fixed while the functions, timings and story behind it can change.\n\nTwo templates save you the generator entirely. On the published page, the share bar of the [Animated Shaadi Card](https://subhsandesh.in/shaadi-card) carries its own scannable code, as does the one on [Luxury Reception Night](https://subhsandesh.in/reception), and both offer a 1080×1350 PNG invitation card for guests to download.\n\nFor the pastel designs, [Mughal Garden Wedding Invitation ✦ — Gazebos, Peacocks & Every Function](https://subhsandesh.in/garden-wedding-invitation) and [Pampas & Peony Wedding Invitation ✦ — Boho Floral, Every Function](https://subhsandesh.in/floral-wedding-invitation) have no QR button for guests, so use a static generator with their published links. Both allow up to 8 functions.\n\n## Should the code point to a locked page?\n\nIt can, but say so on the card. Across every SubhSandesh page type, 38.5% of creators had added a password to their page as of 24 September 2026, and a code to a locked page opens a password box before anything else.\n\nIf you lock the page, print \"Password shared by the family\" beside the code and make those calls. A generator cannot help here; the lock lives on the page, not in the square.\n\n## How do you test a generated code before printing?\n\nPrint one proof at the real size on the real paper, then let three different phones try it, one of them a few years old. Check that the preview shows your address, that the page opens without a login, and that it loads on mobile data, not just home Wi-Fi.\n\nFor a sample wedding in Bhandara on Thursday 17 February 2028, Lipika and Manan might test in late December 2027, before the main print run. That leaves time to regenerate if anything fails.\n\n## When is a dynamic code worth it?\n\nWhen the destination genuinely might change and cannot be edited in place, such as a venue still being finalised when cards go to print. In that case, pay attention to how long the plan lasts and what happens to codes when it ends.\n\nEven then, consider a halfway route: point a static code at an invitation page you control, and update the page. For ideas on what that page can hold, see our [wedding wish page guide](https://subhsandesh.in/blog/wedding-wish-page-online) and the [countdown link for the wedding day](https://subhsandesh.in/blog/romantic-countdown-link-creator-for-upcoming-wedding-day), both of which keep guests coming back after the card arrives.\n",
+    "readingTime": 7,
+    "structuredData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "@id": "https://subhsandesh.in/blog/wedding-invitation-qr-code-generator#post",
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "QR code",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/QR_code",
+              "https://www.wikidata.org/wiki/Q12203"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Wedding invitation",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Wedding_invitation",
+              "https://www.wikidata.org/wiki/Q1192278"
+            ]
+          }
+        ],
+        "mentions": [
+          {
+            "@type": "Thing",
+            "name": "URL shortening",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/URL_shortening",
+              "https://www.wikidata.org/wiki/Q637342"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Phishing",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Phishing",
+              "https://www.wikidata.org/wiki/Q135005"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Reed–Solomon error correction",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Reed–Solomon_error_correction",
+              "https://www.wikidata.org/wiki/Q1061598"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Printing",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Printing",
+              "https://www.wikidata.org/wiki/Q11034"
+            ]
+          }
+        ],
+        "citation": [
+          {
+            "@type": "CreativeWork",
+            "name": "QR Code generator library — Project Nayuki",
+            "url": "https://www.nayuki.io/page/qr-code-generator-library",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Project Nayuki"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Google URL Shortener links will no longer be available [updated]",
+            "url": "https://developers.googleblog.com/en/google-url-shortener-links-will-no-longer-be-available/",
+            "datePublished": "2024-07-18",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Google for Developers Blog"
+            }
+          },
+          {
+            "@type": "ScholarlyArticle",
+            "name": "Almousa M, Alsuhibany SA (2026). QR code security: an adaptive retraining approach for dynamic URL-based threat detection. Scientific Reports 16",
+            "url": "https://europepmc.org/article/PMC/PMC13102963",
+            "datePublished": "2026-04-24",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Springer Nature"
+            }
+          }
+        ],
+        "isAccessibleForFree": true
+      }
+    ]
+  },
+  "batchMeta": {
+    "keyword": "wedding invitation qr code generator",
+    "anchorKeyword": "wedding invitation qr code generator",
+    "angle": "Wins by judging generators on what the printed code contains rather than on features: static versus dynamic explained through Google's documented goo.gl shutdown, a preview-scan test for spotting redirect codes, an open-source MIT-licensed library as proof that generation is commodity, print-file arithmetic, and which SubhSandesh templates make a generator unnecessary.",
+    "categorySlug": "big-fat-weddings",
+    "templateUrls": [
+      "https://subhsandesh.in/wedding-invitation",
+      "https://subhsandesh.in/wedding-invitation-premium",
+      "https://subhsandesh.in/shaadi-card",
+      "https://subhsandesh.in/garden-wedding-invitation",
+      "https://subhsandesh.in/floral-wedding-invitation",
+      "https://subhsandesh.in/reception"
+    ],
+    "factsUsed": [
+      "38.5% of creators password-protect their page before sharing it (2,000 of 5,199) — measured 2026-09-24"
+    ],
+    "sources": [
+      {
+        "url": "https://www.nayuki.io/page/qr-code-generator-library",
+        "stat": "Read 2 January 2027: 'Supports encoding all 40 versions (sizes) and all 4 error correction levels, as per the QR Code Model 2 standard'; 'Open-source code under the permissive MIT License'; live JavaScript demo on the page."
+      },
+      {
+        "url": "https://developers.googleblog.com/en/google-url-shortener-links-will-no-longer-be-available/",
+        "stat": "Read 2 January 2027: originally announced discontinuing all goo.gl URLs after August 25, 2025 ('all links served will return a 404 response'); 'Updated August 1, 2025: ... we've adjusted our approach in order to preserve actively used links', deactivating only URLs that 'showed no activity in late 2024'.",
+        "publishedDate": "2024-07-18"
+      },
+      {
+        "url": "https://europepmc.org/article/PMC/PMC13102963",
+        "stat": "Full text read 2 January 2027 via Europe PMC REST XML (CC BY 4.0; Scientific Reports DOAJ-listed, single anonymous peer review). Qassim University, Saudi Arabia (outside India); builds a BERT model on Kaggle URL data, no human survey: 'Malicious QR codes, often persuasive as legitimate code, can carry unwanted or harmful content'; URLs are 'a prime target for cybercriminals'; 'Traditional approaches, like blacklists, are increasingly inadequate'.",
+        "publishedDate": "2026-04-24"
+      }
+    ],
+    "serp": {
+      "query": "wedding invitation qr code generator India",
+      "engine": "WebSearch (US index served; 'India' added)",
+      "date": "2027-01-02",
+      "top10": [
+        "1 qrcode-tiger.com/hi/qr-code-wedding-invitation — Hindi translation of generator guide",
+        "2 qrcode-tiger.com/pa — Punjabi translation",
+        "3 paytm.com/blog QR wedding invitations — HTTP 404 earlier this run",
+        "4 scanova.io/blog/?p=2285 — index",
+        "5 id.qr-code-generator.com/occasions/weddings",
+        "6 qrcode-tiger.com/ur — Urdu translation",
+        "7 scanova.io/blog/qr-code-wedding-invitation",
+        "8 qrcode-tiger.com/ms — Malay translation",
+        "9 qrcode-tiger.com/qr-code-wedding-invitation",
+        "10 uniqode.com/blog/qr-codes-for-occasions/qr-codes-for-wedding-invitation"
+      ],
+      "alsoSeen": [
+        "theknot.com/content/wedding-qr-code (US)",
+        "myqrcode.com wedding (404 earlier)",
+        "uniqode ?p=24221",
+        "adobe.com/uk/express wedding photo QR",
+        "flexclip.com QR generator for wedding invitations (Nov 2025)"
+      ],
+      "top5Read": [
+        "scanova.io/blog/qr-code-wedding-invitation",
+        "uniqode.com wedding invitation guide",
+        "qrcode-tiger.com/qr-code-wedding-invitation",
+        "flexclip.com/learn/qr-code-generator-for-wedding-invitations.html",
+        "adobe.com/uk/express/discover/how-to/qr-code/wedding"
+      ],
+      "weakResults": "Four of the top 10 are machine translations of one vendor page, one is a 404 and one an index; all generator pages recommend their own product and dynamic codes. None explain that a dynamic code depends on the vendor's redirect or how to detect one.",
+      "errorsFixed": [
+        "Vendor guides (Scanova, Uniqode, QR Tiger) push dynamic codes for editability without saying the printed card then depends on their redirect and account",
+        "FlexClip and Adobe frame the generator as a design tool, ignoring what the code contains",
+        "No result explains how to tell a static from a dynamic code (scan preview test)",
+        "No print-file guidance: SVG vs PNG pixel arithmetic, no-JPG, no stretching",
+        "No mention that a locked invitation page shows a password box on scan"
+      ],
+      "tableStakes": [
+        "steps to generate",
+        "static vs dynamic",
+        "test before printing",
+        "design/colour tips"
+      ]
+    },
+    "auditReport": {
+      "passed": [
+        "The post contains at least one claim none of the top 5 pages make",
+        "The angle statement is honestly answerable: \"wins by being the only post that ___\"",
+        "No section closely mirrors a competitor page's structure or framing",
+        "Direct answer in the first 150 words, before any context-setting",
+        "Every H2 section answerable standalone in 2–3 sentences",
+        "Paragraphs 2–3 sentences throughout",
+        "At least one specific number, date, price or named source per H2 section",
+        "One comparison table with real values, 3–5 rows",
+        "FAQ with 8–12 naturally phrased questions",
+        "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
+        "H2s map to the fan-out sub-queries identified in Phase 2",
+        "Target keyword in H1, metaTitle, slug, and first 100 words",
+        "metaTitle 50–60 characters, exact keyword in the first five words (hard cap 70)",
+        "metaTitle differs from the H1, uses one separator, and carries a differentiator no competitor could claim",
+        "No banned booster in metaTitle (Best, Top, Ultimate, Complete Guide, Everything You Need to Know)",
+        "No year-stamp on an evergreen title; no brand suffix; one keyword only",
+        "metaDescription 150–160 characters (hard cap 170)",
+        "metaDescription leads with the answer, carries the keyword near the start and at least one number, and has no CTA cliché",
+        "excerpt under 300 characters",
+        "Exactly one H1; no skipped heading levels",
+        "1,500–1,800 words in contentMarkdown excluding FAQs, no padding",
+        "Slug short, hyphenated, lowercase, no stop words",
+        "Slug is not already taken in Strapi",
+        "3–6 outbound links, all fetched and verified to contain the cited fact",
+        "Every outbound fact passes the \"would it stay without the link\" test",
+        "Zero competitor links",
+        "Wikipedia links: 0–2, entities only",
+        "Every internal link is a real URL from TEMPLATE_LINKS",
+        "At least 2 sources pass the **subject test** — about siblings / ritual / distance / the language / the platform behaviour, not merely about India or the internet",
+        "At least 1 of those is peer-reviewed or scholarly, and open-access",
+        "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
+        "At most 1 generic context statistic (PIB / TRAI / Census / MEA)",
+        "No source URL appears in more than 2 posts in this batch; no domain in more than 3. **One exception: the date/festival reference** (e.g. a panchang for the festival date and muhurat). Every post in a festival batch may verify the same date — that is a fact-check, not a citation, and it has no cap. It only earns a place in `citation` where the post actually states the time; a post that merely mentions the date keeps it out of `sources` and `citation` entirely.",
+        "Any paywalled citation records that only the abstract was read",
+        "No figure, chart, table or substantial passage reproduced from a source",
+        "Sources list with publication dates, omitted where the source publishes none",
+        "At least one section naming a downside, limit, or case where SubhSandesh loses",
+        "keyTakeaways present, 3–5 bullets, each standalone with a number where possible",
+        "structuredData contains no type the renderer already builds, except an @id-matched enrichment block on <canonicalURL>#post",
+        "The enrichment block carries citation mirroring batchMeta.sources one-to-one, plus about and mentions",
+        "Every sameAs in about/mentions verified against the Wikipedia API with its Wikidata QID paired",
+        "An ItemList is present if the body ranks or numbers things, mirroring the H3s in the same order",
+        "No AggregateRating, Review or HowTo anywhere in structuredData",
+        "article.faqs drives the FAQPage the renderer builds, and matches it exactly",
+        "categorySlug matches a real Strapi category slug",
+        "templateUrls all exist in TEMPLATE_LINKS",
+        "Batch JSON validates against references/article-json-schema.md"
+      ],
+      "failed": [
+        {
+          "item": "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
+          "why": "Structural: facts.md has no QR or generator figure. One platform-wide line (38.5% password, labelled all page types) answers the locked-page question; others were not forced. Closes when wedding-page QR usage is measured."
+        },
+        {
+          "item": "At least one table column uses first-party data",
+          "why": "Structural: the table compares generator routes by what the code contains; no first-party figure measures this. Closes with a wedding-template measurement."
+        },
+        {
+          "item": "2–4 internal links with descriptive anchor text, placed after value is established",
+          "why": "Structural, owner rule: all six row templates are linked once each plus 2 blog links, exceeding 2–4 by design."
+        }
+      ],
+      "honestAssessment": "It is the only result that judges generators by what the printed code contains, backed by Google's own goo.gl shutdown notice, an open-source library and a peer-reviewed note on malicious QR URLs, with print-file arithmetic and template-specific routes. The Sci Rep paper is a detection model, not a guest survey, and it is stated as such; vendor pages still out-muscle it on domain authority."
+    },
+    "generatedAt": "2027-01-01T19:23:16.852Z"
+  }
+}

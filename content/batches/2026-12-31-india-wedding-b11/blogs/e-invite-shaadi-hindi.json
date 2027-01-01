@@ -1,0 +1,297 @@
+{
+  "kind": "blog-automation/batch-blog",
+  "version": 1,
+  "article": {
+    "title": "E Invite for Shaadi in Hindi: Typing Devanagari, Fitting the Hindi Letter and What Guests See After the Tap",
+    "slug": "e-invite-shaadi-hindi",
+    "excerpt": "How a Hindi e-invite really works: the English–Hindi toggle, which words switch and which stay as typed, why शुभ विवाह uses 9 characters of a 700-character box, typing Devanagari cleanly, and a Hindi letter to adapt.",
+    "metaTitle": "E Invite for Shaadi in Hindi: The 700-Character Letter Guide",
+    "metaDescription": "E invite for shaadi in Hindi: how the Hindi toggle works, why शुभ विवाह counts as 9 characters in a 700-character box, typing Devanagari and a letter to adapt.",
+    "keywords": "e invite for shaadi in hindi, hindi e invite shaadi, shaadi e invitation hindi, hindi wedding e invite, digital shaadi card hindi, hindi wedding invitation online",
+    "canonicalURL": "https://subhsandesh.in/blog/e-invite-shaadi-hindi",
+    "ogType": "article",
+    "tags": [
+      "hindi",
+      "e-invite",
+      "wedding invitation",
+      "devanagari",
+      "how to"
+    ],
+    "keyTakeaways": [
+      "A Hindi e-invite works best bilingual: English details, a typed Devanagari letter, and headings that switch to Hindi at a tap.",
+      "On most SubhSandesh wedding designs the Hindi letter box holds up to 700 characters (800 on the Animated Shaadi Card).",
+      "Text boxes count code points: शुभ विवाह looks like 6 letters but uses 9; संगीत संध्या looks like 6 and uses 12.",
+      "Words you type (names, venues, notes) are never translated, so type them in Devanagari if you want them in Hindi.",
+      "Let the AI draft the Hindi, then check names, date, weekday and tone before publishing."
+    ],
+    "faqs": [
+      {
+        "question": "Can I make a wedding e-invite fully in Hindi?",
+        "answer": "Yes. Set the page to open in Hindi, write the Hindi letter in Devanagari, and type names, venues and notes in Devanagari too. Built-in headings and buttons change to Hindi by themselves, and the Classic and Premium pages translate the reply form as well; your own words stay as typed."
+      },
+      {
+        "question": "How long can the Hindi invitation letter be?",
+        "answer": "Up to 700 characters on the Classic, Premium, Mughal Garden, Pampas & Peony and Luxury Reception Night designs, and up to 800 on the Animated Shaadi Card. Devanagari vowel signs count as separate characters, so the letter holds fewer visible letters than the number suggests."
+      },
+      {
+        "question": "Why does my short Hindi message not fit the box?",
+        "answer": "Text boxes count the building blocks of Devanagari, including vowel signs and the halant, not the letters you see. शुभ विवाह looks like 6 letters but is 9 characters. Trim the blessing line first, never the date or names."
+      },
+      {
+        "question": "Will guests see the function names in Hindi?",
+        "answer": "On the Classic and Premium designs, yes for the usual ones: the Hindi page labels a wedding card शुभ विवाह and a haldi card हल्दी without you typing anything. Function names you invent yourself stay exactly as you typed them."
+      },
+      {
+        "question": "Should I type the Hindi in Devanagari or Roman letters?",
+        "answer": "Devanagari, for the Hindi letter box. Roman Hindi has no agreed spelling, so one word can appear three ways in one message; Devanagari gives each word one form and suits elders who read it fastest."
+      },
+      {
+        "question": "How do I type Hindi on my phone?",
+        "answer": "Add a Hindi keyboard in your phone's language settings, either a Devanagari layout or a transliteration keyboard that converts 'shubh' into शुभ. Check names by hand, because transliteration often guesses the wrong vowel."
+      },
+      {
+        "question": "Can AI write my Hindi wedding invitation?",
+        "answer": "It can draft it. SubhSandesh's wedding designs have an AI helper that fills both the English and Hindi letters, and every line stays editable. Check spellings of names, the date and weekday, and whether the tone suits the person inviting."
+      },
+      {
+        "question": "Can I send the Hindi e-invite as a PDF?",
+        "answer": "No SubhSandesh wedding design makes a PDF. The Animated Shaadi Card and Luxury Reception Night give guests a 1080×1350 PNG to save; otherwise you share the link itself, by WhatsApp, SMS or mail."
+      },
+      {
+        "question": "Can the page show Bhojpuri or Marathi headings?",
+        "answer": "Not on these designs: their fixed headings exist only in English and Hindi. A letter you type in any Devanagari-script language shows exactly as typed, but the buttons and section names will be Hindi."
+      },
+      {
+        "question": "Does the Shri Ganesh line appear on a Hindi e-invite?",
+        "answer": "On some designs it is optional: off by default on the Classic design, on by default (with an off switch) on Mughal Garden and Pampas & Peony, and always printed on the Animated Shaadi Card's downloadable PNG."
+      }
+    ],
+    "coverImageQuery": "hindi wedding invitation on smartphone devanagari",
+    "coverImagePrompt": "A photorealistic close-up of a smartphone on a silk dupatta showing a wedding invitation page with Devanagari text and an English–Hindi toggle, a brass diya and marigold petals beside it, warm evening light.",
+    "contentMarkdown": "# E Invite for Shaadi in Hindi: Typing Devanagari, Fitting the Hindi Letter and What Guests See After the Tap\n\nAn e invite for shaadi in Hindi works best as a two-language page: English for times and venues, a typed Devanagari letter for warmth, and headings that switch to Hindi at one tap. On most SubhSandesh wedding designs the Hindi letter box holds up to 700 characters, and \"शुभ विवाह\" alone uses 9 of them.\n\nThat last number surprises people, and it explains why a Hindi letter that looks short can still refuse to fit. This guide covers how the Hindi switch works, why Devanagari eats characters, how to type it cleanly on a phone, and which design suits a Hindi-first family. The sample couple, Shubhra and Pratyush of Hajipur, and their dates in December 2027 are invented.\n\n## What does a Hindi e-invite need that a Hindi printed card does not?\n\n**Three things: typed text instead of a picture of text, a reply form the guest can read, and times written the way Hindi speakers say them.** A printed card only has to look right; an e-invite also has to work.\n\nWords flattened into a picture ignore the phone's text-size setting, cannot be searched, and stay silent for a screen reader. Typed Devanagari can, and that matters when Nanaji is squinting at the phone from across the sofa.\n\nThe reply form matters just as much. If the invitation is in Hindi but the buttons say \"Regretfully declines\", an elder may not reply at all, and the caterer's count suffers.\n\n## How does the Hindi switch work on SubhSandesh wedding pages?\n\n**Each wedding design linked below has an English–Hindi toggle that turns every fixed heading and button into Hindi (the Classic and Premium pages translate their reply and blessings forms as well), while your own typed words stay exactly as you wrote them.** The guest chooses; you only choose which language the page opens in.\n\nOn the Classic and Premium designs, the Hindi page also renames known functions by itself. Haldi shows as हल्दी and Mehendi as मेहंदी, the wedding is labelled शुभ विवाह, and a reception card reads स्वागत समारोह while a sangeet card reads संगीत संध्या. Times are read the Hindi way, for example \"शाम 7:30 बजे\".\n\nWhat does not change is anything you typed. Venue names, dress codes, the family names and the story stay in whatever script you used, so \"Gulmohar Lawns, Hajipur\" typed in English remains English on the Hindi page. If you want it in Devanagari, type it in Devanagari.\n\nThe invitation letter is the exception: you write two letters, one English and one Hindi, and the toggle shows the matching one. On the Classic design the Hindi page shows the Hindi letter alone, while the English page shows both side by side.\n\n## Why can a short Hindi letter hit the 700-character limit?\n\n**Because computers count the building blocks of Devanagari, not the letters your eye sees.** A vowel sign, a halant or an anusvara is a separate character to a text box.\n\nThe Unicode Standard's [chapter on South Asian scripts](https://www.unicode.org/versions/Unicode16.0.0/core-spec/chapter-12/) (version 16.0) says Devanagari is built from consonant letters, independent vowels and dependent vowel signs, stored one after another \"in logical (phonetic) order\", and it describes the anusvara (U+0902) as a separate mark for nasalisation. So कि is two characters in memory even though it prints as one shape.\n\nUnicode's [text segmentation annex](https://www.unicode.org/reports/tr29/) (UAX #29, the draft for Unicode 18.0 dated 1 September 2026) gives क्षि as an example: one \"user-perceived character\" built from four code points, क, the virama, ष and the vowel sign ि. The [WHATWG HTML standard](https://html.spec.whatwg.org/multipage/form-control-infrastructure.html) measures a text box's limit against the length of its value, which browsers describe as a \"maximum code-unit length\".\n\nThe table below is our own measurement of five phrases that appear on SubhSandesh's Hindi pages. We ran a JavaScript grapheme segmenter on 2 January 2027; for Devanagari, code points and code units are the same count.\n\n| Phrase (our count, 2 January 2027) | What the eye sees (clusters) | What a text box counts (code units) |\n|---|---|---|\n| शुभ विवाह | 6 | 9 |\n| संगीत संध्या | 6 | 12 |\n| स्वागत समारोह | 8 | 13 |\n| शाम 7:30 बजे | 10 | 12 |\n| ॥ श्री गणेशाय नमः ॥ | 13 | 19 |\n\nSubhSandesh does not publish exactly how its boxes count, so treat the table as a warning rather than a rule. Paste the whole Hindi draft into the box before polishing it; if the end is cut off, trim the blessing line first, not the date.\n\nCheck the result on both a phone and a laptop before sending it to anyone. SubhSandesh's September 2026 tally (24 September, every page type) found just under half of views, 48.3%, on phones, so your guests will split between small and large screens, and a long Hindi letter wraps very differently on each.\n\n## How do you type Hindi on a phone without errors?\n\n**Add a Hindi keyboard in the phone's language settings, either a Devanagari layout or a transliteration keyboard that turns \"shubh\" into शुभ.** Then read every word back before pasting.\n\nVoice typing in Hindi is another route for parents who do not type comfortably. It handles common words well, but it often mishears names and numbers, so dictate the letter and then type the names and dates yourself.\n\nTransliteration keyboards guess, and their guesses go wrong on names. \"Pratyush\" may come out with the wrong vowel, and \"Hajipur\" may lose its long ā; correct these by hand, because a misspelled name is the first thing relatives notice.\n\nAvoid pasting Roman Hindi into the Hindi box. Roman Hindi has no agreed spelling, so \"shaadi\", \"shadi\" and \"shaddi\" can all turn up in one family chat, while Devanagari gives each word one written form. The box exists so that elders who read Devanagari get the letter in the script they read fastest.\n\n## What should the Hindi letter say?\n\n**Four parts, in order: an optional invocation, the hosts, the couple with the date, and one warm request.** Keep function details out of the letter; the function cards carry them.\n\nWe wrote these lines for this page; they appear in Roman letters with meanings so you can retype them in Devanagari. No native Hindi speaker has checked them, so say them aloud before using them.\n\n- **Opening (optional):** \"Shri Ganeshaya Namah\" — the same line some designs can show automatically.\n- **Hosts:** \"Shrimati Rekha evam Shri Aloke Ambastha saadar aamantrit karte hain\" (Mrs Rekha and Mr Aloke Ambastha warmly invite you).\n- **Couple and date:** \"apni suputri Shubhra ke shubh vivah mein, Pratyush ke sang, ravivar 5 December 2027 ko\" (to the wedding of their daughter Shubhra with Pratyush, on Sunday 5 December 2027).\n- **Request:** \"Aapki upasthiti aur aashirwad se yeh din poora hoga\" (With you here and your blessings, the day is whole).\n- **Couple inviting friends, informal:** \"Hum dono ki nayi shuruaat mein aap ke bina maza adhoora hai. Haldi se reception tak, sab details neeche hain\" (Our new beginning is incomplete without you. From haldi to reception, all details are below).\n\nFor a fuller message bank in the same respectful register, see our guide to [invitation messages in Hindi](https://subhsandesh.in/blog/navratri-invitation-message-in-hindi). It is written for a festival, but the forms of address carry straight over to a wedding.\n\n## Should you let the AI write the Hindi?\n\n**Let it draft, never let it publish.** The wedding designs below have a \"Let AI write it\" or \"Describe your wedding\" helper that drafts the invitation (in both languages on the four one-link wedding-website designs linked below), and every line stays editable.\n\nRead the AI's Hindi for three things: the couple's names spelled as the family spells them, the date and weekday matching your calendar, and the register. An AI draft can slip into formal Sanskrit-heavy Hindi that sounds stiff from a young couple, or casual Hindi that sounds careless from parents.\n\nThe Mughal Garden and Pampas & Peony studios add rewrite chips such as \"Add Hindi\" and \"Keep it short\". The second is the quickest fix when the Hindi letter will not fit.\n\n## Which SubhSandesh design suits a Hindi-first family?\n\n**Any of these will open in Hindi if you set it to; the difference is the look, the Hindi letter length and the number of functions.** Each is a single link that opens in the browser; guests reply on the page, and the couple reads those replies in email and a dashboard rather than in WhatsApp.\n\nThe [Wedding Invitation — Elegant Invite with RSVP](https://subhsandesh.in/wedding-invitation) gives you 900 characters of English, 700 of Hindi and room for five functions, plus a Shri Ganesh line you can turn on. The [Wedding Invitation ✦ Premium — Every Function, One Link](https://subhsandesh.in/wedding-invitation-premium) treats Hindi as a choice; families inviting mostly friends abroad can turn it off and keep the page in English.\n\nThe [Animated Shaadi Card](https://subhsandesh.in/shaadi-card) allows the longest Hindi letter, up to 800 characters, while the 1080×1350 PNG guests can save is fixed in Hindu style, with the Ganesh invocation printed on every copy. For longer weddings, the [Mughal Garden Wedding Invitation ✦ — Gazebos, Peacocks & Every Function](https://subhsandesh.in/garden-wedding-invitation) and the [Pampas & Peony Wedding Invitation ✦ — Boho Floral, Every Function](https://subhsandesh.in/floral-wedding-invitation) take up to 8 functions and let you set \"Opens in: हिन्दी\".\n\nFor a separate reception invitation to colleagues, the [Luxury Reception Night](https://subhsandesh.in/reception) offers the same 700-character Hindi space without any religious motif. Elders meeting a link invitation for the first time may like our plain-language note on [what makes an invitation digital](https://subhsandesh.in/blog/what-is-a-digital-invitation) before the real one arrives.\n\n## Where does a Hindi e-invite fall short?\n\n**It cannot replace a personal visit, and SubhSandesh's headings exist only in English and Hindi.** A family that wants Maithili, Bhojpuri or Marwari headings will get Hindi ones, though any letter typed in Devanagari shows as typed.\n\nNothing is translated for you: names, venues and notes appear in the script you typed, so a half-English, half-Hindi page is the common mistake. No design produces a PDF either; the shaadi card and the reception page are the two that hand guests a picture file.\n\nAfter the wedding, the same care with Devanagari carries over to a [wedding wishes page](https://subhsandesh.in/blog/wedding-wish-page-online) for blessings from those who could not come. It gives relatives who missed the pheras one place to leave their words.\n",
+    "readingTime": 8,
+    "structuredData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "@id": "https://subhsandesh.in/blog/e-invite-shaadi-hindi#post",
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Wedding invitation",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Wedding_invitation",
+              "https://www.wikidata.org/wiki/Q1192278"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Hindi",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Hindi",
+              "https://www.wikidata.org/wiki/Q1568"
+            ]
+          }
+        ],
+        "mentions": [
+          {
+            "@type": "Thing",
+            "name": "Devanagari",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Devanagari",
+              "https://www.wikidata.org/wiki/Q38592"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Unicode",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Unicode",
+              "https://www.wikidata.org/wiki/Q8819"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Hindu wedding",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Hindu_wedding",
+              "https://www.wikidata.org/wiki/Q945237"
+            ]
+          }
+        ],
+        "citation": [
+          {
+            "@type": "TechArticle",
+            "name": "Unicode Standard Annex #29: Unicode Text Segmentation",
+            "url": "https://www.unicode.org/reports/tr29/",
+            "datePublished": "2026-09-01",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Unicode Consortium"
+            }
+          },
+          {
+            "@type": "TechArticle",
+            "name": "HTML Living Standard: Form control infrastructure",
+            "url": "https://html.spec.whatwg.org/multipage/form-control-infrastructure.html",
+            "publisher": {
+              "@type": "Organization",
+              "name": "WHATWG"
+            }
+          },
+          {
+            "@type": "TechArticle",
+            "name": "The Unicode Standard, Version 16.0, Chapter 12: South and Central Asia-I",
+            "url": "https://www.unicode.org/versions/Unicode16.0.0/core-spec/chapter-12/",
+            "datePublished": "2024-09",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Unicode Consortium"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "batchMeta": {
+    "keyword": "e invite for shaadi in hindi",
+    "anchorKeyword": "e invite for shaadi in hindi",
+    "angle": "This post wins by being the only page for this query that explains the digital mechanics of a Hindi e-invite: which words the Hindi toggle changes and which stay as typed (from the template spec), and why Devanagari fills a 700-character box faster, measured with a five-phrase code-point table backed by Unicode UAX #29, the Unicode 16.0 Devanagari chapter and the WHATWG HTML standard.",
+    "categorySlug": "big-fat-weddings",
+    "templateUrls": [
+      "https://subhsandesh.in/wedding-invitation",
+      "https://subhsandesh.in/wedding-invitation-premium",
+      "https://subhsandesh.in/shaadi-card",
+      "https://subhsandesh.in/garden-wedding-invitation",
+      "https://subhsandesh.in/floral-wedding-invitation",
+      "https://subhsandesh.in/reception"
+    ],
+    "factsUsed": [
+      "48.3% of shared pages are opened on a phone (27,725 of 57,456 views) — measured 2026-09-24"
+    ],
+    "sources": [
+      {
+        "url": "https://www.unicode.org/reports/tr29/",
+        "stat": "UAX #29 Unicode Text Segmentation (draft for Unicode 18.0.0, dated 2026-09-01; status: draft), read 2 January 2027: grapheme clusters are 'user-perceived characters'; example क्षि = 0915 KA + 094D VIRAMA + 0937 SSA + 093F VOWEL SIGN I, one extended grapheme cluster. Standard (cap-exempt).",
+        "publishedDate": "2026-09-01"
+      },
+      {
+        "url": "https://html.spec.whatwg.org/multipage/form-control-infrastructure.html",
+        "stat": "WHATWG HTML Living Standard, read 2 January 2027: a field whose value is longer than 'the element's maximum allowed value length' is 'suffering from being too long'; the page's validity note describes this as the 'maximum code-unit length established by the element's maxlength attribute'. Standard (cap-exempt)."
+      },
+      {
+        "url": "https://www.unicode.org/versions/Unicode16.0.0/core-spec/chapter-12/",
+        "stat": "The Unicode Standard 16.0, Chapter 12 (South and Central Asia-I), Devanagari section, read 2 January 2027: the script's pieces 'consist of three distinct character types: consonant letters, independent vowels, and dependent vowel signs. In a text sequence, these characters are stored in logical (phonetic) order.' U+0901 CANDRABINDU and U+0902 ANUSVARA are described as bindu marks that 'indicate nasalization'. Standard (cap-exempt).",
+        "publishedDate": "2024-09"
+      }
+    ],
+    "serp": {
+      "query": "e invite for shaadi in hindi",
+      "engine": "WebSearch (US index served; India not selectable)",
+      "date": "2027-01-02",
+      "top10": [
+        "1 zeenews.india.com photo gallery '10 unique and creative wedding invitation ideas for your shaadi'",
+        "2 Indian wedding-portal tips 'Hindu wedding invitation wording' (c4087; portal banned by BRIEF, not named in post)",
+        "3 canva.com/hi_in shadi invitation cards (card maker)",
+        "4 craftyartapp.com 'Ladki Ki Shadi Ka Card Matter In Hindi' template",
+        "5 craftyartapp.com wedding invitation card shayari in Hindi",
+        "6 paperlesspost.com Indian wedding wording blog",
+        "7 same portal c75 Indian wedding invitation wording",
+        "8 same portal c706 wording for friends",
+        "9 manyavar.com creative wedding card ideas",
+        "10 greenvelope.com blog Indian wedding invitations"
+      ],
+      "top5Read": [
+        "Zee News gallery: fetched, returned empty content (JS gallery; unreadable)",
+        "Portal c4087 (~3,500 words): wording templates for parents, grandparents, reception; all samples in English or Roman letters despite the Hindi query; no Devanagari, no digital guidance",
+        "Canva hi_in: HTTP 403 to a plain fetch (dropped, not retried)",
+        "Crafty Art template page: a 1080×1920 paid template product page, formats PDF/PNG/JPG/PSD/CDR/MP4; no wording guidance",
+        "Crafty Art shayari page: not fetched separately (same vendor; template gallery)"
+      ],
+      "weakResults": "The top 10 is card-maker product pages, an unreadable photo gallery and English-language wording lists; no page explains how a Hindi e-invite behaves on a phone, how to type Devanagari, or why Hindi text fills a box faster.",
+      "errorsFixed": [
+        "The portal's 'Hindu wedding invitation wording' gives English/Roman samples for a Hindi query; this post gives a Hindi letter structure with meanings and explains typing it in Devanagari",
+        "Template pages sell fixed images; this post explains why typed Devanagari beats text baked into an image (zoom, screen readers, search)",
+        "No page mentions character limits; this post measures five phrases (code points vs visible letters) and cites UAX #29 and WHATWG",
+        "No page says which words switch to Hindi on a digital page and which stay as typed; this post does, per the template spec",
+        "No page warns about AI or transliteration errors in names and weekdays; this post gives a three-point check"
+      ]
+    },
+    "auditReport": {
+      "passed": [
+        "The post contains at least one claim none of the top 5 pages make",
+        "The angle statement is honestly answerable: \"wins by being the only post that ___\"",
+        "Direct answer in the first 150 words, before any context-setting",
+        "Every H2 section answerable standalone in 2–3 sentences",
+        "Paragraphs 2–3 sentences throughout",
+        "At least one specific number, date, price or named source per H2 section",
+        "One comparison table with real values, 3–5 rows",
+        "FAQ with 8–12 naturally phrased questions",
+        "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
+        "H2s map to the fan-out sub-queries identified in Phase 2",
+        "Target keyword in H1, metaTitle, slug, and first 100 words",
+        "metaTitle 50–60 characters, exact keyword in the first five words (hard cap 70)",
+        "metaTitle differs from the H1, uses one separator, and carries a differentiator no competitor could claim",
+        "No banned booster in metaTitle (Best, Top, Ultimate, Complete Guide, Everything You Need to Know)",
+        "No year-stamp on an evergreen title; no brand suffix; one keyword only",
+        "metaDescription 150–160 characters (hard cap 170)",
+        "metaDescription leads with the answer, carries the keyword near the start and at least one number, and has no CTA cliché",
+        "excerpt under 300 characters",
+        "Exactly one H1; no skipped heading levels",
+        "1,500–1,800 words in contentMarkdown excluding FAQs, no padding",
+        "Slug short, hyphenated, lowercase, no stop words",
+        "Slug is not already taken in Strapi",
+        "3–6 outbound links, all fetched and verified to contain the cited fact",
+        "Every outbound fact passes the \"would it stay without the link\" test",
+        "Zero competitor links",
+        "Wikipedia links: 0–2, entities only",
+        "Every internal link is a real URL from TEMPLATE_LINKS",
+        "At most 1 generic context statistic (PIB / TRAI / Census / MEA)",
+        "No source URL appears in more than 2 posts in this batch; no domain in more than 3. **One exception: the date/festival reference** (e.g. a panchang for the festival date and muhurat). Every post in a festival batch may verify the same date — that is a fact-check, not a citation, and it has no cap. It only earns a place in `citation` where the post actually states the time; a post that merely mentions the date keeps it out of `sources` and `citation` entirely.",
+        "No figure, chart, table or substantial passage reproduced from a source",
+        "Sources list with publication dates, omitted where the source publishes none",
+        "At least one section naming a downside, limit, or case where SubhSandesh loses",
+        "keyTakeaways present, 3–5 bullets, each standalone with a number where possible",
+        "structuredData contains no type the renderer already builds, except an @id-matched enrichment block on <canonicalURL>#post",
+        "The enrichment block carries citation mirroring batchMeta.sources one-to-one, plus about and mentions",
+        "Every sameAs in about/mentions verified against the Wikipedia API with its Wikidata QID paired",
+        "An ItemList is present if the body ranks or numbers things, mirroring the H3s in the same order",
+        "No AggregateRating, Review or HowTo anywhere in structuredData",
+        "article.faqs drives the FAQPage the renderer builds, and matches it exactly",
+        "categorySlug matches a real Strapi category slug",
+        "templateUrls all exist in TEMPLATE_LINKS",
+        "Batch JSON validates against references/article-json-schema.md",
+        "No section closely mirrors a competitor page's structure or framing",
+        "Any paywalled citation records that only the abstract was read"
+      ],
+      "failed": [
+        {
+          "item": "At least 2 sources pass the **subject test** — about siblings / ritual / distance / the language / the platform behaviour, not merely about India or the internet",
+          "why": "Partial: UAX #29 and the Unicode Devanagari chapter are about the Hindi script itself (the language), and WHATWG about how text boxes count, but none is about wedding invitations."
+        },
+        {
+          "item": "At least 1 of those is peer-reviewed or scholarly, and open-access",
+          "why": "Structural: no open-access scholarly source on Hindi-language digital invitations found. An ACL CAWL 2023 paper on romanised Hindi/Urdu was drafted in and then removed because aclanthology.org reached the 3-post domain cap in this batch while writing. Tried Europe PMC '(Devanagari OR Hindi) AND (transliteration OR romanized)', Crossref 'Romanized Hindi Devanagari script choice digital writing'. Closes if a DOAJ study of Hindi script choice in invitations or messaging is found."
+        },
+        {
+          "item": "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
+          "why": "The WHATWG text-box rule could sit in any post about typing into a form; it is used here only to explain the Hindi letter limit."
+        },
+        {
+          "item": "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
+          "why": "Structural: facts.md has no wedding-template or language measurement; only the platform-wide 48.3% phone-view figure answers a reader question (checking letter wrap on both screens), labelled as all page types. Closes if facts.md gains language or wedding-page data."
+        },
+        {
+          "item": "At least one table column uses first-party data",
+          "why": "Structural: the table is our own measurement of five Hindi phrases from the template facts file (code points vs grapheme clusters), not facts.md usage data; facts.md has no per-language figures."
+        },
+        {
+          "item": "2–4 internal links with descriptive anchor text, placed after value is established",
+          "why": "Structural, owner rule (BRIEF §B): all 6 row templates are linked once each by full name plus 3 blog links, so the body carries 9 internal links, above 2–4. None sits in the opening paragraph."
+        }
+      ],
+      "honestAssessment": "Phase 8 review (2 January 2027): it is the only page for this query that explains what happens to Hindi on a digital invitation (which fixed words switch on each design, what stays as typed) and quantifies why Devanagari fills a 700-character box faster, with our own measured phrase table grounded in Unicode and WHATWG text. It has no scholarly source, the Hindi lines have had no native-speaker review, UAX #29 is cited in its September 2026 draft, and it cannot say exactly how SubhSandesh's boxes count characters."
+    },
+    "generatedAt": "2027-01-01T20:04:29.336Z"
+  }
+}

@@ -423,3 +423,48 @@ User request 2026-12-31: research 600 India wedding keywords (all religions/regi
 - 2 Jan: weekly limit killed b11 B–F writers; resumed all 5 via SendMessage after /login. rev b10-I done (Bilaspuri→Punjabi census fix; #E34234 contrast; Iizuka not DOAJ; ₹5 India Post kept with EST label per BRIEF). ALL 10 b10 reviews done → final sweep.
 - b10 committed 885e69ab + pushed.
 - pre-merge fixes: spec wording rewritten in 9 committed posts (b2,b6,b7,b8; uncommitted). Link-fix agent a19ab07cb66df1448 adding 3rd inline link to b6 betrothal-invitation-card-christian + b8 party-after-court-marriage-invitation-message.
+- b11-B done (6-10). rev b11-B launching; launching writer b11-G.
+  rev b11-B = af5a318fe6f1b72b7
+  writer b11-G = a4b27d206406a684e
+- pre-merge commit ed74b1b7: spec/specification wording removed from 31 posts b1-b9; b6 betrothal Wikisource URLs %-encoded (parens broke link count); b8 party-after-court-marriage + Wiktionary reception link.
+- b11-D done (16-20). rev b11-D launching; launching writer b11-H.
+  (b11-H returned to queue: 6-agent cap)
+  rev b11-D = a8f9fb03d1427edd0
+- b11-E done (21-25). rev b11-E launching.
+  rev b11-E = ab691b0c4557416a9
+- rev b11-B done (1957 Copyright Act text only + amendment caveat; food-waste 'claimed' misread fixed; buffet 22% vs 20%). launching writer b11-H.
+  writer b11-H = afc466a83e16d1337
+- b11-C done (11-15). rev b11-C launching.
+  rev b11-C = aeda4106abbb75ded
+- b11-F done (26-30). rev b11-F launching.
+  rev b11-F = a9cf4d448640a923f
+- rev b11-E done (QR-template facts aligned; DENSO module size 0.33mm; goo.gl exact; YouTube blog link added to row 22 → 4 links). launching writer b11-I.
+  writer b11-I = a0ca87b94825082b2
+- rev b11-C done (blessings wall text-only fix; mute vs play/stop exact; spam-guard section; distinct angles). launching writer b11-J.
+  writer b11-J = abcc02900107a5985
+- b11-G done (31-35). rev b11-G launching.
+  rev b11-G = a7a5254b6aa37b40c
+- rev b11-F done (Cochrane cut → Liu & Inchausti 2017 Survey Practice; PMC9330930 'Convivial Quarantines' COVID cut → Koçak 2019 OJCMT). launching writer b12-A.
+  writer b12-A = a1ffc01717b6315ac
+- rev b11-D done (PMC7230834 swapped → Sahoo 2024 BHU wedding food waste PMC10239724; Holy Matrimony English-only fix; WhatsApp Business pricing labelled). launching writer b12-B.
+  writer b12-B = a5ea7a4ca4587f2a6
+- rev b11-G done (Kural 45 cut as b4/b8 dup; PMC9962419 cut (public-health journal) → PNAS 2022 forward-cap model; I4C/APK cut as b10 dup). NOTE for b11 sweep: south-indian-wedding-invitation-video-templates templateUrls = 3 mandatory + 4 South Indian pages (deviates from PLAN) — align PLAN at sweep. launching writer b12-C.
+  writer b12-C = a90d67e17a5fa73e0
+- b11-H done (36-40). rev b11-H launching.
+  rev b11-H = ac09a4adabe45fbd4
+- b11-I done (41-45). rev b11-I launching (row 43 reuses PMC9330930 COVID study — must cut).
+  rev b11-I = a43efb4054434876c
+- b11-J done (46-50). ALL 50 b11 written. rev b11-J launching.
+  rev b11-J = a5fba8a06663f9de4
+- b12-B done (6-10). rev b12-B launching (row 10 Wikipedia-only sources → replace).
+  rev b12-B = ac13d54674650dbf9
+- b12-A done (1-5). rev b12-A launching (row 1 Wikipedia-heavy; next to row 10).
+  rev b12-A = a4288f12db00b37dd
+- rev b11-I done (both COVID papers cut from livestream post → tzdb + EU Directive 2000/84; BC year-round UTC-7 fix; Aadhaar-format sample number removed). launching writer b12-D.
+  writer b12-D = a66a404449e1df357
+- rev b11-H done (8 reel songs replaced — all were b10 dups; RFC 3986/ogp.me swapped for ECMA-262 + Mossano 2023). CORRECTION: my rev-b11-H note said rfc-editor/whatwg/ogp.me are not cap-exempt — wrong; verify.config.json capExemptDomains lists them (standards). No harm. launching writer b12-E.
+  writer b12-E = a2ab1264294dbc81e
+- rev b11-J done (PMC12827046 moved off b10's points; Ambastha translation fix; Hindi toggle per design). ALL b11 reviewed. launching writer b12-F; running b11 final checks.
+  writer b12-F = a69455f9b471b69e0
+- b12-C done (11-15). rev b12-C launching (4 card-price posts in b12 — overlap watch).
+  rev b12-C = a0922704d6cb37954

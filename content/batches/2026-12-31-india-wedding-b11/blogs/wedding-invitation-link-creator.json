@@ -1,0 +1,337 @@
+{
+  "kind": "blog-automation/batch-blog",
+  "version": 1,
+  "article": {
+    "title": "Wedding Invitation Link Creator: Make One Link for Every Function, Step by Step",
+    "slug": "wedding-invitation-link-creator",
+    "excerpt": "How to make a wedding invitation link: the ten details to gather first, seven steps from template to personal links, WhatsApp messages to send with it, what breaks guest-name links, and when paper still wins.",
+    "metaTitle": "Wedding Invitation Link Creator: 10 Details, 7 Steps, 1 Link",
+    "metaDescription": "Wedding invitation link creator guide: 10 details to collect, 7 steps to publish, what to write with the link on WhatsApp, and why guest names look odd in it.",
+    "keywords": "wedding invitation link creator, create wedding invitation link, wedding invite link maker, online wedding invitation link, whatsapp wedding invitation link, personal wedding invitation link",
+    "canonicalURL": "https://subhsandesh.in/blog/wedding-invitation-link-creator",
+    "ogType": "article",
+    "tags": [
+      "wedding invitation",
+      "link creator",
+      "how to",
+      "whatsapp",
+      "rsvp"
+    ],
+    "keyTakeaways": [
+      "Collect 10 details first: names, families, functions, venues, Maps links, dress codes, contacts, photos, text and RSVP rules.",
+      "On SubhSandesh the link takes 7 steps, from choosing a template to making personal ?to=Name links.",
+      "Encoding turns a space into %20; an ampersand in a guest name must become %26 or the name breaks.",
+      "Four templates allow edits after publishing, so a changed time reaches guests on the same link.",
+      "Only the Animated Shaadi Card and Luxury Reception Night give guests a 1080×1350 PNG; no page offers a PDF."
+    ],
+    "faqs": [
+      {
+        "question": "What is a wedding invitation link creator?",
+        "answer": "It is a tool that turns your wedding details, functions, venues, photos and RSVP into one web page with its own link. Guests tap it from a chat or an email, and their phone's browser shows the whole invitation; nobody installs anything."
+      },
+      {
+        "question": "In what order should I fill in a link creator?",
+        "answer": "Collect names, functions, venues, Maps links and photos; choose a template; fill it in or let the AI draft it; set RSVP options; sign in and publish; then make personal links for each guest and share them on WhatsApp."
+      },
+      {
+        "question": "Which facts should I have in a phone note first?",
+        "answer": "Both names, both families, every function with date and times, each venue's address and Google Maps link, dress codes, two to four contact numbers, six to twelve photos, your invitation text, and how many guests each reply may bring."
+      },
+      {
+        "question": "If the sangeet time moves, do I need a new link?",
+        "answer": "No, on the Elegant Invite, Premium, Mughal Garden and Pampas & Peony pages. You can keep editing after publishing, so guests see the new time on the same link. A printed card or an image would need to be sent again."
+      },
+      {
+        "question": "How do personal links with guest names work?",
+        "answer": "The link carries the guest's name after ?to=, so the opening screen greets them as \"Dear\" plus the name and pre-fills the RSVP. Names are not stored, there is no open tracking, and several templates cut the name at 40 characters."
+      },
+      {
+        "question": "Why does my guest's name look strange in the link?",
+        "answer": "Spaces and symbols are percent-encoded: a space becomes %20 and an ampersand becomes %26, the same result JavaScript's encodeURIComponent gives. A Devanagari name such as मौसी grew from 4 characters to 36 in our test. It still works; a Roman spelling just looks tidier."
+      },
+      {
+        "question": "Where do guests' RSVP answers show up for us?",
+        "answer": "No. Each reply lands in your email inbox and in the studio's guest-reply screen, where head counts are split by function and the list downloads as a spreadsheet. WhatsApp's role is sharing the link and the family-contact buttons."
+      },
+      {
+        "question": "Is it fine to send elders paper and everyone else the link?",
+        "answer": "Yes, and many families do exactly that. An image is quick but frozen once sent; a link can be updated, carries maps and RSVP, but needs internet every time."
+      },
+      {
+        "question": "Can guests keep a copy of the card in their gallery?",
+        "answer": "Only on two pages. Animated Shaadi Card guests can save a tall 1080×1350 PNG that sits in the phone gallery like any photo, and Luxury Reception Night offers the same; no SubhSandesh wedding page offers a PDF or print-ready file."
+      },
+      {
+        "question": "Why does the WhatsApp preview of my link look wrong?",
+        "answer": "The preview comes from the title and cover picture the page supplies. Send the link to yourself first to see the card, and wait a little after big edits before forwarding it to family groups."
+      }
+    ],
+    "coverImageQuery": "indian family sending wedding invitation link whatsapp",
+    "coverImagePrompt": "A photorealistic image of a young Indian woman at a dining table with a laptop and phone, a handwritten checklist of wedding functions beside her, marigold garlands and a printed card in soft focus, evening light, no readable text, no logos.",
+    "contentMarkdown": "# Wedding Invitation Link Creator: Make One Link for Every Function, Step by Step\n\nA wedding invitation link creator turns your functions, venues and RSVP into a single web address you can drop into any chat, text or email. On SubhSandesh's Elegant Invite that means up to 5 functions, each with a Google Maps button, and RSVP replies sent to your email. This guide covers the 7 steps, from collecting details to pressing send.\n\nThe link itself is the easy part. What decides whether relatives actually reach the right mandap at the right hour is what you collect before you start, and the message you send with the link.\n\n## What should you collect before opening a link creator?\n\nGather ten things first, because every link creator asks for them in some order and hunting mid-way is how typos get in. Keep the lot in a shared phone note so the cousin helping you sees the same spellings.\n\n1. Both full names, spelled the way the families want them, and whose name comes first.\n2. Both families' names, plus a short \"with the blessings of\" line for elders.\n3. Each function's name, date, and the hour it begins and ends.\n4. Venue names with complete postal addresses.\n5. A Maps pin per venue, copied using Share inside Google Maps.\n6. Any dress colour or theme you are asking guests to follow.\n7. Two to four relatives guests may ring, with their consent to share the number.\n8. Six to twelve photos you both like, in portrait and landscape.\n9. Your invitation text in English, and in Hindi if your families read it.\n10. The guests per reply you will allow, and whether to ask about meals (veg, non-veg, Jain).\n\nCheck the dates against the family calendar before typing them. Take Hiral and Mihir, marrying in Silvassa: their sangeet is on Saturday 18 September 2027 and the wedding on Sunday 19 September 2027, and getting one weekday wrong on a link is as confusing as on paper.\n\n## How do you make the link, step by step?\n\nPick a design, fill it in, publish, then make personal links. On SubhSandesh it runs in seven steps.\n\n1. **Choose the template.** Our default suggestion is the [Wedding Invitation — Elegant Invite with RSVP](https://subhsandesh.in/wedding-invitation). Its Rajasthani window shutters swing open onto the card, and it takes five functions and a dozen photos.\n2. **Let the AI draft it, or type it yourself.** \"Let AI write it\" asks a few wedding questions, only the names are required, then fills the form in English and Hindi; every line stays editable.\n3. **Add each function** with its date, times, venue, address, Maps link and dress code. Quick-add presets cover Roka, Haldi, Mehendi, Sangeet, Baraat, Pheras, Cocktail and Reception.\n4. **Set RSVP.** Decide how many people one reply may cover (anything from 1 to 10; it starts at 4), switch the meal question on if caterers need it, and add a \"reply by\" date, which shows as text only.\n5. **Publish.** You sign in and publish; the page gets its link.\n6. **Make personal links.** The studio's \"Send personal invites\" box takes guest names, one per line, and gives each a WhatsApp or copy link that opens with \"Dear\" and the name.\n7. **Decide on a password.** SubhSandesh's figures for all page types, weddings and otherwise, show 38.5% of creators adding a lock (count of 24 September 2026); pass the password on in a separate message.\n\nIf you have five or more functions and want a fuller story section, the [Wedding Invitation ✦ Premium — Every Function, One Link](https://subhsandesh.in/wedding-invitation-premium) gives 20 photos and 5 story moments, and its RSVP stays on for every function. On both, you can keep editing after publishing, so a changed sangeet time reaches guests without a second link.\n\n## What message should travel with the link?\n\nSay who is inviting, for what, and what the link holds, in three or four lines. A bare link from an unfamiliar address can look like spam and get ignored.\n\n- **To an elder:** \"Namaste Mausi ji. Hiral and Mihir's wedding is on Sunday 19 September 2027 in Silvassa, with the sangeet the evening before. All functions, addresses and the RSVP are in this link. We will also call you this week.\"\n- **To a friend:** \"It's happening! Sangeet 18 Sept, wedding 19 Sept, Silvassa. Tap the link, say yes to the functions you can make, and pick your meal.\"\n- **To a relative abroad:** \"The full programme with India times and maps is at this link. If you cannot travel, leave a blessing on the page.\"\n- **In Roman Hindi:** \"Aapka aashirvaad chahiye. Shaadi ke saare function, pata aur RSVP is link par hain.\" Meaning: We want your blessings; every function, the address and the RSVP are on this link.\n\nSend one test to yourself first. Tap it on mobile data, not only office Wi-Fi.\n\n## How do personal guest links work, and what can break them?\n\nA personal link is the same page with the guest's name added after a question mark, as `?to=Name`. The name is not stored, so there is no per-guest open tracking and no uploaded guest list, and on several templates it is cut at 40 characters.\n\nNames with spaces or symbols get percent-encoded. The [WHATWG URL Standard](https://url.spec.whatwg.org/) puts \"&\" in its component percent-encode set and says that set gives the same result as JavaScript's encodeURIComponent, so \"Sharma family\" becomes \"Sharma%20family\" and \"Mehta & family\" needs \"%26\". Typed raw, the ampersand breaks the name, because the same standard's form parser splits the query at every \"&\" and the page greets only \"Mehta\".\n\nDevanagari names work but grow long. The [ECMA-262 language standard](https://tc39.es/ecma262/multipage/global-object.html) says encodeURIComponent swaps each character for up to four escape sequences of its UTF-8 bytes; in our test each Devanagari letter took three, so मौसी (mausi, maternal aunt) went from 4 characters to 36. That is harmless but looks alarming to a relative who reads links, and a Roman spelling keeps it short.\n\nTell careful relatives which part of the link to check. A 2023 online study of 200 people in Germany by [Mossano and colleagues](https://doi.org/10.1145/3617072.3617111), which we read as an abstract only, found participants caught 71% to 76% of phishing links, and making them look at the address for 4 to 5 seconds helped. The site name at the start is what matters; the odd-looking name at the end is normal.\n\n## What does the link preview show in chat?\n\nThe preview card under a pasted link comes from a title and picture the page itself supplies, not from the chat app guessing. On SubhSandesh those are set by the template, and the cover picture comes from your photos.\n\nThe Elegant Invite's preview title reads \"💌 You're invited: a wedding invitation, sealed with love\", and the Premium page's reads \"💍 A wedding website with every function, the story and an RSVP\". Edited the cover photo? Message the link to your own number and inspect that card before any family group gets it.\n\n## How do paper, a chat image and a live page compare for guests?\n\nPlenty of families send two: a printed card to elders and a link to everyone. Here is how the three formats compare on what guests actually do with them.\n\n| What guests need | Printed card | A picture or PDF sent in chat | One-link page (SubhSandesh) |\n|---|---|---|---|\n| A changed function time | Reprint or phone calls | Send a new file | Edit once; same link (Elegant, Premium, Garden, Pampas & Peony) |\n| Directions per venue | Printed address | Address in the image | Maps button per function: 5 (Elegant) to 8 (Garden, Pampas & Peony, Shaadi Card) |\n| RSVP and head count | Ringing around | Scattered chat replies | A form for each function; replies by email, tallied in a dashboard |\n| A keepsake to hold or save | Yes | Yes, the file | 1080×1350 PNG only on Shaadi Card and Reception; no PDF anywhere |\n| Works for guests offline | Yes | Once downloaded | Needs internet each time |\n\nWe have left out prices on purpose. Printer and card-shop quotes vary by city and order size, and we would rather not print a number we cannot verify.\n\nIf your families want something they can save as a picture, the [Animated Shaadi Card](https://subhsandesh.in/shaadi-card) gives every guest a saveable 1080×1350 picture of the card, QR code and Ganesh line included, next to the live page. The [Luxury Reception Night](https://subhsandesh.in/reception) offers that picture too, for receptions or cocktails with no more than 4 events; unlike the Shaadi Card, its forwarded links keep the name they were made for.\n\n## Which design's opening matches your decor?\n\nGuests meet the opening animation before any detail, so let it echo your decor. The [Mughal Garden Wedding Invitation ✦ — Gazebos, Peacocks & Every Function](https://subhsandesh.in/garden-wedding-invitation) opens a garden gate onto a watercolour Mughal-style garden, and the [Pampas & Peony Wedding Invitation ✦ — Boho Floral, Every Function](https://subhsandesh.in/floral-wedding-invitation) cracks a wax seal on an envelope; both hold 8 functions and 40 photos and offer three light colour themes.\n\nAll of these pages show English and Hindi only. Want a ticking clock for the months before? See [building a countdown to your wedding day](https://subhsandesh.in/blog/romantic-countdown-link-creator-for-upcoming-wedding-day), and a [short explainer on digital invitations](https://subhsandesh.in/blog/what-is-a-digital-invitation) answers the beginner questions.\n\n## When should paper win over the link?\n\nA link fails anyone without a smartphone, and anyone who feels an invitation should arrive by hand. Nor does it report who has looked at it: replies reach you by email and the dashboard, not WhatsApp, and none of these pages imports a guest list.\n\nTest on more than one device before the family groups get it. Of all views on shared SubhSandesh pages, of every type, phones carried 48.3% as of our 24 September 2026 count, so more than half arrived on some other screen.\n\nIf a relative cannot open links at all, call them and send the printed card. The link should save you phone calls, not replace the ones that matter.",
+    "readingTime": 8,
+    "structuredData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "@id": "https://subhsandesh.in/blog/wedding-invitation-link-creator#post",
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Wedding invitation",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Wedding_invitation",
+              "https://www.wikidata.org/wiki/Q1192278"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "URL",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/URL",
+              "https://www.wikidata.org/wiki/Q42253"
+            ]
+          }
+        ],
+        "mentions": [
+          {
+            "@type": "Thing",
+            "name": "WhatsApp",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/WhatsApp",
+              "https://www.wikidata.org/wiki/Q1049511"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Devanagari",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Devanagari",
+              "https://www.wikidata.org/wiki/Q38592"
+            ]
+          }
+        ],
+        "citation": [
+          {
+            "@type": "TechArticle",
+            "name": "URL Standard",
+            "url": "https://url.spec.whatwg.org/",
+            "publisher": {
+              "@type": "Organization",
+              "name": "WHATWG"
+            }
+          },
+          {
+            "@type": "TechArticle",
+            "name": "ECMA-262 ECMAScript language standard: Global Object",
+            "url": "https://tc39.es/ecma262/multipage/global-object.html",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Ecma International TC39"
+            }
+          },
+          {
+            "@type": "ScholarlyArticle",
+            "name": "Influence of URL Formatting on Users' Phishing URL Detection",
+            "url": "https://doi.org/10.1145/3617072.3617111",
+            "author": {
+              "@type": "Person",
+              "name": "Mattia Mossano"
+            },
+            "datePublished": "2023-10-16",
+            "publisher": {
+              "@type": "Organization",
+              "name": "ACM (European Symposium on Usable Security 2023)"
+            }
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "name": "7 steps to make a wedding invitation link",
+        "itemListOrder": "https://schema.org/ItemListOrderAscending",
+        "numberOfItems": 7,
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Choose the template"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Let the AI draft it, or type it yourself"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Add each function"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Set RSVP"
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "name": "Publish"
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "name": "Make personal links"
+          },
+          {
+            "@type": "ListItem",
+            "position": 7,
+            "name": "Decide on a password"
+          }
+        ]
+      }
+    ]
+  },
+  "batchMeta": {
+    "keyword": "wedding invitation link creator",
+    "anchorKeyword": "wedding invitation link creator",
+    "angle": "Wins by being the only post for this query that walks from a 10-item details checklist through 7 publishing steps to the message sent with the link, and explains, from the WHATWG URL Standard and ECMA-262, why guest names look odd or break in personal links.",
+    "categorySlug": "big-fat-weddings",
+    "templateUrls": [
+      "https://subhsandesh.in/wedding-invitation",
+      "https://subhsandesh.in/wedding-invitation-premium",
+      "https://subhsandesh.in/shaadi-card",
+      "https://subhsandesh.in/garden-wedding-invitation",
+      "https://subhsandesh.in/floral-wedding-invitation",
+      "https://subhsandesh.in/reception"
+    ],
+    "factsUsed": [
+      "38.5% of creators password-protect their page before sharing it (2,000 of 5,199) — measured 2026-09-24",
+      "48.3% of shared pages are opened on a phone (27,725 of 57,456 views) — measured 2026-09-24"
+    ],
+    "sources": [
+      {
+        "url": "https://url.spec.whatwg.org/",
+        "stat": "Read 2 January 2027 (Living Standard): the component percent-encode set includes U+0024 ($) to U+0026 (&), and 'Using it with UTF-8 percent-encode gives identical results to JavaScript's encodeURIComponent()'; the application/x-www-form-urlencoded parser: 'Let sequences be the result of splitting input on 0x26 (&)'. Not cap-exempt: whatwg.org is in 2 b11 posts (e-invite-shaadi-hindi, this one). Examples computed with encodeURIComponent."
+      },
+      {
+        "url": "https://tc39.es/ecma262/multipage/global-object.html",
+        "stat": "Read 2 January 2027, ECMA-262 §19.2.6 encodeURIComponent: 'each instance of certain code points is replaced by one, two, three, or four escape sequences representing the UTF-8 encoding of the code point'. The three-per-letter Devanagari count is our own encodeURIComponent test, labelled as such. tc39.es is used in no other post of this run."
+      },
+      {
+        "url": "https://doi.org/10.1145/3617072.3617111",
+        "stat": "Abstract only (read 2 January 2027 via Semantic Scholar; the ACM PDF returned 403). Mossano, Kulyk, Berens, Häußler and Volkamer (2023), 'Influence of URL Formatting on Users' Phishing URL Detection', European Symposium on Usable Security (ACM), CC BY-NC-ND 4.0: online study, n = 200, 'successful phishing URL detection rates ranging from 71% (for the unmodified URL) to 76%'; 'forcing users' attention on the URL for 4-5 seconds' had a significant effect. Peer-reviewed conference paper, not a DOAJ journal; authors based in Germany.",
+        "publishedDate": "2023-10-16"
+      }
+    ],
+    "serp": {
+      "query": "wedding invitation link creator India",
+      "engine": "WebSearch (US index served; India not selectable)",
+      "date": "2027-01-02",
+      "top10": [
+        "1 fiverr.com Indian wedding invitation website gig",
+        "2 peerlist.io Invitima project page",
+        "3 paperlesspost.com Indian category",
+        "4 paperlesspost.com Indian wedding group",
+        "5 paperlesspost.com Nirvi card",
+        "6 manus.im Indian wedding invite & RSVP (Hindi) template",
+        "7 paperlesspost.com wording blog",
+        "8 paperlesspost.com Ipsa card",
+        "9 evite.com Indian wedding invitations",
+        "10 paperlesspost.com card 39270 (also superprofile.bio listings, wedmegood e-invite templates)"
+      ],
+      "top5Read": [
+        "peerlist.io Invitima: HTTP 403 when fetched without a browser; not retried",
+        "superprofile.bio MyPatrika and Animated Shaadi Invite: HTTP 429; not retried",
+        "manus.im template (~900 words): AI-built demo site; RSVP opens WhatsApp with choices pre-written; no steps for couples, no checklist",
+        "evite.com Indian wedding (product grid, 23 designs): US platform; no India functions guidance, no WhatsApp wording",
+        "paperlesspost.com Indian wedding (product grid, 94 designs): email-first US cards; no steps, no personal-link explanation",
+        "wedmegood.com e-invite templates (10 Sep 2021, ~400 words): stale, pandemic-era, vendor showcase"
+      ],
+      "weakResults": "The top 10 is gig pages, product grids and an AI demo; three on-intent pages blocked fetches. No page gives a details checklist, steps, the message to send, or how personal links behave.",
+      "errorsFixed": [
+        "No page lists what to collect first; this post gives a 10-item checklist",
+        "No step-by-step for Indian multi-function weddings; this post gives 7 steps with real template limits",
+        "No WhatsApp wording to send with the link; this post gives 4 original messages including Roman Hindi",
+        "No explanation of guest-name links; this post covers percent-encoding, the 40-character cut and no tracking",
+        "WedMeGood's 2021 page is stale; this post is dated January 2027 and compares card, image and link honestly"
+      ]
+    },
+    "auditReport": {
+      "passed": [
+        "The post contains at least one claim none of the top 5 pages make",
+        "The angle statement is honestly answerable: \"wins by being the only post that ___\"",
+        "Direct answer in the first 150 words, before any context-setting",
+        "Every H2 section answerable standalone in 2–3 sentences",
+        "Paragraphs 2–3 sentences throughout",
+        "At least one specific number, date, price or named source per H2 section",
+        "One comparison table with real values, 3–5 rows",
+        "FAQ with 8–12 naturally phrased questions",
+        "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
+        "H2s map to the fan-out sub-queries identified in Phase 2",
+        "Target keyword in H1, metaTitle, slug, and first 100 words",
+        "metaTitle 50–60 characters, exact keyword in the first five words (hard cap 70)",
+        "metaTitle differs from the H1, uses one separator, and carries a differentiator no competitor could claim",
+        "No banned booster in metaTitle (Best, Top, Ultimate, Complete Guide, Everything You Need to Know)",
+        "No year-stamp on an evergreen title; no brand suffix; one keyword only",
+        "metaDescription 150–160 characters (hard cap 170)",
+        "metaDescription leads with the answer, carries the keyword near the start and at least one number, and has no CTA cliché",
+        "excerpt under 300 characters",
+        "Exactly one H1; no skipped heading levels",
+        "1,500–1,800 words in contentMarkdown excluding FAQs, no padding",
+        "Slug short, hyphenated, lowercase, no stop words",
+        "Slug is not already taken in Strapi",
+        "3–6 outbound links, all fetched and verified to contain the cited fact",
+        "Every outbound fact passes the \"would it stay without the link\" test",
+        "Zero competitor links",
+        "Wikipedia links: 0–2, entities only",
+        "Every internal link is a real URL from TEMPLATE_LINKS",
+        "At most 1 generic context statistic (PIB / TRAI / Census / MEA)",
+        "No source URL appears in more than 2 posts in this batch; no domain in more than 3. **One exception: the date/festival reference** (e.g. a panchang for the festival date and muhurat). Every post in a festival batch may verify the same date — that is a fact-check, not a citation, and it has no cap. It only earns a place in `citation` where the post actually states the time; a post that merely mentions the date keeps it out of `sources` and `citation` entirely.",
+        "No figure, chart, table or substantial passage reproduced from a source",
+        "Sources list with publication dates, omitted where the source publishes none",
+        "At least one section naming a downside, limit, or case where SubhSandesh loses",
+        "keyTakeaways present, 3–5 bullets, each standalone with a number where possible",
+        "structuredData contains no type the renderer already builds, except an @id-matched enrichment block on <canonicalURL>#post",
+        "The enrichment block carries citation mirroring batchMeta.sources one-to-one, plus about and mentions",
+        "Every sameAs in about/mentions verified against the Wikipedia API with its Wikidata QID paired",
+        "An ItemList is present if the body ranks or numbers things, mirroring the H3s in the same order",
+        "No AggregateRating, Review or HowTo anywhere in structuredData",
+        "article.faqs drives the FAQPage the renderer builds, and matches it exactly",
+        "categorySlug matches a real Strapi category slug",
+        "templateUrls all exist in TEMPLATE_LINKS",
+        "Batch JSON validates against references/article-json-schema.md",
+        "No section closely mirrors a competitor page's structure or framing",
+        "Any paywalled citation records that only the abstract was read"
+      ],
+      "failed": [
+        {
+          "item": "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
+          "why": "Structural: Phase 8 cut the 48.4% touch-device figure (it repeated the phone figure and led to an unsupported \"most of the remainder\" claim); 2 facts remain (38.5% password, 48.3% phone), both all-page-type figures used where they answer the reader, none in the opening because none measures wedding links. Closes if facts.md gains wedding-page data."
+        },
+        {
+          "item": "At least one table column uses first-party data",
+          "why": "Structural: the paper/image/live-page table comes from the wedding-template feature list; no first-party figure measures formats or wedding pages."
+        },
+        {
+          "item": "2–4 internal links with descriptive anchor text, placed after value is established",
+          "why": "Structural, owner rule (BRIEF §B): all 6 row templates are linked once each by full name plus 2 blog links, so the body carries 8 internal links. None is in the opening paragraph."
+        },
+        {
+          "item": "At least 2 sources pass the **subject test** — about siblings / ritual / distance / the language / the platform behaviour, not merely about India or the internet",
+          "why": "Partial: the WHATWG URL Standard and ECMA-262 describe exactly how guest-name links are encoded, and Mossano et al. 2023 is about how people read links, but none is about weddings or invitations."
+        },
+        {
+          "item": "At least 1 of those is peer-reviewed or scholarly, and open-access",
+          "why": "Partial: Mossano et al. 2023 (ACM EuroUSEC, CC BY-NC-ND, peer-reviewed conference) was read as an abstract only (ACM PDF 403) and is not a DOAJ journal, so the item stays failed. Writer also tried DOAJ (digital invitation, e-invitation, invitation AND WhatsApp, shortened AND URL) and Europe PMC; the only digital-invitation paper (Buana 2024) is already used in sister batches for the same point."
+        },
+        {
+          "item": "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
+          "why": "Partial: the WHATWG URL Standard could sit in another link post (e-invite-shaadi-hindi also cites whatwg.org). Phase 8 removed RFC 3986 (rfc-editor.org was in 4 b11 posts and RFC 3986 in wedding-invitation-link-website) and ogp.me (b9/b10 posts already make the same four-required-tags point); replacements are ECMA-262 (tc39.es, used nowhere else in this run) and Mossano et al."
+        }
+      ],
+      "honestAssessment": "The ranking pages are product grids, gigs and blocked listings; this is the only one that gives a details checklist, publishing steps with real limits, the message to send with the link, and a sourced explanation of why guest-name links look odd or break, plus which part of a link relatives should check. It has no on-subject peer-reviewed journal source, only two all-page-type first-party facts, and it competes with large brands on a commercial query."
+    },
+    "generatedAt": "2027-01-01T19:50:18.746Z"
+  }
+}

@@ -1,0 +1,336 @@
+{
+  "kind": "blog-automation/batch-blog",
+  "version": 1,
+  "article": {
+    "title": "Venue Location QR Code on Wedding Card: Print Size, Pin Choice and One Code per Venue",
+    "slug": "venue-location-qr-code-wedding-card",
+    "excerpt": "How to put a venue location QR code on an Indian wedding card that actually scans: encode an exact pin (or a geo URI), keep the link short, size the modules using DENSO WAVE's guidance, avoid small foil codes, and decide between one code per venue or one code to a page with every function's map.",
+    "metaTitle": "Venue Location QR Code on Wedding Card: Size, Pin, Foil Risk",
+    "metaDescription": "A venue location QR code on a wedding card must open an exact pin and print big: at 33 modules, 2.5 cm gives 0.75 mm squares. Pin choice, foil risk and testing.",
+    "keywords": "venue location qr code on wedding card, google maps qr code wedding invitation, location qr code shadi card, qr code size wedding card, map qr code multiple venues",
+    "canonicalURL": "https://subhsandesh.in/blog/venue-location-qr-code-wedding-card",
+    "ogType": "article",
+    "tags": [
+      "wedding invitations",
+      "qr code",
+      "venue map",
+      "indian weddings",
+      "wedding card printing"
+    ],
+    "keyTakeaways": [
+      "Encode one exact location per code, a share link, dropped pin or RFC 5870 geo URI, never a search result.",
+      "DENSO WAVE recommends printing codes as large as possible and building each module from 4 or more printer dots; at 33 modules across, a 2.5 cm code gives about 0.75 mm modules.",
+      "A 2024 Sensors study explains that readers judge each module from a patch of pixels whose size changes with scanning distance, so foil, embossing or motifs inside the code are best avoided.",
+      "For three or more venues, one code to an invitation page with a Directions button per function beats three codes on one card.",
+      "Across all SubhSandesh page types 38.5% of creators password-protect pages (measured 24 September 2026); if yours is locked, add a direct map code or printed address."
+    ],
+    "faqs": [
+      {
+        "question": "How do I make a QR code for the wedding venue location?",
+        "answer": "Open the venue in your map app, share the place or drop a pin and copy the link, remove any extra tracking text, and turn it into a static QR code. Then print one proof at the real size and scan that."
+      },
+      {
+        "question": "What size should the location QR code be on a wedding card?",
+        "answer": "As large as the design allows. DENSO WAVE recommends printing codes as large as possible; at 33 modules across, a 2.5 cm square gives modules of about 0.75 mm, which most presses and phones handle well."
+      },
+      {
+        "question": "Should I use a Google Maps place link or a dropped pin?",
+        "answer": "Use whichever lands exactly at the gate. A named place works for well-known halls and hotels; a dropped pin is safer for farmhouses, lawns or venues that share a name with another place."
+      },
+      {
+        "question": "What is a geo URI and can I use it in a wedding QR code?",
+        "answer": "RFC 5870 defines a geo URI such as geo:13.4125,103.8667, which writes a point as latitude and longitude without naming an app. It makes a compact code, but test it on both Android and iPhone before printing."
+      },
+      {
+        "question": "Can one QR code show all the wedding venues?",
+        "answer": "Yes, if it opens an invitation page where each function has its own map or Directions button. That keeps the card to one code even when the Haldi, wedding and reception are in different places."
+      },
+      {
+        "question": "Will a gold foil QR code scan?",
+        "answer": "It is risky. A 2024 Sensors study explains that readers judge each module from a patch of pixels, whose size changes with distance, so sheen or texture inside a module can confuse them. Print in flat dark ink on a light panel if you can, and get a proof."
+      },
+      {
+        "question": "Which error-correction level should a wedding QR code use?",
+        "answer": "DENSO WAVE says Level M (15%) is the most commonly chosen, with Q or H for places where codes get dirty. For a card handled by many people, Q is a sensible choice if your generator offers it."
+      },
+      {
+        "question": "What happens on SubhSandesh if a function has no Google Maps link?",
+        "answer": "On Animated Shaadi Card, guests are sent to directions for the venue or address you typed. On the other wedding templates, add a Google Maps link to every function so its Directions button lands at the right gate."
+      },
+      {
+        "question": "Should the map code bypass a locked invitation page?",
+        "answer": "Then a code pointing to the page opens a password box first. Print a direct map code or the full address for the main venue, and share the password by phone rather than on the card."
+      },
+      {
+        "question": "Should I still print the address if there is a location QR code?",
+        "answer": "Yes. Print the address and one or two landmarks in words, so drivers, elders and anyone whose phone struggles with the code can still reach the venue."
+      }
+    ],
+    "coverImageQuery": "wedding card map qr code printing",
+    "coverImagePrompt": "A photorealistic close-up of the back of a deep maroon Indian wedding card with a cream panel holding a crisp black QR code, a small drawn map with two landmarks beside it, and a smartphone above showing a blurred map pin. Warm evening light, marigold garland at the edge, clean space at the top for a title. No readable text except a small subtle \"subhsandesh.in\" watermark bottom-right.",
+    "contentMarkdown": "# Venue Location QR Code on Wedding Card: Print Size, Pin Choice and One Code per Venue\n\nA venue location QR code on a wedding card should open the exact map pin, print large enough to scan, and be tested on the final card stock. DENSO WAVE, the company behind the QR Code trademark, tells printers to make codes \"as large as possible\" in the space available. Pick the pin first, then the size.\n\nMost guides treat the map code as a one-click job in a generator. On an Indian card it rarely is: the Haldi may be at home, the pheras at a function hall on the highway and the reception at a hotel across town, and gold foil on a maroon card can turn a neat square into something no phone will read.\n\n## What should a venue QR code open?\n\nOne precise location per code, never a search result. A code that opens \"Lakshmi Gardens\" as a search can land guests at a different hall with the same name, while a shared place link or a dropped pin takes them to the gate.\n\nThere is also a standards-based option. [RFC 5870, the 'geo' URI standard](https://www.rfc-editor.org/rfc/rfc5870.txt) published in June 2010, defines a compact way to write a point as latitude and longitude (its own example is \"geo:13.4125,103.8667\"), independent of any one app.\n\nA geo URI is short, so it makes a smaller, sturdier code, but phones differ in how they open it. Test it on an Android phone and an iPhone before committing; if either fails, use the map app's share link instead.\n\n## How big should the venue QR code be on the card?\n\nBigger than the design team wants. DENSO WAVE's guide to [setting the module size](https://www.qrcode.com/en/howto/cell.html) explains that a code's printed size depends on the size of each small square (the module), that larger modules are \"more stable and easier to read\", and that it recommends building each module from 4 or more printer dots.\n\nIts table shows what that means in practice: with four dots per module, a 600 dpi laser printer makes modules of 0.17 mm, while a 300 dpi thermal printer makes 0.33 mm ones. Card presses vary, so ask your printer which resolution the QR panel will run at.\n\nDo the sum yourself: count the squares along one edge of your generated code. If it is 33 modules across, a 2.5 cm square gives modules of roughly 0.75 mm. That is comfortable on any press, while squeezing the same code into 1.2 cm cuts each module to about 0.36 mm and starts to test cheaper phone cameras.\n\n## Why does a shorter link help the code scan?\n\nBecause every extra character adds modules. DENSO WAVE's [QR Code FAQ](https://www.qrcode.com/en/faq.html) says the smallest version is 21 × 21 modules and that a code's size depends on its module size and its version, which grows with the amount of data.\n\nA long map URL with tracking parameters forces a denser code, and a denser code at the same printed width means smaller modules. Strip everything after the place identifier, or use the map app's short share link, before you generate.\n\nDENSO WAVE's page on [error correction](https://www.qrcode.com/en/about/error_correction.html) adds that Level M (15%) is the most frequently chosen, while Level Q or H suits places where codes get dirty. For a card that travels in handbags and gets handled at the gate, Q is a sensible setting if your generator offers it.\n\n## Should each function get its own location code?\n\nOnly when there are two or three venues and space to label each one. Three codes on one card confuse guests, and the one for the Haldi will be scanned by someone heading to the reception.\n\nFor a sample wedding in Nizamabad on Saturday 12 February 2028, Nirali and Vatsal might have the Haldi at home, the wedding at a function hall on the Armoor road and the reception at a hotel. Here is how the options compare.\n\n| Approach | Codes on the card | What the guest scans | Best for | Weak spot |\n|---|---|---|---|---|\n| One map code for the main venue | 1 | A single pin | One-venue weddings | Other functions need printed addresses |\n| One code per venue, each labelled | 2–3 | The pin for that function | Two or three venues | Crowded card; wrong code gets scanned |\n| One code to an invitation page with per-function maps | 1 | The page, then \"Directions\" on each function | Three or more venues | Needs the page to stay live and unlocked |\n| Printed address and landmark only | 0 | Nothing | Guest lists with few smartphones | No navigation help |\n\nFor most multi-function weddings, the third row is the cleanest. The card stays calm, and each function's pin lives one tap away.\n\n## How do SubhSandesh wedding pages handle venue maps?\n\nEach function carries its own Google Maps link. On [Wedding Invitation — Elegant Invite with RSVP](https://subhsandesh.in/wedding-invitation), every function card has a \"Directions\" button; the main venue card shows a map you tap to load, across a page of up to 5 functions.\n\n[Wedding Invitation ✦ Premium — Every Function, One Link](https://subhsandesh.in/wedding-invitation-premium) shows the main venue beside a fountain illustration with a \"getting there\" note, and each of its up to 5 function cards has Directions. One code on the card pointing at the page covers every venue.\n\nThe [Animated Shaadi Card](https://subhsandesh.in/shaadi-card) checks each function's Google Maps link when you save it, and where a function has no link, guests are routed to whatever venue or address you typed. A scannable code for the whole page sits in its share bar too.\n\n[Luxury Reception Night](https://subhsandesh.in/reception) holds a maximum of four events, each with its own map link, plus a venue map that loads only when tapped. For a garden-style page, [Mughal Garden Wedding Invitation ✦ — Gazebos, Peacocks & Every Function](https://subhsandesh.in/garden-wedding-invitation) and [Pampas & Peony Wedding Invitation ✦ — Boho Floral, Every Function](https://subhsandesh.in/floral-wedding-invitation) take a maps link for each of as many as eight functions; neither offers guests a QR button, so generate the code from the published link.\n\n## Can gold foil, motifs or embossing ruin the location code?\n\nThey can, because phones read each square from a small patch, not the whole design. A 2024 Sensors study from Yuan Ze University, Taiwan, explains that readers decide [each module's value from a patch of pixels that changes with scanning distance](https://europepmc.org/article/PMC/PMC11124860), a small region up close and a larger one from further away. The authors exploited that to build a code whose printed 4 cm version gave one message at about 20 cm and another at about 40 cm.\n\nThey even suggest a wedding card that opens the groom's film close up and the bride's from further away. For a venue code you want the opposite: plain, solid modules that read the same from any distance, so shiny foil, embossed ridges or a paisley motif inside a square are best avoided.\n\nDENSO WAVE's FAQ adds that a white space worth 4 modules is needed around a code, the blank quiet zone readers use to find its edge. Print the code in flat dark ink on a light panel, keep that plain margin around it, and never let a border, motif or fold cross the square.\n\n## Will a locked page stop guests finding the venue?\n\nThen a code that opens the page opens a password box, which is the last thing a guest wants while parked outside a function hall. On 24 September 2026, SubhSandesh measured 38.5% of creators, counting every page type, locking their page behind a password.\n\nIf your page is locked, print a second, direct map code for the main venue, or add the venue address in plain text. Share the password by phone, not on the card.\n\n## How do you test the location code before printing 500 cards?\n\nTest on paper, in the real size and finish. Scan the proof with at least three phones, including an older Android, and confirm each lands on the right gate rather than the right neighbourhood.\n\n- Scan in daylight and under a tube light\n- Check the pin opens in the map app, not a browser search\n- Walk or drive the last 500 metres if the venue is on an unnamed lane\n- Ask one elderly relative to try it without help\n\nIf the printer changes the size, the finish or the paper after your test, test again. A code that scanned on the sample can fail once it shrinks to fit a new border.\n\n## When is a printed map better than a QR code?\n\nWhen the venue sits in a village or a new colony that map apps place badly, or when many guests travel by hired car with a driver who does not read English. A simple drawn map with two landmarks, printed on the back, serves them better.\n\nWrite the landmarks the way a local auto driver would say them, such as \"opposite the old bus stand\" or \"behind the petrol pump\", and add the nearest railway station for relatives arriving by train. Those two lines rescue more late guests than any pin.\n\nKeep the code as a convenience, not the only route. If paper versus phone is still undecided in your family, read [our digital invitation basics](https://subhsandesh.in/blog/what-is-a-digital-invitation) together. Later, a [page of wedding wishes](https://subhsandesh.in/blog/wedding-wish-page-online) lets you thank every guest who found the venue.\n",
+    "readingTime": 7,
+    "structuredData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "@id": "https://subhsandesh.in/blog/venue-location-qr-code-wedding-card#post",
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "QR code",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/QR_code",
+              "https://www.wikidata.org/wiki/Q12203"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Wedding invitation",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Wedding_invitation",
+              "https://www.wikidata.org/wiki/Q1192278"
+            ]
+          }
+        ],
+        "mentions": [
+          {
+            "@type": "Thing",
+            "name": "Google Maps",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Google_Maps",
+              "https://www.wikidata.org/wiki/Q12013"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Geo URI",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Geo_URI_scheme",
+              "https://www.wikidata.org/wiki/Q5533943"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Printing",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Printing",
+              "https://www.wikidata.org/wiki/Q11034"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Reed–Solomon error correction",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Reed–Solomon_error_correction",
+              "https://www.wikidata.org/wiki/Q1061598"
+            ]
+          }
+        ],
+        "citation": [
+          {
+            "@type": "CreativeWork",
+            "name": "RFC 5870 — A Uniform Resource Identifier for Geographic Locations ('geo' URI)",
+            "url": "https://www.rfc-editor.org/rfc/rfc5870.txt",
+            "datePublished": "2010-06",
+            "publisher": {
+              "@type": "Organization",
+              "name": "IETF / RFC Editor"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Point for setting the module size — QRcode.com",
+            "url": "https://www.qrcode.com/en/howto/cell.html",
+            "publisher": {
+              "@type": "Organization",
+              "name": "DENSO WAVE"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "FAQ — QRcode.com",
+            "url": "https://www.qrcode.com/en/faq.html",
+            "publisher": {
+              "@type": "Organization",
+              "name": "DENSO WAVE"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Error correction feature — QRcode.com",
+            "url": "https://www.qrcode.com/en/about/error_correction.html",
+            "publisher": {
+              "@type": "Organization",
+              "name": "DENSO WAVE"
+            }
+          },
+          {
+            "@type": "ScholarlyArticle",
+            "name": "Chou KC, Wang RZ (2024). Dual-Message QR Codes. Sensors 24(10): 3055",
+            "url": "https://europepmc.org/article/PMC/PMC11124860",
+            "datePublished": "2024-05-11",
+            "publisher": {
+              "@type": "Organization",
+              "name": "MDPI"
+            }
+          }
+        ],
+        "isAccessibleForFree": true
+      }
+    ]
+  },
+  "batchMeta": {
+    "keyword": "venue location qr code on wedding card",
+    "anchorKeyword": "venue location qr code on wedding card",
+    "angle": "Wins by being the only post that treats the venue QR code as a print job: exact-pin choice including the RFC 5870 geo URI, module-size arithmetic from DENSO WAVE's own printer table, a 2024 Sensors finding that readers sample each module from a pixel patch that changes with scanning distance, and a one-code-versus-many decision table for multi-venue Indian weddings.",
+    "categorySlug": "big-fat-weddings",
+    "templateUrls": [
+      "https://subhsandesh.in/wedding-invitation",
+      "https://subhsandesh.in/wedding-invitation-premium",
+      "https://subhsandesh.in/shaadi-card",
+      "https://subhsandesh.in/garden-wedding-invitation",
+      "https://subhsandesh.in/floral-wedding-invitation",
+      "https://subhsandesh.in/reception"
+    ],
+    "factsUsed": [
+      "38.5% of creators password-protect their page before sharing it (2,000 of 5,199) — measured 2026-09-24"
+    ],
+    "sources": [
+      {
+        "url": "https://www.rfc-editor.org/rfc/rfc5870.txt",
+        "stat": "Read 2 January 2027: 'A geo URI identifies a physical location in a two- or three-dimensional coordinate reference system in a compact, simple, human-readable, and protocol-independent way'; example 'geo:13.4125,103.8667'; default CRS WGS-84. Standards Track, June 2010.",
+        "publishedDate": "2010-06"
+      },
+      {
+        "url": "https://www.qrcode.com/en/howto/cell.html",
+        "stat": "Read 2 January 2027: 'The larger the module is, the more stable and easier to read with a QR Code scanner it becomes'; 'It is recommended that QR Code symbols be printed as large as possible within the available printing area'; table (4-dot configuration): laser 600 dpi 0.17 mm, thermal 300 dpi 0.33 mm; 'DENSO WAVE recommends for stable operations that each module is made up of 4 or more dots.' (Phase 8: corrected the post's 300 dpi figure from the 5-dot 0.42 mm to the 4-dot 0.33 mm, matching the 4-dot recommendation.)"
+      },
+      {
+        "url": "https://www.qrcode.com/en/faq.html",
+        "stat": "Read 2 January 2027: 'The size of QR Code depends on a its module size and a symbol version'; 'There are 40 versions, 1 to 40... The smallest version has 21 x 21 modules.'; 'a white space worth 4 modules is needed around it if you actually want to put it to use'."
+      },
+      {
+        "url": "https://www.qrcode.com/en/about/error_correction.html",
+        "stat": "Read 2 January 2027: 'Level Q or H may be selected for factory environment where QR Code get dirty, whereas Level L may be selected for clean environment... Typically, Level M (15%) is most frequently selected.'"
+      },
+      {
+        "url": "https://europepmc.org/article/PMC/PMC11124860",
+        "stat": "Full text read 2 January 2027 via Europe PMC REST XML (CC BY; Sensors is DOAJ-listed). Chou & Wang, Yuan Ze University, Taiwan: 'if the QR code is scanned from a close range, a small region of pixels within the exhibited module block is sampled to determine the module value; however, if the QR code is scanned from a large distance, a larger region of pixels ... is sampled'; a dual-message code printed at 4.0 x 4.0 cm read 'Near view is less' at about 20 cm and 'Far view is more' at about 40 cm; suggests 'an interactive wedding card that can access the growing film of the groom and that of the bride interchangeably'. (Phase 8: quiet-zone fact re-attributed to the DENSO WAVE FAQ.)",
+        "publishedDate": "2024-05-11"
+      }
+    ],
+    "serp": {
+      "query": "venue location qr code on wedding card India",
+      "engine": "WebSearch (US index served; 'India' added)",
+      "date": "2027-01-02",
+      "top10": [
+        "1 scanova.io/blog/?p=2285 — blog index",
+        "2 scanova.io/blog/qr-code-wedding-invitation — 11 best practices",
+        "3 chococraft.in QR wedding invitations Gurgaon — printer/retailer blog",
+        "4 paytm.com/blog — HTTP 404",
+        "5 uniqode.com QR codes for wedding invitation — venue/website/photos",
+        "6 vistaprint.com/hub/?p=292415 — printer (banned type)",
+        "7 scanova.io/blog/create-wedding-invitations",
+        "8 qrcode-tiger.com/qr-code-wedding-invitation",
+        "9 vistaprint.com/hub/save-the-date-qr-codes — printer (banned type)",
+        "10 uniqode.com/blog/?p=24221"
+      ],
+      "alsoSeen": [
+        "qr.io",
+        "happiffie.com Hyderabad (403)",
+        "wowsly.com Hyderabad QR invitations (July 2026)",
+        "pageloot.com hi (403)",
+        "id.qr-code-generator.com"
+      ],
+      "top5Read": [
+        "scanova.io/blog/qr-code-wedding-invitation",
+        "chococraft.in Gurgaon",
+        "uniqode.com/blog/qr-codes-for-occasions/qr-codes-for-wedding-invitation",
+        "vistaprint.com/hub/save-the-date-qr-codes (read, not cited)",
+        "wowsly.com Hyderabad QR invitations"
+      ],
+      "weakResults": "Index pages, a 404, two printer hubs and generator blogs; nothing explains print size, foil, or multi-venue Indian weddings. Prior SubhSandesh post b10 shadi-card-google-map-location covers map links and DIGIPIN; this post avoids that ground and stays on the printed code.",
+      "errorsFixed": [
+        "ChocoCraft gives a 0.8-inch minimum with no source; the post explains module size from DENSO WAVE's printer table and lets readers do the arithmetic",
+        "Scanova routes the map through a generator landing page ('See the Venue Location' button), adding a tap and a dependency; the post encodes the pin directly or uses one page with per-function Directions",
+        "Vendor pages push dynamic codes for venue changes without noting account dependency",
+        "None mention foil/embossing/motif risk, error-correction level, quiet zone, or long tracking URLs inflating code density",
+        "None handle three-venue Indian weddings or password-locked pages"
+      ],
+      "tableStakes": [
+        "Google Maps location code",
+        "how to generate",
+        "test before print",
+        "placement on card"
+      ]
+    },
+    "auditReport": {
+      "passed": [
+        "The post contains at least one claim none of the top 5 pages make",
+        "The angle statement is honestly answerable: \"wins by being the only post that ___\"",
+        "No section closely mirrors a competitor page's structure or framing",
+        "Direct answer in the first 150 words, before any context-setting",
+        "Every H2 section answerable standalone in 2–3 sentences",
+        "Paragraphs 2–3 sentences throughout",
+        "At least one specific number, date, price or named source per H2 section",
+        "One comparison table with real values, 3–5 rows",
+        "FAQ with 8–12 naturally phrased questions",
+        "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
+        "H2s map to the fan-out sub-queries identified in Phase 2",
+        "Target keyword in H1, metaTitle, slug, and first 100 words",
+        "metaTitle 50–60 characters, exact keyword in the first five words (hard cap 70)",
+        "metaTitle differs from the H1, uses one separator, and carries a differentiator no competitor could claim",
+        "No banned booster in metaTitle (Best, Top, Ultimate, Complete Guide, Everything You Need to Know)",
+        "No year-stamp on an evergreen title; no brand suffix; one keyword only",
+        "metaDescription 150–160 characters (hard cap 170)",
+        "metaDescription leads with the answer, carries the keyword near the start and at least one number, and has no CTA cliché",
+        "excerpt under 300 characters",
+        "Exactly one H1; no skipped heading levels",
+        "1,500–1,800 words in contentMarkdown excluding FAQs, no padding",
+        "Slug short, hyphenated, lowercase, no stop words",
+        "Slug is not already taken in Strapi",
+        "3–6 outbound links, all fetched and verified to contain the cited fact",
+        "Every outbound fact passes the \"would it stay without the link\" test",
+        "Zero competitor links",
+        "Wikipedia links: 0–2, entities only",
+        "Every internal link is a real URL from TEMPLATE_LINKS",
+        "At least 2 sources pass the **subject test** — about siblings / ritual / distance / the language / the platform behaviour, not merely about India or the internet",
+        "At least 1 of those is peer-reviewed or scholarly, and open-access",
+        "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
+        "At most 1 generic context statistic (PIB / TRAI / Census / MEA)",
+        "No source URL appears in more than 2 posts in this batch; no domain in more than 3. **One exception: the date/festival reference** (e.g. a panchang for the festival date and muhurat). Every post in a festival batch may verify the same date — that is a fact-check, not a citation, and it has no cap. It only earns a place in `citation` where the post actually states the time; a post that merely mentions the date keeps it out of `sources` and `citation` entirely.",
+        "Any paywalled citation records that only the abstract was read",
+        "No figure, chart, table or substantial passage reproduced from a source",
+        "Sources list with publication dates, omitted where the source publishes none",
+        "At least one section naming a downside, limit, or case where SubhSandesh loses",
+        "keyTakeaways present, 3–5 bullets, each standalone with a number where possible",
+        "structuredData contains no type the renderer already builds, except an @id-matched enrichment block on <canonicalURL>#post",
+        "The enrichment block carries citation mirroring batchMeta.sources one-to-one, plus about and mentions",
+        "Every sameAs in about/mentions verified against the Wikipedia API with its Wikidata QID paired",
+        "An ItemList is present if the body ranks or numbers things, mirroring the H3s in the same order",
+        "No AggregateRating, Review or HowTo anywhere in structuredData",
+        "article.faqs drives the FAQPage the renderer builds, and matches it exactly",
+        "categorySlug matches a real Strapi category slug",
+        "templateUrls all exist in TEMPLATE_LINKS",
+        "Batch JSON validates against references/article-json-schema.md"
+      ],
+      "failed": [
+        {
+          "item": "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
+          "why": "Structural: facts.md has no map, QR or wedding figure. One platform-wide line (38.5% password, stated as all page types) answers the locked-page question; other lines were not forced. Closes when wedding-page usage is measured."
+        },
+        {
+          "item": "At least one table column uses first-party data",
+          "why": "Structural: the table compares code strategies by how each works; no first-party figure measures venue codes. Closes with a wedding-template measurement."
+        },
+        {
+          "item": "2–4 internal links with descriptive anchor text, placed after value is established",
+          "why": "Structural, owner rule: all six row templates (3 mandatory + 3 related) are linked once each, plus 2 blog links, exceeding 2–4 by design."
+        }
+      ],
+      "honestAssessment": "It is the only result that treats the venue code as a print problem, with DENSO WAVE's module-size, quiet-zone and error-correction guidance (the 300 dpi figure corrected in Phase 8 to the 4-dot 0.33 mm), RFC 5870 geo URIs and a peer-reviewed finding on how readers sample each module, plus a decision table for multi-venue weddings. The Sensors study tested a lab-built code, not wedding foil, and the 33-module arithmetic is an illustration; authority gaps against vendor domains remain."
+    },
+    "generatedAt": "2027-01-01T19:19:16.825Z"
+  }
+}

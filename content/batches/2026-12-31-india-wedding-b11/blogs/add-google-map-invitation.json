@@ -1,0 +1,283 @@
+{
+  "kind": "blog-automation/batch-blog",
+  "version": 1,
+  "article": {
+    "title": "How to Add Google Map in Invitation: Four Ways That Work for Indian Weddings",
+    "slug": "add-google-map-invitation",
+    "excerpt": "Copy one Google Maps link per venue, check the pin sits at the gate, and paste it into the invite's map field, the WhatsApp text or a QR code. Here is which route suits which invitation, and how to test it.",
+    "metaTitle": "How to Add Google Map in Invitation — 4 Routes, One Test",
+    "metaDescription": "How to add google map in invitation: copy one Maps link per venue, pin the gate, then use the invite's map field, WhatsApp, a QR code or an embed (4 routes).",
+    "keywords": "how to add google map in invitation, google map link in wedding invitation, wedding invitation location link, directions link wedding card, embed google map wedding website",
+    "canonicalURL": "https://subhsandesh.in/blog/add-google-map-invitation",
+    "ogType": "article",
+    "tags": [
+      "wedding invitations",
+      "google maps",
+      "indian wedding",
+      "digital invitation",
+      "venue directions"
+    ],
+    "keyTakeaways": [
+      "Use one Google Maps link per function, and check that the pin sits at the gate guests will actually use.",
+      "A hand-typed directions link (maps/dir/?api=1&destination=…&travelmode=…) follows Google's Maps URLs pattern, and Google caps one such URL at 2,048 characters.",
+      "India is on Google's two-wheeler routing list, so a travelmode=two-wheeler link suits guests arriving on scooters.",
+      "A 2026 Hong Kong study (final samples of 32 and 36 adults in two of its three experiments) found no benefit from viewing a top-down map before navigating, so put the tap-to-navigate link first.",
+      "48.3% of views of shared SubhSandesh pages (all page types, measured 24 September 2026) came from phones, so the venue card must read well on laptops too."
+    ],
+    "faqs": [
+      {
+        "question": "How do I add a Google Map to my wedding invitation?",
+        "answer": "Open the venue in Google Maps, make sure the pin is on the right gate, tap Share and copy the link. Paste it into the map field of each function on your digital invite, or into your WhatsApp message."
+      },
+      {
+        "question": "Can the haldi at home and the pheras at a lawn have separate map links?",
+        "answer": "Yes. Give every function its own link. On our wedding templates, each function card has its own Google Maps link box, so the haldi at home and the pheras at the lawns each get the right route."
+      },
+      {
+        "question": "Is there a length limit on a Google Maps link?",
+        "answer": "Yes. Google's Maps URLs guide caps one request URL at 2,048 characters, so for a long venue name paste the short link from the Share button rather than typing a long directions address by hand."
+      },
+      {
+        "question": "Can I make a Google Maps link for two-wheelers?",
+        "answer": "Yes. Add travelmode=two-wheeler to a directions link. Google lists India among the countries where two-wheeler routes are supported, though the guide notes it works only where that mode is available."
+      },
+      {
+        "question": "The venue pin on Google Maps is wrong. What should I do?",
+        "answer": "Press and hold on the real entrance to drop your own pin, then share that pin instead of the listed place. Also write the gate and a landmark in words next to the link."
+      },
+      {
+        "question": "Can I embed a live Google Map in my wedding website?",
+        "answer": "Yes, if you can edit the page's HTML. Google's Maps Embed API places a map in an iframe, but that developer route needs an API key, and an iframe will not show inside a WhatsApp message."
+      },
+      {
+        "question": "How do I put the map on a printed wedding card?",
+        "answer": "Turn the Google Maps link into a QR code and print it large enough to scan, with the address and landmark in words beside it. A printed code cannot be fixed later, so test it on a proof first."
+      },
+      {
+        "question": "Does a map image on the card help guests find the venue?",
+        "answer": "Less than you might think. A 2026 University of Hong Kong study in virtual towns found that viewing a top-down map did not improve how well people learned the layout, so lead with the link."
+      },
+      {
+        "question": "Can guests download the invitation with the map for printing?",
+        "answer": "Only on some templates. Guests of the marigold shaadi card or the ballroom reception page can keep a portrait PNG (1080×1350); the marigold card's image includes a QR code, and the ballroom page offers its QR code separately on screen. The Elegant Invite, Premium and Mughal Garden designs offer no image to save."
+      },
+      {
+        "question": "Who should try the map link before the invitation goes out?",
+        "answer": "Someone whose phone has never searched the venue: first you, on a fresh phone, at the hour guests will travel, then one elder and one out-of-town friend. If any of them stalls before the gate, fix the pin or add a written landmark."
+      }
+    ],
+    "coverImageQuery": "phone showing map pin for indian wedding venue",
+    "coverImagePrompt": "A hand holding a smartphone that shows a map with a single red pin beside a lit wedding lawn entrance decorated with marigold strings at dusk, scooters and a car parked near the gate, warm festive light, no readable text.",
+    "contentMarkdown": "# How to Add Google Map in Invitation: Four Ways That Work for Indian Weddings\n\nTo learn how to add google map in invitation, copy one Google Maps link per venue and paste it into the invitation's map field, your WhatsApp message, or a QR code on the printed card. A 2026 University of Hong Kong study found that viewing a top-down map did not help people learn a new place any better than navigating alone, so the tap-to-open link matters more than any drawn map.\n\nWhich of those routes you pick depends on what you are sending. A digital invite, a family WhatsApp message and a printed card each carry a map differently, and most Indian weddings end up using two of them.\n\n## Which of the four ways should you use for your invitation?\n\nUse a map field inside a digital invitation if you have one; it keeps every function's location on one link. Fall back to a link in the WhatsApp text, a QR code on print, or an embedded map on your own website. The table compares the four on what matters on the wedding morning.\n\n| Way to add the map | Where it works | What the guest does | Main weakness | Set-up time |\n|---|---|---|---|---|\n| Map field in a digital invitation | Any phone or laptop that opens the invite | Taps \"Directions\" on the function card | Depends on you pasting a correct link for each event | About 2 minutes per function |\n| Link pasted in a WhatsApp or SMS message | Chats, SMS, email | Taps the blue link | Gets buried under 40 other messages in a family group | Under 1 minute |\n| QR code printed on the card | Printed cards, standees at the gate | Opens the camera and scans | Cannot be corrected after printing | 10 minutes plus a test print |\n| Embedded live map on a wedding website | A site you build yourself | Pans and zooms, then opens Maps | Needs an HTML block; does not show inside WhatsApp | 15 to 30 minutes |\n\nSet-up times are rough estimates, not measured averages. A careful couple should add time to walk each route on screen.\n\n## How do you copy the right Google Maps link on Android or iPhone?\n\nSearch the venue in the Google Maps app, check that the red pin sits at the gate guests will use, then tap Share and copy the link. The copied short link is ready to paste.\n\nThe pin check is the step people skip. Banquet halls on highways can have a listed pin at the middle of the plot, while the usable entrance is on a service road 300 metres away.\n\nIf the listed place is wrong, press and hold on the real gate to drop your own pin, then share that instead. Name the gate in words beside the link too, because a pin alone does not tell a driver which of two entrances is open after 9 pm.\n\n## Which Google Maps link settings matter for Indian guests?\n\nTwo settings matter: the travel mode and the length of the link. Google's [Maps URLs developer guide](https://developers.google.com/maps/documentation/urls/get-started) lists `travelmode` among the directions parameters and caps one request URL at 2,048 characters, so a hand-typed link follows this pattern:\n\n- `https://www.google.com/maps/dir/?api=1&destination=Neelkamal+Lawns+Sehore&travelmode=driving`\n\nSwap the destination words for your venue, joined with plus signs. If the venue name plus town runs long, paste the short shared link instead of stretching a hand-built address towards that cap.\n\nFor Indian guests, the travel mode is worth a thought. The guide's own example uses `travelmode=two-wheeler`, and Google's [two-wheeler coverage list](https://developers.google.com/maps/documentation/routes/coverage-two-wheeled?hl=en) includes India, which suits cousins arriving on scooters for a mehendi in old-city lanes.\n\n## How do you add the map inside a digital wedding invitation?\n\nMost wedding invitation pages give every event a separate Google Maps box. Paste the link you copied into that box, once per event, and the page turns it into a button.\n\nOpen the [Wedding Invitation — Elegant Invite with RSVP](https://subhsandesh.in/wedding-invitation) and you will see that each event card carries a \"Directions\" button, and the main venue card adds a map that loads when tapped. It holds up to 5 functions, which covers a compact roka-to-reception wedding.\n\nThe [Wedding Invitation ✦ Premium — Every Function, One Link](https://subhsandesh.in/wedding-invitation-premium) also caps events at five, and each card gets its own Directions button. Its main venue sits in a fountain scene with a \"getting there\" note, which is the right place for the gate and parking line.\n\nIf a family wants more events, the [Animated Shaadi Card](https://subhsandesh.in/shaadi-card) stretches to eight, and it checks every pasted Maps link when you save. When a function has no link, guests still get directions to the venue and address you typed.\n\nSome couples prefer a painted look. The [Mughal Garden Wedding Invitation ✦ — Gazebos, Peacocks & Every Function](https://subhsandesh.in/garden-wedding-invitation) shows the venue as a pavilion card with directions and a getting-there note, for up to 8 functions. The [Pampas & Peony Wedding Invitation ✦ — Boho Floral, Every Function](https://subhsandesh.in/floral-wedding-invitation) draws the venue as a garden folly instead, with the same directions and getting-there text.\n\nWhen only the evening party needs a card, the [Luxury Reception Night](https://subhsandesh.in/reception) gives a Maps link per part of the evening plus an embedded Google map that loads on tap. It holds at most 4 parts, and a family hosting haldi, mehendi and pheras over three days needs one of the bigger designs.\n\n## When is an embedded map worth building on a wedding site?\n\nOnly when you control the page's HTML, such as a custom site a cousin builds. Google's [Maps Embed API overview](https://developers.google.com/maps/documentation/embed/get-started) describes an iframe whose `q` value can be a place name, an address, a plus code or a place ID.\n\nThat developer route asks for an API key from a Google Cloud project. It does nothing for a WhatsApp forward, where an iframe cannot render, so it is a website extra rather than a substitute for the link.\n\nAn embedded map also slows the first load on a weak connection. Load it only after a tap, as the better invitation templates do, rather than on opening.\n\n## Why should the tap-to-navigate link come before a drawn map?\n\nBecause a static map seems to add little, going by a 2026 study from outside India. Ding, Chan and Saunders at the University of Hong Kong ran three experiments in virtual towns and villages, with final samples of 32 adults in the first and 36 in the third.\n\nParticipants who viewed an unlabelled top-down map before or during exploration learned the layout no better than those who only navigated, according to the [open-access paper in Cognitive Research](https://europepmc.org/article/PMC/PMC13462025). The authors suggest that people find it hard to merge a bird's-eye map with what they see on the ground.\n\nIt was a lab test in virtual environments, not a wedding. Still, it supports keeping the printed map decorative and putting the tap-to-navigate link first.\n\n## Which words should sit beside the map for elders and drivers?\n\nWrite the landmark and the gate in plain words, because many relatives will forward the link to a driver who never opens the invite. One line per function is enough, and the original sample lines below are yours to copy and edit.\n\n- **For the cab driver:** \"Pheras at Neelkamal Lawns, Bhopal Road, Sehore. Enter from Gate 2, opposite the petrol pump. Map: [link]\"\n- **For elders:** \"The haldi is at home. Turn left after the Hanuman temple; ours is the third house with the marigold toran.\"\n- **For guests flying in:** \"The lawns are on the Bhopal side of Sehore. The map link below starts the route from wherever you land, so you can share it with your driver.\"\n- **For parking:** \"Cars park inside Gate 2. Two-wheelers go to the side lane beside the tent house.\"\n- **Hindi line with meaning:** \"Shaadi sthal ka naksha neeche diye link mein hai\" (the map to the wedding venue is in the link below).\n\nThe Hindi line is a transliteration for chat, not a formal card line. Neelkamal Lawns, Gate 2 and the landmarks above are sample details; use your own venue and timings.\n\n## What should one trial send of the map link prove?\n\nIt should prove that a stranger's phone lands at the gate you meant. Open every link on a phone that has never searched for your venue, and follow it to the gate at least on screen. If the route ends at a locked back entrance, drop a fresh pin and replace the link.\n\nTest at the hour guests will travel. A route that is fine at noon may send cars through a market lane that is shut for an evening baraat, so add a written detour if a road closes.\n\nFinally, send the invite to one elder and one out-of-town friend first. Ask them to reach the venue card without your help; their questions tell you which line is missing.\n\n## Where does a map link fall short?\n\nA link needs a working phone and data, and some elders still prefer to read a card. For them, print the address and landmark in words; no template replaces a phone call from the family the day before.\n\nDevice mix is another reason to keep both forms. When SubhSandesh counted views on 24 September 2026, under half (48.3%) came from a phone, and that count spans every page type rather than wedding invites alone, so the venue card must also read well on a laptop or tablet.\n\nTemplates also differ on print, since guests cannot save a card image from the Elegant Invite, Premium or Mughal Garden pages. The marigold shaadi card and the ballroom reception page are different: each offers a 1080×1350 PNG card download, with a QR code printed on the marigold card's image, while the ballroom page keeps its QR code as a separate on-screen option. If you need a printed card, you will design it elsewhere and add your own QR code.\n\nFor more pages that sit beside the invitation, see our [wedding wish page guide](https://subhsandesh.in/blog/wedding-wish-page-online), the [countdown link for the wedding day](https://subhsandesh.in/blog/romantic-countdown-link-creator-for-upcoming-wedding-day) and the [beige wedding memory wall builder](https://subhsandesh.in/blog/aesthetic-beige-wedding-memory-wall-builder). Each one can share the same venue link you built above.\n",
+    "readingTime": 7,
+    "structuredData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "@id": "https://subhsandesh.in/blog/add-google-map-invitation#post",
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Wedding invitation",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Wedding_invitation",
+              "https://www.wikidata.org/wiki/Q1192278"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Google Maps",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Google_Maps",
+              "https://www.wikidata.org/wiki/Q12013"
+            ]
+          }
+        ],
+        "mentions": [
+          {
+            "@type": "Thing",
+            "name": "Hindu wedding",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Hindu_wedding",
+              "https://www.wikidata.org/wiki/Q945237"
+            ]
+          }
+        ],
+        "citation": [
+          {
+            "@type": "CreativeWork",
+            "name": "Maps URLs: Get Started",
+            "url": "https://developers.google.com/maps/documentation/urls/get-started",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Google"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Countries and regions with two-wheeler support (Routes API)",
+            "url": "https://developers.google.com/maps/documentation/routes/coverage-two-wheeled?hl=en",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Google"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "The Maps Embed API overview",
+            "url": "https://developers.google.com/maps/documentation/embed/get-started",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Google"
+            }
+          },
+          {
+            "@type": "ScholarlyArticle",
+            "name": "Ding J, Chan HM, Saunders JA (2026). Does viewing a top-down map facilitate spatial learning from navigation in a virtual environment? Cognitive Research: Principles and Implications 11:43",
+            "url": "https://europepmc.org/article/PMC/PMC13462025",
+            "datePublished": "2026-06-04",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Springer Nature"
+            }
+          }
+        ],
+        "isAccessibleForFree": true
+      }
+    ]
+  },
+  "batchMeta": {
+    "keyword": "how to add google map in invitation",
+    "anchorKeyword": "how to add google map in invitation",
+    "angle": "Wins by being the only post that covers all four ways (invite map field, WhatsApp link, printed QR, website embed) for Indian weddings, shows how to hand-build a directions link with two-wheeler mode and a correct gate pin, and uses a 2026 study to explain why the tap-to-navigate link matters more than a printed map picture.",
+    "categorySlug": "big-fat-weddings",
+    "templateUrls": [
+      "https://subhsandesh.in/wedding-invitation",
+      "https://subhsandesh.in/wedding-invitation-premium",
+      "https://subhsandesh.in/shaadi-card",
+      "https://subhsandesh.in/garden-wedding-invitation",
+      "https://subhsandesh.in/floral-wedding-invitation",
+      "https://subhsandesh.in/reception"
+    ],
+    "factsUsed": [
+      "48.3% of shared pages are opened on a phone (27,725 of 57,456 views) — measured 2026-09-24"
+    ],
+    "sources": [
+      {
+        "url": "https://developers.google.com/maps/documentation/urls/get-started",
+        "stat": "Read 2 January 2027 (Google Maps Platform docs): directions action 'https://www.google.com/maps/dir/?api=1' with destination and travelmode parameters, incl. a Mumbai example with 'travelmode=two-wheeler'; 'If you are trying to definitively link to a specific establishment, the place ID is the best guarantee'; 'URLs are limited to 2,048 characters for each request'; 'You don't need a Google API key to use Maps URLs'."
+      },
+      {
+        "url": "https://developers.google.com/maps/documentation/routes/coverage-two-wheeled?hl=en",
+        "stat": "Read 2 January 2027: the list of countries and regions where two-wheeler routes are supported includes IN (India)."
+      },
+      {
+        "url": "https://developers.google.com/maps/documentation/embed/get-started",
+        "stat": "Read 2 January 2027: 'You can set the Maps Embed API URL as the src attribute of an iframe'; 'the required q parameter can support a URL-escaped place name, address, plus code, or Place ID'; example URL carries key=API_KEY and setup runs through a Google Cloud project."
+      },
+      {
+        "url": "https://europepmc.org/article/PMC/PMC13462025",
+        "stat": "Full text read 2 January 2027 via Europe PMC (CC BY 4.0; Springer Nature journal). Ding, Chan & Saunders, University of Hong Kong: three experiments in virtual city and village environments (final samples 32 adults in Experiment 1, 36 in Experiment 3); 'we found no benefits from map viewing. Performance on tests of spatial knowledge was equivalent with and without map viewing even when maps were presented repeatedly during navigation.'",
+        "publishedDate": "2026-06-04"
+      }
+    ],
+    "serp": {
+      "query": "how to add google map in invitation India",
+      "engine": "WebSearch (US index served; 'India' added, no India-specific result came back)",
+      "date": "2027-01-02",
+      "top10": [
+        "1 support.evite.com map-on-invitation (US invite maker help)",
+        "2 chungdoi.com wedding-invitation-map (invite maker feature page)",
+        "3 punchbowl.com add-a-map-to-your-digital-invitation (US invite maker)",
+        "4 paperlesspost.zendesk.com edit an incorrect map location (banned maker)",
+        "5 invitio.events blog location-maps-integration (invite maker, en-IN locale)",
+        "6 developers.google.com/maps/countries/india (Google Maps Platform India page, ru locale)",
+        "7 blog.thedigitalyes.com embed maps in wedding invites (DNS failure on fetch)",
+        "8 support.wix.com Hindi: adding Google Maps in Wix Editor",
+        "9 ungapped.com (unrelated Swedish email tool)",
+        "10 mintlify.com rampatra wedding-website google-maps (HTTP 410 on fetch)"
+      ],
+      "alsoSeen": [
+        "odoo.com forum Google map in form view",
+        "eventinfo.freshdesk.com address recognition",
+        "help.lovebird.com directions for guests",
+        "help.zoho.com landing page maps"
+      ],
+      "top5Read": [
+        "support.evite.com/products/invitations/create-and-edit/map-on-invitation",
+        "chungdoi.com/en/features/wedding-invitation-map",
+        "pb-prod.punchbowl.com/p/add-a-map-to-your-digital-invitation",
+        "invitio.events/blog/location-maps-integration",
+        "blog.thedigitalyes.com and mintlify.com (both failed: DNS error / HTTP 410)"
+      ],
+      "weakResults": "Page one is product help pages. Evite and Punchbowl generate a map from a US-style street address (State, Zip) and tell users to 'contact Google' if the pin is wrong; ChungDoi and Invitio sell their own map block. None covers Indian venues whose listed pin sits away from the usable gate, per-function maps for haldi/sangeet/pheras, hand-built directions links, two-wheeler routing, the landmark-and-gate words drivers need, or whether a map image helps at all."
+    },
+    "auditReport": {
+      "passed": [
+        "The post contains at least one claim none of the top 5 pages make",
+        "The angle statement is honestly answerable: \"wins by being the only post that ___\"",
+        "No section closely mirrors a competitor page's structure or framing",
+        "Direct answer in the first 150 words, before any context-setting",
+        "Every H2 section answerable standalone in 2–3 sentences",
+        "Paragraphs 2–3 sentences throughout",
+        "At least one specific number, date, price or named source per H2 section",
+        "One comparison table with real values, 3–5 rows",
+        "FAQ with 8–12 naturally phrased questions",
+        "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
+        "H2s map to the fan-out sub-queries identified in Phase 2",
+        "Target keyword in H1, metaTitle, slug, and first 100 words",
+        "metaTitle 50–60 characters, exact keyword in the first five words (hard cap 70)",
+        "metaTitle differs from the H1, uses one separator, and carries a differentiator no competitor could claim",
+        "No banned booster in metaTitle (Best, Top, Ultimate, Complete Guide, Everything You Need to Know)",
+        "No year-stamp on an evergreen title; no brand suffix; one keyword only",
+        "metaDescription 150–160 characters (hard cap 170)",
+        "metaDescription leads with the answer, carries the keyword near the start and at least one number, and has no CTA cliché",
+        "excerpt under 300 characters",
+        "Exactly one H1; no skipped heading levels",
+        "1,500–1,800 words in contentMarkdown excluding FAQs, no padding",
+        "Slug short, hyphenated, lowercase, no stop words",
+        "Slug is not already taken in Strapi",
+        "3–6 outbound links, all fetched and verified to contain the cited fact",
+        "Every outbound fact passes the \"would it stay without the link\" test",
+        "Zero competitor links",
+        "Wikipedia links: 0–2, entities only",
+        "Every internal link is a real URL from TEMPLATE_LINKS",
+        "At least 2 sources pass the **subject test** — about siblings / ritual / distance / the language / the platform behaviour, not merely about India or the internet",
+        "At least 1 of those is peer-reviewed or scholarly, and open-access",
+        "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
+        "At most 1 generic context statistic (PIB / TRAI / Census / MEA)",
+        "No source URL appears in more than 2 posts in this batch; no domain in more than 3. **One exception: the date/festival reference** (e.g. a panchang for the festival date and muhurat). Every post in a festival batch may verify the same date — that is a fact-check, not a citation, and it has no cap. It only earns a place in `citation` where the post actually states the time; a post that merely mentions the date keeps it out of `sources` and `citation` entirely.",
+        "Any paywalled citation records that only the abstract was read",
+        "No figure, chart, table or substantial passage reproduced from a source",
+        "Sources list with publication dates, omitted where the source publishes none",
+        "At least one section naming a downside, limit, or case where SubhSandesh loses",
+        "keyTakeaways present, 3–5 bullets, each standalone with a number where possible",
+        "structuredData contains no type the renderer already builds, except an @id-matched enrichment block on <canonicalURL>#post",
+        "The enrichment block carries citation mirroring batchMeta.sources one-to-one, plus about and mentions",
+        "Every sameAs in about/mentions verified against the Wikipedia API with its Wikidata QID paired",
+        "An ItemList is present if the body ranks or numbers things, mirroring the H3s in the same order",
+        "No AggregateRating, Review or HowTo anywhere in structuredData",
+        "article.faqs drives the FAQPage the renderer builds, and matches it exactly",
+        "categorySlug matches a real Strapi category slug",
+        "templateUrls all exist in TEMPLATE_LINKS",
+        "Batch JSON validates against references/article-json-schema.md"
+      ],
+      "failed": [
+        {
+          "item": "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
+          "why": "Structural: facts.md has no map, venue-link or wedding figure. One platform-wide line (48.3% phone views, labelled as all page types) answers the device question; forcing the others would not answer the reader. Closes when map-link use on wedding pages is measured."
+        },
+        {
+          "item": "At least one table column uses first-party data",
+          "why": "Structural: the table compares four ways to add a map; no first-party figure measures map use or set-up time (set-up times are labelled as rough estimates). Closes with a measured share of wedding functions that carry a Maps link."
+        },
+        {
+          "item": "2–4 internal links with descriptive anchor text, placed after value is established",
+          "why": "Structural, owner rule: all six row templates (3 mandatory + 3 related) are linked once each, plus 3 blog links, exceeding 2–4 by design."
+        }
+      ],
+      "honestAssessment": "An answer engine has a reason to cite this over the five product help pages: it is the only one that compares all four ways to carry a map (invite field, WhatsApp text, printed QR, embedded map) with Indian venue realities (gate pins, per-function links, two-wheeler routing, driver-ready landmark lines), and it backs link-first advice with a 2026 University of Hong Kong wayfinding study (confirmed a virtual-navigation map study, labelled as a non-Indian lab test). Phase 8 cut the points it shared with b10 shadi-card-google-map-location (app-or-browser opening, place-ID guarantee) and renamed the test H2 and two FAQs that echoed b10 and venue-location-qr-code-wedding-card. Weak spots: one first-party figure (all page types), set-up times are estimates, and the one Hindi chat line has had no native-speaker review."
+    },
+    "generatedAt": "2027-01-01T19:45:19.065Z"
+  }
+}

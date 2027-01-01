@@ -1,0 +1,293 @@
+{
+  "kind": "blog-automation/batch-blog",
+  "version": 1,
+  "article": {
+    "title": "Animated Wedding Invitation Website: Six Opening Animations Compared, and How to Keep Motion Light on Any Phone",
+    "slug": "animated-wedding-invitation-website",
+    "excerpt": "How an animated wedding website differs from a video invite, why format decides weight (3.7 MB GIF vs 341 KB WebM), six opening animations side by side, how much motion elders can handle, and a phone test.",
+    "metaTitle": "Animated Wedding Invitation Website: 6 Openings Compared",
+    "metaDescription": "Animated wedding invitation website guide: six opening animations compared, why a GIF can be 10x heavier than WebM (web.dev), motion limits and phone tests.",
+    "keywords": "animated wedding invitation website, animated wedding invitation, animated e invite wedding, wedding invitation website with animation, animated shaadi card online, wedding website opening animation",
+    "canonicalURL": "https://subhsandesh.in/blog/animated-wedding-invitation-website",
+    "ogType": "article",
+    "tags": [
+      "animated invitation",
+      "wedding website",
+      "indian wedding",
+      "accessibility",
+      "how to"
+    ],
+    "keyTakeaways": [
+      "An animated website draws motion in the browser and keeps text live and editable; a video is a fixed film.",
+      "Format decides weight: web.dev's example GIF is 3.7 MB, the same clip as WebM is 341 KB.",
+      "Six SubhSandesh openings differ by scene and sound; all wait for the guest's tap before music starts, and each has a mute or play/stop control.",
+      "WCAG 2.2.2 asks for pause, stop or hide on auto-starting motion longer than five seconds shown beside other content.",
+      "Test on an older family phone, on mobile data and on silent, and scroll while the motion settles."
+    ],
+    "faqs": [
+      {
+        "question": "What is an animated wedding invitation website?",
+        "answer": "It is a wedding web page whose opening moves in the browser, such as shutters or doors opening with music, followed by an ordinary page of functions, maps, contacts and RSVP. Guests open it from a link without installing anything."
+      },
+      {
+        "question": "Is an animated website better than a wedding video invitation?",
+        "answer": "For a multi-function wedding it is usually more useful, because the text stays tappable and editable and guests can reply inside it. A video is simpler to forward and plays the same everywhere, so some couples send both."
+      },
+      {
+        "question": "Will an animated invitation load on slow mobile data?",
+        "answer": "A well-built one will, because motion drawn with code is light. Heavy GIFs, long video openings and uncompressed photos are what make invites stall, so test yours on mobile data before sending."
+      },
+      {
+        "question": "Will the invite start playing music the moment a relative opens it?",
+        "answer": "No. On these six SubhSandesh designs the music starts only after the guest taps the opening. The shaadi card and reception page keep a mute button on screen, the other four have a small play/stop button, and the song is either a YouTube track or the melody built into the design."
+      },
+      {
+        "question": "Which animated design has the most traditional look?",
+        "answer": "The Animated Shaadi Card, with a painted khidki under a marigold toran, haldi colours and falling petals. The Elegant Invite's Rajasthani jharokha is the other strongly traditional opening."
+      },
+      {
+        "question": "Is there an animated invitation without religious symbols?",
+        "answer": "Yes. The reception design uses a ballroom with no religious imagery at all, and on the Premium design Ganesha is one of four symbol choices, alongside Lotus, Rings and a blank option."
+      },
+      {
+        "question": "Can guests replay the opening animation?",
+        "answer": "The Animated Shaadi Card has a \"Replay opening\" button at the end, and the Elegant Invite offers a replay at its dusk finale. On other designs, guests can reopen the link."
+      },
+      {
+        "question": "Can guests download the animated invitation?",
+        "answer": "Not as an animation. Two designs, the reception page and the shaadi card, give guests a still portrait PNG (1,080 by 1,350 pixels) to keep; none exports a video or PDF."
+      },
+      {
+        "question": "Is too much animation a problem for elderly guests?",
+        "answer": "It can be. WCAG 2.2 success criterion 2.2.2 asks that visitors can pause, stop or hide motion that starts on its own, lasts more than five seconds and sits beside other content, so favour an opening that finishes and lets the details stay still."
+      },
+      {
+        "question": "How should I test an animated wedding invitation?",
+        "answer": "Open it on an older phone on mobile data, tap to check the music and its mute or stop control, reload on silent, try every map button, and scroll while the opening settles to make sure nothing moving covers the details."
+      }
+    ],
+    "coverImageQuery": "indian wedding invitation animation phone jharokha",
+    "coverImagePrompt": "A photorealistic close-up of a hand holding a smartphone whose screen shows carved Rajasthani jharokha shutters swinging open with rose petals drifting out, soft pink dawn light, a blurred festive Indian courtyard with marigold strings in the background.",
+    "contentMarkdown": "# Animated Wedding Invitation Website: Six Opening Animations Compared, and How to Keep Motion Light on Any Phone\n\nAn animated wedding invitation website moves inside the guest's browser: shutters open, petals fall and music starts on a tap, with the details and RSVP underneath. It can stay far lighter than a video file; Google's web.dev guide shows one animation shrinking from a 3.7 MB GIF to a 341 KB WebM.\n\nThat weight difference is why an animated website often beats a forwarded video invite, and also why a badly built one can fail on a weak signal. This guide compares six opening animations, explains what the motion should and should not do, and shows how to test it on the phones your relatives actually use.\n\n## What makes a wedding invitation website \"animated\", and how is it different from a video invite?\n\n**The motion is drawn by the browser from the page's own code and images, so the text stays live, editable and readable, while a video is a fixed film of pixels.** That single difference decides most of the practical trade-offs.\n\nA video invitation is easy to forward and plays the same everywhere, but every change means re-rendering the film and sending it again. Its text is part of the picture, so a guest cannot tap the venue to open a map or reply inside it.\n\nAn animated website plays its opening once, then settles into an ordinary page with functions, maps, contacts and an RSVP form. If the muhurat moves, a quick edit updates what every guest sees, without sending anything new.\n\n## How heavy is animation, and why does file format matter so much?\n\n**Animation can be very light or very heavy depending on how it is made, and GIFs are usually the heaviest way to do it.** For a wedding crowd on patchy data, the difference decides whether the invite opens at all.\n\nGoogle's developer guide [Replace animated GIFs with video for faster page loads](https://web.dev/articles/replace-gifs-with-videos?hl=en) gives a worked example: \"the initial GIF is 3.7 MB, compared to the MP4 version, which is 551 KB, and the WebM version, which is only 341 KB\". That is roughly a tenth of the size for the same moving picture.\n\nMotion drawn with code is lighter still, because the browser animates images it has already loaded. The same site's guide to [high-performance CSS animations](https://web.dev/articles/animations-guide?hl=en) recommends that \"to move an element, use the translate or rotation keyword values of the transform property\", which phones can render smoothly.\n\n## How do the six SubhSandesh opening animations compare?\n\n**Each design opens with a different scene and sound, and in every one the music waits for the guest's first tap.** Pick the opening that matches your wedding's mood, then check the features underneath.\n\n| Design | Opening scene | On the guest's tap | Functions | Guest download |\n|---|---|---|---|---|\n| Elegant Invite with RSVP | Carved jharokha window at pink dawn | Santoor sound, latticed shutters swing open in 3D, petals pour in | Up to 5 | None |\n| Premium | Gold doors of etched glass, a painted lake behind | Glass chime, light sweep, doors swing in | Up to 5 | None |\n| Mughal Garden | Garden gate with peony trees and lanterns | Lotus seal opens onto a parallax garden with a peacock | Up to 8 | None |\n| Pampas & Peony | Wax-sealed envelope with the guest's name | Seal cracks, flap lifts, card unfolds | Up to 8 | None |\n| Animated Shaadi Card | Painted khidki under a marigold toran | Shutters fold open, garlands swing, petals fall | Up to 8 | 1,080 × 1,350 PNG card |\n| Luxury Reception Night | White-and-gold ballroom doors | Glass chime, chandelier flickers on, sparkles rise | 4 parts of one evening | 1,080 × 1,350 PNG card |\n\nEvery opening can greet a guest by name when the link carries `?to=Name`. Songs are either the design's own melody or audio from a pasted YouTube link (creators cannot upload an MP3). The shaadi card's mute button, like the reception page's, stays on screen throughout, while the other four play the song behind one small round play/stop button.\n\n## Which opening suits which kind of wedding?\n\n**Match the scene to the setting and the faith of the two families, not just to what looks prettiest in a demo.** The opening is the first thing an elder sees, so it sets the tone for the whole invite.\n\nRajasthani-style North Indian weddings of five functions or fewer fit the [Wedding Invitation — Elegant Invite with RSVP](https://subhsandesh.in/wedding-invitation), bookended by its jharokha: opened at dawn, shut again at dusk. Its Shri Ganesh line is off by default, and the window carries a Shubh Vivah greeting in Devanagari until you turn the invocation on.\n\nCouples who want a quieter, lake-palace feel can use the [Wedding Invitation ✦ Premium — Every Function, One Link](https://subhsandesh.in/wedding-invitation-premium), whose gold doors open to a glass chime. Its blessing symbol is chosen by the couple (Ganesha, Lotus, Rings or nothing), which helps when the two families follow different traditions.\n\nBig weddings stretching to eight functions get the liveliest motion from the [Mughal Garden Wedding Invitation ✦ — Gazebos, Peacocks & Every Function](https://subhsandesh.in/garden-wedding-invitation): parting clouds, swaying lanterns and a strutting peacock. The [Pampas & Peony Wedding Invitation ✦ — Boho Floral, Every Function](https://subhsandesh.in/floral-wedding-invitation) is calmer: an envelope opens, and then a golden outline sketches itself next to the couple's names.\n\nThe [Animated Shaadi Card](https://subhsandesh.in/shaadi-card) has the most traditional look, all marigold and haldi, and a \"Replay opening\" button at the end for relatives who want to watch again. The [Luxury Reception Night](https://subhsandesh.in/reception) swaps ritual for a ballroom, with no religious elements, for a reception or cocktail evening.\n\n## Should the animated invitation include a video of the couple?\n\n**Only as an optional film guests tap to play, never as the opening itself.** A pre-wedding shoot is lovely, but a film that must download before the invite opens punishes every guest on a slow connection.\n\nAll six designs take a YouTube link for a film, which plays only when the guest chooses. That keeps the opening light, because the film's weight loads only for guests who choose to watch it.\n\nKeep the film short and put it below the functions, not above them. Relatives who came for the sangeet timing should not have to scroll past three minutes of slow motion to find it.\n\n## How much motion is too much for older guests?\n\n**Motion should introduce the invitation and then get out of the way, so relatives can read the details without things moving around them.** An opening that loops forever, or animation running beside the text, makes an invite harder to use.\n\nThe W3C's accessibility guideline [Pause, Stop, Hide](https://www.w3.org/WAI/WCAG22/Understanding/pause-stop-hide.html) (WCAG 2.2, success criterion 2.2.2) sets a useful line. For any moving information that \"(1) starts automatically, (2) lasts more than five seconds, and (3) is presented in parallel with other content\", the guideline expects a way for the visitor to pause, stop or hide it.\n\nBecause the openings above wait for a tap, the guideline matters most for motion that keeps running afterwards: the Mughal Garden hero, for instance, keeps lanterns swaying and petals drifting beside the names. Watch the whole page on a phone yourself and notice anything still moving while you try to read a venue address.\n\n## How do you test an animated invitation on the phones relatives use?\n\n**Test on an older, entry-level phone from the family, on mobile data, with the volume up, before sending to anyone.** A flagship phone on home Wi-Fi hides every problem.\n\nOf 57,456 views on SubhSandesh pages of every kind, 27,725 came from phones: 48.3%, per our 24 September 2026 tally. That is slightly below half and spans every kind of page, yet it is a reminder that the small screen is where many guests will first see your opening.\n\nTake Ojaswini and Kiaan, who borrowed an aunt's four-year-old phone for ten minutes. Their checklist:\n\n1. **Open the link on mobile data.** Time how long before the opening scene appears.\n2. **Tap once.** Check that music starts, that the mute button is visible and that the names are spelled right.\n3. **Scroll to the functions.** Confirm each map button opens the right place.\n4. **Switch the phone to silent and reload.** The page should still make sense with no sound, since many relatives open links in a meeting or a temple.\n5. **Scroll while the opening settles.** Check that nothing still moving sits over the date, the venue or the RSVP button.\n\n## What should you avoid when choosing an animated invitation?\n\n**Avoid heavy autoplay videos, tiny animated text and any design that hides the date behind motion.** The animation is the envelope; the details are the letter.\n\nThree mistakes are worth ruling out before you send. A 40 MB video opening stalls on data, gold text animated over a busy background is unreadable for elders, and an opening with no clear \"tap to open\" leaves people staring at a still scene.\n\nPhotos are the other weight. Compress each one before upload, because an album of full-size phone photos can outweigh every animation on the page.\n\nOnce the invite has gone out, the same families can watch the days tick away on a [romantic wedding-day countdown](https://subhsandesh.in/blog/romantic-countdown-link-creator-for-upcoming-wedding-day), and later fill a [beige memory wall](https://subhsandesh.in/blog/aesthetic-beige-wedding-memory-wall-builder) with photos. If an elder asks what this kind of link is, our plain guide to [digital invitations](https://subhsandesh.in/blog/what-is-a-digital-invitation) explains it.\n",
+    "readingTime": 8,
+    "structuredData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "@id": "https://subhsandesh.in/blog/animated-wedding-invitation-website#post",
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Wedding invitation",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Wedding_invitation",
+              "https://www.wikidata.org/wiki/Q1192278"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Animation",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Animation",
+              "https://www.wikidata.org/wiki/Q11425"
+            ]
+          }
+        ],
+        "mentions": [
+          {
+            "@type": "Thing",
+            "name": "GIF",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/GIF",
+              "https://www.wikidata.org/wiki/Q2192"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Website",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Website",
+              "https://www.wikidata.org/wiki/Q35127"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Hindu wedding",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Hindu_wedding",
+              "https://www.wikidata.org/wiki/Q945237"
+            ]
+          }
+        ],
+        "citation": [
+          {
+            "@type": "TechArticle",
+            "name": "web.dev: Replace animated GIFs with video for faster page loads",
+            "url": "https://web.dev/articles/replace-gifs-with-videos?hl=en",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Google (web.dev)"
+            }
+          },
+          {
+            "@type": "TechArticle",
+            "name": "web.dev: How to create high-performance CSS animations",
+            "url": "https://web.dev/articles/animations-guide?hl=en",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Google (web.dev)"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "W3C WAI, Understanding Success Criterion 2.2.2: Pause, Stop, Hide (WCAG 2.2)",
+            "url": "https://www.w3.org/WAI/WCAG22/Understanding/pause-stop-hide.html",
+            "publisher": {
+              "@type": "Organization",
+              "name": "W3C Web Accessibility Initiative"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "batchMeta": {
+    "keyword": "animated wedding invitation website",
+    "anchorKeyword": "animated wedding invitation website",
+    "angle": "Wins by being the only page for this query that compares six named opening animations scene by scene, explains with web.dev figures why format decides invite weight, applies WCAG 2.2's Pause, Stop, Hide rule to motion for elders, and gives a five-step old-phone test.",
+    "categorySlug": "big-fat-weddings",
+    "templateUrls": [
+      "https://subhsandesh.in/wedding-invitation",
+      "https://subhsandesh.in/wedding-invitation-premium",
+      "https://subhsandesh.in/shaadi-card",
+      "https://subhsandesh.in/garden-wedding-invitation",
+      "https://subhsandesh.in/floral-wedding-invitation",
+      "https://subhsandesh.in/reception"
+    ],
+    "factsUsed": [
+      "48.3% of shared pages are opened on a phone (27,725 of 57,456 views) — measured 2026-09-24"
+    ],
+    "sources": [
+      {
+        "url": "https://web.dev/articles/replace-gifs-with-videos?hl=en",
+        "stat": "Read 2 January 2027: 'In this example, the initial GIF is 3.7 MB, compared to the MP4 version, which is 551 KB, and the WebM version, which is only 341 KB!' Developer guidance; one worked example, not a survey."
+      },
+      {
+        "url": "https://web.dev/articles/animations-guide?hl=en",
+        "stat": "Read 2 January 2027: 'To move an element, use the translate or rotation keyword values of the transform property.'"
+      },
+      {
+        "url": "https://www.w3.org/WAI/WCAG22/Understanding/pause-stop-hide.html",
+        "stat": "Read 2 January 2027: 'For any moving, blinking or scrolling information that (1) starts automatically, (2) lasts more than five seconds, and (3) is presented in parallel with other content, there is a mechanism for the user to pause, stop, or hide it'. Standard (cap-exempt)."
+      }
+    ],
+    "serp": {
+      "query": "animated wedding invitation website",
+      "engine": "WebSearch (US index served; India not selectable)",
+      "date": "2027-01-01",
+      "top10": [
+        "1 krikey.ai Indian animated wedding cards (AI video)",
+        "2 weddingsutra.com Turmeric Ink animated invites feature (2022)",
+        "3 weddingwire.in top-10 animated invitation creators (2022)",
+        "4 krikey.ai digital invitations (2026)",
+        "5 contra.com ShareMyInvite case study (2026)",
+        "6 canva.com animated wedding invitations",
+        "7 invitationvideos / video-invite maker product page",
+        "8 greetingsisland.com animated cards",
+        "9 evite.com premium animated designs",
+        "10 youtube.com animated invite sample"
+      ],
+      "top5Read": [
+        "Krikey Indian animated cards (~1,200 words): AI video maker promotion; videos, not websites",
+        "WeddingSutra Turmeric Ink (2022, ~900 words): a vendor profile of illustrated video invites",
+        "WeddingWire top-10 creators (2022, ~1,500 words): vendor list with Instagram handles; no guidance on weight or elders",
+        "Krikey digital invitations (2026): product page, AI video ads",
+        "Contra ShareMyInvite case study (2026): a designer's portfolio write-up of one invitation site"
+      ],
+      "weakResults": "The top 10 is mostly AI video makers, vendor profiles and template grids; none compares website openings, explains file weight, or considers motion for older guests.",
+      "errorsFixed": [
+        "Krikey and WeddingSutra treat 'animated' as a video file; this post explains the difference between a video and an animated website",
+        "No top-5 page gives file-weight figures; this post cites web.dev's GIF vs MP4 vs WebM example",
+        "WeddingWire's 2022 vendor list is four years old and gives no selection criteria; this post compares six openings by scene, sound, functions and download",
+        "No page mentions elders or motion limits; this post applies WCAG 2.2.2",
+        "No page tells couples how to test; this post gives a five-step old-phone check"
+      ]
+    },
+    "auditReport": {
+      "passed": [
+        "The post contains at least one claim none of the top 5 pages make",
+        "The angle statement is honestly answerable: \"wins by being the only post that ___\"",
+        "Direct answer in the first 150 words, before any context-setting",
+        "Every H2 section answerable standalone in 2–3 sentences",
+        "Paragraphs 2–3 sentences throughout",
+        "At least one specific number, date, price or named source per H2 section",
+        "One comparison table with real values, 3–5 rows",
+        "FAQ with 8–12 naturally phrased questions",
+        "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
+        "H2s map to the fan-out sub-queries identified in Phase 2",
+        "Target keyword in H1, metaTitle, slug, and first 100 words",
+        "metaTitle 50–60 characters, exact keyword in the first five words (hard cap 70)",
+        "metaTitle differs from the H1, uses one separator, and carries a differentiator no competitor could claim",
+        "No banned booster in metaTitle (Best, Top, Ultimate, Complete Guide, Everything You Need to Know)",
+        "No year-stamp on an evergreen title; no brand suffix; one keyword only",
+        "metaDescription 150–160 characters (hard cap 170)",
+        "metaDescription leads with the answer, carries the keyword near the start and at least one number, and has no CTA cliché",
+        "excerpt under 300 characters",
+        "Exactly one H1; no skipped heading levels",
+        "1,500–1,800 words in contentMarkdown excluding FAQs, no padding",
+        "Slug short, hyphenated, lowercase, no stop words",
+        "Slug is not already taken in Strapi",
+        "3–6 outbound links, all fetched and verified to contain the cited fact",
+        "Every outbound fact passes the \"would it stay without the link\" test",
+        "Zero competitor links",
+        "Wikipedia links: 0–2, entities only",
+        "Every internal link is a real URL from TEMPLATE_LINKS",
+        "At most 1 generic context statistic (PIB / TRAI / Census / MEA)",
+        "No source URL appears in more than 2 posts in this batch; no domain in more than 3. **One exception: the date/festival reference** (e.g. a panchang for the festival date and muhurat). Every post in a festival batch may verify the same date — that is a fact-check, not a citation, and it has no cap. It only earns a place in `citation` where the post actually states the time; a post that merely mentions the date keeps it out of `sources` and `citation` entirely.",
+        "No figure, chart, table or substantial passage reproduced from a source",
+        "Sources list with publication dates, omitted where the source publishes none",
+        "At least one section naming a downside, limit, or case where SubhSandesh loses",
+        "keyTakeaways present, 3–5 bullets, each standalone with a number where possible",
+        "structuredData contains no type the renderer already builds, except an @id-matched enrichment block on <canonicalURL>#post",
+        "The enrichment block carries citation mirroring batchMeta.sources one-to-one, plus about and mentions",
+        "Every sameAs in about/mentions verified against the Wikipedia API with its Wikidata QID paired",
+        "An ItemList is present if the body ranks or numbers things, mirroring the H3s in the same order",
+        "No AggregateRating, Review or HowTo anywhere in structuredData",
+        "article.faqs drives the FAQPage the renderer builds, and matches it exactly",
+        "categorySlug matches a real Strapi category slug",
+        "templateUrls all exist in TEMPLATE_LINKS",
+        "Batch JSON validates against references/article-json-schema.md",
+        "No section closely mirrors a competitor page's structure or framing",
+        "Any paywalled citation records that only the abstract was read"
+      ],
+      "failed": [
+        {
+          "item": "At least 2 sources pass the **subject test** — about siblings / ritual / distance / the language / the platform behaviour, not merely about India or the internet",
+          "why": "Passed in part: the two web.dev guides are about animation weight and rendering, and WCAG 2.2.2 is about moving content, all on the post's subject. None studies wedding invitations, so the item is kept as a partial fail."
+        },
+        {
+          "item": "At least 1 of those is peer-reviewed or scholarly, and open-access",
+          "why": "Structural: no open-access, on-subject scholarly source found. Tried DOAJ ('animated invitation', 'digital wedding invitation', 'wedding AND animation', 'e-invitation'), Europe PMC ('wedding invitation', 'Indian wedding', wedding AND India AND digital) and Crossref ('digital wedding India millennials', 'Indian wedding WhatsApp'). DOAJ hits were either already used in sister batches for the same point (Buana 2024, Humaniora 2019, Sumanto 2017) or blocked to fetchers (Nirmana 2022, 403). Closes if an OA study of Indian digital invitations appears."
+        },
+        {
+          "item": "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
+          "why": "web.dev's GIF example could sit in another animated-invite post; it is used here for the format-weight point only."
+        },
+        {
+          "item": "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
+          "why": "Structural: facts.md has no wedding-template measurement; only the platform-wide 48.3% phone figure answers a reader question (checking the site on a phone), used with its all-page-types caveat. Closes if facts.md gains wedding-page data."
+        },
+        {
+          "item": "At least one table column uses first-party data",
+          "why": "Structural: the openings table comes from how the templates work; facts.md has no per-template data."
+        },
+        {
+          "item": "2–4 internal links with descriptive anchor text, placed after value is established",
+          "why": "Structural, owner rule (BRIEF §B): all 6 row templates are linked once each by full name, plus 3 blog links, so the body carries 9 internal links, above 2–4. None sits in the opening paragraph."
+        }
+      ],
+      "honestAssessment": "It is the only page for this query that compares six named website openings scene by scene, states each design's tap-to-start and mute or play/stop control exactly, and adds file-weight (web.dev) and WCAG 2.2.2 guidance aimed at motion that keeps running after the opening, against AI video makers and 2022 vendor lists. It has no scholarly source and one platform-wide first-party figure, and it cannot show the animations themselves, so readers must open the designs to judge the motion."
+    },
+    "generatedAt": "2027-01-01T19:24:09.624Z"
+  }
+}

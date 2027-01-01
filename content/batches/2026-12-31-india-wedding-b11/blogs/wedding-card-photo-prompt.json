@@ -1,0 +1,351 @@
+{
+  "kind": "blog-automation/batch-blog",
+  "version": 1,
+  "article": {
+    "title": "Wedding Card with Photo Prompt: 8 Prompts That Keep Your Faces Real",
+    "slug": "wedding-card-photo-prompt",
+    "excerpt": "Eight original AI prompts for a wedding card built around your own photo, written to keep faces unchanged, plus why a 2023 study says names and dates should be typed, not generated, and a five-point check before you share.",
+    "metaTitle": "Wedding Card with Photo Prompt: 8 Prompts to Keep Faces Real",
+    "metaDescription": "Wedding card with photo prompt: 8 original prompts that keep your faces unchanged, why names belong outside the AI picture, and a 5-point check before sending.",
+    "keywords": "wedding card with photo prompt, ai wedding card from photo, wedding invitation photo edit prompt, gemini wedding card prompt, couple photo wedding card ai, keep face unchanged prompt",
+    "canonicalURL": "https://subhsandesh.in/blog/wedding-card-photo-prompt",
+    "ogType": "article",
+    "tags": [
+      "wedding invitation",
+      "ai prompt",
+      "photo",
+      "how to",
+      "digital invitation"
+    ],
+    "keyTakeaways": [
+      "A photo prompt is an edit: say what to keep, what to change and where to leave space.",
+      "Google's Gemini guide asks that faces and features 'remain completely unchanged'; use that line.",
+      "A 2023 Google Research study of 10 image models found misshapen or dropped letters in every model type, so type names yourself.",
+      "Ask for a 4:5 portrait shape to match a 1080×1350 phone image.",
+      "Pair an AI teaser image with a real page carrying your true photos, functions and RSVP."
+    ],
+    "faqs": [
+      {
+        "question": "What is a wedding card with photo prompt?",
+        "answer": "It is an instruction for an AI image tool that starts from your own uploaded photo and asks for a wedding card design around it. The prompt says what to keep (faces, clothes), what to change (background, frame) and where to leave empty space for text."
+      },
+      {
+        "question": "How do I stop the AI from changing our faces?",
+        "answer": "Say it directly in the prompt: keep both faces, expressions, skin tones and clothes exactly as they are. Start from a sharp photo where faces are large, and if a face still changes, ask the tool to restore it from the original rather than starting over."
+      },
+      {
+        "question": "Should I ask the AI to write our names on the card?",
+        "answer": "No. Image models still misspell text; a 2023 Google Research study of 10 image models found dropped, repeated, merged and misshapen letters across every model type. Leave empty space and type the names, date and venue yourself."
+      },
+      {
+        "question": "What size should an AI wedding photo card be for WhatsApp?",
+        "answer": "A portrait 4:5 shape works well, and it matches a 1080×1350 image. Google's Gemini image guide lists 4:5 among its aspect ratios, so you can ask for it in the prompt."
+      },
+      {
+        "question": "Can I add my late grandparent to our wedding photo with AI?",
+        "answer": "Think carefully and ask the family first. A made-up scene of someone who was never there can upset elders, so many couples prefer a separate real photo of that grandparent with a short line of remembrance."
+      },
+      {
+        "question": "Will people know the card was made with AI?",
+        "answer": "Google says every image its Gemini models generate carries an invisible SynthID watermark. Adding a small artwork note yourself is still the honest choice for heavily edited pictures."
+      },
+      {
+        "question": "Can I use my own photos on a SubhSandesh wedding invitation without AI?",
+        "answer": "Yes. Every wedding design takes your own photos: up to 12 on the Elegant Invite, 20 on Premium, 40 on Mughal Garden and Pampas & Peony, an album of 16 plus portraits on the Animated Shaadi Card, and 24 gallery shots plus a cover on Luxury Reception Night."
+      },
+      {
+        "question": "Which SubhSandesh design shows our photo in the main scene?",
+        "answer": "The Elegant Invite can swap the illustrated couple for your portrait, Premium uses photo 1 as the cover, and the Animated Shaadi Card places your couple photo in a haldi mandap. The Mughal Garden design always shows a painted couple instead."
+      },
+      {
+        "question": "Can guests download our photo card from the page?",
+        "answer": "Only two designs offer it. On the Animated Shaadi Card a guest taps to keep a 1080×1350 PNG invitation card, and Luxury Reception Night offers one of the same size; the other wedding designs share as a link only, and none makes a PDF."
+      },
+      {
+        "question": "What usually goes wrong in an AI-edited couple photo?",
+        "answer": "Faces drift from the original, hands gain or lose fingers, mehendi smudges, jewellery changes, and half-letters appear in corners. View it full size on a phone, compare it with the original, and have someone else read your typed names, date and venue aloud."
+      }
+    ],
+    "coverImageQuery": "indian couple wedding photo marigold frame phone",
+    "coverImagePrompt": "A photorealistic image of a smartphone on a wooden table beside a printed couple photograph, marigold petals and a brass diya, the phone screen showing a wedding card design with a photo framed by flowers and an empty cream band, warm light, no readable text, no logos.",
+    "contentMarkdown": "# Wedding Card with Photo Prompt: 8 Prompts That Keep Your Faces Real\n\nA wedding card with photo prompt asks an AI image tool to design around your own picture, not to invent a couple. Google's Gemini image guide, as read on 2 January 2027, gives the key instruction: tell the model the person's face and features must \"remain completely unchanged\". Below are 8 prompts built on that rule, plus the one job to keep away from the AI.\n\nThat job is the wording. Names, dates and venues belong in real text, added after the picture is done, and the research section explains why.\n\n## What 3 parts does a photo prompt need that an ordinary prompt does not?\n\nAn ordinary prompt asks the model to invent everything. A photo prompt is an edit: you upload a picture, and the model must keep the people while it changes the background, frame or style around them.\n\nGoogle's [Gemini image generation documentation](https://ai.google.dev/gemini-api/docs/image-generation?hl=en) (checked 2 January 2027) shows this pattern in its editing templates, asking that the person's \"face and features remain completely unchanged\" while an element is added. The same page says every image its models generate carries a SynthID watermark, an invisible mark that identifies it as AI-made.\n\nSo every prompt below has three parts. First, what to keep; second, what to change; third, what to leave empty for your text.\n\n## Which photo should you start from, and why 4:5?\n\nStart from a sharp, well-lit photo where both faces fill at least a fifth of the frame. A blurry or tiny face gives the model room to \"improve\" it, and that is where a cousin suddenly looks like a stranger.\n\nPick a portrait-shaped picture if you can. The Gemini guide lists a 4:5 aspect ratio among its output options, and 4:5 matches the 1080×1350 size phones show best in a chat.\n\nUse a photo of the couple only, taken with both people's agreement. Do not feed in photos of parents or grandparents to \"add them\" to a scene they were never in; elders may find a made-up family photo upsetting rather than sweet.\n\n## What are 8 photo prompts you can paste?\n\nEach one keeps the faces, changes the setting and leaves clear space for text. Replace the parts in square brackets, and attach your photo before you send the prompt.\n\n1. **Marigold mandap frame.** \"Using the attached photo of the couple, keep both faces, expressions, skin tones and clothes exactly as they are. Place them under a mandap of marigold strings and mango leaves, in warm afternoon light. Leave the lower third as plain cream paper with no writing. Portrait 4:5.\"\n2. **Haldi-yellow watercolour.** \"Turn the background of the attached photo into a soft turmeric-yellow watercolour wash with hand-painted genda flowers at the corners. Do not repaint the two people; they must stay photographic. Keep a clean empty band at the top for text.\"\n3. **Rajasthani window.** \"Set the couple from the attached photo inside a carved sandstone jharokha window at dawn, pink sky behind them. Their faces and jewellery must not change. Leave the stone ledge below the window blank.\"\n4. **Sangeet night bokeh.** \"Keep the attached couple exactly as photographed. Replace the background with out-of-focus fairy lights and deep blue evening sky, as if at an outdoor sangeet. Add no words, logos or signatures anywhere.\"\n5. **South Indian temple-gold border.** \"Frame the attached photo with a thin antique-gold border inspired by temple jewellery, on a deep maroon silk texture. Do not alter the people or crop their hands. Leave a wide empty space under the photo.\"\n6. **Minimal ivory card.** \"Place the attached photo on an ivory card with a single thin gold line around it and lots of empty margin. No flowers, no text, no extra people. The faces must remain identical to the original.\"\n7. **Monsoon garden.** \"Keep the couple from the attached photo unchanged. Surround them with a green garden after rain, jasmine vines and a few glowing lanterns, soft daylight. Empty cream band at the bottom for text.\"\n8. **Black-and-gold reception.** \"Convert only the background of the attached photo into a black and gold ballroom with a chandelier. Keep the couple in their original colours and features. Leave the top quarter plain black for text.\"\n\nPrompt 8 suits a reception card; prompt 1 suits the main wedding day. If a result changes a face, say so plainly in a follow-up (\"the bride's face has changed, restore it from the original photo\") rather than starting again.\n\n## Why does a 2023 study say names and dates should stay out of the AI picture?\n\nBecause image models still misspell words, and a wedding card cannot afford a wrong name. Liu and colleagues at Google Research, in a peer-reviewed [ACL 2023 paper](https://aclanthology.org/2023.acl-long.900/) (a US-based team, not an Indian study), tested 10 image generation models by producing 2,000 images per model and reading the words back with OCR.\n\nThey found that models whose text encoders cannot see individual letters make spelling errors such as inserting an extra letter, and that dropped, repeated, merged or misshapen letters appeared across every model type they tested. They also reported that strong spelling learned from web data did not carry over well beyond English, which matters for a Hindi line or a name that is not an English word.\n\nNewer tools are better, but not finished. OpenAI's [image generation guide](https://platform.openai.com/docs/guides/image-generation), read on 2 January 2027, still lists text rendering among its limitations, saying the model \"can still struggle with precise text placement and clarity\".\n\nThe fix is simple. Ask the AI for a picture with empty space, then type the names, date and venue yourself on top or below, in a real font, where you can check every letter.\n\n## Does the edited picture still look like you? A 5-point phone check\n\nLook at it on a phone at full size, not as a thumbnail. Across all shared SubhSandesh pages, not only weddings, a shade under half of all views (48.3%, our count dated 24 September 2026) happened on a phone screen, so plenty of guests will meet your card at that size. Then run five checks:\n\n1. **Faces:** hold the original beside the result; eyes, nose and smile should match.\n2. **Hands:** count fingers and check mehendi has not turned into smudges.\n3. **Jewellery and clothes:** the mangalsutra, nath or pagdi should be the one actually worn.\n4. **Stray text:** zoom into corners for half-letters or fake signatures, and remove them.\n5. **Your typed text:** read names, date and venue aloud to someone who did not write them.\n\nIf anything fails, edit once more or go back to the plain photo. A real photo in a simple frame beats a polished picture that does not look like the couple.\n\n## Which of 3 formats should carry your photo?\n\nEach has a place, and many families use two. The table compares what guests actually get.\n\n| What you need | AI-styled photo card (image) | Your real photo on a SubhSandesh page | Printed photo card |\n|---|---|---|---|\n| Faces exactly as they are | Only if you check every edit | Yes, the photo is shown as uploaded and cropped by you | Yes |\n| Names and dates spelled right | Only if typed in afterwards | Typed text, editable after publishing on four of the six designs | Yes, once proofread |\n| All functions, maps and RSVP | No, one image | Yes, per function with Google Maps and RSVP | Usually an insert card, no RSVP form |\n| Easy to forward on WhatsApp | Yes | Yes, as a link | Needs a photo of the card |\n\nThe sensible pairing is an AI-styled image as the \"teaser\" and a real page with every detail. That way the faces in the gallery are the true ones.\n\n## Where does your photo go on the 6 SubhSandesh wedding designs?\n\nEvery design takes your own photos, so you can skip the AI entirely or use your best AI result as one picture among them. What changes is where the couple's photo appears.\n\nOur entry design, the [Wedding Invitation — Elegant Invite with RSVP](https://subhsandesh.in/wedding-invitation), draws on up to 12 photos; pick one as the couple's portrait and it replaces the illustrated couple in the rose-garden scene. The [Wedding Invitation ✦ Premium — Every Function, One Link](https://subhsandesh.in/wedding-invitation-premium) takes up to 20, and photo 1 becomes the cover between a gazebo and a peacock, with a drag-and-zoom crop.\n\nThe [Pampas & Peony Wedding Invitation ✦ — Boho Floral, Every Function](https://subhsandesh.in/floral-wedding-invitation) can show an optional couple portrait beneath its draped flowers, inside the invitation itself, chosen from a pool of 40. The [Mughal Garden Wedding Invitation ✦ — Gazebos, Peacocks & Every Function](https://subhsandesh.in/garden-wedding-invitation) has no portrait field at all: its hero is always the painted couple, and your 40 photos go to the gallery, story and family cards.\n\nThe [Animated Shaadi Card](https://subhsandesh.in/shaadi-card) puts your couple photo in a haldi mandap, with separate cropped photos of bride and groom and an album of 16. It also hands guests a downloadable 1080×1350 invitation image. For a reception, the [Luxury Reception Night](https://subhsandesh.in/reception) holds one cover picture, a cropped portrait of each partner and 24 gallery shots, and offers that downloadable image too.\n\n## What 2 things should you never do with AI and wedding photos?\n\nDo not create scenes that never happened and pass them off as real, such as the couple \"at\" a relative's house or with a grandparent who has passed away. Label anything heavily edited, even if only with a small \"artwork\" note, so nobody mistakes it for a photograph.\n\nFor Esha and Ayaan's haldi on Saturday 21 August 2027 in Davanagere, that could mean one AI marigold frame for WhatsApp and the real photos on the page for the wedding on Sunday 22 August. If the idea of a link invitation is new to your parents, share our [plain explainer on digital invitations](https://subhsandesh.in/blog/what-is-a-digital-invitation); once the wedding is over, guests' photos and notes can go on a [wedding wish page online](https://subhsandesh.in/blog/wedding-wish-page-online) or an [aesthetic beige wedding memory wall](https://subhsandesh.in/blog/aesthetic-beige-wedding-memory-wall-builder).",
+    "readingTime": 9,
+    "structuredData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "@id": "https://subhsandesh.in/blog/wedding-card-photo-prompt#post",
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Wedding invitation",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Wedding_invitation",
+              "https://www.wikidata.org/wiki/Q1192278"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Text-to-image model",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Text-to-image_model",
+              "https://www.wikidata.org/wiki/Q113940039"
+            ]
+          }
+        ],
+        "mentions": [
+          {
+            "@type": "Thing",
+            "name": "Photograph",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Photograph",
+              "https://www.wikidata.org/wiki/Q125191"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Generative AI",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Generative_AI",
+              "https://www.wikidata.org/wiki/Q117246174"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "WhatsApp",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/WhatsApp",
+              "https://www.wikidata.org/wiki/Q1049511"
+            ]
+          }
+        ],
+        "citation": [
+          {
+            "@type": "TechArticle",
+            "name": "Gemini API: Image generation",
+            "url": "https://ai.google.dev/gemini-api/docs/image-generation?hl=en",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Google"
+            }
+          },
+          {
+            "@type": "ScholarlyArticle",
+            "name": "Character-Aware Models Improve Visual Text Rendering",
+            "url": "https://aclanthology.org/2023.acl-long.900/",
+            "datePublished": "2023",
+            "author": [
+              {
+                "@type": "Person",
+                "name": "Rosanne Liu"
+              },
+              {
+                "@type": "Person",
+                "name": "Dan Garrette"
+              },
+              {
+                "@type": "Person",
+                "name": "Noah Constant"
+              }
+            ],
+            "publisher": {
+              "@type": "Organization",
+              "name": "Association for Computational Linguistics"
+            }
+          },
+          {
+            "@type": "TechArticle",
+            "name": "OpenAI API: Image generation",
+            "url": "https://platform.openai.com/docs/guides/image-generation",
+            "publisher": {
+              "@type": "Organization",
+              "name": "OpenAI"
+            }
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "name": "8 wedding card photo prompts that keep faces unchanged",
+        "numberOfItems": 8,
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Marigold mandap frame"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Haldi-yellow watercolour"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Rajasthani window"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Sangeet night bokeh"
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "name": "South Indian temple-gold border"
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "name": "Minimal ivory card"
+          },
+          {
+            "@type": "ListItem",
+            "position": 7,
+            "name": "Monsoon garden"
+          },
+          {
+            "@type": "ListItem",
+            "position": 8,
+            "name": "Black-and-gold reception"
+          }
+        ]
+      }
+    ]
+  },
+  "batchMeta": {
+    "keyword": "wedding card with photo prompt",
+    "anchorKeyword": "wedding card with photo prompt",
+    "angle": "Wins by being the only result for this query that gives original photo-edit prompts written to keep real faces, explains with a peer-reviewed study why names and dates must be typed rather than generated, adds a concrete pre-send check, and shows where a real photo sits on each wedding design.",
+    "categorySlug": "big-fat-weddings",
+    "templateUrls": [
+      "https://subhsandesh.in/wedding-invitation",
+      "https://subhsandesh.in/wedding-invitation-premium",
+      "https://subhsandesh.in/shaadi-card",
+      "https://subhsandesh.in/garden-wedding-invitation",
+      "https://subhsandesh.in/floral-wedding-invitation",
+      "https://subhsandesh.in/reception"
+    ],
+    "factsUsed": [
+      "48.3% of shared pages are opened on a phone (27,725 of 57,456 views) — measured 2026-09-24"
+    ],
+    "sources": [
+      {
+        "url": "https://ai.google.dev/gemini-api/docs/image-generation?hl=en",
+        "stat": "Read 2 January 2027 (Google AI for Developers, Gemini image generation doc, ?hl=en). Editing template: 'Ensure that the features of [element] remain completely unchanged'; sample prompt 'Ensure the woman's face and features remain completely unchanged'. 'All generated images include a SynthID watermark.' Aspect-ratio table includes 4:5 (896x1152 at the 1K tier)."
+      },
+      {
+        "url": "https://aclanthology.org/2023.acl-long.900/",
+        "stat": "Full PDF read 2 January 2027. Liu, Garrette, Saharia, Chan, Roberts, Narang, Blok, Mical, Norouzi, Constant (Google Research), 'Character-Aware Models Improve Visual Text Rendering', Proceedings of ACL 2023 (long papers), doi 10.18653/v1/2023.acl-long.900, pp. 16270+. DrawText Spelling: 10 image generation models, 2,000 images sampled per model, evaluated with OCR. Character-blind models show add-glyph and semantic errors; dropped, repeated, merged or misshapen glyphs found across all model types; web-learned spelling 'does not generalize well beyond English'. US-based team; not an Indian study.",
+        "publishedDate": "2023-07"
+      },
+      {
+        "url": "https://platform.openai.com/docs/guides/image-generation",
+        "stat": "Read 2 January 2027 (OpenAI API docs, Image generation guide, Limitations section): 'Text Rendering: Although significantly improved, the model can still struggle with precise text placement and clarity.' Also lists consistency and composition-control limits; masks are prompt-based guidance, not exact."
+      }
+    ],
+    "serp": {
+      "query": "wedding card with photo prompt",
+      "engine": "WebSearch (US index served; India not selectable)",
+      "date": "2027-01-02",
+      "top10": [
+        "1 hallmark.co.uk personalised photo upload wedding card",
+        "2 magichour.ai wedding thank-you card from a photo template",
+        "3 veed.io wedding card generator",
+        "4 shutterfly.com wedding photography cards",
+        "5 hallmark.co.uk heart wreath photo card",
+        "6 hallmark.co.uk precious moments photo card",
+        "7 hallmark.co.uk frame flowers photo card",
+        "8 hallmark.co.uk arched border photo card",
+        "9 theknot.com photograph thank-you cards",
+        "10 hallmark.co.uk arched border (variant)"
+      ],
+      "top5Read": [
+        "hallmark.co.uk (product page): UK greeting card with a photo slot; no prompt, not an invitation",
+        "magichour.ai (template page): one fixed prompt for a thank-you card with 'Eva & Jamie' baked into the image; FAQ says text cannot be changed",
+        "veed.io (landing page): generates new designs from a written prompt; does not place your photo",
+        "shutterfly.com (catalogue): US printed photo cards, prices in dollars; no prompt",
+        "carat.im prompt gallery (dated 8 July 2026): generic couple prompts for invented people; no face-keeping instruction"
+      ],
+      "weakResults": "Seven of ten results are UK/US printed greeting-card product pages; the two AI pages either invent the couple or bake names into the image.",
+      "errorsFixed": [
+        "AI template bakes names into the generated image; this post explains with a 2023 study why names must be typed afterwards",
+        "Prompt galleries invent couples; this post's 8 prompts keep the uploaded faces unchanged",
+        "No result says how to check an AI edit; this post gives a 5-point check",
+        "Product pages are UK/US thank-you cards; this post covers Indian wedding functions and WhatsApp sharing",
+        "No result warns about fabricated family scenes; this post covers consent and labelling"
+      ]
+    },
+    "auditReport": {
+      "passed": [
+        "The post contains at least one claim none of the top 5 pages make",
+        "The angle statement is honestly answerable: \"wins by being the only post that ___\"",
+        "Direct answer in the first 150 words, before any context-setting",
+        "Every H2 section answerable standalone in 2–3 sentences",
+        "Paragraphs 2–3 sentences throughout",
+        "At least one specific number, date, price or named source per H2 section",
+        "One comparison table with real values, 3–5 rows",
+        "FAQ with 8–12 naturally phrased questions",
+        "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
+        "H2s map to the fan-out sub-queries identified in Phase 2",
+        "Target keyword in H1, metaTitle, slug, and first 100 words",
+        "metaTitle 50–60 characters, exact keyword in the first five words (hard cap 70)",
+        "metaTitle differs from the H1, uses one separator, and carries a differentiator no competitor could claim",
+        "No banned booster in metaTitle (Best, Top, Ultimate, Complete Guide, Everything You Need to Know)",
+        "No year-stamp on an evergreen title; no brand suffix; one keyword only",
+        "metaDescription 150–160 characters (hard cap 170)",
+        "metaDescription leads with the answer, carries the keyword near the start and at least one number, and has no CTA cliché",
+        "excerpt under 300 characters",
+        "Exactly one H1; no skipped heading levels",
+        "1,500–1,800 words in contentMarkdown excluding FAQs, no padding",
+        "Slug short, hyphenated, lowercase, no stop words",
+        "Slug is not already taken in Strapi",
+        "3–6 outbound links, all fetched and verified to contain the cited fact",
+        "Every outbound fact passes the \"would it stay without the link\" test",
+        "Zero competitor links",
+        "Wikipedia links: 0–2, entities only",
+        "Every internal link is a real URL from TEMPLATE_LINKS",
+        "At most 1 generic context statistic (PIB / TRAI / Census / MEA)",
+        "No source URL appears in more than 2 posts in this batch; no domain in more than 3. **One exception: the date/festival reference** (e.g. a panchang for the festival date and muhurat). Every post in a festival batch may verify the same date — that is a fact-check, not a citation, and it has no cap. It only earns a place in `citation` where the post actually states the time; a post that merely mentions the date keeps it out of `sources` and `citation` entirely.",
+        "No figure, chart, table or substantial passage reproduced from a source",
+        "Sources list with publication dates, omitted where the source publishes none",
+        "At least one section naming a downside, limit, or case where SubhSandesh loses",
+        "keyTakeaways present, 3–5 bullets, each standalone with a number where possible",
+        "structuredData contains no type the renderer already builds, except an @id-matched enrichment block on <canonicalURL>#post",
+        "The enrichment block carries citation mirroring batchMeta.sources one-to-one, plus about and mentions",
+        "Every sameAs in about/mentions verified against the Wikipedia API with its Wikidata QID paired",
+        "An ItemList is present if the body ranks or numbers things, mirroring the H3s in the same order",
+        "No AggregateRating, Review or HowTo anywhere in structuredData",
+        "article.faqs drives the FAQPage the renderer builds, and matches it exactly",
+        "categorySlug matches a real Strapi category slug",
+        "templateUrls all exist in TEMPLATE_LINKS",
+        "Batch JSON validates against references/article-json-schema.md",
+        "No section closely mirrors a competitor page's structure or framing",
+        "Any paywalled citation records that only the abstract was read",
+        "At least 2 sources pass the **subject test** — about siblings / ritual / distance / the language / the platform behaviour, not merely about India or the internet",
+        "At least 1 of those is peer-reviewed or scholarly, and open-access"
+      ],
+      "failed": [
+        {
+          "item": "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
+          "why": "Structural: facts.md has no wedding, photo or AI measurement; only the all-page-types 48.3% phone figure answers a reader question (checking the card on a phone). Closes if facts.md gains wedding-page photo data."
+        },
+        {
+          "item": "At least one table column uses first-party data",
+          "why": "Structural: the format comparison maps features from the wedding-template feature list; no first-party figure measures photo-card use."
+        },
+        {
+          "item": "2–4 internal links with descriptive anchor text, placed after value is established",
+          "why": "Structural, owner rule (BRIEF §B): all 6 row templates are linked once each by full name plus 3 blog links, so the body carries 9 internal links. None is in the opening paragraph."
+        },
+        {
+          "item": "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
+          "why": "Partial: the OpenAI limitations line could sit in another AI-image post; here it only supports the typed-text advice alongside the ACL study."
+        }
+      ],
+      "honestAssessment": "The top 10 is mostly UK/US printed photo-card product pages; this is the only result with original face-keeping photo prompts, a peer-reviewed reason to type names yourself (Liu et al., ACL 2023, a US Google Research team), a pre-send phone check and where photos sit on each design; Gemini and OpenAI lines were re-verified on 2 January 2027 and dated in the body. The study predates current models, the AI-tool docs change often, and the domain lacks Hallmark's and Shutterfly's authority."
+    },
+    "generatedAt": "2027-01-01T20:02:43.578Z"
+  }
+}

@@ -1,0 +1,295 @@
+{
+  "kind": "blog-automation/batch-blog",
+  "version": 1,
+  "article": {
+    "title": "Wedding Invitation Link Website: How the Link Works, Personal Links per Guest, and What Happens When It Is Forwarded",
+    "slug": "wedding-invitation-link-website",
+    "excerpt": "How a wedding invitation link is built and why the part after the question mark carries a guest's name, how personal links behave when forwarded, whether a password helps, safe sharing, and six designs.",
+    "metaTitle": "Wedding Invitation Link Website: Personal Links, Forwarding",
+    "metaDescription": "Wedding invitation link website guide: how the link is built (RFC 3986), ?to=Name personal links, what forwarding does on 6 designs, passwords, safe sharing.",
+    "keywords": "wedding invitation link website, wedding invitation link, wedding invite link, personal wedding invitation link, wedding website link whatsapp, online wedding invitation link india",
+    "canonicalURL": "https://subhsandesh.in/blog/wedding-invitation-link-website",
+    "ogType": "article",
+    "tags": [
+      "wedding invitation link",
+      "wedding website",
+      "personal invites",
+      "online safety",
+      "how to"
+    ],
+    "keyTakeaways": [
+      "A wedding link points to one live page; an image or PDF is a frozen copy.",
+      "Per RFC 3986 the query starts at the first '?'; personal links put the guest's name there as ?to=Name.",
+      "Forwarding differs by design: the Animated Shaadi Card's share buttons drop the name, the Luxury Reception Night keeps it, Garden and Pampas & Peony have no share bar; test the other two.",
+      "A password works only if it travels separately; 38.5% of SubhSandesh creators set one (all page types, 24 September 2026).",
+      "Before sending to 300 people: open, personalise, forward, reply and password-test from a second phone."
+    ],
+    "faqs": [
+      {
+        "question": "Does the personal name survive if a relative copies the whole link?",
+        "answer": "Yes. The name sits in the address itself, after ?to=, so anyone who receives the complete personal address sees the same greeting. Only some designs' share buttons build a new address without it."
+      },
+      {
+        "question": "How do I make a personal wedding link for each guest?",
+        "answer": "On SubhSandesh, publish the page, then type a guest's name in the personal link box; the studio adds ?to=Name to the address. The opening greets that family and fills their name into the RSVP."
+      },
+      {
+        "question": "Can I upload my whole guest list to make links?",
+        "answer": "No. There is no guest-list upload on these designs. The Elegant Invite takes several names pasted one per line and gives a link for each without saving the list; the others make links one name at a time."
+      },
+      {
+        "question": "What does ?to= mean in a wedding link?",
+        "answer": "It is a query parameter: the part after the question mark that passes a value to the page. Here the value is the guest's name, which the page uses for the greeting."
+      },
+      {
+        "question": "If someone forwards my wedding link, will it show their name?",
+        "answer": "That varies. Sharing from the Animated Shaadi Card strips the sender's name, sharing from the Luxury Reception Night keeps it, and on the other designs a test forward to your own number shows what relatives will receive."
+      },
+      {
+        "question": "Can I see who opened my wedding invitation link?",
+        "answer": "No. Replies are recorded, but opens are not, so a simple spreadsheet of families, marked when each link goes out and when each reply arrives, fills the gap."
+      },
+      {
+        "question": "Should I password-protect my wedding link?",
+        "answer": "If you want to keep it to invited families, yes, but the password must travel on its own: read it out on a call or print it on the card. Sending both together defeats the purpose."
+      },
+      {
+        "question": "Is it safe to use a link shortener for a wedding invite?",
+        "answer": "It is better not to. Shortened links hide the real address, which makes a genuine invitation look like the scam links relatives are warned about."
+      },
+      {
+        "question": "How should I keep track of which family got which link?",
+        "answer": "Keep a sheet with one row per household: the greeting, the link and the date sent, then tick it when that family's RSVP email arrives. The studio does not store the names or track opens."
+      },
+      {
+        "question": "Is it one link for every function?",
+        "answer": "Yes. One link holds every function, and each card carries its own timing, hall and directions button; on pages with several functions guests tick which ones they will attend in the same reply."
+      }
+    ],
+    "coverImageQuery": "wedding invitation link whatsapp phone india",
+    "coverImagePrompt": "A photorealistic image of two smartphones side by side on a table with rose petals: one shows a WhatsApp-style chat with a wedding invitation link preview, the other shows the opened invitation greeting a family by name, warm evening light in an Indian home.",
+    "contentMarkdown": "# Wedding Invitation Link Website: How the Link Works, Personal Links per Guest, and What Happens When It Is Forwarded\n\nA wedding invitation link website turns your invitation into one web address that guests tap from WhatsApp, SMS or email, opening every function, map and RSVP in the phone browser. The part after the \"?\" can carry a guest's name; RFC 3986, the internet standard for addresses, calls it the query component.\n\nKnowing how that address is built explains most of what couples ask: why one family sees \"Dear Nagpal family\" and another does not, what happens when an uncle forwards the link, and whether a password really keeps strangers out. This guide walks through each, then shows which SubhSandesh design handles links in which way.\n\n## What is a wedding invitation link, and what does it hold?\n\n**It is a single address that opens a live page, so every function, venue, contact and reply form sits behind one tap instead of in a stack of images.** The page can be corrected after sharing, and the same link shows the update.\n\nAn image card or PDF is a copy: once sent, it cannot change, and it cannot collect replies. A link points to one page that you control, which is why a venue change a week out does not mean re-sending anything.\n\nThe trade-off is that a link needs data and a browser at the moment the guest taps it. For relatives who rarely open links, a phone call or a printed card still matters.\n\n## What does the \"?\" in a wedding link actually do?\n\n**An address has a host, a path and, optionally, a query after a question mark, and personal wedding links live in that query.** Seeing the parts makes personal links far less mysterious.\n\nThe internet's address standard, [RFC 3986](https://www.rfc-editor.org/rfc/rfc3986.txt), says \"the query component is indicated by the first question mark (\"?\") character and terminated by a number sign (\"#\") character or by the end of the URI\". Mozilla's beginner guide [What is a URL?](https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Web_mechanics/What_is_a_URL) describes these as \"extra parameters provided to the Web server\", listed as key and value pairs.\n\nSo in a link ending `?to=Nagpal%20family`, the key is `to` and the value is the family's name, with the space encoded as `%20`. The page reads that value and greets the family by name; remove it, and the same page opens with a general welcome.\n\n## How do personal links for each guest work on SubhSandesh?\n\n**Once the page is live, typing a family's name in the studio produces an address ending in `?to=` plus that name, with buttons to copy it or send it on WhatsApp.** That family sees their own greeting on the opening screen, and the reply form already shows their name.\n\nThere is no guest list to upload and nothing saved about who received which link. On most designs you make links one name at a time; the Elegant Invite's studio also has a \"send personal invites\" box that takes several names, one per line, and gives a link for each without storing the list.\n\n## What happens when a guest forwards your wedding link?\n\n**Each design handles this differently: some strip the personal name when a guest shares onwards, one keeps it, and for the rest the only sure answer is a test forward to yourself.** This matters because relatives forward invites to whole branches of the family.\n\n| Design | Personal link (`?to=Name`) | When a guest shares onwards from the page | Guest can save a card |\n|---|---|---|---|\n| Wedding Invitation — Elegant Invite with RSVP | Yes; studio also takes a list of names | Test by forwarding to yourself | No |\n| Wedding Invitation ✦ Premium | Yes, one at a time | Test by forwarding to yourself | No |\n| Mughal Garden Wedding Invitation ✦ | Yes, one at a time | No share bar on the page; guests forward the link they received | No |\n| Pampas & Peony Wedding Invitation ✦ | Yes, one at a time | No share bar on the page; guests forward the link they received | No |\n| Animated Shaadi Card | Yes, one at a time | Share buttons drop the sender's name | 1,080 × 1,350 PNG with QR |\n| Luxury Reception Night | Yes, one at a time | Share buttons keep the `?to=` name | 1,080 × 1,350 PNG with QR |\n\nBecause the name sits inside the address itself, anyone who receives the full personal address sees the same greeting, whether it travels by WhatsApp's own forward or a copy-paste. That is why a personal link is a greeting, not a lock, and why a forward from the Garden or Pampas & Peony pages, which have no share buttons, usually carries the first family's name.\n\n## Does a password keep strangers out of a wedding link?\n\n**A password stops anyone who only has the link, which is what most couples want, but only if the password travels separately.** A link forwarded with the password in the same message protects nothing.\n\nAcross all page types on SubhSandesh, 2,000 of 5,199 creators set a password before sharing, according to platform data counted on 24 September 2026. That is 38.5%, a little over a third, and it covers every kind of page rather than weddings alone.\n\nOn these designs a guest must type the password before the invitation opens. Read it out on a call to elders, or put it on the printed card for families who get one.\n\n## How should you share the link on WhatsApp, SMS and email?\n\n**Send the link with two lines of context, from a number relatives recognise, and say in advance that it is coming.** A bare link from an unknown sender looks exactly like a scam.\n\nBelow is an original message for Ruchika and Parthiv's families to adjust as they like. Change the date and the tone to suit your own circle:\n\n> \"Ruchika and Parthiv's wedding details are all here: every function, the venues and a reply form. Tap the link below, and please reply by the 20th so the caterer has our numbers.\"\n\nAvoid URL shorteners that hide the real address, and never send an app file. Should a relative get a fake copy pretending to be your invitation, they can flag it on the government's [Sanchar Saathi portal, under Chakshu](https://sancharsaathi.gov.in/sfc/), which wants such links reported within a month (30 days) of arrival.\n\n## How do you keep track of personal links for 150 households?\n\n**Work from your own sheet: one row per household, the exact greeting, the link once it is made, and the date it went out.** The studio stores neither the names nor who opened what, so that sheet is your only record.\n\nOn the Elegant Invite, paste a batch of names, one per line, and copy each link into its row; on the other five designs, type one name at a time after publishing. Small batches of a dozen or so households per sitting keep spelling slips down.\n\nWrite each greeting the way that family writes its own name, and decide early whether it is \"Dear Nagpal family\" or \"Dear Nani and Nana\". Tick the row again when the family's RSVP email lands, and the blank rows become your list of people to call.\n\n## Which SubhSandesh design should hold your wedding link?\n\n**Choose by the number of functions and by how you want forwarding and downloads to behave.** Every design here opens without an app, sends RSVP replies to your email and a studio dashboard with CSV export, and lets you edit after publishing.\n\nDozens of personal links in one sitting, five functions and a box that accepts a pasted list of names: only one design here combines all three, the [Wedding Invitation — Elegant Invite with RSVP](https://subhsandesh.in/wedding-invitation). Couples who want to choose the blessing ornament, or to turn off the Hindi version, are better served by the [Wedding Invitation ✦ Premium — Every Function, One Link](https://subhsandesh.in/wedding-invitation-premium).\n\nWeddings with as many as eight functions and 40 photos fit the [Mughal Garden Wedding Invitation ✦ — Gazebos, Peacocks & Every Function](https://subhsandesh.in/garden-wedding-invitation) or the [Pampas & Peony Wedding Invitation ✦ — Boho Floral, Every Function](https://subhsandesh.in/floral-wedding-invitation). Add a livestream link to either, and relatives abroad see a \"Watch live\" button, usable from 30 minutes ahead of the main function.\n\nFamilies who want guests to hold on to a card as well as the link can use the [Animated Shaadi Card](https://subhsandesh.in/shaadi-card), whose downloadable PNG carries a QR code that leads straight back to the live page. For a reception alone, the [Luxury Reception Night](https://subhsandesh.in/reception) keeps a family's name on links they share, so a forwarded copy still greets them.\n\n## What should you check before the link goes to 300 people?\n\n**Open the link yourself on mobile data, try a personal version, forward it, and reply as a guest.** Five minutes of testing saves a week of phone calls.\n\n1. **Open the plain link.** Check names, dates, weekdays and every map button.\n2. **Open a personal link.** Confirm the greeting spells the family's name the way they spell it.\n3. **Forward it to yourself.** See which greeting appears on the forwarded copy.\n4. **Send yourself an RSVP.** Make sure the email arrives and the dashboard shows the right functions.\n5. **If you set a password, test it from a second phone.** Then decide how you will send it separately.\n\nIn the weeks between invite and wedding, a [romantic countdown to the wedding day](https://subhsandesh.in/blog/romantic-countdown-link-creator-for-upcoming-wedding-day) gives relatives something to check, and afterwards a [wedding wish page](https://subhsandesh.in/blog/wedding-wish-page-online) collects their blessings. Elders seeing an invitation link for the first time may like the short, jargon-free answer to [what is a digital invitation?](https://subhsandesh.in/blog/what-is-a-digital-invitation) on our blog.\n",
+    "readingTime": 8,
+    "structuredData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "@id": "https://subhsandesh.in/blog/wedding-invitation-link-website#post",
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Wedding invitation",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Wedding_invitation",
+              "https://www.wikidata.org/wiki/Q1192278"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Query string",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Query_string",
+              "https://www.wikidata.org/wiki/Q517410"
+            ]
+          }
+        ],
+        "mentions": [
+          {
+            "@type": "Thing",
+            "name": "WhatsApp",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/WhatsApp",
+              "https://www.wikidata.org/wiki/Q1049511"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Password",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Password",
+              "https://www.wikidata.org/wiki/Q161157"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Sanchar Saathi",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Sanchar_Saathi",
+              "https://www.wikidata.org/wiki/Q122906770"
+            ]
+          }
+        ],
+        "citation": [
+          {
+            "@type": "TechArticle",
+            "name": "RFC 3986: Uniform Resource Identifier (URI): Generic Syntax, section 3.4 Query",
+            "url": "https://www.rfc-editor.org/rfc/rfc3986.txt",
+            "datePublished": "2005-01",
+            "publisher": {
+              "@type": "Organization",
+              "name": "IETF / RFC Editor"
+            }
+          },
+          {
+            "@type": "TechArticle",
+            "name": "MDN Web Docs: What is a URL?",
+            "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Web_mechanics/What_is_a_URL",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Mozilla"
+            }
+          },
+          {
+            "@type": "WebPage",
+            "name": "Sanchar Saathi: Chakshu, Report Suspected Fraud Communication",
+            "url": "https://sancharsaathi.gov.in/sfc/",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Department of Telecommunications, Government of India"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "batchMeta": {
+    "keyword": "wedding invitation link website",
+    "anchorKeyword": "wedding invitation link website",
+    "angle": "Wins by being the only page for this query that explains the anatomy of a wedding link with RFC 3986 and MDN, shows exactly how ?to=Name personal links behave when forwarded on six named designs, handles passwords with first-party data, and adds scam-safe sharing with the government's Chakshu route.",
+    "categorySlug": "big-fat-weddings",
+    "templateUrls": [
+      "https://subhsandesh.in/wedding-invitation",
+      "https://subhsandesh.in/wedding-invitation-premium",
+      "https://subhsandesh.in/shaadi-card",
+      "https://subhsandesh.in/garden-wedding-invitation",
+      "https://subhsandesh.in/floral-wedding-invitation",
+      "https://subhsandesh.in/reception"
+    ],
+    "factsUsed": [
+      "38.5% of creators password-protect their page before sharing it (2,000 of 5,199) — measured 2026-09-24"
+    ],
+    "sources": [
+      {
+        "url": "https://www.rfc-editor.org/rfc/rfc3986.txt",
+        "stat": "Read 2 January 2027: 'The query component is indicated by the first question mark (\"?\") character and terminated by a number sign (\"#\") character or by the end of the URI.' Internet standard (cap-exempt).",
+        "publishedDate": "2005-01"
+      },
+      {
+        "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Web_mechanics/What_is_a_URL",
+        "stat": "Read 2 January 2027: '?key1=value1&key2=value2 are extra parameters provided to the Web server. Those parameters are a list of key/value pairs separated with the & symbol.'"
+      },
+      {
+        "url": "https://sancharsaathi.gov.in/sfc/",
+        "stat": "Read 2 January 2027: 'Chakshu facilitates citizens to report suspicious web links received through SMS/RCS/imessages/email/social media handles, etc.' Reports 'within 30 days of receiving the suspected link'."
+      }
+    ],
+    "serp": {
+      "query": "wedding invitation link website",
+      "engine": "WebSearch (US index served; India not selectable)",
+      "date": "2027-01-01",
+      "top10": [
+        "1 manus.im Hindi wedding RSVP website template",
+        "2 paperlesspost.com wedding invitations collection",
+        "3 fiverr.com wedding invitation website gig",
+        "4 paperlesspost.com Nirvi card",
+        "5 sayi.do wedding website with RSVP",
+        "6 withjoy.com wedding website",
+        "7 zola.com wedding websites",
+        "8 canva.com wedding website templates",
+        "9 theknot.com wedding websites",
+        "10 greetingsisland.com invitations"
+      ],
+      "top5Read": [
+        "manus.im Hindi RSVP template (~600 words): an AI-generated site demo; no guidance on links or forwarding",
+        "Paperless Post collection: product grid; cards sent by email, US-centred",
+        "Fiverr gig: 403 bot challenge, not readable (dropped)",
+        "Paperless Post Nirvi card: single product page",
+        "sayi.do (~1,100 words): product page advertising multilingual RSVP; no explanation of personal links"
+      ],
+      "weakResults": "The top 10 is product pages, a gig and an AI demo; none explains how a wedding link is built, how personal links behave when forwarded, or how to share a link safely.",
+      "errorsFixed": [
+        "No top-5 page explains what the part after '?' does; this post does, citing RFC 3986 and MDN",
+        "Product pages promise 'share your link' without saying what forwarding does; this post tabulates it per design",
+        "No page addresses passwords; this post adds first-party data and the send-separately rule",
+        "No page mentions scam look-alikes; this post gives sharing habits and the Chakshu route",
+        "manus.im's AI demo implies a generated site is ready to send; this post gives a five-step test before sending"
+      ]
+    },
+    "auditReport": {
+      "passed": [
+        "The post contains at least one claim none of the top 5 pages make",
+        "The angle statement is honestly answerable: \"wins by being the only post that ___\"",
+        "Direct answer in the first 150 words, before any context-setting",
+        "Every H2 section answerable standalone in 2–3 sentences",
+        "Paragraphs 2–3 sentences throughout",
+        "At least one specific number, date, price or named source per H2 section",
+        "One comparison table with real values, 3–5 rows",
+        "FAQ with 8–12 naturally phrased questions",
+        "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
+        "H2s map to the fan-out sub-queries identified in Phase 2",
+        "Target keyword in H1, metaTitle, slug, and first 100 words",
+        "metaTitle 50–60 characters, exact keyword in the first five words (hard cap 70)",
+        "metaTitle differs from the H1, uses one separator, and carries a differentiator no competitor could claim",
+        "No banned booster in metaTitle (Best, Top, Ultimate, Complete Guide, Everything You Need to Know)",
+        "No year-stamp on an evergreen title; no brand suffix; one keyword only",
+        "metaDescription 150–160 characters (hard cap 170)",
+        "metaDescription leads with the answer, carries the keyword near the start and at least one number, and has no CTA cliché",
+        "excerpt under 300 characters",
+        "Exactly one H1; no skipped heading levels",
+        "1,500–1,800 words in contentMarkdown excluding FAQs, no padding",
+        "Slug short, hyphenated, lowercase, no stop words",
+        "Slug is not already taken in Strapi",
+        "3–6 outbound links, all fetched and verified to contain the cited fact",
+        "Every outbound fact passes the \"would it stay without the link\" test",
+        "Zero competitor links",
+        "Wikipedia links: 0–2, entities only",
+        "Every internal link is a real URL from TEMPLATE_LINKS",
+        "At most 1 generic context statistic (PIB / TRAI / Census / MEA)",
+        "No source URL appears in more than 2 posts in this batch; no domain in more than 3. **One exception: the date/festival reference** (e.g. a panchang for the festival date and muhurat). Every post in a festival batch may verify the same date — that is a fact-check, not a citation, and it has no cap. It only earns a place in `citation` where the post actually states the time; a post that merely mentions the date keeps it out of `sources` and `citation` entirely.",
+        "No figure, chart, table or substantial passage reproduced from a source",
+        "Sources list with publication dates, omitted where the source publishes none",
+        "At least one section naming a downside, limit, or case where SubhSandesh loses",
+        "keyTakeaways present, 3–5 bullets, each standalone with a number where possible",
+        "structuredData contains no type the renderer already builds, except an @id-matched enrichment block on <canonicalURL>#post",
+        "The enrichment block carries citation mirroring batchMeta.sources one-to-one, plus about and mentions",
+        "Every sameAs in about/mentions verified against the Wikipedia API with its Wikidata QID paired",
+        "An ItemList is present if the body ranks or numbers things, mirroring the H3s in the same order",
+        "No AggregateRating, Review or HowTo anywhere in structuredData",
+        "article.faqs drives the FAQPage the renderer builds, and matches it exactly",
+        "categorySlug matches a real Strapi category slug",
+        "templateUrls all exist in TEMPLATE_LINKS",
+        "Batch JSON validates against references/article-json-schema.md",
+        "No section closely mirrors a competitor page's structure or framing",
+        "Any paywalled citation records that only the abstract was read"
+      ],
+      "failed": [
+        {
+          "item": "At least 2 sources pass the **subject test** — about siblings / ritual / distance / the language / the platform behaviour, not merely about India or the internet",
+          "why": "Passed in part: RFC 3986 and MDN are about URL query parameters, exactly the mechanism of personal links, and Chakshu is about suspicious links. None studies wedding invitations, so the item is kept as a partial fail."
+        },
+        {
+          "item": "At least 1 of those is peer-reviewed or scholarly, and open-access",
+          "why": "Structural: no open-access, on-subject scholarly source found. Tried DOAJ ('invitation link', 'digital wedding invitation', 'wedding AND WhatsApp', 'e-invitation'), Europe PMC ('wedding invitation', 'Indian wedding', wedding AND India AND digital) and Crossref ('digital wedding India millennials', 'Indian wedding WhatsApp'). DOAJ hits were either already used in sister batches for the same point (Buana 2024, Humaniora 2019, Sumanto 2017) or blocked to fetchers (Nirmana 2022, 403). Closes if an OA study of Indian digital invitations appears."
+        },
+        {
+          "item": "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
+          "why": "The Chakshu reporting route could sit in another invitation post in this batch (it also appears in the paperless row, for scam reporting); it is used here for the same safety point only once per post."
+        },
+        {
+          "item": "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
+          "why": "Structural: facts.md has no wedding-template measurement; only the platform-wide 38.5% password figure answers a reader question here, used with its all-page-types caveat. Closes if facts.md gains wedding-page data."
+        },
+        {
+          "item": "At least one table column uses first-party data",
+          "why": "Structural: the forwarding table comes from how the templates work; facts.md has no per-template data."
+        },
+        {
+          "item": "2–4 internal links with descriptive anchor text, placed after value is established",
+          "why": "Structural, owner rule (BRIEF §B): all 6 row templates are linked once each by full name, plus 3 blog links, so the body carries 9 internal links, above 2–4. None sits in the opening paragraph."
+        }
+      ],
+      "honestAssessment": "It is the only page for this query that explains, from RFC 3986, why the ?to=Name part carries a guest's greeting, states what forwarding does on six named designs (shaadi card drops the name, reception keeps it, Garden and Pampas & Peony have no share bar, test the other two), and gives a household-tracking sheet, against product grids and an AI demo. It has no scholarly source and one platform-wide first-party figure, and for two designs it can only advise a test forward rather than state the behaviour."
+    },
+    "generatedAt": "2027-01-01T19:27:19.553Z"
+  }
+}

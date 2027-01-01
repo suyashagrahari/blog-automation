@@ -1,0 +1,281 @@
+{
+  "kind": "blog-automation/batch-blog",
+  "version": 1,
+  "article": {
+    "title": "Free Wedding Website with RSVP India: What Free Plans Hold Back, and How to Get a Head Count per Function",
+    "slug": "free-wedding-website-rsvp-india",
+    "excerpt": "What a free wedding website with RSVP should do for an Indian wedding, what no-cost plans usually hold back, a six-step build order, where replies land, and when to skip the website.",
+    "metaTitle": "Free Wedding Website with RSVP India: Replies per Function",
+    "metaDescription": "Free wedding website with RSVP India guide: what free plans hold back, a 6-step build order, CSV replies by email, and when a website is the wrong tool.",
+    "keywords": "free wedding website with rsvp india, wedding website rsvp india, wedding rsvp per function, wedding rsvp head count, online rsvp indian wedding, wedding website csv export",
+    "canonicalURL": "https://subhsandesh.in/blog/free-wedding-website-rsvp-india",
+    "ogType": "article",
+    "tags": [
+      "wedding website",
+      "rsvp",
+      "indian wedding",
+      "guest list",
+      "how to"
+    ],
+    "keyTakeaways": [
+      "An Indian wedding RSVP needs a reply per function, a party size and an optional veg, non-veg or Jain meal choice.",
+      "On 1 January 2027 one India-focused builder's no-cost version showed RSVP counts only; named replies and exports were paid.",
+      "Build in six steps: facts, questions, wording, publish, a two-relative test, then send in waves.",
+      "SubhSandesh wedding pages send each reply by email and keep a dashboard with a CSV export; none sends WhatsApp alerts.",
+      "Behind the RSVP form sit a honeypot field, a profanity filter and per-IP limits, and guests never have to log in."
+    ],
+    "faqs": [
+      {
+        "question": "Can I get a wedding website with RSVP without paying anything?",
+        "answer": "Many builders offer a no-cost tier, but check what it leaves out. In our 1 January 2027 check, one India-focused builder showed only RSVP counts at no charge and kept named replies and exports for paid plans. Read the plan page before you send the link to anyone."
+      },
+      {
+        "question": "What should an Indian wedding RSVP form ask?",
+        "answer": "Ask whether the guest is coming, how many people they are replying for, which functions they will attend and, if your caterer needs it, a meal preference: veg, non-veg or Jain. Add a reply-by date and a short note field, and stop there."
+      },
+      {
+        "question": "Will I get RSVP replies on WhatsApp?",
+        "answer": "Not on SubhSandesh wedding pages. Replies go to the couple's account email and into the studio dashboard, which can export a CSV file. Guests can still message you on WhatsApp, but the form itself does not send WhatsApp alerts."
+      },
+      {
+        "question": "Does the form count heads separately for each function?",
+        "answer": "Yes. On a multi-function page every guest marks the functions they plan to come to, and your dashboard totals heads function by function as well as overall."
+      },
+      {
+        "question": "How many days before the wedding should RSVPs close?",
+        "answer": "Set the reply-by date at least ten days before your caterer wants final numbers. On SubhSandesh pages the date shows as text only, so the form stays open and late replies still arrive."
+      },
+      {
+        "question": "Will the dashboard flag families who never answered?",
+        "answer": "No. It lists everyone who did reply, but it has no invite list to compare against, so keep your own sheet of invited households and tick each one off as answers arrive."
+      },
+      {
+        "question": "How do I open the RSVP export in Excel?",
+        "answer": "Export CSV from the dashboard and open the file in Excel or Google Sheets. CSV is plain text with one reply per line, so it opens in almost any spreadsheet program."
+      },
+      {
+        "question": "Can pranksters flood the RSVP form?",
+        "answer": "The form has a hidden honeypot field, a light profanity filter and per-IP limits, all aimed at automated junk, and none of them makes guests log in. A determined human joker can still get through, so skim the dashboard list now and then."
+      },
+      {
+        "question": "Is a wedding website worth it for a small wedding?",
+        "answer": "Usually not under about 40 guests. Phoning each household and keeping a shared sheet is faster, and elders who rarely open links will reply more readily to a call."
+      },
+      {
+        "question": "Why should the RSVP form pre-fill the guest's name?",
+        "answer": "So relatives never type the same thing twice. The W3C's WCAG 2.2 guideline on Redundant Entry asks forms not to request the same information twice in one activity, and a ?to=Name link on SubhSandesh pages fills that guest's name into the RSVP for them."
+      }
+    ],
+    "coverImageQuery": "indian wedding rsvp phone guest list",
+    "coverImagePrompt": "A photorealistic flat-lay of a smartphone showing a simple wedding RSVP form with function names, beside marigold petals, a printed guest list with pencil ticks and a cup of masala chai on a wooden table, warm daylight.",
+    "contentMarkdown": "# Free Wedding Website with RSVP India: What Free Plans Hold Back, and How to Get a Head Count per Function\n\nA free wedding website with RSVP India families can rely on does three jobs: it shows every function, collects one reply per household with a head count for each function, and hands those replies back in a file you can sort. When we checked on 1 January 2027, one India-focused builder's no-cost version showed only RSVP counts.\n\nThat gap is the reason for this guide. Below: what to expect from a no-cost tier, the build order that saves a weekend, how the replies should reach you, and the situations where a wedding website is the wrong tool altogether.\n\n## What should a wedding website with RSVP do for an Indian wedding?\n\n**It should let a guest say yes to the sangeet, no to the haldi and \"two of us\" to the wedding, in one visit, without an app or a login.** A single yes or no is built for a one-day Western ceremony, not a four-function shaadi.\n\nIndian weddings add demands that global builders rarely plan for. You need a separate date, time, venue and dress code for each function, a meal question that includes Jain food, and room for relatives who reply for a whole household. Families abroad also need the time spelled out clearly, because a 7 pm baraat in Lucknow is 1:30 pm in London in winter and 2:30 pm in summer.\n\nA useful test before you pick any tool: imagine an uncle replying for six people to three functions. If the form makes him do that in three separate visits, or retype his name each time, expect calls instead of replies.\n\nThe W3C's accessibility guideline on [Redundant Entry](https://www.w3.org/WAI/WCAG22/Understanding/redundant-entry.html) (WCAG 2.2, success criterion 3.3.7) puts the principle plainly: \"Don't ask for the same information twice in the same activity.\" It was written for people who struggle to recall what they typed, which describes many relatives filling in a form on a small phone.\n\n## What do free wedding website plans usually hold back?\n\n**The usual trade is that the page and the form come at no charge, while the names, the export or the branding-free version do.** Read the plan page before you send 300 links, because moving guests to a new site halfway through is painful.\n\nReading the ten results Google served us on 1 January 2027, two patterns stood out. One India-focused builder showed RSVP counts without charge and kept named replies, filters and exports for paid buyers. Several global builders offered the website and RSVP at no charge, but their demos were built around one ceremony and a gift registry.\n\nPlans change often, so treat any list as a snapshot. Three questions cover most of the fine print:\n\n- **Names or numbers?** A count of \"84 attending\" cannot tell you which side of the family forgot to reply.\n- **Export or screen only?** Your caterer and your hotel block both want a spreadsheet, not a screenshot.\n- **Expiry?** Some hosted pages go offline after a fixed period, which also removes the blessings guests left.\n\n## How do you build the site in the right order?\n\n**Collect every function's facts first, then build, then test the RSVP with two real relatives before anyone else sees it.** Building first and chasing venue timings later is how wrong addresses end up in 200 phones.\n\nTake a couple marrying on Wednesday, 27 October 2027, with functions across two days. Here is the order we would suggest to them:\n\n1. **Fix the facts.** For each function note the name, date, start and end time, venue, full address, a Google Maps link and a dress code.\n2. **Decide the RSVP questions.** Per-function attendance, party size, a meal question (veg, non-veg or Jain) only if your caterer asks, and a reply-by date.\n3. **Write the invitation.** One short English paragraph, plus a Hindi one if elders will read it.\n4. **Build and publish.** Add photos last; they are the part most likely to slow you down.\n5. **Test with a cousin and an elder.** Ask each to reply from their own phone, then check that both replies reach you.\n6. **Audit the first dozen answers.** Open the dashboard and confirm the per-function totals add up before the rest of the list gets the link.\n\nFor the reply-by date, leave at least ten days before the caterer wants final numbers. Late replies are normal at Indian weddings, and that buffer is what lets you chase them politely.\n\n## Why does a per-function head count matter so much?\n\n**Because Indian wedding food is ordered per function, and the guessing is where the waste comes from.** A sangeet for 120 and a reception for 450 need different kitchens, not one averaged number.\n\nAn Indian study by Neeta Sharma and Prem Vrat in the *Journal of Advances in Management Research* (2018) modelled food waste at Indian weddings using system dynamics simulation. Its [abstract](https://doi.org/10.1108/JAMR-09-2017-0087) concludes that food wastage in marriages \"is entirely a behavioral phenomenon\" that can be controlled by \"self and enforced behavioral control measures\". We read only the abstract, which does not claim anything about RSVP forms.\n\nOur reading is narrower. A reliable head count for each function is one behavioural control you can apply before the caterer starts cooking, so it is worth making the form easy enough that families actually fill it in.\n\n## Which way of collecting replies holds up past 100 households?\n\n**Under about 40 households, phone calls and a shared sheet are enough; past 100, a form that sorts replies by function saves the most time.** Between those sizes, the deciding factor is how many of your guests avoid links.\n\n| Guest households | Simplest reply route | Per-function head count | What breaks first |\n|---|---|---|---|\n| Under 40 | Phone calls plus a shared sheet | Tallied by hand, quickly | Very little; each call doubles as a personal invitation |\n| 40 to 100 | \"Reply on WhatsApp\" plus a sheet | Tallied by hand | Answers get buried under family-group chatter |\n| 100 to 300 | RSVP form on a wedding page | Counted for you | Relatives who avoid links still want a phone call |\n| 300 or more, across cities | RSVP form plus two or three family callers | Counted for you | Time zones, and two replies from one household |\n\nThese bands are our rule of thumb, not a measured finding; a close-knit family of 150 households may still prefer calls. On the pages described next, answers arrive by email, never as a WhatsApp alert per reply.\n\n## How do the SubhSandesh wedding pages collect RSVPs?\n\n**Each page below gives guests a form with yes, no or maybe, a party size, the functions they will attend and an optional meal choice, with no guest login.** You receive every answer twice over: as an email, and as a row in a studio dashboard that exports CSV. WhatsApp never carries them.\n\nFive functions and a dozen photos are as far as the [Wedding Invitation — Elegant Invite with RSVP](https://subhsandesh.in/wedding-invitation) goes; couples who are only announcing can switch its RSVP off. The [Wedding Invitation ✦ Premium — Every Function, One Link](https://subhsandesh.in/wedding-invitation-premium) also holds 5 functions but keeps RSVP always on and allows 20 photos. Both show English and Hindi with a toggle, and on both the couple can keep editing after publishing.\n\nFor a bigger wedding, the [Mughal Garden Wedding Invitation ✦ — Gazebos, Peacocks & Every Function](https://subhsandesh.in/garden-wedding-invitation) and the [Pampas & Peony Wedding Invitation ✦ — Boho Floral, Every Function](https://subhsandesh.in/floral-wedding-invitation) are built for bigger guest lists: eight functions, forty photos and a reply per function on both. The [Animated Shaadi Card](https://subhsandesh.in/shaadi-card) matches that eight-function ceiling, adds an optional phone-number field for guests, and lets them download a PNG invitation card.\n\nHosting only a reception? The [Luxury Reception Night](https://subhsandesh.in/reception) covers four segments of one evening, and its RSVP stays on permanently. Once invites are out, some couples share a [wedding-day countdown link](https://subhsandesh.in/blog/romantic-countdown-link-creator-for-upcoming-wedding-day) as a follow-up; that guide explains how.\n\n## Where do the replies go, and how do you keep them out of spam?\n\n**Each reply arrives as an email to your account address, and the full list sits in the dashboard, where Export CSV gives you a spreadsheet.** On the Elegant and Premium pages a burst of more than 10 replies inside sixty minutes is bundled into a single digest mail for that hour.\n\nCSV is plain text with one record per line. The IETF's [RFC 4180](https://www.rfc-editor.org/rfc/rfc4180.txt) describes the common format: \"Each record is located on a separate line\", with fields separated by commas and an optional header row, which is why Excel, Google Sheets and most caterers' software open it without fuss.\n\nThe risk is the inbox, not the file. Check your Spam folder after the first test reply, and if it landed there, mark it as not spam and save the sender to your contacts, so later replies reach you the night before the caterer's deadline.\n\n## What stops bots or joke replies on a wedding RSVP form?\n\n**The shared RSVP form behind these pages carries three quiet guards: a hidden honeypot field aimed at bots, a light profanity filter and a limit on replies from one internet address.** None of them asks your guests to solve a puzzle or log in.\n\nThe blessings wall is looser by design. A blessing goes live the moment a guest posts it, and the only control is hiding it afterwards from the dashboard, so glance at the wall each evening while invitations are going out.\n\nIf a prankster cousin does slip a fake \"party of 10\" through, it shows up in the dashboard list with its note and function choices. Because the pages keep no invite list, judging which replies are genuine is still your job.\n\n## When should you skip the RSVP page and phone people instead?\n\n**When most of your guests are elders who never open links, when the guest list is under 40 people, or when you need to know who has not replied.** None of the pages above matches replies against an invite list.\n\nA guest list uploaded once and ticked off automatically does not exist here; personal links carry a guest's name with `?to=Name`, and the studio does not keep a list of who received one. For a small family wedding, phoning each household and keeping a shared sheet is quicker than building anything.\n\nSome guests will say no, and that is fine. If you are on the other side of that conversation, our note on a [kind message for not attending a wedding](https://subhsandesh.in/blog/sorry-message-not-attending-wedding) has wording that keeps the relationship warm.\n",
+    "readingTime": 9,
+    "structuredData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "@id": "https://subhsandesh.in/blog/free-wedding-website-rsvp-india#post",
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Wedding invitation",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Wedding_invitation",
+              "https://www.wikidata.org/wiki/Q1192278"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "RSVP",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/RSVP",
+              "https://www.wikidata.org/wiki/Q311679"
+            ]
+          }
+        ],
+        "mentions": [
+          {
+            "@type": "Thing",
+            "name": "Comma-separated values",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Comma-separated_values",
+              "https://www.wikidata.org/wiki/Q935809"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Catering",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Catering",
+              "https://www.wikidata.org/wiki/Q777754"
+            ]
+          }
+        ],
+        "citation": [
+          {
+            "@type": "ScholarlyArticle",
+            "name": "Sharma N, Vrat P (2018). Impact of various factors on stock-induced food waste in Indian weddings. Journal of Advances in Management Research 15(1): 37-57",
+            "url": "https://doi.org/10.1108/JAMR-09-2017-0087",
+            "datePublished": "2018-02-05",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Emerald Publishing"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "IETF RFC 4180: Common Format and MIME Type for Comma-Separated Values (CSV) Files",
+            "url": "https://www.rfc-editor.org/rfc/rfc4180.txt",
+            "datePublished": "2005-10",
+            "publisher": {
+              "@type": "Organization",
+              "name": "IETF / RFC Editor"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "W3C WAI, Understanding Success Criterion 3.3.7: Redundant Entry (WCAG 2.2)",
+            "url": "https://www.w3.org/WAI/WCAG22/Understanding/redundant-entry.html",
+            "publisher": {
+              "@type": "Organization",
+              "name": "W3C Web Accessibility Initiative"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "batchMeta": {
+    "keyword": "free wedding website with rsvp india",
+    "anchorKeyword": "free wedding website with rsvp india",
+    "angle": "Wins by being the only page for this query that names what no-cost tiers hold back (named replies, exports, expiry, branding), gives a per-function RSVP build order tested on real relatives, ties the head count to a 2018 Indian study of wedding food waste, and shows exactly where replies land (email, dashboard, CSV) without any WhatsApp claim.",
+    "categorySlug": "big-fat-weddings",
+    "templateUrls": [
+      "https://subhsandesh.in/wedding-invitation",
+      "https://subhsandesh.in/wedding-invitation-premium",
+      "https://subhsandesh.in/shaadi-card",
+      "https://subhsandesh.in/garden-wedding-invitation",
+      "https://subhsandesh.in/floral-wedding-invitation",
+      "https://subhsandesh.in/reception"
+    ],
+    "factsUsed": [],
+    "sources": [
+      {
+        "url": "https://doi.org/10.1108/JAMR-09-2017-0087",
+        "stat": "ABSTRACT ONLY read 2 January 2027 via Crossref (paywalled; full text not read). India; system dynamics (STELLA) simulation of food-serving scenarios. Findings: 'food wastage in marriages is entirely a behavioral phenomenon and can be controlled by exercising self and enforced behavioral control measures.' The abstract says nothing about RSVP; the post labels the link to head counts as its own reading.",
+        "publishedDate": "2018-02-05"
+      },
+      {
+        "url": "https://www.rfc-editor.org/rfc/rfc4180.txt",
+        "stat": "Read 2 January 2027: 'Each record is located on a separate line, delimited by a line break (CRLF)'; optional header line; fields separated by commas. Informational RFC (cap-exempt standard).",
+        "publishedDate": "2005-10"
+      },
+      {
+        "url": "https://www.w3.org/WAI/WCAG22/Understanding/redundant-entry.html",
+        "stat": "Read 2 January 2027: 'Don't ask for the same information twice in the same activity.' SC text: 'Information previously entered by or provided to the user that is required to be entered again in the same process is either: auto-populated, or available for the user to select.' Intent: 'Some people with cognitive disabilities have difficulty remembering what they entered before.' Standard (cap-exempt)."
+      }
+    ],
+    "serp": {
+      "query": "free wedding website with rsvp india",
+      "engine": "WebSearch (US index served; India not selectable; keyword already names India)",
+      "date": "2027-01-01",
+      "top10": [
+        "1 weddingwire.in/website — free wedding website product page (India)",
+        "2 weddingwire.in/wedding-website — same product, alternate URL",
+        "3 capterra.in InviteCount — software listing",
+        "4 manus.im marketplace — Indian wedding invite RSVP (Hindi) template",
+        "5 weddingwire.in how-to-make-a-free-wedding-website (Dec 2023)",
+        "6 weddingwire.in my-wedding-planner — planning tools page",
+        "7 rsvpify.com — US RSVP software",
+        "8 positioniseverything.net Wedence review — India builder, pricing",
+        "9 sayi.do wedding-websites — global builder with multilingual RSVP",
+        "10 weddingwire.com/website — US product page"
+      ],
+      "top5Read": [
+        "weddingwire.in how-to (2023-12-25, ~1,900 words incl. nav): 4 steps + generic 'advantages'; no per-function RSVP, no export detail, no India timing detail",
+        "bridebook.com/in-en — 403 bot challenge, not readable (dropped)",
+        "positioniseverything.net Wedence review (2026): free plan shows RSVP counts only, named replies/filters/exports paid, pro from ₹3,999 once; review site, not a guide",
+        "sayi.do wedding-websites (~7,700 words incl. nav): feature list (private sections, countdown, password, QR, custom domain); generic, single-ceremony framing",
+        "weddingwire.in/website product page: RSVP sync with guest list, custom domain; no per-function explanation"
+      ],
+      "weakResults": "Product and listing pages dominate; the only how-to is a 2023 self-promotional walkthrough. None explains per-function head counts, where replies land, or what no-cost tiers lock.",
+      "errorsFixed": [
+        "WeddingWire's 2023 how-to lists 'eco-friendly and budget-friendly' advantages with no numbers; this post gives a build order and a sourced reason for per-function counts",
+        "No top-5 page says what a no-cost tier withholds; this post lists four checks (names, export, expiry, branding)",
+        "No page gives time-zone wording for relatives abroad; this post gives a worked IST/UK example",
+        "No page explains how RSVP replies reach the couple or what to do when they land in spam; this post does, with a simple inbox check",
+        "No page admits when a website is the wrong tool; this post names three cases"
+      ]
+    },
+    "auditReport": {
+      "passed": [
+        "The post contains at least one claim none of the top 5 pages make",
+        "The angle statement is honestly answerable: \"wins by being the only post that ___\"",
+        "Direct answer in the first 150 words, before any context-setting",
+        "Every H2 section answerable standalone in 2–3 sentences",
+        "Paragraphs 2–3 sentences throughout",
+        "At least one specific number, date, price or named source per H2 section",
+        "One comparison table with real values, 3–5 rows",
+        "FAQ with 8–12 naturally phrased questions",
+        "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
+        "H2s map to the fan-out sub-queries identified in Phase 2",
+        "Target keyword in H1, metaTitle, slug, and first 100 words",
+        "metaTitle 50–60 characters, exact keyword in the first five words (hard cap 70)",
+        "metaTitle differs from the H1, uses one separator, and carries a differentiator no competitor could claim",
+        "No banned booster in metaTitle (Best, Top, Ultimate, Complete Guide, Everything You Need to Know)",
+        "No year-stamp on an evergreen title; no brand suffix; one keyword only",
+        "metaDescription 150–160 characters (hard cap 170)",
+        "metaDescription leads with the answer, carries the keyword near the start and at least one number, and has no CTA cliché",
+        "excerpt under 300 characters",
+        "Exactly one H1; no skipped heading levels",
+        "1,500–1,800 words in contentMarkdown excluding FAQs, no padding",
+        "Slug short, hyphenated, lowercase, no stop words",
+        "Slug is not already taken in Strapi",
+        "3–6 outbound links, all fetched and verified to contain the cited fact",
+        "Every outbound fact passes the \"would it stay without the link\" test",
+        "Zero competitor links",
+        "Wikipedia links: 0–2, entities only",
+        "Every internal link is a real URL from TEMPLATE_LINKS",
+        "At least 2 sources pass the **subject test** — about siblings / ritual / distance / the language / the platform behaviour, not merely about India or the internet",
+        "At most 1 generic context statistic (PIB / TRAI / Census / MEA)",
+        "No source URL appears in more than 2 posts in this batch; no domain in more than 3. **One exception: the date/festival reference** (e.g. a panchang for the festival date and muhurat). Every post in a festival batch may verify the same date — that is a fact-check, not a citation, and it has no cap. It only earns a place in `citation` where the post actually states the time; a post that merely mentions the date keeps it out of `sources` and `citation` entirely.",
+        "No figure, chart, table or substantial passage reproduced from a source",
+        "Sources list with publication dates, omitted where the source publishes none",
+        "At least one section naming a downside, limit, or case where SubhSandesh loses",
+        "keyTakeaways present, 3–5 bullets, each standalone with a number where possible",
+        "structuredData contains no type the renderer already builds, except an @id-matched enrichment block on <canonicalURL>#post",
+        "The enrichment block carries citation mirroring batchMeta.sources one-to-one, plus about and mentions",
+        "Every sameAs in about/mentions verified against the Wikipedia API with its Wikidata QID paired",
+        "An ItemList is present if the body ranks or numbers things, mirroring the H3s in the same order",
+        "No AggregateRating, Review or HowTo anywhere in structuredData",
+        "article.faqs drives the FAQPage the renderer builds, and matches it exactly",
+        "categorySlug matches a real Strapi category slug",
+        "templateUrls all exist in TEMPLATE_LINKS",
+        "Batch JSON validates against references/article-json-schema.md",
+        "No section closely mirrors a competitor page's structure or framing",
+        "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
+        "Any paywalled citation records that only the abstract was read"
+      ],
+      "failed": [
+        {
+          "item": "At least 1 of those is peer-reviewed or scholarly, and open-access",
+          "why": "Structural: the one scholarly source (Sharma & Vrat 2018, Journal of Advances in Management Research) is peer-reviewed but paywalled; only its abstract was read. Searches tried in Europe PMC, DOAJ and Crossref: 'digital wedding invitation', 'wedding invitation website', 'online invitation RSVP', 'food waste Indian weddings', 'wedding guest list size India' found no open-access, on-subject paper not already used for the same point in sister batches (Buana 2024, Sumanto 2017, Humaniora 2019) or blocked to fetchers (Nirmana 2022, 403). Closes if an OA study of Indian wedding RSVP or guest counts appears."
+        },
+        {
+          "item": "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
+          "why": "Structural: facts.md has no wedding-specific or RSVP measurement. Phase 8 review (2 January 2027) cut the platform-wide 38.5% password figure: the password point is owned by sibling wedding-invitation-link-website, and making it here too duplicated that post. factsUsed is now 0. Closes if facts.md gains RSVP counts for wedding templates."
+        },
+        {
+          "item": "At least one table column uses first-party data",
+          "why": "Structural: the RSVP-method table compares capabilities; facts.md has no per-method or per-template reply data. Closes if facts.md gains wedding RSVP measurements."
+        },
+        {
+          "item": "2–4 internal links with descriptive anchor text, placed after value is established",
+          "why": "Structural, owner rule (BRIEF §B): all 6 row templates (3 mandatory + 3 related) are linked once each by full name, plus 2 blog links, so the body carries 8 internal links, above 2–4. None sits in the opening paragraph."
+        }
+      ],
+      "honestAssessment": "It is the only page for this query that says what no-cost tiers withhold, gives a per-function build order with a worked time-zone example, a household-size decision table, exactly where replies land (email + dashboard CSV, hourly digest past 10 replies, never WhatsApp) and what guards the form, against product pages and a 2023 self-promotional how-to. Its scholarly support is one paywalled Indian study read as an abstract only (Sharma & Vrat 2018), it carries no first-party figure, and big wedding portals own this query, so outranking them is uncertain."
+    },
+    "generatedAt": "2027-01-01T19:12:23.655Z"
+  }
+}
