@@ -421,3 +421,5 @@ User request 2026-12-31: research 600 India wedding keywords (all religions/regi
 - rev b10-J done (Nagata cut rule 17; 90.9 cut; Iyer b4 overlap removed). Orchestrator: Iyer muhurtham 16 Jun 2027 collided with b11 caricature-ideas (just moved there) → Iyer moved to Wed 30 Jun 2027. 9/10 b10 reviewed; waiting rev b10-I. launching writer b11-F.
   writer b11-F = a7a6552677691d348
 - 2 Jan: weekly limit killed b11 B–F writers; resumed all 5 via SendMessage after /login. rev b10-I done (Bilaspuri→Punjabi census fix; #E34234 contrast; Iizuka not DOAJ; ₹5 India Post kept with EST label per BRIEF). ALL 10 b10 reviews done → final sweep.
+- b10 committed 885e69ab + pushed.
+- pre-merge fixes: spec wording rewritten in 9 committed posts (b2,b6,b7,b8; uncommitted). Link-fix agent a19ab07cb66df1448 adding 3rd inline link to b6 betrothal-invitation-card-christian + b8 party-after-court-marriage-invitation-message.
