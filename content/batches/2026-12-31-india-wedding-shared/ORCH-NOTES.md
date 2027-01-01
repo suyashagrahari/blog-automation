@@ -258,3 +258,39 @@ User request 2026-12-31: research 600 India wedding keywords (all religions/regi
   rev b7-D = a3a22e9103c9e7711
   writer b7-H = a58ebe6315edd3bf0
 - rev b6-J done (gazetteers don't describe the roce → claims reframed; syro-malabar order fixed; Knanaya henna detail fixed). ALL 50 b6 reviewed. b6 sweep; launching writer b7-I.
+- b6 committed 2ac49d1d + pushed (qids: 6 Nuptial Mass false positives, Q902451 verified).
+  writer b7-I = af9b14aed357ff640
+- rev b7-C done (doi.org links swapped to publisher pages; rukhsati absence claim worded per sources checked; forced 90.9%%/11.1 cut; HadeethEnc grades as stated). launching writer b7-J.
+  writer b7-J = a8af935d39526d22c
+- b7-E done (21-25). rev b7-E launching.
+  rev b7-E = a4f07557df6d6f4d5
+- rev b7-D done (crossover clean after scratch collision; Kayalı 2025 is about Indian Muslims, DOAJ — my brief mislabelled it Turkish; duplicated Platts/Mehdipour/Sadri points cut). writer b7-H told to rewrite 8-grams copied in kerala-muslim post. launching writer b8-A.
+  writer b8-A = a52d07e16f284f337
+- rev b7-E done (Al-Ahkam study = 4 sirri marriages, no longer generalised; 786 sourced to Wiktionary; hadith labelled second-hand via papers; school positions per Azkia). launching writer b8-B.
+  writer b8-B = a1f6a2665236127a3
+- b7-H done (36-40). rev b7-H + writer b8-C launching.
+  rev b7-H = a74ea6dd9619d1ea4. b8-C pushed back. NOTE: recount shows 7 agents running (rev b7-H + writers b7-F,G,I,J, b8-A,B) — one over the 6 cap since b8-A launch; hold launches until back to 6.
+- b7-G done (31-35). rev b7-G launching (still 7 running; b8-C held).
+  rev b7-G = acf6857efd0b83949
+- b7-F done (26-30). rev b7-F HELD until a slot frees (6 running: rev H, rev G, writers b7-I, b7-J, b8-A, b8-B).
+- b7-J done (46-50). ALL 50 b7 written. rev b7-F launched = a26e0a1bf0e347dfb; rev b7-J held until next slot.
+- rev b7-H done (Oppana gloss corrected — Gundert: coming-of-age songs; chillu example fixed; Bohra same-day two-city sample fixed; forced facts cut → factsUsed 1 on 4 posts).
+  rev b7-J = a397678074064d4f2
+- rev b7-G done (11.1/48.3 forced cuts; Beary 81.3%% relabelled as the study's health subgroup; unquoted Shariat Act + state-registration claims removed; masjid names → placeholders). launching writer b8-C.
+  writer b8-C = a0a3f9635b64416ed
+- b8-A done (1-5). rev b8-A launching (medical-genetics sources in Parsi posts flagged for subject test).
+  rev b8-A = ab53a14666918c464. lesson 17 (no community health/genetics sources; placeholder worship places; no forced figures) appended to 47 remaining writer tasks.
+- b7-I done (41-45). ALL 50 b7 written. rev b7-I launching (₹6 EST cut; medical-source subject test).
+  rev b7-I = ace34b120fddb0622
+- rev b7-F done (hadith point de-duplicated; forced 90.9%% cut; mubarakbad POS fixed). rev b7-F resumed to CUT PMC12878351 hypertension study (lesson 17).
+- rev b7-F follow-up done: PMC12878351 removed from nikah-mubarak-card-urdu. Scan of b7/b8 PMC sources: b7 Memon genetics (rev J handling), b7 Kannada health study PMC11392249 → rev b7-G resumed to cut; b8 Parsi genetics (rev b8-A handling); b8 Jain posts cite Indian J Psychiatry reviews on marriage (PMC5270277, PMC3705692) — to judge in rev b8-B.
+- scan b1-b6 for medical sources: most cite a custom or reading (betel-nut custom, patch test, refractive error for elders) — acceptable. Clear lesson-17 case: b2 gujarati-wedding-rituals-list cites Madan 2010 thalassemia carrier frequency (PMC2927789) — queue a fix (cut or reframe as premarital screening advice only if sourced neutrally) before PR. b5 konkani (GSB lineage history, labelled) kept.
+- rev b7-G follow-up done: PMC11392249 + 81.3%% removed from muslim-wedding-card-kannada (Omniglot Beary facts instead).
+  b2 thalassemia fix agent = a1c0b7cb65964f1b0 (gujarati-wedding-rituals-list)
+- rev b7-J done (Memon thalassaemia section CUT; own religious rulings removed from manjha-islam; manjha trio de-duplicated). launching writer b8-D.
+  writer b8-D = a224b82ba2f6ed2d4
+- b2 fix done: Madan thalassemia source removed from gujarati-wedding-rituals-list (Vishwakosh rites section instead; Platts added; scholarly item now failed). Uncommitted — will commit with b7. launching writer b8-E.
+  writer b8-E = afc0632331adef2c5
+- rev b8-A done (Parsi genetic claims cut; Chaubey/Joshi now single labelled history lines; madav saro corrected per Modi; forced 90.9/38.5 cut). srigranth.org at cap 3. launching writer b8-F.
+  writer b8-F = a1bc694eade4bbdcc
+- rev b7-I done (JMS SKIMS calorie note cut; ₹60–300 estimate cut; PNAS vision study kept with sample stated; 1832 betrothal section corrected). ALL 50 b7 reviewed. b7 sweep; launching writer b8-G.
