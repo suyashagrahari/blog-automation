@@ -468,3 +468,10 @@ User request 2026-12-31: research 600 India wedding keywords (all religions/regi
   writer b12-F = a69455f9b471b69e0
 - b12-C done (11-15). rev b12-C launching (4 card-price posts in b12 — overlap watch).
   rev b12-C = a0922704d6cb37954
+- rev b12-B done (Réponse attendue claim cut (unsourced); Platts for सपरिवार; Valentine/Parasher attribution fixed; per-piece now OpenStax + Kuhn ISO 216, 1 Wikipedia). launching writer b12-G.
+  writer b12-G = afb3d0a6266b68e08
+- rev b12-A done (rate list: Wikipedia removed → Virudhunagar profile + CPA 2019 s.2(47); Punjabi list HMA s.7(2) from India Code; Dowry para cut as dup). TODO: reviewers of bahu-aagman-invitation-after-wedding and b12 boss siblings must check overlap vs bahubhoj-card-matter and wedding-invitation-mail-boss-colleagues. launching writer b12-H.
+  writer b12-H = a3f9a8fedb3e3b1bd (overlap note pre-set in rev-b12-E/H)
+- rev b12-C done (recurring error: 'only two designs offer a PNG' — palace-door + both Christian pages also do; fixed in 3 posts. TODO final: grep b1–b12 for the same claim). launching writer b12-I.
+  writer b12-I = a7a575d7e3864ba00
+- PNG claim sweep b1–b12: 9 'only one/two' claims checked against the template facts (PNG = shaadi-card, reception, palace-door, christian-wedding, christian-wedding-2); 8 are correctly scoped to the pages linked; fixed b11 wedding-card-photo-prompt FAQ (unscoped 'only two designs').
