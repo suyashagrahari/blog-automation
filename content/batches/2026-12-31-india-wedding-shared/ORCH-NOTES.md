@@ -211,3 +211,50 @@ User request 2026-12-31: research 600 India wedding keywords (all religions/regi
   writer b6-F = af721b7fa87481afd
 - rev b5-J done (goa.gov.in 403 to scripted fetch → figures cut; Wikipedia fact source replaced by Omniglot; monsoon author/wording fixed; 11.1 stretched claim cut). ALL 50 b5 reviewed. launching writer b6-G; b5 sweep.
 - rev b6-A done (PMC3705692 removed from row 2 → 2 posts; Rose removed from row 3; invented/real clergy names removed from pastor post; Kannada Bible labelled older PD translation). b5 sweep clean; qids 3 'Bengaluru' false positives (Q1355 enwiki = Bengaluru, verified). launching writer b6-H.
+- b5 committed 0889738e + pushed.
+  writer b6-H = a38d2da98938e6c03
+- b6-C done (11-15; ebible.org full; ta.wikisource swap). rev b6-C launching.
+  rev b6-C = aba7cbd8cbcac5480
+- b6-E done (21-25). Lobo PDF & Okamitsu at URL cap — writer b6-F warned. rev b6-E launching.
+  rev b6-E = a38e202f8f721d678
+- rev b6-C done (verses verified char-by-char; Joseph 2026 Exchanges verified; CC BY-SA credits added; Tamil post outbound links 2→3). b6 caps FULL: en.wikipedia, ebible.org, wordproject.org (3). Writers D/F/G/H warned. launching writer b6-I.
+  writer b6-I = a214eb5d88c8ddf24
+- b6-F done (26-30). rev b6-F + writer b6-J launching.
+  rev b6-F = ad19265f52d72a1df. b6-J pushed back (6 running).
+- b6-D done (16-20). capcheck b6: wordproject/ebible/vatican.va exactly 3 (ok). rev b6-D launching. 2026 journals (JEHE, ILN) flagged for legitimacy check.
+  rev b6-D = aa325b71041373642
+- b6-H done (36-40). rev b6-H launching (b6-J still queued; 6 running).
+  rev b6-H = ab4c88d90684fdb72. b6-J back on queue.
+- rev b6-E done (Thirukkural default replaceable per spec; edit-after-send only Holy Matrimony; Goa charter re-fetched 200 OK; Lobo peer review unconfirmed stated). launching writer b6-J.
+  writer b6-J = a4341c507a53feedd
+- b6-G done (31-35). ALL 50 b6 written except J (running). gutenberg is cap-exempt (capcheck list). rev b6-G launching.
+  rev b6-G = a31888da874f55faa
+- rev b6-F done (48.3%% wording fixed; Scroll Edition forwarding line matched to spec; password-in-forwarded-message advice fixed; 3rd outbound sources added).
+- lesson 16 (b5-b6 review lessons) appended to all 60 b7-b12 writer tasks.
+  writer b7-A = ab89515d0d43203de
+- rev b6-H done (₹50 cut; ICMA s.4 exact via indiacode API; livestream window differs per template: chapel doors 30m/3h, Holy Matrimony 30m/2h; logo code points verified). launching writer b7-B.
+  writer b7-B = a8e6c9c7e36d6285f
+- rev b6-D done (2026 journals verified in DOAJ; verses char-matched; Tamil line ambiguity fixed; metaTitle 69 stays failed — keyword 60 chars). launching writer b7-C.
+  writer b7-C = ace337406f6ec2cf8
+- b6-I done (41-45). rev b6-I launching.
+  rev b6-I = a5f748f6d3d9e0c90
+- rev b6-G done (SAGE paper removed — banned publisher; overused verses swapped; ICMA s.12/s.26 scoped to licensed ministers; '30 lines'→16). launching writer b7-D.
+  writer b7-D = a6746d19353926585
+- rev b6-I done (Marathi-script claim corrected per spec; Gutenberg BCP = 1912 Edinburgh printing; couple-as-ministers framed Latin-rite + CCC 1623 via scborromeo; Paperlust Saturday error confirmed). launching writer b7-E.
+  writer b7-E = a1dfdd104c40dcec8
+- b7-B done (6-10). walima near-duplicate pair flagged. rev b7-B launching.
+  rev b7-B = a0a5a8fd964cadbaf
+- b7-A done (1-5). rev b7-A launching (6 shayari posts across A/B flagged).
+  rev b7-A = ad10c6e15fb75c3c0
+- b6-J done (46-50). ALL 50 b6 written. rev b6-J launching.
+  rev b6-J = ab938de6adc1d2a95
+- rev b7-A done (6 couplets + ~22 FAQs de-duplicated across shayari siblings; unsourced Zaidi quote cut; Open Linguistics 'little variation' respected). launching writer b7-F.
+  writer b7-F = a65dfb50a2191e120
+- rev b7-B done (Ghalib/Zauq story corrected to Azad; couplet length promise fixed; PLOS hate-speech paper moved to failed scholarly; walima pair de-overlapped, row 9 now 5 formats). launching writer b7-G.
+  writer b7-G = aa8452a4a4d153829 (b7-D told to avoid walima sibling overlaps)
+- b7-C done (11-15). doi.org resolver at 4 posts in b7 → rev C to swap rows 11/12 to publisher URLs. rev b7-C launching.
+  rev b7-C = a52a6ab709a091b09
+- b7-D done (16-20). walima-build.mjs scratch collision reported — rev D to crossover-check. rev b7-D + writer b7-H launching.
+  rev b7-D = a3a22e9103c9e7711
+  writer b7-H = a58ebe6315edd3bf0
+- rev b6-J done (gazetteers don't describe the roce → claims reframed; syro-malabar order fixed; Knanaya henna detail fixed). ALL 50 b6 reviewed. b6 sweep; launching writer b7-I.
