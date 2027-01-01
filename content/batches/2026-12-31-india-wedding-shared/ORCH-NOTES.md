@@ -163,3 +163,51 @@ User request 2026-12-31: research 600 India wedding keywords (all religions/regi
 - rev b4-I done (s.7A named as TN Amendment Act 1967, no link, not legal advice; duplicate Lexicon points cut; Dowry Act s.2 via Wikisource). Open: muhurthakkaal Lexicon gloss in both row 8 and row 42 — accepted (dictionary, different posts' angles), REPORT note. launching writer b5-E.
   writer b5-E = a44c3f54de340c491
 - rev b4-J done. ALL 50 b4 reviewed. launching writer b5-F; b4 sweep.
+- b4 sweep clean (qids: 2 false positives verified). b4 committed e17dc897 + pushed.
+  writer b5-F = a55a8ee9b9436fc52
+- b5-A done (1-5). rev b5-A launching.
+  rev b5-A = a20b4641807f3a7c9
+- b5-B done (6-10). rev b5-B launching.
+  rev b5-B = a8d2fea00c036a7be
+- rev b5-A done (row 2 de-mirrored from row 1; metaTitle 60; 'free' only in keyword phrase; JMIR/Cureus points split). Orchestrator mixed-script scan b1-b5: clean. launching writer b5-G.
+  writer b5-G = a1952e11e290832d0
+- b5-C done (11-15). rev b5-C launching (told to cut unlinked competitor ₹ estimates).
+  rev b5-C = a57cfd9a1a57b2f23
+- rev b5-B done (foreign analogies labelled; 90.9%% cut in all 5; mirrored tables/FAQs vs b5-A replaced). Asked it to append research .md notes. launching writer b5-H.
+  writer b5-H = a966a90728ee1a5dd
+- b5-D done (16-20). rev b5-D launching.
+  rev b5-D = a15fd7bdf2c232356
+- b5-E done (21-25). rev b5-E launching.
+  rev b5-E = a1fc68210bb58dc24
+- b5-F done (26-30). rev b5-F launching.
+  rev b5-F = a9c63d368c9beb649
+- rev b5-C done (all ₹ cut incl. WedMeGood-sourced; KanCMD script claim corrected; Shorts quote replaced; 8 mirrored FAQs replaced). launching writer b5-I.
+  writer b5-I = af906e1c71bea8377
+- rev b5-D done (forced facts cut → 1 each; Telugu card 9-block order fixed to match own sample; Drik Hyderabad re-verified). launching writer b5-J.
+  writer b5-J = aee4c7c73b8327372
+- rev b5-F done (contraception paper dropped from 2 posts; Pampas & Peony theme claim fixed; Guruvayur attributed + confirm with temple). launching writer b6-A.
+  writer b6-A = a98fbec4adae0450b
+- rev b5-E done (₹ cut; Thurston quote not in Vol.1 removed; Kalam dropped from engagement post; after-midnight example fixed). ngram: residual 8-grams around shared 48.3%%/38.5%% fact sentences — note for sweep. launching writer b6-B.
+  writer b6-B = ac3bbe02ba3413e24
+- b5-G done (31-35). rev b5-G launching.
+  rev b5-G = a066abc0512b24f65
+- rev b5-G done (90.9%% cut in all 5; Gulf offsets all six states; ~17 duplicate FAQs replaced; HMA s.7 quoted exactly from Wikisource). Open: താലി gloss also in marriage-invitation-letter-malayalam (dictionary, accepted). launching writer b6-C.
+  writer b6-C = af6e951be30673935
+- b5-H done (36-40). rev b5-H launching (told to cut vendor ₹; KMS in 4 posts).
+  rev b5-H = a5cacc3e67c2d4923
+- b5-I done (41-45). rev b5-I launching (near-duplicate keyword pairs flagged).
+  rev b5-I = afdbdeea23e7da965
+- b6-B done (6-10). rev b6-B launching.
+  rev b6-B = a26f03e1af0a35325
+- rev b5-H done (₹ cut in 3 posts; KMS points de-duplicated across rows 31/32/37/38; '5 letters' → 4; DHNB five-script dupe removed). launching writer b6-D.
+  writer b6-D = ad59d1e0bf1982cde
+- b5-J done (46-50). ALL 50 b5 written. rev b5-J launching.
+  rev b5-J = a9f94bfbe1e27d873
+- b6-A done (1-5). CAP BREACH found by orchestrator: PMC3705692 in 4 b6 posts — rev A told to remove from row 2; writer b6-C told to drop from bible-verses. rev b6-A + writer b6-E launching.
+  rev b6-A = aa6187238ec127438. b6-E pushed back (6 running).
+- rev b5-I done (near-dup pairs de-overlapped; Kodava Wikipedia removed, taluk claim fixed; 90.9%% cut). launching writer b6-E.
+  writer b6-E = a3bc3cbb1bc73f936
+- rev b6-B done (ICMA s.10 with provisos; Pew sample size removed; othukalyanam no longer glossed; vatican.va back to 2). My brief mislabelled Potoczny as Polish analogy — reviewer correctly labelled it a Polish-language paper on the Knanaya (verified in posts). launching writer b6-F.
+  writer b6-F = af721b7fa87481afd
+- rev b5-J done (goa.gov.in 403 to scripted fetch → figures cut; Wikipedia fact source replaced by Omniglot; monsoon author/wording fixed; 11.1 stretched claim cut). ALL 50 b5 reviewed. launching writer b6-G; b5 sweep.
+- rev b6-A done (PMC3705692 removed from row 2 → 2 posts; Rose removed from row 3; invented/real clergy names removed from pastor post; Kannada Bible labelled older PD translation). b5 sweep clean; qids 3 'Bengaluru' false positives (Q1355 enwiki = Bengaluru, verified). launching writer b6-H.
