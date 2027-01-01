@@ -294,3 +294,54 @@ User request 2026-12-31: research 600 India wedding keywords (all religions/regi
 - rev b8-A done (Parsi genetic claims cut; Chaubey/Joshi now single labelled history lines; madav saro corrected per Modi; forced 90.9/38.5 cut). srigranth.org at cap 3. launching writer b8-F.
   writer b8-F = a1bc694eade4bbdcc
 - rev b7-I done (JMS SKIMS calorie note cut; ₹60–300 estimate cut; PNAS vision study kept with sample stated; 1832 betrothal section corrected). ALL 50 b7 reviewed. b7 sweep; launching writer b8-G.
+- b7 committed 820ebbde + pushed (with b2 gujarati fix). tplfix done; Beary QID fixed.
+  writer b8-G = a9a021728e29038bd
+- b8-B done (6-10). mdpi.com at 4 in b8 → writer b8-D told to drop from sikh-wedding-invitation-songs. rev b8-B launching.
+  rev b8-B = a8e5a391957babf64
+- rev b8-B done (Mooney misquote fixed; Ang 788 default-not-fixed; 'duas'→blessings in Sikh post; Mahajan narrowed to 2 Jain quotes; mdpi back to 3). launching writer b8-H.
+  writer b8-H = a2bdf4dc1037814b9
+- b8-C done (11-15). rev b8-C launching.
+  rev b8-C = a09710572e2a6a042
+- b8-E done (21-25). sgpc.net at 3 (cap). rev b8-E launching.
+  rev b8-E = a73eda8ee66509006
+- b8-D done (16-20; samaj/9014 dropped from row 20 for cap; mdpi dropped from row 16). rev b8-D launching.
+  rev b8-D = af7c6f491ff020aec
+- rev b8-C done; follow-up sent: remove Julka 2017 (endocrinology, Jain fasting) + Somasundaram 2016 (psychiatry) re-added by reviewer — rule 17. Holding new writer launch (6 active).
+- b8-G done (31-35). rev b8-G launching. (rev b8-C follow-up still running)
+  rev b8-G = aefb21848f79ad339
+- b8-F done (26-30). rev b8-F launching. Rule-17 fix for Parsi posts (PMC5470188 Chaubey genetics, PMC4566354 Joshi endocrinology) launching. Holding writer b8-I.
+  rev b8-F = ab53d1eaf657445a0; parsi rule-17 fix = aae8118b3186cc497. rev b8-C follow-up done (Julka + Somasundaram removed).
+- rev b8-E done (forced 90.9 cut; Marathi grammar fixed; jaggo pair split; RSVP digest wording per spec). launching writer b8-I.
+  writer b8-I = a25b2eebca487270c
+- rev b8-D done (SRM quotes exact via page images; Dowry Act s.3(1) quoted; Patil Borkhade correction; Khp1 dropped from row 20 for swap; Baghdad Sci J kept — publisher Univ. of Baghdad, bepress is only host). launching writer b8-J.
+  writer b8-J = a83d9e2ee0bd32881 (last b8 writer)
+- Parsi rule-17 fix done (Chaubey + Joshi removed; Modi 1922, Pluralism Project, FEZANA instead). pluralism.org now at cap 3 in b8. launching writer b9-A.
+  writer b9-A = a570f313ad8464429
+- writer b9-A hit ENOTFOUND network error early; resumed via SendMessage.
+- rev b8-F done (forced figures cut; N. American gurdwara timing labelled; chura correction; Vostok removed from chunni → capcheck misses doi.org vs publisher pairing, now 2 posts). anand-karaj-explanation-card's 17 Oct 2023 is attributed to the Vostok abstract (Tribune: 16 Oct meeting) — left, attributed. launching writer b9-B.
+  writer b9-B = af533b76f8ad535be
+- b8-H done (36-40). Raj 2026 Contracept Reprod Med flagged for rule 17. rev b8-H launching.
+  rev b8-H = a66f56d88b4c4b1ff
+- rev b8-G done (Kaur&Basra COVID study cut; Punjabipedia added → at cap 3; Navkar 'nine lines' claim removed; SMA sections quoted exactly; jai/jay de-duplicated). launching writer b9-C.
+  writer b9-C = a03f1d7c497af76b5
+- b8-I done (41-45). indiacode TLS errors for writer; Sorokowski (Arch Sex Behav, Bhotiya) flagged rule 17; Article 21 nuance flagged. rev b8-I launching.
+  rev b8-I = a98cbfd9c0cf6d5da
+- b9-A done (1-5). rev b9-A launching.
+  rev b9-A = a510f154c52ca58c2
+- rev b8-H done (Allendorf was in 3 posts — capcheck never flagged >2; cut from row 40. Raj 2026 kept only for marriage-type split in row 36, cut from 38. Noise rules quoted; table added to row 40). capcheck b8–b12 patched to print '!! OVER CAP' (URL >2, domain >3); b8 now none over. launching writer b9-D.
+  writer b9-D = ab057960b3315f1c9
+- b8-J done (46-50). ALL 50 b8 written. rev b8-J launching.
+  rev b8-J = aa298b7870d828e70
+- b9-C done (11-15). rev b9-C launching.
+  rev b9-C = a8bcd88a181ca6a9d
+- b9-B done (6-10). rev b9-B launching.
+  rev b9-B = a33518a6ca6d6534e
+- rev b8-I done (Sorokowski cut; Shafin Jahan para 21 quoted from SC PDF; India Code via bare host DSpace API works — indiacode.gov.in/handle/123456789/496400 & 496388). launching writer b9-E.
+  writer b9-E = affc0ec851063c367
+- rev b9-A done (opli claim corrected to its abstract; duplicate sample names/dates in whatsapp post replaced; Platts तिलक reduced; forced 38.5 cut). launching writer b9-F.
+  writer b9-F = a11259ad27dca92a4
+- rev b9-C done (Dirasat Jordan cut; Banglapedia timing hedged; RSVP date fixed; chooda giver per source; forced 38.5 cut). launching writer b9-G.
+  writer b9-G = a30f103f7888da145
+- rev b9-B done (phone-study misread corrected: 11 of 101 people, 11 of 57 women; tilak table replaced; forced 48.3 cut; rokka 3rd link). launching writer b9-H.
+  writer b9-H = ad7fbe58e07b8b159
+- rev b8-J done (Satyarth Prakash non-marriage quotes removed; swayamvara misframing fixed; own validity 'Yes' removed; Rajput→Rajasthani). ALL 50 b8 reviewed. b8 sweep; launching writer b9-I.
