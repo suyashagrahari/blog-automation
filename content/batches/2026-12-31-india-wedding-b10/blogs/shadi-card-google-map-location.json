@@ -1,0 +1,299 @@
+{
+  "kind": "blog-automation/batch-blog",
+  "version": 1,
+  "article": {
+    "title": "Shadi Card With Google Map Location: The Right Pin for Every Function, Even a Farmhouse",
+    "slug": "shadi-card-google-map-location",
+    "excerpt": "How to make a shadi card with Google map location: one tested link per function, place link vs pin vs directions vs DIGIPIN, a fix for farmhouses with no address, and map lines to paste on the card.",
+    "metaTitle": "Shadi Card With Google Map Location: Pins, DIGIPIN, Tests",
+    "metaDescription": "Shadi card with Google map location: add one tested link per function, choose place link, pin, directions or a 10-character DIGIPIN, and write a landmark line.",
+    "keywords": "shadi card with google map location, wedding card google map link, shadi card location, wedding invitation map link, digipin wedding venue, venue location on wedding card",
+    "canonicalURL": "https://subhsandesh.in/blog/shadi-card-google-map-location",
+    "ogType": "article",
+    "tags": [
+      "shadi card",
+      "google maps",
+      "wedding venue",
+      "digipin",
+      "wedding invitation"
+    ],
+    "keyTakeaways": [
+      "Give each function its own tested map link; Haldi, Baraat and reception venues often differ.",
+      "Google's docs say a universal Maps URL opens the Maps app on Android or iPhone, or a browser if the app is missing, with no API key.",
+      "For a farmhouse with no address, drop a pin on the gate and add the 10-character DIGIPIN (a roughly 4 m by 4 m cell) as a backup.",
+      "48.3% of all SubhSandesh shared-page views came from phones (27,725 of 57,456, 24 September 2026), so test links on a phone first."
+    ],
+    "faqs": [
+      {
+        "question": "How do I add a Google Map location to a shadi card?",
+        "answer": "Open the venue in Google Maps, copy its share link, and paste it beside the function it belongs to. On a digital card the link becomes a Directions button; on a printed card, write the landmark and PIN code instead, because paper cannot hold a tappable link."
+      },
+      {
+        "question": "Should every function on the card have its own map link?",
+        "answer": "Yes, whenever the venues differ. Haldi at home, the Baraat starting point and the reception lawn are often separate places, and one pin for the whole wedding sends guests to the wrong gate."
+      },
+      {
+        "question": "What is the difference between a place link and a dropped pin?",
+        "answer": "A place link opens the venue's listed name, photos and reviews. A dropped pin is a bare point made from coordinates, which is exact but shows no name, so add a landmark line beside it."
+      },
+      {
+        "question": "How do I share the location of a farmhouse with no address?",
+        "answer": "Long-press the entry gate in Google Maps to drop a pin, share that pin, and add a landmark line such as the petrol pump or school before the last turn. You can add the plot's DIGIPIN as a backup code."
+      },
+      {
+        "question": "What is DIGIPIN and can I put it on a wedding card?",
+        "answer": "DIGIPIN is India Post's open-source addressing grid. Each code has 10 characters and stands for a cell of roughly 4 by 4 metres. You can print it as a backup for a rural venue, written in a 3-4-3 grouping for easy reading."
+      },
+      {
+        "question": "Does a Google Maps link open without the Maps app?",
+        "answer": "Yes. Google's documentation says a universal Maps URL opens the Maps app on Android or iPhone when it is installed and a web browser when it is not."
+      },
+      {
+        "question": "Can I make a directions link instead of a location link?",
+        "answer": "Yes. A URL starting https://www.google.com/maps/dir/?api=1&destination= followed by the venue name or coordinates opens directions from wherever the guest is. It suits guests driving in from another town."
+      },
+      {
+        "question": "Where do guests find the directions button on a SubhSandesh invite?",
+        "answer": "Each function card has a Directions button that uses the Google Maps link you add, and several templates add a main-venue card with a map that loads when tapped. Guests follow the route in their own maps app."
+      },
+      {
+        "question": "Can guests who get a printed card still find the venue?",
+        "answer": "Print the venue name, full address with PIN code, a landmark line and a phone number for directions. Some families add a QR code that opens the digital invitation, which carries the tappable map."
+      },
+      {
+        "question": "How should I test the map link before sending the card?",
+        "answer": "Open it on one Android phone and one iPhone, ideally logged out, and ask a relative in another city where it lands. Check that the pin sits on the entry gate, not the middle of the building."
+      }
+    ],
+    "coverImageQuery": "wedding invitation smartphone map pin venue india",
+    "coverImagePrompt": "A photorealistic close-up of a hand holding a smartphone showing a map with a single red pin, beside a printed Indian wedding card with marigold borders on a wooden table, soft daylight, no readable text.",
+    "contentMarkdown": "# Shadi Card With Google Map Location: The Right Pin for Every Function, Even a Farmhouse\n\nA shadi card with Google map location needs one tested map link per function, not one pin for the whole wedding. Copy each venue's link from Google Maps, paste it beside that function, and add a landmark line; a 2019 study of 15 Javanese invitations from Indonesia found location maps among the newer additions to printed cards.\n\nThis guide covers what the location section should hold and which kind of link to use. It also handles venues with no proper address and gives map lines for the card and WhatsApp.\n\n## What should the location section of a shadi card include?\n\nGive every function its own block of six items, because the Haldi courtyard, the Baraat starting point and the reception lawn are often different places. Looking at 15 Javanese printed invitations spanning 1980 to 2017 (Central Java, Indonesia), Kristina and Saptaningsih's 2019 paper listed a [map of the location among the signs of change](https://jurnal.ugm.ac.id/jurnal-humaniora/article/view/38222), alongside parents' photographs and pre-wedding photos (Humaniora; abstract read).\n\n1. The venue's name as it appears on Google Maps, so the search result matches.\n2. The full address with PIN code, for taxi drivers who prefer typing.\n3. A map link tested on two phones before you share it.\n4. A landmark line: the petrol pump, temple gate or school the last turn comes after.\n5. Parking or drop-off notes, especially for a Baraat with a ghodi and band.\n6. One phone number for directions, answered by someone who knows the road.\n\nIn this guide's sample, Ishanvi and Vikramaditya hold Mehendi on Thursday, 20 May 2027 at home, and the wedding on Sunday, 23 May 2027 at a farmhouse outside Kashipur. The names and dates are placeholders; confirm your own date with your family pandit.\n\n## How do you get the correct Google Maps link for a wedding venue?\n\nSearch the venue by name in Google Maps, open its place page, and copy the share link rather than a screenshot of the map. If the venue is not listed, long-press the exact gate to drop a pin and share that instead. Then send the link to one relative in another city and ask where it opens, a test that catches most wrong pins.\n\nGoogle's developer documentation explains why a link beats a picture: a [Maps URL works across platforms](https://developers.google.com/maps/documentation/urls/get-started), opening the Google Maps app on Android or iPhone when it is installed and a browser when it is not, with no API key needed. The same page shows that a search by latitude and longitude alone gives a pin with no place details, while adding the place's ID links to the exact establishment.\n\nYou can also build a directions link by hand. The format https://www.google.com/maps/dir/?api=1&destination= followed by the venue name or coordinates opens turn-by-turn directions from wherever the guest is standing, and the documentation even shows a two-wheeler travel mode with a Mumbai example, where the country supports it.\n\n## Which location link should you use: place link, pin, directions or DIGIPIN?\n\nUse the venue's named place link when it exists, and a dropped pin when it does not. Add a directions link for out-of-town guests and a DIGIPIN only as a backup code for rural venues.\n\n| Link type | Best for | What the guest sees | Watch out for |\n|---|---|---|---|\n| Named place share link | Banquet halls, hotels, temples listed on Maps | The venue's name, photos and reviews | A chain hotel with two branches in one city |\n| Dropped pin (coordinates) | Homes, farmhouses, new lawns | A bare pin, no name | Set it on the gate, not the building's middle |\n| Directions link (destination=) | Guests driving in from another town | Turn-by-turn route from their location | Cars routed to a lane a tempo cannot enter |\n| DIGIPIN (10 characters) | Villages and plots without a street address | A code for a grid cell of roughly 4 m by 4 m | Not every guest knows how to look it up yet |\n\nA named place link is the most forgiving, because the guest can read the hall's name before setting off. A bare pin is exact but silent, so pair it with the landmark line.\n\n## What if the wedding venue is a farmhouse or village with no proper address?\n\nDrop a pin on the entry gate, write a landmark line, and add the venue's DIGIPIN as a backup. India Post describes [DIGIPIN as an open-source national addressing grid](https://www.indiapost.gov.in/digipin) built by the Department of Posts with IIT Hyderabad and NRSC, ISRO.\n\nAs of January 2027, the project's [official code repository](https://github.com/INDIAPOST-gov/digipin) says each DIGIPIN is a 10-character alphanumeric code for a cell of roughly 4 metres by 4 metres, derived from latitude and longitude. For display it may be written in a 3-4-3 grouping with spaces, which is easier for a Tauji to read aloud over the phone than a string of coordinates.\n\nLandmarks matter as much as the pin, because a cousin on a scooter at dusk reads a petrol pump more easily than a distance in metres. A line such as \"left after the petrol pump, gate with the marigold arch\" does that job, and it still works on a printed card that cannot hold a link.\n\n## How do SubhSandesh wedding templates show the venue map?\n\nEvery template below takes a Google Maps link for each function and puts a Directions button on that function's card. The guest taps once and their own maps app takes over.\n\nThe [Wedding Invitation — Elegant Invite with RSVP](https://subhsandesh.in/wedding-invitation) takes five functions at most, each carrying its own venue, address and maps link, and adds a main-venue card whose map loads only when tapped. It suits a wedding with one or two venues and a short \"getting there\" note.\n\nThe [Wedding Invitation ✦ Premium — Every Function, One Link](https://subhsandesh.in/wedding-invitation-premium) also holds five functions, and its main venue sits by an illustrated fountain with a getting-there note beneath. For a longer celebration, the [Royal Wedding Invitation ✦ — The Palace Experience](https://subhsandesh.in/royal-wedding-invitation) takes eight functions, each on a palace-arch card with its own Directions.\n\nOn the [Animated Shaadi Card](https://subhsandesh.in/shaadi-card), the maps link is checked when you save it, and a function without one still sends guests towards its typed address. Guests also get calendar buttons, plus a PNG invitation to download with a QR code printed on it.\n\nThe [Palace Door Wedding Invitation ✦ — Doors That Open to Your Shaadi](https://subhsandesh.in/palace-door-wedding-invitation) embeds a map for the main venue, while the [Luxury Reception Night](https://subhsandesh.in/reception) lets every segment of the evening carry a separate maps link, with an embedded map that appears on a tap. The guest never has to leave the invitation to find the hall.\n\nIf the family is still weighing paper against a link, our plain explainer, [digital invitations defined](https://subhsandesh.in/blog/what-is-a-digital-invitation), settles that question first. The map advice here works for either format.\n\n## What should you write next to the map link?\n\nKeep the map line short, specific and in the language your elders read. Here are original lines you can paste, in English and in transliterated Hindi with their meaning.\n\n> Mehendi at home, Thursday 20 May, 4 pm. Map pin below; the gate with the marigold arch is ours.\n\n> Shaadi ka venue: farmhouse, Kashipur road. Petrol pump ke baad pehla left, phir peeli deewar wala gate.\n\nMeaning: \"Wedding venue: farmhouse, Kashipur road. First left after the petrol pump, then the gate with the yellow wall.\"\n\n> Baraat yahan se niklegi, pin alag hai. Gaadi parking school ground mein hai.\n\nMeaning: \"The Baraat leaves from here; its pin is separate. Car parking is in the school ground.\"\n\n> If the pin confuses you, call Harsh bhaiya on the number below; he has driven this road twenty times.\n\nA sibling guide lists [Hindi invitation lines for Navratri jagran and puja](https://subhsandesh.in/blog/navratri-invitation-message-in-hindi) if your family hosts a Mata ki chowki before the wedding. The same short, specific style works there too.\n\n## Where do map locations on shadi cards usually go wrong?\n\nMost failures are pins on the wrong gate, one pin for three venues, and links nobody tested. Test each link on an Android phone and an iPhone, logged out, before the first forward goes out.\n\nPhones are where guests will tap: of 57,456 views of SubhSandesh shared pages of all types, 27,725 (48.3%) were on phones, per our 24 September 2026 measurement. A map that needs pinching on a desktop-sized image loses those guests at the last turn.\n\nLarge complexes cause a quieter failure. A marriage garden with three lawns, or a dharamshala with several halls, may share one Maps listing, so name the lawn or hall in the function's note and point the pin at its own entrance.\n\nVenues also rename themselves between seasons, and an old listing can outlive the new board at the gate. Search the venue by name a week before the wedding, and if two listings appear, pick the one with recent photos and say so to the caterer and the band too.\n\nPaper cannot carry a live link, and SubhSandesh wedding pages do not output anything for a printing press. If you print cards, add the landmark line and PIN code in ink, and let the digital page carry the tappable maps.\n",
+    "readingTime": 8,
+    "structuredData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "@id": "https://subhsandesh.in/blog/shadi-card-google-map-location#post",
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Wedding invitation",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Wedding_invitation",
+              "https://www.wikidata.org/wiki/Q1192278"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Google Maps",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Google_Maps",
+              "https://www.wikidata.org/wiki/Q12013"
+            ]
+          }
+        ],
+        "mentions": [
+          {
+            "@type": "Thing",
+            "name": "WhatsApp",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/WhatsApp",
+              "https://www.wikidata.org/wiki/Q1049511"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "India Post",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/India_Post",
+              "https://www.wikidata.org/wiki/Q3519720"
+            ]
+          }
+        ],
+        "citation": [
+          {
+            "@type": "ScholarlyArticle",
+            "name": "Kristina D, Saptaningsih N (2019). Evolution in Visual Communication of the Javanese Printed Wedding Invitations. Humaniora 31(3)",
+            "url": "https://jurnal.ugm.ac.id/jurnal-humaniora/article/view/38222",
+            "datePublished": "2019",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Universitas Gadjah Mada"
+            }
+          },
+          {
+            "@type": "TechArticle",
+            "name": "Maps URLs: Get Started",
+            "url": "https://developers.google.com/maps/documentation/urls/get-started",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Google for Developers"
+            }
+          },
+          {
+            "@type": "WebPage",
+            "name": "DIGIPIN",
+            "url": "https://www.indiapost.gov.in/digipin",
+            "publisher": {
+              "@type": "GovernmentOrganization",
+              "name": "Department of Posts, Government of India"
+            }
+          },
+          {
+            "@type": "SoftwareSourceCode",
+            "name": "DIGIPIN official repository (README)",
+            "url": "https://github.com/INDIAPOST-gov/digipin",
+            "publisher": {
+              "@type": "GovernmentOrganization",
+              "name": "Department of Posts, Government of India"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "batchMeta": {
+    "keyword": "shadi card with google map location",
+    "anchorKeyword": "shadi card with google map location",
+    "angle": "Wins by being the only post for this query that treats the map as one tested link per function, compares place links, dropped pins, directions URLs and India Post's DIGIPIN in a table, and solves the farmhouse-with-no-address problem, where the SERP offers only card-printer listings and Google's developer pages.",
+    "categorySlug": "big-fat-weddings",
+    "templateUrls": [
+      "https://subhsandesh.in/wedding-invitation",
+      "https://subhsandesh.in/wedding-invitation-premium",
+      "https://subhsandesh.in/shaadi-card",
+      "https://subhsandesh.in/royal-wedding-invitation",
+      "https://subhsandesh.in/palace-door-wedding-invitation",
+      "https://subhsandesh.in/reception"
+    ],
+    "factsUsed": [
+      "48.3% of shared pages are opened on a phone (27,725 of 57,456 views) — measured 2026-09-24"
+    ],
+    "sources": [
+      {
+        "url": "https://jurnal.ugm.ac.id/jurnal-humaniora/article/view/38222",
+        "stat": "ABSTRACT read 1 January 2027 (Jurnal Humaniora, Universitas Gadjah Mada; DOAJ-listed, double anonymous peer review): Kristina D, Saptaningsih N (2019), Humaniora 31(3), doi:10.22146/jh.38222. 15 invitation texts 1980–2017, eastern Central Java, Indonesia; 'Inclusion of parents’ photographs, map of the location, pre-wedding photos, wise words, calendar, the profile of the couple were indicators of transformation taking place.' Indonesia; labelled in text.",
+        "publishedDate": "2019"
+      },
+      {
+        "url": "https://developers.google.com/maps/documentation/urls/get-started",
+        "stat": "Read 1 January 2027. Google Maps Platform docs, 'Maps URLs: Get Started': 'build a universal, cross-platform URL to launch Google Maps'; on Android/iOS the URL opens the Maps app if installed, otherwise a browser; 'You don't need a Google API key to use Maps URLs.' Search by lat/lng only 'results in ... a pin in the map, but no additional place information'; directions example with travelmode=two-wheeler from Google Mumbai to Mumbai Airport, which 'works only if you're physically located in the country that supports two-wheelers'. Different page from the developers.google.com/maps/countries/india result in the top 10."
+      },
+      {
+        "url": "https://www.indiapost.gov.in/digipin",
+        "stat": "Read 1 January 2027 (page last updated 28.12.2026): 'DIGIPIN is an open-source national level addressing grid developed by Department of Posts in collaboration with IIT Hyderabad and NRSC, ISRO and is a key component of the digital address ecosystem.'"
+      },
+      {
+        "url": "https://github.com/INDIAPOST-gov/digipin",
+        "stat": "README read 1 January 2027 (official India Post repository linked from indiapost.gov.in/digipin): 'assigns a unique 10-digit alphanumeric code that represents a 4-meter by 4-meter(approx.) units, derived from the latitude and longitude'; 'For display purposes, spaces may optionally be used in a 3-4-3 grouping pattern to improve readability.'"
+      }
+    ],
+    "serp": {
+      "query": "shadi card with google map location India",
+      "engine": "WebSearch (US index served; India not selectable, so 'India' added)",
+      "date": "2027-01-01",
+      "top10": [
+        "1 weddingwire.in Ambica Shaadi Card, Agra (printer listing)",
+        "2 caratsandcake.com vendor page (US wedding directory)",
+        "3 weddingwire.in Shaadi Cards (printer listing)",
+        "4 mapsplatform.google.com/intl/en_in (developer product page)",
+        "5 mapsplatform.google.com/pricing-calculator-india (?hl=fa)",
+        "6–10 mapsplatform.google.com pricing calculator in other languages (fr, pt, bg, sk, uk)",
+        "also served: developers.google.com/maps/countries/india, weddingwire.in Chawri Bazar listing, mapsplatform.google.com/india, apps.apple.com listing"
+      ],
+      "top5Read": [
+        "weddingwire.in Ambica Shaadi Card: printer profile (designs, packages, shipping); no map guidance",
+        "weddingwire.in Shaadi Cards Chawri Bazar: listing with the shop's own map section",
+        "caratsandcake.com vendor page: login wall, general location only",
+        "mapsplatform.google.com/india: API marketing for developers (geospatial AI, isochrones demo)",
+        "developers.google.com/maps/countries/india: country coverage page for developers"
+      ],
+      "weakResults": "No result answers the reader: the top 10 is printer listings (banned as sources anyway), a US vendor directory and Google Maps Platform pricing and API pages duplicated across languages. None explains how to put a location on a card.",
+      "errorsFixed": [
+        "Printer listings show a map to the shop, not how to put the venue's map on a card; this post gives a six-item location block per function",
+        "Maps Platform pages are about paid APIs; this post explains that a plain Maps URL needs no API key (per Google's own docs)",
+        "No result deals with farmhouses or villages without addresses; this post adds dropped pins, landmark lines and DIGIPIN",
+        "No result warns that one pin for a multi-venue wedding misleads guests; this post links each function separately",
+        "No result gives map wording for the card or WhatsApp; this post offers original English and Hinglish lines"
+      ]
+    },
+    "auditReport": {
+      "passed": [
+        "The post contains at least one claim none of the top 5 pages make",
+        "The angle statement is honestly answerable: \"wins by being the only post that ___\"",
+        "No section closely mirrors a competitor page's structure or framing",
+        "Direct answer in the first 150 words, before any context-setting",
+        "Every H2 section answerable standalone in 2–3 sentences",
+        "Paragraphs 2–3 sentences throughout",
+        "At least one specific number, date, price or named source per H2 section",
+        "One comparison table with real values, 3–5 rows",
+        "FAQ with 8–12 naturally phrased questions",
+        "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
+        "H2s map to the fan-out sub-queries identified in Phase 2",
+        "Target keyword in H1, metaTitle, slug, and first 100 words",
+        "metaTitle 50–60 characters, exact keyword in the first five words (hard cap 70)",
+        "metaTitle differs from the H1, uses one separator, and carries a differentiator no competitor could claim",
+        "No banned booster in metaTitle (Best, Top, Ultimate, Complete Guide, Everything You Need to Know)",
+        "No year-stamp on an evergreen title; no brand suffix; one keyword only",
+        "metaDescription 150–160 characters (hard cap 170)",
+        "metaDescription leads with the answer, carries the keyword near the start and at least one number, and has no CTA cliché",
+        "excerpt under 300 characters",
+        "Exactly one H1; no skipped heading levels",
+        "1,500–1,800 words in contentMarkdown excluding FAQs, no padding",
+        "Slug short, hyphenated, lowercase, no stop words",
+        "Slug is not already taken in Strapi",
+        "3–6 outbound links, all fetched and verified to contain the cited fact",
+        "Every outbound fact passes the \"would it stay without the link\" test",
+        "Zero competitor links",
+        "Wikipedia links: 0–2, entities only",
+        "Every internal link is a real URL from TEMPLATE_LINKS",
+        "At least 2 sources pass the **subject test** — about siblings / ritual / distance / the language / the platform behaviour, not merely about India or the internet",
+        "At most 1 generic context statistic (PIB / TRAI / Census / MEA)",
+        "No source URL appears in more than 2 posts in this batch; no domain in more than 3. **One exception: the date/festival reference** (e.g. a panchang for the festival date and muhurat). Every post in a festival batch may verify the same date — that is a fact-check, not a citation, and it has no cap. It only earns a place in `citation` where the post actually states the time; a post that merely mentions the date keeps it out of `sources` and `citation` entirely.",
+        "No figure, chart, table or substantial passage reproduced from a source",
+        "Sources list with publication dates, omitted where the source publishes none",
+        "At least one section naming a downside, limit, or case where SubhSandesh loses",
+        "keyTakeaways present, 3–5 bullets, each standalone with a number where possible",
+        "structuredData contains no type the renderer already builds, except an @id-matched enrichment block on <canonicalURL>#post",
+        "The enrichment block carries citation mirroring batchMeta.sources one-to-one, plus about and mentions",
+        "Every sameAs in about/mentions verified against the Wikipedia API with its Wikidata QID paired",
+        "No AggregateRating, Review or HowTo anywhere in structuredData",
+        "article.faqs drives the FAQPage the renderer builds, and matches it exactly",
+        "categorySlug matches a real Strapi category slug",
+        "templateUrls all exist in TEMPLATE_LINKS",
+        "Batch JSON validates against references/article-json-schema.md"
+      ],
+      "failed": [
+        {
+          "item": "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
+          "why": "Accepted structural fail (BRIEF §C): only the 48.3% phone-view figure (all page types, labelled so) answers a map-link reader; password and publish-rate figures do not bear on maps and were not forced in. facts.md has no map-link or wedding-page measurement. Closes if facts.md gains a per-function map-tap metric."
+        },
+        {
+          "item": "At least one table column uses first-party data",
+          "why": "Structural: the table compares link types (place link, pin, directions URL, DIGIPIN) by what the guest sees; no facts.md line measures map links. Closes if facts.md gains such a metric."
+        },
+        {
+          "item": "2–4 internal links with descriptive anchor text, placed after value is established",
+          "why": "Structural owner rule: all 6 mandatory and related wedding templates are linked once plus 2 blog links, so internal links exceed 4 by design."
+        },
+        {
+          "item": "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
+          "why": "Partly: the Humaniora abstract is also cited by sibling mobile-se-shadi-card-kaise-banaye, for its rhetorical-structure finding; this post uses only its map-of-the-location finding. The DIGIPIN page, DIGIPIN repository and Maps URLs documentation are unique to this post in b10."
+        },
+        {
+          "item": "Any paywalled citation records that only the abstract was read",
+          "why": "Nothing is paywalled, but the Humaniora 2019 paper was read at abstract level only; the post says 'abstract read' inline and stays inside the abstract. Closes if the full text is read and the map finding is confirmed in the body of the paper."
+        },
+        {
+          "item": "An ItemList is present if the body ranks or numbers things, mirroring the H3s in the same order",
+          "why": "Not applicable: a six-item checklist is numbered but there are no ranked H3 items, so no ItemList was added."
+        },
+        {
+          "item": "At least 1 of those is peer-reviewed or scholarly, and open-access",
+          "why": "Partly open after Phase 8: Nagata et al. 2025 (Sci Rep, Japan) was cut under batch rule 17 because the paper is about wayfinding in adults aged 50–69 with mood and fatigue outcomes and keywords 'Dementia' and 'Spatial Cognition' (ageing/cognition/wellbeing). The remaining scholarly source, Kristina and Saptaningsih 2019 (Humaniora, DOAJ-listed, peer-reviewed, open access), was read at abstract level only and studies Indonesian printed invitations. Closes if an open-access, non-health peer-reviewed paper on location information in invitations or landmark-based directions is found and read in full."
+        }
+      ],
+      "honestAssessment": "An answer engine has a reason to cite it: no analysed page answers the query directly, and this one gives per-function map links, a link-type table, exact Google Maps URL syntax and a DIGIPIN fallback sourced to India Post and its repository (as of January 2027). Phase 8 cut the Nagata 2025 Sci Rep paper under rule 17, so the landmark advice is now the post's own and the only scholarly source is an Indonesian abstract; only one first-party fact fits, and Google's and the wedding portals' authority cannot be overcome by content alone. Ranking takes months and is not predicted."
+    },
+    "generatedAt": "2027-01-01T17:54:24Z"
+  }
+}

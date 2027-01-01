@@ -376,3 +376,48 @@ User request 2026-12-31: research 600 India wedding keywords (all religions/regi
   rev b10-A = a4b12686191253308
 - b10-B done (6-10). rev b10-B launching.
   rev b10-B = a53119535cf84ee56
+- rev b9-J done. b9 committed c1c68e96 + pushed (spec-wording rewrite in 12 posts; Pampas Ganesh toggle corrected).
+  launching writer b10-F
+  writer b10-F = ae4ea50335bebbd12
+- rev b10-A done (NO inline outbound links in all 5 — verifier counts batchMeta.sources, so 3–6 links item was falsely passed; now 3 inline each). Follow-up sent: cut PMC10013129 (COVID misinformation, South Asian community) — rule 17. Pre-merge TODO: scan b1–b12 for posts with <3 inline external links.
+- rev b10-A follow-up done (PMC10013129 cut, Wiktionary parivar as 3rd link). support.google.com at 4 b10 posts — assigned to reviewers of hindi-songs-wedding-invitation-video / reception-invitation-message-whatsapp (note appended to rev-b10-C..F).
+  launching writer b10-G
+  writer b10-G = a8422086a9189c408
+- b10-D done (16-20). rev b10-D launching.
+  rev b10-D = ae798815e41244dd5
+- b10-E done (21-25). rev b10-E launching.
+  rev b10-E = a42b9a5f10407a1c9
+- rev b10-B done (25 song film/years verified; lyric cut; s.52(1)(za) quote corrected; church/nikah timings added to south-indian post). capcheck b10: no OVER CAP. launching writer b10-H.
+  writer b10-H = aa93a635ae49857b2
+- rev b10-D done (Hurd 2026 cut as near-rule-17 + duplicate point; PIB 10 Dec 2026 APK release added; 48.3 forced line cut; spec sentence rewritten). Told rev E to cut Hurd from rude post. launching writer b10-I.
+  writer b10-I = ac3e452b6c20a3222
+- b10-C done (11-15). rev b10-C launching.
+  rev b10-C = a668c45c9e2569ff9
+- rev b10-E done (Hurd cut from rude post → UT Austin release; SC 1.4.5 → 1.4.4 to avoid b4 dup; Shaengchart = consumer survey, kept). Follow-up sent: verify song film/years in hindi-songs-wedding-invitation-video. b10-J held until a slot frees.
+- rev b10-E follow-up done (7 song film/years verified via Wikipedia/Wikidata). launching writer b10-J.
+  writer b10-J = afeae6aa3a8fcd16d
+- rev b10-C done (support.google.com cut from reception → RFC 5545; PMC13651359 outcome = internet use, kept; Seufert lab-test labelled). 5/10 b10 reviewed (A–E). launching writer b11-A.
+  writer b11-A = a8e14c4fa2cd5e414
+- b10-F done (26-30). rev b10-F launching (copyright s.27 vs s.22 flagged).
+  rev b10-F = a22e6e7479eead7a8
+- b10-G done (31-35). rev b10-G launching.
+  rev b10-G = a2dc1073ff23827ff
+- rev b10-F done (1966 recording table cut; s.22 leads; 2 stress/technostress papers cut (rule 17) → Right to Disconnect Bill 2018 via livelaw PDF + Platts). launching writer b11-B.
+  writer b11-B = afc7ba458ea57f21c
+- b10-H done (36-40). rev b10-H launching.
+  rev b10-H = aa86c4ff6f79ecc6e
+- rev b10-G done (PMC10424421 Danish health-survey trial cut; Punjabi post now covers Hindu/Sikh/Muslim/Christian functions; Sikh link framed for Sikh couples). launching writer b11-C.
+  writer b11-C = a4ea435bfe78734d4
+- b11-A done (1-5). rev b11-A launching (row 4 date collides with b10 hashtag post).
+  rev b11-A = ab608b078e87fb051
+- rev b10-H done (Ferraz PLOS Digital Health cut → W3C WAI Older Users; WeddingWire unnamed; forced 48.3 cut in 4 posts; music post 9 FAQs). launching writer b11-D.
+  writer b11-D = a9558b2ed4aa8cec1
+- b10-I done (41-45). rev b10-I launching.
+  rev b10-I = a2f5f650f90d8844f
+- b10-J done (46-50). ALL 50 b10 written. rev b10-J launching.
+  rev b10-J = ae39d2886f15eafd6
+- rev b11-A done (date collision → Wed 16 Jun 2027; s.17(b) 'first owner' fix; Bar & Bench read via publisher's own AMP page (plain fetch, not a block workaround) — accepted; Palampur→Solan). launching writer b11-E.
+  writer b11-E = ae5898342ffe53054
+- rev b10-J done (Nagata cut rule 17; 90.9 cut; Iyer b4 overlap removed). Orchestrator: Iyer muhurtham 16 Jun 2027 collided with b11 caricature-ideas (just moved there) → Iyer moved to Wed 30 Jun 2027. 9/10 b10 reviewed; waiting rev b10-I. launching writer b11-F.
+  writer b11-F = a7a6552677691d348
+- 2 Jan: weekly limit killed b11 B–F writers; resumed all 5 via SendMessage after /login. rev b10-I done (Bilaspuri→Punjabi census fix; #E34234 contrast; Iizuka not DOAJ; ₹5 India Post kept with EST label per BRIEF). ALL 10 b10 reviews done → final sweep.

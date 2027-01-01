@@ -88,7 +88,7 @@ const reused = Object.keys(url).filter((u) => banned.has(u));
 console.log(`\n!! BANNED URLS USED IN THIS BATCH: ${reused.length ? reused.join("\n   ") : "none"}`);
 const full = Object.entries(dom).filter(([, s]) => s.size >= 3);
 console.log("\nDOMAINS AT CAP 3 — do not cite:");
-console.log(full.length ? full.map(([d, s]) => `  ${d} (${s.size} posts)`).join("\n") : "  none");
+console.log(full.length ? full.map(([d, s]) => `  ${d} (${s.size} posts)${s.size > 3 ? "   !! OVER CAP" : ""}`).join("\n") : "  none");
 const two = Object.entries(dom).filter(([, s]) => s.size === 2);
 console.log("\nDOMAINS WITH ONE SLOT LEFT (2 posts):");
 console.log(two.length ? two.map(([d]) => `  ${d}`).join("\n") : "  none");
@@ -103,4 +103,4 @@ console.log("\ndoi.org IS A RESOLVER — these must be counted against the PUBLI
 console.log(dois.length ? dois.map((d) => `  ${d}`).join("\n") : "  none");
 console.log(`\nEXEMPT (reference instruments, uncapped): ${[...EXEMPT_LIST].join(", ")}`);
 console.log("\nURLS AT CAP 2 — do not cite:");
-console.log(u2.length ? u2.map(([u]) => `  ${u}`).join("\n") : "  none");
+console.log(u2.length ? u2.map(([u, s]) => `  ${u}${s.size > 2 ? `   !! OVER CAP (${s.size} posts: ${[...s].join(", ")})` : ""}`).join("\n") : "  none");
