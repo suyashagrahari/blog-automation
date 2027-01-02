@@ -475,3 +475,25 @@ User request 2026-12-31: research 600 India wedding keywords (all religions/regi
 - rev b12-C done (recurring error: 'only two designs offer a PNG' — palace-door + both Christian pages also do; fixed in 3 posts. TODO final: grep b1–b12 for the same claim). launching writer b12-I.
   writer b12-I = a7a575d7e3864ba00
 - PNG claim sweep b1–b12: 9 'only one/two' claims checked against the template facts (PNG = shaadi-card, reception, palace-door, christian-wedding, christian-wedding-2); 8 are correctly scoped to the pages linked; fixed b11 wedding-card-photo-prompt FAQ (unscoped 'only two designs').
+- b12-D done (16-20). rev b12-D launching.
+  rev b12-D = a5fab6af659092963
+- b12-E done (21-25). rev b12-E launching (row 25 psychology journals → rule 17 check).
+  rev b12-E = a84dadb2ac8b873cd
+- b12-F done (26-30). rev b12-F launching.
+  rev b12-F = a4a3617c6c698b57e
+- b12-G done (31-35). rev b12-G launching (The Knot named; reception cluster overlap).
+  rev b12-G = ab63cf321ce82b2d4
+- rev b12-E done (Guohao/Dove + Xiao/Frontiers cut as banned publishers → Petitta 2023; CCS Rules 13(2) hedged; relatives-abroad lead time aligned to 8 months; Shintani split by finding). launching LAST writer b12-J.
+  writer b12-J = ae96be288752b0383
+- rev b12-D done (Report 287 title quoted; NRI Bill 'remains a bill'; Shen misattribution fixed; BHU review different point; forced facts cut). Banned-publisher scan b1–b12 (SAGE/Frontiers/T&F/Dove/Elsevier/arXiv/SSRN): ONE hit — b12 indian-wedding-reception-invitation-message SAGE Open 10.1177/2158244013503829 → sent to rev b12-G to cut.
+- b12-H done (36-40). rev b12-H launching (Emily Post URL at 3 in b12 → row 39 must switch).
+  rev b12-H = adac4b98233cb6e7a
+- rev b12-F done (Sedlmeier kept: cross-cultural time cognition, non-health, samples exact; 3 Punjabi songs unused elsewhere, verified; s.22 added unlinked; ?to= share-button nuance per facts; 2 wrongly-passed scholarly items moved to failed).
+- rev b12-G done (PMC11288408 friendship-health report cut; SAGE Open cut → McGregor; competitor names neutralised; Royal template named for elephant art; kharmas time difference vs b3 explained).
+- b12-I done (41-45). rev b12-I launching.
+  rev b12-I = af45903ed14cae02f
+- rev b12-H done (HMA s.7 / Anand s.2 / Dowry s.3 reuse cut; Emily Post → Sherwood 1887 (gutenberg 8399); NBER labelled analogy; RSVP digest fixed). Note: full date uniqueness across 600 not achievable — names unique, weekdays checked, no clash with overlap posts.
+- rev b12-I done (BMC Psychology kept: celebrity liking/forgiveness, non-health; relatives-abroad lead time 35 weeks; samples exact). Only writer b12-J remains.
+- b12-J done (46-50). ALL 600 WRITTEN. rev b12-J (last) launching.
+  rev b12-J = aa31c920d0dade66a
+- rev b12-J done (statute points swapped to unused subsections; PeerJ claim narrowed; QR/Plus Codes rebuilt vs b11). ALL 600 REVIEWED. running b12 final checks.

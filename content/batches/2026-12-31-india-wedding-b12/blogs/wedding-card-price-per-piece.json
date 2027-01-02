@@ -1,0 +1,272 @@
+{
+  "kind": "blog-automation/batch-blog",
+  "version": 1,
+  "article": {
+    "title": "Wedding Card Price per Piece: How the Per-Card Number Is Built, and Why It Falls",
+    "slug": "wedding-card-price-per-piece",
+    "excerpt": "Why the same wedding card costs 3 units each at 100 copies and 1.33 at 600: the two-part formula behind every per-piece quote, what a \"piece\" really includes, how card size changes the price, and five questions to ask the printer.",
+    "metaTitle": "Wedding Card Price per Piece — The Formula Behind Each Quote",
+    "metaDescription": "Wedding card price per piece explained: the setup-plus-running-cost formula, why it falls with quantity, what a piece includes, and when extras cost less.",
+    "keywords": "wedding card price per piece, wedding card cost per card, per piece wedding invitation price, wedding card printing quantity price, wedding card quote",
+    "canonicalURL": "https://subhsandesh.in/blog/wedding-card-price-per-piece",
+    "ogType": "article",
+    "tags": [
+      "wedding card price",
+      "wedding card printing",
+      "indian wedding",
+      "budget",
+      "digital invitation"
+    ],
+    "keyTakeaways": [
+      "Price per piece = (setup ÷ number of cards) + running cost per card, so it falls as the order grows.",
+      "In our worked example, one card costs 3 units each at 100 copies and 1.33 units at 600, while the total rises from 300 to 800.",
+      "\"Per piece\" can mean the card alone, card plus envelope, or a full set; get the definition and a total in writing.",
+      "Card size decides how many fit on a press sheet; a design a few millimetres too wide can raise paper cost per card by a third.",
+      "A second small run repeats the setup, so extra cards added to the first order cost far less."
+    ],
+    "faqs": [
+      {
+        "question": "What is a setup charge on a wedding card quote?",
+        "answer": "It is the one-time cost of getting a run ready: design, proofs, plates or screens, and colour checks. It is paid once per run whatever the quantity, so each card's share shrinks as the order grows."
+      },
+      {
+        "question": "Is a lower price per piece always better?",
+        "answer": "No. Ordering more cards than you will send lowers the per-card figure but raises the total. Aim for the lowest total that covers every household."
+      },
+      {
+        "question": "What does \"per piece\" include in a wedding card quote?",
+        "answer": "It varies. It may mean the card alone, the card with its envelope, or a full set with inserts. Ask the printer to write down exactly which."
+      },
+      {
+        "question": "How can I check a printer's setup cost?",
+        "answer": "Ask for totals at two quantities, say 200 and 400. The difference divided by 200 is the running cost per card; the rest of the smaller total is setup."
+      },
+      {
+        "question": "Why is reprinting 50 cards so expensive?",
+        "answer": "A new run repeats the setup, and only 50 cards share it. Adding the same 50 to the first order costs only their running cost."
+      },
+      {
+        "question": "Does card size affect the price?",
+        "answer": "Yes. Cards are printed several to a sheet and cut, so a size that fits fewer per sheet raises paper cost per card. Ask which size fits the printer's sheet best."
+      },
+      {
+        "question": "Should I count guests or households when ordering?",
+        "answer": "Households. One card usually goes to a couple or a family, so the count is well below the guest total."
+      },
+      {
+        "question": "Why is there no standard rupee rate per card?",
+        "answer": "Prices depend on quantity, paper, size, print method and what counts as a piece. We found no independent survey of wedding card prices in India as of January 2027."
+      },
+      {
+        "question": "Which envelope fits an A5 wedding card?",
+        "answer": "A C5 envelope is made for an A4 sheet folded once to A5, according to the ISO 216 reference from the University of Cambridge. A thick or boxed card may need a slightly larger custom envelope, so ask the printer."
+      },
+      {
+        "question": "Why do foil and embossing cost extra even on a small order?",
+        "answer": "Both need their own die or block, which is a setup cost of its own, so they add the most per card on small runs. Ask for each finish as a separate line so you can drop the one that adds least."
+      }
+    ],
+    "coverImageQuery": "stack of indian wedding invitation cards printing",
+    "coverImagePrompt": "A neat stack of red and gold Indian wedding invitation cards beside envelopes, a cutting ruler and a calculator on a printer's worktable, warm light, no readable text.",
+    "contentMarkdown": "# Wedding Card Price per Piece: How the Per-Card Number Is Built, and Why It Falls\n\nA wedding card price per piece is the printer's total bill divided by the number of cards, and it falls as the order grows because one-time setup costs are shared by more cards. Economists describe this as fixed costs being spread over more output. In our worked example below, the same card costs 3 units each at 100 copies but 1.33 units at 600.\n\nThat is why two quotes for the \"same\" card can look wildly different. This guide shows how a per-piece price is built, what counts as one piece, and when chasing a lower per-card figure makes your total bill bigger.\n\n## Why is there no fair rupee price per piece in January 2027?\n\nBecause the per-piece figure depends on quantity, paper, size, print method and what is counted as a piece. As of January 2027 we found no government survey or independent study that tracks wedding card prices in India, and the numbers that circulate online come from shops selling cards.\n\nSo this guide gives you the arithmetic rather than a rate. With it, you can check any quote you receive in a few minutes, and spot where a low per-piece number hides a high total.\n\n## How is a per-piece price built? The 2-part formula\n\nEvery printed card has two kinds of cost. Setup costs are paid once per print run, whatever the quantity: design, proof rounds, plates or screens for the press, and the time it takes to get colours right before the good copies start. Running costs are paid per card: paper, ink, cutting, folding and the envelope.\n\nPut simply, price per piece = (setup ÷ number of cards) + running cost per card. OpenStax's open textbook [*Principles of Economics* (3rd edition, 2022)](https://openstax.org/books/principles-economics-3e/pages/7-3-costs-in-the-short-run) describes the same pattern: average total cost declines at first \"as the fixed costs are spread over an increasing quantity of output\".\n\n## How much does the price per piece fall from 100 to 600 cards?\n\nIt falls fast at first, then flattens. Take a card whose setup costs the same as printing 200 copies, and call the running cost of one card 1 unit.\n\n| Cards ordered | Setup share per card | Running cost per card | Price per piece | Total bill |\n|---|---|---|---|---|\n| 100 | 2.00 units | 1 unit | 3.00 units | 300 units |\n| 200 | 1.00 unit | 1 unit | 2.00 units | 400 units |\n| 300 | 0.67 unit | 1 unit | 1.67 units | 500 units |\n| 600 | 0.33 unit | 1 unit | 1.33 units | 800 units |\n\nDoubling from 300 to 600 cards cuts the per-piece price by about a fifth, but the total bill rises by 300 units. The example is ours, built to show the shape of the curve; your printer's setup-to-running ratio will differ, so ask for quotes at two quantities and work out the ratio yourself.\n\n## How do you find the setup cost from 2 quotes?\n\nAsk the same printer for totals at two quantities, such as 200 and 400 cards. The extra 200 cards add only running cost, so the difference between the two totals, divided by 200, is the running cost of one card.\n\nSubtract 200 times that running cost from the smaller total, and what remains is the setup. If one printer's setup is high and running cost low, they suit a large order; if the reverse, they suit a small one. This is how you compare two shops fairly when their per-piece figures were quoted at different quantities.\n\n## Which 7 extras push the running cost of each card up?\n\nAnything that adds material or a pass through a machine. Heavier paper, an extra ink colour, foil, embossing, a die-cut window, a ribbon tied by hand, and every extra insert all raise the per-card cost, and several of them also add setup of their own.\n\nFoil and embossing, for example, need their own die or block, which is a setup cost; hand-tied ribbons are pure running cost, because someone ties each one. Ask the printer to price the plain card first, then each finish as a separate line, so you can drop the one that adds least.\n\n## What counts as one \"piece\"? 4 ways quotes differ\n\nThis is where most confusion starts. A printer may quote per card, per card with envelope, or per set with inserts, and the word \"piece\" can mean any of them.\n\n| Quote says | What may be counted | What to ask |\n|---|---|---|\n| Per card | The main card only | Are the envelope and inserts extra? |\n| Per piece | Card plus envelope, or card alone | Which, exactly? Put it in writing |\n| Per set | Card, envelope and 1–3 inserts (function cards, map, RSVP) | How many inserts, and is name printing included? |\n| Per box | Box card, often with sweets or dry fruit inside | Is the filling priced separately from the card? |\n\nAsk for the quote written as a total for your exact quantity, plus the per-piece figure, so you can check one against the other. A per-piece number with no total is hard to compare.\n\n## Why can a few millimetres drop a sheet from 4 cards to 3?\n\nCards are printed several to a large sheet and then cut, so size decides how many fit. The [Wikipedia article on imposition](https://en.wikipedia.org/wiki/Imposition) puts it plainly: \"The size of the finished page determines how many pages can be printed on a single sheet.\"\n\nA card a few millimetres too wide can drop from four per sheet to three, and the per-piece paper cost rises by a third with no visible gain. A-series sizes help because, as Markus Kuhn's [ISO 216 paper-size reference at the University of Cambridge](https://www.cl.cam.ac.uk/~mgk25/iso-paper.html) explains, cutting one A size in half parallel to its shorter side gives the next size down, so A5 cards split an A4 sheet cleanly in two.\n\nThe same page notes that an A4 sheet folded once to A5 fits a C5 envelope, which keeps the envelope a stock item rather than a custom one. Ask your printer which finished size fits their sheet with the least waste before you fix the design.\n\n## Why do 50 reprinted cards cost 5 times more each?\n\nAlmost always. A second run repeats the setup, so 50 extra cards ordered later carry the full setup cost on their own.\n\nIn the table's example, 50 extra cards in a separate run would cost 200 units of setup plus 50 units of running cost: 5 units each. Added to the first order instead, the same 50 cards would raise a 300-card bill from 500 to 550 units, or 1 unit each. So list every household once more before you approve the proof, and keep a small buffer for misprints and late additions.\n\nTanushree and Aniruddh, a sample couple, first counted 340 guests, which became 260 households once couples and families were grouped. Ordering for households and adding a small buffer kept them to one run.\n\n## Should you chase the 1.33-unit price per piece?\n\nNo: aim for the lowest total that still reaches every guest who needs paper. A lower per-piece price that comes from ordering more cards than you will send is money spent on cards left in a cupboard.\n\nMany families now print fewer cards and send a link to the rest. That raises the per-piece price on the printed set, since setup is shared by fewer cards, but usually lowers the total. Print for the elders and the formal visits where a card in hand matters, and send the link to everyone else.\n\n## How do printed cards and 5 digital templates split the guest list?\n\nA link can carry what a small card cannot. With the [Wedding Invitation — Elegant Invite with RSVP](https://subhsandesh.in/wedding-invitation), the long text (900 characters in English), a Directions button per function across as many as 5 events, and the reply form all live online, so the printed card can stay a simple single sheet.\n\nFor several functions, the [Wedding Invitation ✦ Premium — Every Function, One Link](https://subhsandesh.in/wedding-invitation-premium) collects replies per function, and the [Royal Wedding Invitation ✦ — The Palace Experience](https://subhsandesh.in/royal-wedding-invitation) goes up to 8. Guests who open [Luxury Reception Night](https://subhsandesh.in/reception), a reception-only page, or the [Animated Shaadi Card](https://subhsandesh.in/shaadi-card) can download a 1080×1350 image of the card on their own phone.\n\nNone of these pages produces a print-ready file, so the printed set still needs your printer's own design. The guest-side image is a phone download for sharing, not a file a press can print from.\n\n## Which 5 questions should you ask the printer before you pay?\n\nAsk five questions, in writing. They turn a per-piece figure into a bill you can check.\n\n1. What is the total for my exact quantity, and the per-piece figure it implies?\n2. Does \"piece\" mean card only, card plus envelope, or the full set?\n3. What is the setup charge, and would a second run repeat it?\n4. Which finished size fits your sheet with the least waste?\n5. Are proofs, name printing and delivery included, or extra?\n\nFamilies trying links for the first time can begin with our plain guide to [how digital invitations work](https://subhsandesh.in/blog/what-is-a-digital-invitation). Guests who got only a link can also be sent a [wedding-day countdown link](https://subhsandesh.in/blog/romantic-countdown-link-creator-for-upcoming-wedding-day), which they can reopen as the date nears.\n",
+    "readingTime": 7,
+    "structuredData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "@id": "https://subhsandesh.in/blog/wedding-card-price-per-piece#post",
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Wedding invitation",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Wedding_invitation",
+              "https://www.wikidata.org/wiki/Q1192278"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Economies of scale",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Economies_of_scale",
+              "https://www.wikidata.org/wiki/Q5970087"
+            ]
+          }
+        ],
+        "mentions": [
+          {
+            "@type": "Thing",
+            "name": "Offset printing",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Offset_printing",
+              "https://www.wikidata.org/wiki/Q190408"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Stationery",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Stationery",
+              "https://www.wikidata.org/wiki/Q875696"
+            ]
+          }
+        ],
+        "citation": [
+          {
+            "@type": "Book",
+            "name": "Principles of Economics 3e, section 7.3 Costs in the Short Run (Greenlaw, Shapiro and MacDonald, OpenStax, 2022)",
+            "url": "https://openstax.org/books/principles-economics-3e/pages/7-3-costs-in-the-short-run",
+            "datePublished": "2022-12-14",
+            "publisher": {
+              "@type": "Organization",
+              "name": "OpenStax, Rice University"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Imposition — Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Imposition",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Wikipedia"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "International standard paper sizes (Markus Kuhn, University of Cambridge Computer Laboratory)",
+            "url": "https://www.cl.cam.ac.uk/~mgk25/iso-paper.html",
+            "publisher": {
+              "@type": "Organization",
+              "name": "University of Cambridge"
+            }
+          }
+        ],
+        "isAccessibleForFree": true
+      }
+    ]
+  },
+  "batchMeta": {
+    "keyword": "wedding card price per piece",
+    "anchorKeyword": "wedding card price per piece",
+    "angle": "Wins by giving the arithmetic instead of a vendor rate: the setup-plus-running-cost formula, a worked table in units, what \"per piece\" can include, how card size and reprints change the number, and when a lower per-card price means a higher total, plus how printed and digital invites split the list.",
+    "categorySlug": "big-fat-weddings",
+    "templateUrls": [
+      "https://subhsandesh.in/wedding-invitation",
+      "https://subhsandesh.in/wedding-invitation-premium",
+      "https://subhsandesh.in/reception",
+      "https://subhsandesh.in/shaadi-card",
+      "https://subhsandesh.in/royal-wedding-invitation"
+    ],
+    "factsUsed": [],
+    "sources": [
+      {
+        "url": "https://openstax.org/books/principles-economics-3e/pages/7-3-costs-in-the-short-run",
+        "stat": "Read 2 January 2027: OpenStax, Principles of Economics 3e (Greenlaw, Shapiro, MacDonald; published 14 December 2022, Rice University, open textbook), section 7.3 'Costs in the Short Run': 'Average total cost then declines, as the fixed costs are spread over an increasing quantity of output'; a website's set-up costs are given as an example of fixed costs paid 'before the site can work'. Replaces the Wikipedia 'Economies of scale' citation (Phase 8).",
+        "publishedDate": "2022-12-14"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Imposition",
+        "stat": "Read 2 January 2027: imposition 'consists of the arrangement of the printed product's pages on the printer's sheet'; 'The size of the finished page determines how many pages can be printed on a single sheet.'"
+      },
+      {
+        "url": "https://www.cl.cam.ac.uk/~mgk25/iso-paper.html",
+        "stat": "Read 2 January 2027: Markus Kuhn, 'International standard paper sizes' (University of Cambridge Computer Laboratory): 'If you cut format A n parallel to its shorter side into two equal pieces of paper, these will have format A(n+1)'; 'If you fold this letter once to A5 format, then it will fit nicely into a C5 envelope.' Replaces the Wikipedia ISO 216 citation (iso.org returns 403 to a plain fetch)."
+      }
+    ],
+    "serp": {
+      "query": "wedding card price per piece",
+      "engine": "WebSearch (US index served; an India-localised SERP was not available), run 2 January 2027",
+      "date": "2027-01-02",
+      "top10": [
+        "https://party.alibaba.com/asset/marriage-invitation-card-price",
+        "https://www.paperculture.com/eco/pieces-puzzle-wedding-response-cards-p-15831.html",
+        "https://www.paperculture.com/eco/pieces-puzzle-wedding-reception-cards-p-15830.html",
+        "https://www.paperculture.com/eco/pieces-puzzle-wedding-thank-you-cards-p-15843.html",
+        "https://www.paperculture.com/eco/simply-married-wedding-reception-cards-p-17362.html",
+        "https://www.paperculture.com/eco/simply-married-wedding-response-cards-p-17368.html",
+        "https://www.4over4.com/product/wedding-greeting-cards",
+        "https://invitationbox.com/blogs/news/wedding-invitation-cost",
+        "https://getcostidea.com/wedding-card-printing-cost-guide/"
+      ],
+      "alsoSeen": [],
+      "top5Read": [
+        "https://invitationbox.com/blogs/news/wedding-invitation-cost",
+        "https://getcostidea.com/wedding-card-printing-cost-guide/",
+        "https://party.alibaba.com/asset/marriage-invitation-card-price",
+        "https://www.paperculture.com/eco/pieces-puzzle-wedding-response-cards-p-15831.html",
+        "https://www.4over4.com/product/wedding-greeting-cards"
+      ],
+      "weakResults": "Only 9 results were returned. The top result (a marketplace price guide) now returns a 404; six are US product pages matched on the word \"pieces\"; the two guides are US, quote dollar ranges drawn from one seller or one wedding-portal survey, and mention setup costs only in passing. None shows the arithmetic, none defines what a \"piece\" includes, none covers sheet size or reprint cost, and none is about India."
+    },
+    "auditReport": {
+      "passed": [
+        "The post contains at least one claim none of the top 5 pages make",
+        "The angle statement is honestly answerable: \"wins by being the only post that ___\"",
+        "No section closely mirrors a competitor page's structure or framing",
+        "Direct answer in the first 150 words, before any context-setting",
+        "Every H2 section answerable standalone in 2–3 sentences",
+        "Paragraphs 2–3 sentences throughout",
+        "At least one specific number, date, price or named source per H2 section",
+        "One comparison table with real values, 3–5 rows",
+        "FAQ with 8–12 naturally phrased questions",
+        "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
+        "H2s map to the fan-out sub-queries identified in Phase 2",
+        "Target keyword in H1, metaTitle, slug, and first 100 words",
+        "metaTitle 50–60 characters, exact keyword in the first five words (hard cap 70)",
+        "metaTitle differs from the H1, uses one separator, and carries a differentiator no competitor could claim",
+        "No banned booster in metaTitle (Best, Top, Ultimate, Complete Guide, Everything You Need to Know)",
+        "No year-stamp on an evergreen title; no brand suffix; one keyword only",
+        "metaDescription 150–160 characters (hard cap 170)",
+        "metaDescription leads with the answer, carries the keyword near the start and at least one number, and has no CTA cliché",
+        "excerpt under 300 characters",
+        "Exactly one H1; no skipped heading levels",
+        "1,500–1,800 words in contentMarkdown excluding FAQs, no padding",
+        "Slug short, hyphenated, lowercase, no stop words",
+        "Slug is not already taken in Strapi",
+        "3–6 outbound links, all fetched and verified to contain the cited fact",
+        "Every outbound fact passes the \"would it stay without the link\" test",
+        "Zero competitor links",
+        "Wikipedia links: 0–2, entities only",
+        "Every internal link is a real URL from TEMPLATE_LINKS",
+        "At least 2 sources pass the **subject test** — about siblings / ritual / distance / the language / the platform behaviour, not merely about India or the internet",
+        "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
+        "At most 1 generic context statistic (PIB / TRAI / Census / MEA)",
+        "No source URL appears in more than 2 posts in this batch; no domain in more than 3. **One exception: the date/festival reference** (e.g. a panchang for the festival date and muhurat). Every post in a festival batch may verify the same date — that is a fact-check, not a citation, and it has no cap. It only earns a place in `citation` where the post actually states the time; a post that merely mentions the date keeps it out of `sources` and `citation` entirely.",
+        "Any paywalled citation records that only the abstract was read",
+        "No figure, chart, table or substantial passage reproduced from a source",
+        "Sources list with publication dates, omitted where the source publishes none",
+        "At least one section naming a downside, limit, or case where SubhSandesh loses",
+        "keyTakeaways present, 3–5 bullets, each standalone with a number where possible",
+        "structuredData contains no type the renderer already builds, except an @id-matched enrichment block on <canonicalURL>#post",
+        "The enrichment block carries citation mirroring batchMeta.sources one-to-one, plus about and mentions",
+        "Every sameAs in about/mentions verified against the Wikipedia API with its Wikidata QID paired",
+        "An ItemList is present if the body ranks or numbers things, mirroring the H3s in the same order",
+        "No AggregateRating, Review or HowTo anywhere in structuredData",
+        "article.faqs drives the FAQPage the renderer builds, and matches it exactly",
+        "categorySlug matches a real Strapi category slug",
+        "templateUrls all exist in TEMPLATE_LINKS",
+        "Batch JSON validates against references/article-json-schema.md"
+      ],
+      "failed": [
+        {
+          "item": "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
+          "why": "Phase 8: the one facts.md line the draft used (48.3% phone views) was cut: it does not answer a print-price question and made the same 'test on a laptop' point as sibling rsvp-wording-indian-wedding-card. factsUsed is now 0. No measured figure covers print prices; closes only if print-versus-link data is measured."
+        },
+        {
+          "item": "At least one table column uses first-party data",
+          "why": "Both tables are arithmetic and editorial; no SubhSandesh measurement covers printed-card costs. Closes if facts.md gains print-versus-link data."
+        },
+        {
+          "item": "2–4 internal links with descriptive anchor text, placed after value is established",
+          "why": "Owner rule for this batch: all 5 row templates (3 mandatory + 2 related) are linked, plus 2 blog posts, giving 7 internal links. Deliberate."
+        },
+        {
+          "item": "At least 1 of those is peer-reviewed or scholarly, and open-access",
+          "why": "No open-access peer-reviewed study of print-run costs or Indian wedding card prices was found (OpenAlex rate-limited; DOAJ and Crossref searches returned nothing usable); government pages (CBIC GST rate, India Code) could not be fetched, so no GST or legal claim is made. Phase 8 replaced two of the three Wikipedia citations with an open textbook (OpenStax Principles of Economics 3e) and a University of Cambridge ISO 216 reference; neither is peer-reviewed research. Closes if such a study or an official price survey is found."
+        }
+      ],
+      "honestAssessment": "An answer engine has a reason to cite this over the five pages read because it is the only one that shows the per-piece arithmetic, defines a \"piece\" and covers reprint, sheet-size and envelope-fit costs, now grounded in an economics textbook and a university ISO 216 reference rather than Wikipedia alone. Limits: it gives no rupee figures (no neutral source exists), cites no peer-reviewed research, carries no SubhSandesh figure, and the worked example uses made-up units, so a reader wanting a rupee rate list will go elsewhere."
+    },
+    "generatedAt": "2027-01-01T20:19:30.959Z"
+  }
+}
