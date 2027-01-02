@@ -1,0 +1,322 @@
+{
+  "kind": "blog-automation/batch-blog",
+  "version": 1,
+  "article": {
+    "title": "Caricature Wedding Invitation Prompt Templates for Every Function",
+    "slug": "caricature-wedding-invitation-prompt",
+    "excerpt": "Copy-ready caricature prompts for roka, haldi, mehendi, sangeet, the wedding and reception, plus a fill-in template, why AI caricatures lose real faces, what to leave out of the prompt, and where the finished portrait fits on an invitation page.",
+    "metaTitle": "Caricature Wedding Invitation Prompt: 6 Fill-In Templates",
+    "metaDescription": "A caricature wedding invitation prompt needs subject, setting and style, minus names: Google's guide keeps image text to 25 characters. 6 function prompts.",
+    "keywords": "caricature wedding invitation prompt, ai caricature prompt wedding, couple caricature prompt indian wedding, haldi caricature prompt, wedding cartoon prompt",
+    "canonicalURL": "https://subhsandesh.in/blog/caricature-wedding-invitation-prompt",
+    "ogType": "article",
+    "tags": [
+      "caricature",
+      "ai prompt",
+      "wedding invitation",
+      "haldi",
+      "sangeet"
+    ],
+    "keyTakeaways": [
+      "Google's Imagen prompt guide recommends building prompts from subject, context and style; add a fourth part for caricature, the level of exaggeration.",
+      "The same guide advises keeping generated text to 25 characters or fewer, so leave names and dates out of the image and type them afterwards.",
+      "A 2024 Scientific Reports paper says caricature-to-photo face recognition 'remains a challenge' because of exaggerated features; name 2–3 real features and keep exaggeration mild.",
+      "Imagen's guide lists five aspect ratios including 9:16; across all SubhSandesh page types 48.3% of views came from phones (24 September 2026), so generate tall.",
+      "Google warns Imagen outputs may perpetuate stereotypes: state skin tone, attire and region yourself, and get consent before caricaturing anyone."
+    ],
+    "faqs": [
+      {
+        "question": "What is the best AI prompt for a cartoon wedding couple?",
+        "answer": "One that names the subject, the setting and the style, plus how gentle the exaggeration should be. For example: a gentle caricature of an Indian couple at their haldi, watercolour illustration, empty space at the top, portrait 9:16."
+      },
+      {
+        "question": "Should I put our names inside the prompt?",
+        "answer": "No. Google's Imagen guide says its text generation is still evolving and suggests keeping text to 25 characters or fewer. Generate the image with empty space, then type names and dates yourself."
+      },
+      {
+        "question": "How do I stop the AI changing my face?",
+        "answer": "Describe two or three distinctive features, keep the exaggeration mild, and use a reference photo if your tool allows it. Research on caricature-to-photo matching shows exaggeration makes faces harder to match, even for computers."
+      },
+      {
+        "question": "Which aspect ratio works for a WhatsApp invite image?",
+        "answer": "A tall 9:16 or 3:4 frame suits phone screens. Set it before generating, because cropping a square image later usually cuts off feet, hands or the mandap."
+      },
+      {
+        "question": "Can I make one prompt work for all my functions?",
+        "answer": "Yes, use a fill-in template. Keep the couple's description identical and change only the function, outfits and setting, so the haldi, mehendi and sangeet images look like one series."
+      },
+      {
+        "question": "What is a negative prompt and do I need one?",
+        "answer": "It is a list of things you do not want in the image, offered by some tools. Google's guide recommends writing them plainly, such as letters or extra fingers, instead of phrases like no text."
+      },
+      {
+        "question": "How many images should I generate for each function?",
+        "answer": "Generate three or four versions per function and keep the one where the two or three features you named still look right. Leave the rest of the prompt word for word the same between tries, so the series stays consistent."
+      },
+      {
+        "question": "Will AI get Indian wedding outfits right?",
+        "answer": "Not reliably on its own. Google warns that Imagen outputs can perpetuate stereotypes, so name the exact outfit, colour, jewellery and regional style you want, and ask an elder to check ritual details."
+      },
+      {
+        "question": "Where do I put the caricature on a SubhSandesh invitation?",
+        "answer": "On pages that accept your own image: the Elegant Invite (couple portrait in the hero), Premium (cover photo), Animated Shaadi Card (couple photo in the haldi mandap) and Pampas & Peony (portrait on the invitation card). The Mughal Garden design has no portrait field, so use its photo album instead."
+      },
+      {
+        "question": "Do I need a paid AI tool to follow these prompts?",
+        "answer": "The prompts work in most image generators that accept plain-language descriptions. Check each tool's download terms and any visible logo before you build the invitation around its output."
+      }
+    ],
+    "coverImageQuery": "indian couple caricature illustration haldi",
+    "coverImagePrompt": "A soft watercolour caricature of a smiling Indian bride and groom at a haldi ceremony, turmeric on their cheeks, marigold petals and brass bowls around them, gently enlarged heads, warm morning light, a laptop edge visible in the corner showing a text prompt box. Clean cream space across the top for a title. 16:9. No text except a small subtle \"subhsandesh.in\" watermark bottom-right.",
+    "contentMarkdown": "# Caricature Wedding Invitation Prompt Templates for Every Function\n\nA strong caricature wedding invitation prompt names three things, subject, setting and style, which is the structure [Google's Imagen prompt guide](https://cloud.google.com/vertex-ai/generative-ai/docs/image/img-gen-prompt-guide) recommends. Describe each person's outfit and two or three real features plainly, ask for empty space where the words will go, and add names later: the same guide advises keeping generated text to 25 characters or fewer.\n\nBelow you will find a fill-in template and six ready prompts sorted by function. After them come the reasons AI caricatures drift away from real faces, and where the finished image can sit on an invitation page.\n\nOur sample couple is Yashvi and Ninad, marrying in Solan on Thursday, 18 March 2027. We checked that weekday with a script; it is a placeholder for the examples, not a muhurat.\n\n## Which four parts make a caricature prompt work?\n\nFour parts do most of the work: who is in the picture, where they are, what the drawing looks like, and how far to push the exaggeration. Google's guide calls the first three subject, context and style, and says most good prompts are \"descriptive and clear\" rather than long.\n\nThe fourth part is special to caricature. Words like \"gentle caricature, slightly larger heads, warm smiles\" keep the couple lovable; \"extreme caricature\" usually produces a joke that elders will not forward.\n\nFinally, set the shape before you generate. The guide lists five aspect ratios for Imagen, including 1:1 and the tall 9:16 that suits phone screens, and cropping a square image into a tall one later cuts off feet or the mandap.\n\n## Can you give me a fill-in template?\n\nYes. Google's guide describes \"prompt parameterization\", a fixed sentence with blanks you swap out, and it works well for a family making several function images that must match.\n\n```\nA {gentle / playful} caricature of an Indian couple at their {function}.\nBride: {build}, {hair}, {one distinctive feature}, wearing {outfit and colour}.\nGroom: {build}, {hair}, {one distinctive feature}, wearing {outfit and colour}.\nSetting: {backdrop}, {two props}, soft {time of day} light.\nStyle: {watercolour / flat vector / ink-and-wash} illustration, clean outlines,\nempty cream space across the top third, portrait 9:16.\n```\n\nKeep the couple's features identical in every version and change only the function, outfits and setting. That single habit makes six separate images look like one series.\n\n## Six caricature prompts sorted by function\n\nEach prompt below was written for this post and follows the same pattern: the prompt, what to check in the result, and where it fits. Swap in your own outfits, and adapt the ceremony details to your community's customs.\n\n### 1. Roka or engagement\n\n> A gentle caricature of an Indian couple exchanging rings at a roka, bride in a peach lehenga with long braided hair and round glasses, groom in an ivory kurta with a short beard, marigold garland backdrop, warm evening light, flat vector illustration, empty cream space at the top, portrait 9:16.\n\nCheck that the glasses and beard survived. It suits the first save-the-date message to close family.\n\n### 2. Haldi\n\n> A playful caricature of an Indian couple at their haldi, both laughing with turmeric on their cheeks, bride in a yellow cotton suit with jasmine in her hair, groom in a white kurta, brass bowls and marigold petals around them, soft morning light, watercolour illustration, empty top third, portrait 9:16.\n\nCheck hands and bowls, which image tools sometimes warp. It works as the haldi function card image.\n\n### 3. Mehendi\n\n> A gentle caricature of an Indian bride showing her mehendi-covered hands to a grinning groom, bride in a green and pink lehenga, groom in a mustard kurta, floor cushions and hanging lanterns, golden afternoon light, ink-and-wash illustration, empty space at the top, portrait 9:16.\n\nCheck the mehendi pattern looks like henna, not tattoos. Use it for the mehendi invite to friends.\n\n### 4. Sangeet\n\n> A playful caricature of an Indian couple mid-dance at their sangeet, bride in a silver sequinned lehenga twirling, groom in a navy bandhgala with a pocket square, stage lights and a dhol in the background, night party glow, flat vector illustration, empty top third, portrait 9:16.\n\nCheck that the pose reads as dancing, not falling. It is the easiest image to turn into a short animated clip.\n\n### 5. Wedding ceremony\n\n> A gentle caricature of an Indian bride and groom seated at a floral mandap, bride in a red lehenga with a gold maang tikka, groom in a cream sherwani and safa, a small fire bowl and brass lamps, warm golden light, watercolour illustration, empty cream space across the top, portrait 9:16.\n\nCheck the ritual details with an elder, because AI mixes traditions freely. Couples marrying at a gurdwara, mosque or church should describe their own attire and setting instead.\n\n### 6. Reception\n\n> A playful caricature of an Indian couple at their reception, bride in a blush gown with a dupatta, groom in a black tuxedo, chandelier and fairy lights behind them, champagne-coloured background, flat vector illustration, empty top third, portrait 9:16.\n\nCheck that the gown and tuxedo colours match what you will actually wear. It suits the evening-only invite for office friends.\n\n## Why do AI caricatures lose the real faces?\n\nBecause exaggeration fights recognition, even for computers. A [2024 Scientific Reports paper](https://europepmc.org/article/PMC/PMC11574276) from the Beijing Institute of Technology in China states that face recognition across caricature and photo \"remains a challenge due to the exaggerated and unrealistic features of caricature faces\".\n\nThe same paper describes WebCaricature, a public research dataset of 6,042 caricature images and 5,974 photos of 252 people, built because caricature data is harder to collect than ordinary photos. This is computer-vision research from outside India, not a study of invitations, but the lesson transfers: the more a prompt distorts, the less of the person survives.\n\nSo name two or three features that make Yashvi look like Yashvi, a dimple, curly hair, a nose ring, and keep the exaggeration word mild. If your tool accepts a reference photo, use one, and only with the consent of the person in it.\n\n## What should a caricature prompt leave out?\n\nLettering, mostly. Google's guide says text integration is \"still evolving\", so ask for empty space and add names, dates and venues in an editor or on the invitation page.\n\nWhen a tool offers a negative prompt, the guide recommends plainly listing what you do not want, such as \"letters, watermark, extra fingers\", rather than writing \"no text\". Google's [responsible AI page for Imagen](https://cloud.google.com/vertex-ai/generative-ai/docs/image/responsible-ai-imagen) also warns that outputs \"may perpetuate stereotypes\", so state skin tone, region and attire yourself instead of letting the model guess.\n\n## How do the prompt approaches compare?\n\nThe table compares four ways to get the couple's caricature, with our own estimates for a first attempt. None of these figures is a SubhSandesh measurement.\n\n| Approach | What you provide | Likeness (EST) | Text accuracy | Time (EST) |\n|---|---|---|---|---|\n| Text-only prompt | Words describing both people | Low to medium | Leave text out | 30–60 minutes |\n| Prompt + reference photo | Photo plus prompt, with consent | Medium to high | Leave text out | 30–60 minutes |\n| Hand-drawn by an artist | Photos and a brief | High | Artist letters it | Days to weeks |\n| Template's illustrated couple | Nothing; art is built in | Not a likeness | Typed by you | About 1 hour |\n\nThe pattern: prompts are quick but never letter-perfect. Plan on typing every word yourself wherever the image ends up.\n\n## Where can the finished caricature go on an invitation page?\n\nSubhSandesh pages are animated web invitations shared as one link, and several accept your own image. That makes a prompt-made caricature a portrait rather than the whole invite.\n\nYashvi and Ninad could pick the [Wedding Invitation — Elegant Invite with RSVP](https://subhsandesh.in/wedding-invitation); there, a couple portrait is picked from your photos (12 at most) and appears in the rose-garden hero instead of the built-in couple. The [Wedding Invitation ✦ Premium — Every Function, One Link](https://subhsandesh.in/wedding-invitation-premium) uses photo 1 as its cover, with drag-and-zoom cropping and up to 20 photos in total.\n\nThe [Animated Shaadi Card](https://subhsandesh.in/shaadi-card) takes separate bride, groom and couple photos, all croppable, and can set the couple photo inside its haldi mandap. On the [Pampas & Peony Wedding Invitation ✦ — Boho Floral, Every Function](https://subhsandesh.in/floral-wedding-invitation), an optional portrait sits under a floral drape on the invitation card.\n\nThe [Mughal Garden Wedding Invitation ✦ — Gazebos, Peacocks & Every Function](https://subhsandesh.in/garden-wedding-invitation) is different: it has no portrait field, so its hero always shows the painted couple, though your caricatures can still sit in its 40-photo album. For an evening-only party, the [Luxury Reception Night](https://subhsandesh.in/reception) takes a cover photo plus two portraits.\n\nPhones supplied 48.3% of views on SubhSandesh pages of every kind when last measured on 24 September 2026, another reason to generate in a tall 9:16 or 3:4 frame. A [countdown to the wedding day](https://subhsandesh.in/blog/romantic-countdown-link-creator-for-upcoming-wedding-day) and a [page of wedding wishes](https://subhsandesh.in/blog/wedding-wish-page-online) can reuse the same art, and our primer on [digital invitations](https://subhsandesh.in/blog/what-is-a-digital-invitation) helps first-time senders.\n\n## When should you stop prompting and skip AI?\n\nWhen consent or dignity is in doubt. Do not generate caricatures of children, of relatives who have not agreed, or of family members who have passed away; a respectful photograph serves those moments better.\n\nIt is also wrong when the likeness still fails after several rounds. At that point a human artist, or a template's built-in illustrated couple, will look better than a tenth AI attempt.\n\n## Sources\n\n- Google Cloud, \"Prompt and image attribute guide\" for Imagen on Vertex AI (read 1 January 2027): https://cloud.google.com/vertex-ai/generative-ai/docs/image/img-gen-prompt-guide\n- Google Cloud, \"Responsible AI and usage guidelines for Imagen\" (read 1 January 2027): https://cloud.google.com/vertex-ai/generative-ai/docs/image/responsible-ai-imagen\n- Yao Y, Wang C (2024). Caricature-visual face recognition based on jigsaw solving and modal decoupling. Scientific Reports 14: 28419: https://europepmc.org/article/PMC/PMC11574276\n",
+    "readingTime": 7,
+    "structuredData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "@id": "https://subhsandesh.in/blog/caricature-wedding-invitation-prompt#post",
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Caricature",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Caricature",
+              "https://www.wikidata.org/wiki/Q482919"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Prompt engineering",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Prompt_engineering",
+              "https://www.wikidata.org/wiki/Q108941486"
+            ]
+          }
+        ],
+        "mentions": [
+          {
+            "@type": "Thing",
+            "name": "Text-to-image model",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Text-to-image_model",
+              "https://www.wikidata.org/wiki/Q113940039"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Wedding invitation",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Wedding_invitation",
+              "https://www.wikidata.org/wiki/Q1192278"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Mehndi",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Mehndi",
+              "https://www.wikidata.org/wiki/Q769843"
+            ]
+          }
+        ],
+        "citation": [
+          {
+            "@type": "CreativeWork",
+            "name": "Prompt and image attribute guide (Imagen on Vertex AI)",
+            "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/image/img-gen-prompt-guide",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Google Cloud"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Responsible AI and usage guidelines for Imagen",
+            "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/image/responsible-ai-imagen",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Google Cloud"
+            }
+          },
+          {
+            "@type": "ScholarlyArticle",
+            "name": "Yao Y, Wang C (2024). Caricature-visual face recognition based on jigsaw solving and modal decoupling. Scientific Reports 14: 28419",
+            "url": "https://europepmc.org/article/PMC/PMC11574276",
+            "datePublished": "2024-11-18",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Nature Publishing Group"
+            }
+          }
+        ],
+        "isAccessibleForFree": true
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "name": "Six caricature prompts sorted by wedding function",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Roka or engagement"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Haldi"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Mehendi"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Sangeet"
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "name": "Wedding ceremony"
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "name": "Reception"
+          }
+        ]
+      }
+    ]
+  },
+  "batchMeta": {
+    "keyword": "caricature wedding invitation prompt",
+    "anchorKeyword": "caricature wedding invitation prompt",
+    "angle": "Wins by being the only post that gives a fill-in caricature prompt template plus six function-specific Indian prompts, grounded in Google's Imagen guidance (25-character text limit, negative-prompt wording, stereotype warning) and a 2024 study on why exaggeration erodes likeness, then shows where the portrait slots into real invitation pages.",
+    "categorySlug": "big-fat-weddings",
+    "templateUrls": [
+      "https://subhsandesh.in/wedding-invitation",
+      "https://subhsandesh.in/wedding-invitation-premium",
+      "https://subhsandesh.in/shaadi-card",
+      "https://subhsandesh.in/garden-wedding-invitation",
+      "https://subhsandesh.in/floral-wedding-invitation",
+      "https://subhsandesh.in/reception"
+    ],
+    "factsUsed": [
+      "48.3% of shared pages are opened on a phone (27,725 of 57,456 views) — measured 2026-09-24"
+    ],
+    "sources": [
+      {
+        "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/image/img-gen-prompt-guide",
+        "stat": "Read 1 January 2027: 'A good starting point can be to think of subject, context, and style'; 'most good prompts are descriptive and clear'; text in images: 'Imagen's text integration is still evolving' and 'Limit text to 25 characters or less for optimal generation'; 'Prompt parameterization' with a fill-in prompt; five aspect ratios (1:1, 4:3, 3:4, 16:9, 9:16); negative prompts: 'Plainly describe what you don't want to see' and avoid 'no' or 'don't'."
+      },
+      {
+        "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/image/responsible-ai-imagen",
+        "stat": "Read 1 January 2027: 'Bias amplification: ... Images generated rely on the product's training data, which can unintentionally include biases that may perpetuate stereotypes or discriminate against certain groups.'"
+      },
+      {
+        "url": "https://europepmc.org/article/PMC/PMC11574276",
+        "stat": "Full text read 1 January 2027 (Europe PMC XML, CC BY-NC-ND; Scientific Reports is DOAJ-listed, single anonymous peer review). Beijing Institute of Technology, China: 'face recognition involving caricature-visual images remains a challenge due to the exaggerated and unrealistic features of caricature faces'; 'The WebCaricature dataset offers a large collection with 6042 caricature images and 5974 real face images of 252 individuals'; caricature datasets 'are more challenging to collect than real face datasets'. Labelled as computer-vision research from outside India.",
+        "publishedDate": "2024-11-18"
+      }
+    ],
+    "serp": {
+      "query": "caricature wedding invitation prompt",
+      "engine": "WebSearch (US index served; plain query already India-relevant via 'desi' results)",
+      "date": "2027-01-01",
+      "top10": [
+        "1 flexclip.com/learn/wedding-caricature-maker — AI tool guide (Nov 2025)",
+        "2 kapwing.com/kai/create/wedding-caricature-maker — AI tool page",
+        "3 pixa.com/create/wedding-invitation-caricature — 404 on fetch",
+        "4 easy-peasy.ai — 'Desi Couple Caricature for Wedding Invites' user prompt page",
+        "5 media.io ChatGPT wedding caricature — tool page",
+        "6 kshare-official.github.io — roast caricature prompt (Midjourney syntax)",
+        "7 zola.com funny invitation ideas (banned)",
+        "8 zola.com duplicate",
+        "9 fiverr.com/wedins24 — gig",
+        "10 dribbble.com shot 'How To Make Caricature Wedding Invitation'"
+      ],
+      "alsoSeen": [
+        "carat.im prompt gallery (pre-wedding, invitation illustration)",
+        "media.io Korean locale",
+        "more fiverr gigs"
+      ],
+      "top5Read": [
+        "flexclip.com/learn/wedding-caricature-maker.html",
+        "kapwing.com wedding caricature maker",
+        "media.io chatgpt-wedding-caricature",
+        "kshare-official.github.io roast prompt",
+        "easy-peasy.ai desi couple page (pixa 404)"
+      ],
+      "weakResults": "Tool funnels with one generic prompt each; Western outfits (veil, tuxedo, cake); the KShare prompt bakes Midjourney-only flags into copy-paste text; none gives function-by-function Indian prompts, a reusable template, the text-length limit, or consent/stereotype cautions."
+    },
+    "auditReport": {
+      "passed": [
+        "The post contains at least one claim none of the top 5 pages make",
+        "The angle statement is honestly answerable: \"wins by being the only post that ___\"",
+        "No section closely mirrors a competitor page's structure or framing",
+        "Direct answer in the first 150 words, before any context-setting",
+        "Every H2 section answerable standalone in 2–3 sentences",
+        "Paragraphs 2–3 sentences throughout",
+        "At least one specific number, date, price or named source per H2 section",
+        "One comparison table with real values, 3–5 rows",
+        "FAQ with 8–12 naturally phrased questions",
+        "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
+        "H2s map to the fan-out sub-queries identified in Phase 2",
+        "Target keyword in H1, metaTitle, slug, and first 100 words",
+        "metaTitle 50–60 characters, exact keyword in the first five words (hard cap 70)",
+        "metaTitle differs from the H1, uses one separator, and carries a differentiator no competitor could claim",
+        "No banned booster in metaTitle (Best, Top, Ultimate, Complete Guide, Everything You Need to Know)",
+        "No year-stamp on an evergreen title; no brand suffix; one keyword only",
+        "metaDescription 150–160 characters (hard cap 170)",
+        "metaDescription leads with the answer, carries the keyword near the start and at least one number, and has no CTA cliché",
+        "excerpt under 300 characters",
+        "Exactly one H1; no skipped heading levels",
+        "1,500–1,800 words in contentMarkdown excluding FAQs, no padding",
+        "Slug short, hyphenated, lowercase, no stop words",
+        "Slug is not already taken in Strapi",
+        "3–6 outbound links, all fetched and verified to contain the cited fact",
+        "Every outbound fact passes the \"would it stay without the link\" test",
+        "Zero competitor links",
+        "Wikipedia links: 0–2, entities only",
+        "Every internal link is a real URL from TEMPLATE_LINKS",
+        "At least 2 sources pass the **subject test** — about siblings / ritual / distance / the language / the platform behaviour, not merely about India or the internet",
+        "At least 1 of those is peer-reviewed or scholarly, and open-access",
+        "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
+        "At most 1 generic context statistic (PIB / TRAI / Census / MEA)",
+        "No source URL appears in more than 2 posts in this batch; no domain in more than 3. **One exception: the date/festival reference** (e.g. a panchang for the festival date and muhurat). Every post in a festival batch may verify the same date — that is a fact-check, not a citation, and it has no cap. It only earns a place in `citation` where the post actually states the time; a post that merely mentions the date keeps it out of `sources` and `citation` entirely.",
+        "Any paywalled citation records that only the abstract was read",
+        "No figure, chart, table or substantial passage reproduced from a source",
+        "Sources list with publication dates, omitted where the source publishes none",
+        "At least one section naming a downside, limit, or case where SubhSandesh loses",
+        "keyTakeaways present, 3–5 bullets, each standalone with a number where possible",
+        "structuredData contains no type the renderer already builds, except an @id-matched enrichment block on <canonicalURL>#post",
+        "The enrichment block carries citation mirroring batchMeta.sources one-to-one, plus about and mentions",
+        "Every sameAs in about/mentions verified against the Wikipedia API with its Wikidata QID paired",
+        "An ItemList is present if the body ranks or numbers things, mirroring the H3s in the same order",
+        "No AggregateRating, Review or HowTo anywhere in structuredData",
+        "article.faqs drives the FAQPage the renderer builds, and matches it exactly",
+        "categorySlug matches a real Strapi category slug",
+        "templateUrls all exist in TEMPLATE_LINKS",
+        "Batch JSON validates against references/article-json-schema.md"
+      ],
+      "failed": [
+        {
+          "item": "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
+          "why": "Structural: facts.md has no AI, caricature or wedding figure. One platform-wide line (48.3% phone views, stated as all page types) supports the 9:16 advice; other lines do not answer this reader. Closes if wedding-page usage is measured."
+        },
+        {
+          "item": "At least one table column uses first-party data",
+          "why": "Structural: the comparison uses approach properties and estimates; no first-party figure measures caricature or prompt use. Closes with a measurement of photo-portrait use on wedding templates."
+        },
+        {
+          "item": "2–4 internal links with descriptive anchor text, placed after value is established",
+          "why": "Structural, owner rule: all six row templates (3 mandatory + 3 related) are linked once each, plus 3 blog links, exceeding 2–4 by design."
+        }
+      ],
+      "honestAssessment": "It is the only result with a fill-in caricature prompt plus six function-sorted prompts built on Google's Imagen guidance, with a sourced reason to keep text out of the image and a consent/stereotype section. Its research support is computer-vision work from China, not invitations, the SubhSandesh placement is a portrait slot rather than a caricature feature, and tool vendors outrank it on authority; ranking is not predicted."
+    },
+    "generatedAt": "2027-01-01T17:41:52.809Z"
+  }
+}

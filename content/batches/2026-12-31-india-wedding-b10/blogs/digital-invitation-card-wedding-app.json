@@ -1,0 +1,310 @@
+{
+  "kind": "blog-automation/batch-blog",
+  "version": 1,
+  "article": {
+    "title": "Digital Invitation Card for Wedding App: Do Your Guests Need an App at All?",
+    "slug": "digital-invitation-card-wedding-app",
+    "excerpt": "Wedding card apps come in three kinds: maker apps, viewer apps guests must install, and link builders. What a 2025 UK study says about app installs, which Android permissions to refuse, how to read an App Store privacy label, and eight checks for an Indian wedding.",
+    "metaTitle": "Digital Invitation Card for Wedding App: Maker, Viewer, Link",
+    "metaDescription": "A digital invitation card for wedding app should never make guests install anything. The 3 kinds of app, permissions to refuse, and 8 checks before you pick.",
+    "keywords": "digital invitation card for wedding app, wedding invitation app india, wedding card maker app, e-invite app wedding, wedding invitation link no app",
+    "canonicalURL": "https://subhsandesh.in/blog/digital-invitation-card-wedding-app",
+    "ogType": "article",
+    "tags": [
+      "wedding invitation",
+      "app",
+      "e-invite",
+      "privacy",
+      "whatsapp"
+    ],
+    "keyTakeaways": [
+      "There are three kinds of wedding card app: maker apps (couple designs, exports a file), viewer apps (every guest installs and signs in) and web link builders (guests tap one link).",
+      "W3C's Web Accessibility Initiative lists declining vision, dexterity and short-term memory among older web users' barriers: every install or login step is one more hurdle.",
+      "Android treats contacts, location, microphone and camera as runtime permissions to request: a card maker needs photos, not your address book.",
+      "Read the App Store privacy label first; on 1 January 2027 two invitation apps in this search showed 'No Details Provided'.",
+      "38.5% of creators across all SubhSandesh page types password-protect before sharing (measured 24 September 2026): send the password separately from the link."
+    ],
+    "faqs": [
+      {
+        "question": "Do guests need to download an app to open a digital wedding invitation?",
+        "answer": "Not if you send a web link. Viewer-style apps ask every guest to install and sign in, which loses elders and relatives abroad; a link needs only the browser already on the phone."
+      },
+      {
+        "question": "Is it safe to give a wedding card app access to my contacts?",
+        "answer": "Only if the app itself sends the invitations and you understand why it wants them. Android lists contact information as private data behind a runtime permission, and a card design app works without it."
+      },
+      {
+        "question": "How can I tell what data an invitation app collects?",
+        "answer": "On iPhone, scroll to the App Privacy section of the app's App Store page before downloading. Apple says it shows the data types an app may collect and whether that data is linked to you or used to track you."
+      },
+      {
+        "question": "What is better for an Indian wedding, an app-made image or a link?",
+        "answer": "An image is quick and works on any phone, but it holds one fixed design with no map buttons or replies. A link page carries every function, a directions button for each venue and an RSVP form."
+      },
+      {
+        "question": "Can my grandparents open a wedding link on an old phone?",
+        "answer": "Usually, since it opens in the browser with no login. For any relative who struggles, three of the designs here (Animated Shaadi Card, Palace Door, reception) let guests save a PNG card you can forward as an image."
+      },
+      {
+        "question": "Can I make a SubhSandesh wedding card entirely on my phone?",
+        "answer": "Yes. You build it in the phone's browser, sign in to publish, and share the link on WhatsApp; there is no separate app to install."
+      },
+      {
+        "question": "Will I know which guests opened the invitation?",
+        "answer": "Not on SubhSandesh. Named links greet each family, but no guest list is stored and opens are not tracked; you see RSVP replies, with a head count per function, in the dashboard."
+      },
+      {
+        "question": "Can a wedding app send RSVP replies to my WhatsApp?",
+        "answer": "SubhSandesh does not. Replies reach you as emails (bundled into an hourly digest when many arrive) and export as a spreadsheet, while the page's contact buttons open a WhatsApp chat with the relatives you list."
+      },
+      {
+        "question": "Does any of these make a wedding video or PDF card?",
+        "answer": "SubhSandesh makes neither; three of the designs linked here offer a downloadable PNG card. If you need an MP4 invitation or a print file, use a video maker app or a designer."
+      },
+      {
+        "question": "How many functions can one invitation link hold?",
+        "answer": "It depends on the design: five on Elegant or Premium, eight on Royal, Palace Door or the Animated Shaadi Card, and a four-segment evening on the reception page."
+      }
+    ],
+    "coverImageQuery": "indian family phone wedding invitation link",
+    "coverImagePrompt": "A photorealistic scene of a young Indian woman showing her smiling grandfather an ornate wedding invitation page on a phone, no app store or login screen visible, a marigold garland and a cup of chai on a side table in a warm living room. Soft evening light, shallow depth of field, clean space at the top. No readable text except a small subtle \"subhsandesh.in\" watermark bottom-right.",
+    "contentMarkdown": "# Digital Invitation Card for Wedding App: Do Your Guests Need an App at All?\n\nA digital invitation card for wedding app means one of two things: an app the couple uses to make the card, or an app every guest must install to open it. Use the first, avoid the second. W3C accessibility guidance notes many older people have declining vision, dexterity and memory, so each install or login is a hurdle.\n\nThat distinction decides whether your Mausi in Durgapur and your cousin in Dubai both see the card within a minute, or whether one of them gives up at a login screen. This guide sorts the three kinds of \"wedding card app\", what to check before downloading one, and when a web link does the job better.\n\n## What are the 3 kinds of wedding invitation app?\n\nThere are maker apps, viewer apps and link builders, and they put the work in very different places. A maker app puts the effort on the couple, a viewer app puts it on every guest, and a link builder sits in between.\n\n| Kind | What the couple does | What each guest must do | RSVP | What to check first |\n|---|---|---|---|---|\n| Maker app (exports an image or video) | Designs on the phone, exports a file | Open a WhatsApp image or video | Replies by message, counted by hand | Privacy label, permissions, watermark |\n| Viewer app (guests log in to see invites) | Uploads the card into the app | Install the app and sign in, often with a mobile number | Inside the app, if guests sign up | Whether guests will bother installing |\n| Web link page (e.g. SubhSandesh) | Fills a form in the browser and publishes | Tap one link; no app, no login | Built-in reply form, tallied for the couple | What the design includes, and whether a password is needed |\n\nFor a wedding, the guest column matters most. You can spend an evening learning a maker app, but you cannot make 300 relatives install something just to read the date.\n\n## Why shouldn't guests have to install an app to see your card?\n\nBecause every install is a place where an elder gives up. The W3C's [Web Accessibility Initiative page on older users](https://www.w3.org/WAI/older-users/) lists declining vision, dexterity and short-term memory, the last \"making it difficult to follow navigation and complete online tasks\", and says older users' needs \"should be met through browsers instead of requiring additional assistive technologies\".\n\nRead it for what it is: accessibility guidance built on the European Commission-funded WAI-AGE research, not a study of Indian wedding guests. Still, an install plus a mobile-number sign-in adds tasks before the card even appears, which is why a link for everyone and a few printed cards for elders is the safer mix.\n\n## What permissions should a wedding card app ask for?\n\nA card maker needs your photos, and very little else. On Android, the [developer documentation on permissions](https://developer.android.com/guide/topics/permissions/overview) says apps must request \"runtime permissions\" before touching private user data, and lists location and contact information as examples, with the microphone and camera as \"particularly sensitive\".\n\nSo apply a simple rule when the permission prompt appears. Photos and storage: fine for a design app. Contacts, location or microphone: refuse unless the feature clearly needs it, and an invitation card does not need your whole address book to exist.\n\n## How do you check an invitation app's privacy before downloading?\n\nRead the App Store privacy label before you tap \"Get\". Apple explains on its [app privacy details page](https://developer.apple.com/app-store/app-privacy-details/) that each app's product page shows \"some of the data types the app may collect, and whether that data is linked to them or used to track them\".\n\nWhen we checked on 1 January 2027, two of the wedding-invitation apps ranking for this search showed \"No Details Provided\" for privacy. That does not prove misuse, but it means you are trusting an app with your guests' names and phone numbers without knowing what happens to them.\n\n## What should any wedding invitation app or link let you do?\n\nAn Indian wedding card has more moving parts than a birthday invite, so test any tool against the real list. These eight checks separate a pretty card from a usable one:\n\n1. **Every function:** haldi to reception, every event needs a separate date and start time.\n2. **A map per venue:** a Google Maps link, not just the hall's name.\n3. **Hindi alongside English:** typed text your elders can read, not only English.\n4. **Replies with headcount:** how many are coming to each function.\n5. **Guests abroad:** opens anywhere without a local number or app store.\n6. **Names on the card:** \"Dear Bose family\" on the opening, so it feels personal.\n7. **Privacy:** an optional password for a page with family photos.\n8. **A fallback image:** something to send the aunt whose phone struggles with links.\n\n## How does a SubhSandesh link compare with an app?\n\nA guest taps the link and the invitation simply opens in the browser, no install and no account, while the couple builds it in a phone browser too. Publishing needs a sign-in; guest lists cannot be uploaded, and nobody's opening is logged.\n\n- [Wedding Invitation — Elegant Invite with RSVP](https://subhsandesh.in/wedding-invitation) covers up to 5 functions with a directions button on each, English and Hindi invitations, and an RSVP you can switch off.\n- [Wedding Invitation ✦ Premium — Every Function, One Link](https://subhsandesh.in/wedding-invitation-premium) also holds 5 functions, with RSVP always on and a blessing ornament you choose: Ganesha, lotus, rings or none.\n- [Animated Shaadi Card](https://subhsandesh.in/shaadi-card) takes as many as eight events; at the end, a share bar offers guests a QR code plus a PNG card to save, which covers check 8.\n- [Royal Wedding Invitation ✦ — The Palace Experience](https://subhsandesh.in/royal-wedding-invitation) suits the biggest guest lists: eight functions, forty photos, a photo for each family.\n- [Palace Door Wedding Invitation ✦ — Doors That Open to Your Shaadi](https://subhsandesh.in/palace-door-wedding-invitation) lets guests themselves create a named link and forward it from the end of the page.\n- [Luxury Reception Night](https://subhsandesh.in/reception) is for a reception on its own, split into as many as four segments.\n\nPrivacy is a fair worry when family photos are involved. Of 5,199 people making any kind of SubhSandesh page, 2,000 set a password first (38.5%, our tally of 24 September 2026); if Jhanvi joins them, the password goes in a separate message from the link.\n\n## What are the 5 steps to make and send the card on a phone?\n\nAllow an evening, and do it on the same phone your family will use. First-timers may want the short explainer, [digital invitations in plain words](https://subhsandesh.in/blog/what-is-a-digital-invitation), before starting.\n\n### 1. Gather the details in one note\n\nList names, functions, venues with map links and two contacts. Jhanvi and Ankur, our sample couple, would note a Durgapur mehendi on Tuesday 15 June 2027, then pheras the next day, Wednesday 16 June.\n\n### 2. Choose a design by function count\n\nFive functions or fewer fits the Elegant and Premium designs; six to eight needs the Royal, Palace Door or Animated Shaadi Card. A reception-only evening belongs on the reception page.\n\n### 3. Let the AI writer draft, then edit\n\nAnswer a few questions and the AI writer fills the form, including a Hindi invitation. Every line stays editable, so fix names and timings yourself.\n\n### 4. Publish and test on a phone\n\nSign in and publish, then check the live page on the very phone you will send from, sound on. Tap every directions button and the reply form once, exactly as a guest would.\n\n### 5. Send named links on WhatsApp\n\nCreate each family's personal link (Elegant, Royal and Palace Door accept a list of names, one per line; the others take one name at a time), then paste it into their chat with a short note. Replies will land in your email and a downloadable spreadsheet, never in WhatsApp.\n\n## What should the WhatsApp note with your link say?\n\nSay what it is, that no download is needed, and what you want back. Two short lines above the link beat a paragraph, and the link goes last so WhatsApp shows its preview card.\n\n- \"Jhanvi and Ankur's wedding invitation is here. Just tap the link, nothing to download, and tell us by 1 June if you can come.\"\n- \"Pranam Nani, this is our shaadi card. It opens straight away; the mehendi and wedding timings and the venue map are inside.\"\n- \"For our friends in Dubai and London: one link, every function, and a reply button. Times are in IST, so plan your calls around 16 June.\"\n\nSend the elders' links yourself rather than through a group. A named link in a one-to-one chat feels like an invitation; the same link dropped into a 200-member family group feels like a forward.\n\n## When is a real app the better choice?\n\nPick a dedicated app if you want offline design tools, a video invitation, or a printable file. SubhSandesh makes no MP4 video and none of its 21 wedding templates exports a PDF or print-ready card, so a maker app or a local designer wins there.\n\nAn app also wins if you need a guest list uploaded in bulk with per-guest tracking, which no SubhSandesh design offers. If all you want before the card is a teaser, a [romantic wedding-day countdown page](https://subhsandesh.in/blog/romantic-countdown-link-creator-for-upcoming-wedding-day) is lighter than either.\n",
+    "readingTime": 7,
+    "structuredData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "@id": "https://subhsandesh.in/blog/digital-invitation-card-wedding-app#post",
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Wedding invitation",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Wedding_invitation",
+              "https://www.wikidata.org/wiki/Q1192278"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Mobile app",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Mobile_app",
+              "https://www.wikidata.org/wiki/Q620615"
+            ]
+          }
+        ],
+        "mentions": [
+          {
+            "@type": "Thing",
+            "name": "WhatsApp",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/WhatsApp",
+              "https://www.wikidata.org/wiki/Q1049511"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "QR code",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/QR_code",
+              "https://www.wikidata.org/wiki/Q12203"
+            ]
+          }
+        ],
+        "citation": [
+          {
+            "@type": "CreativeWork",
+            "name": "Older Users and Web Accessibility: Meeting the Needs of Ageing Web Users, W3C Web Accessibility Initiative",
+            "url": "https://www.w3.org/WAI/older-users/",
+            "publisher": {
+              "@type": "Organization",
+              "name": "World Wide Web Consortium (W3C)"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Permissions on Android (developer guide), Android Developers",
+            "url": "https://developer.android.com/guide/topics/permissions/overview",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Google"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "App privacy details on the App Store, Apple Developer",
+            "url": "https://developer.apple.com/app-store/app-privacy-details/",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Apple"
+            }
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "name": "Make and send a wedding invitation link from your phone",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Gather the details in one note"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Choose a design by function count"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Let the AI writer draft, then edit"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Publish and test on a phone"
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "name": "Send named links on WhatsApp"
+          }
+        ]
+      }
+    ]
+  },
+  "batchMeta": {
+    "keyword": "digital invitation card for wedding app",
+    "anchorKeyword": "digital invitation card for wedding app",
+    "angle": "This post wins by being the only one that splits 'wedding card apps' into maker, viewer and link tools and judges them from the guest's side, backed by a 2025 PLOS Digital Health finding that older adults prefer app-free links, Android's runtime-permission rules and Apple's privacy labels, with SubhSandesh's 48.3% phone and 38.5% password figures (all page types).",
+    "categorySlug": "big-fat-weddings",
+    "templateUrls": [
+      "https://subhsandesh.in/wedding-invitation",
+      "https://subhsandesh.in/wedding-invitation-premium",
+      "https://subhsandesh.in/shaadi-card",
+      "https://subhsandesh.in/royal-wedding-invitation",
+      "https://subhsandesh.in/palace-door-wedding-invitation",
+      "https://subhsandesh.in/reception"
+    ],
+    "factsUsed": [
+      "38.5% of creators password-protect their page before sharing it (2,000 of 5,199) — measured 2026-09-24"
+    ],
+    "sources": [
+      {
+        "url": "https://www.w3.org/WAI/older-users/",
+        "stat": "Read 1 January 2027 (W3C Web Accessibility Initiative, 'Older Users and Web Accessibility'): 'Many older people have age-related impairments that can affect how they use the web, such as declining: vision … physical ability — including reduced dexterity and fine motor control … cognitive ability — including reduced short-term memory … making it difficult to follow navigation and complete online tasks'; 'Browser features are particularly important to older users who have accessibility needs that should be met through browsers instead of requiring additional assistive technologies.' Background cites the European Commission-funded WAI-AGE Project. Accessibility guidance, not a health study; outside India. No publication date used. Replaced Ferraz 2025 PLOS Digital Health (health-leaflet study, cut in Phase 8 under the batch's health-source rule)."
+      },
+      {
+        "url": "https://developer.android.com/guide/topics/permissions/overview",
+        "stat": "Read 1 January 2027: 'Runtime permissions, also known as dangerous permissions, give your app additional access to restricted data…'; 'you need to request runtime permissions in your app before you can access the restricted data'; 'Examples of private user data include location and contact information. The microphone and camera provide access to particularly sensitive information.' No publication date shown."
+      },
+      {
+        "url": "https://developer.apple.com/app-store/app-privacy-details/",
+        "stat": "Read 1 January 2027: 'On each app's product page, users can learn about some of the data types the app may collect, and whether that data is linked to them or used to track them.' Information 'is required to submit new apps and app updates to the App Store'. No publication date shown."
+      }
+    ],
+    "serp": {
+      "query": "digital invitation card for wedding app India",
+      "engine": "WebSearch (US index served; India not selectable, so 'India' added)",
+      "date": "2027-01-01",
+      "top10": [
+        "1 apps.apple.com/us/app/luxecards — app listing (404 when fetched: removed)",
+        "2 entrepreneur.com — MailMyCard digital wedding invitations press release (paid content)",
+        "3 apps.apple.com/jp/app/palkhi-wedding — viewer app: guests log in with mobile number",
+        "4 wedmegood.com/blog/how-to-make-a-wedding-invite… (AMP)",
+        "5 apps.apple.com/se/app/palkhi-wedding — duplicate listing",
+        "6 wedmegood.com/blog/how-to-make-a-wedding-invite-using-wedmegood-top-wedding-card-designers/",
+        "7 apps.apple.com/es/app/palkhi-wedding — duplicate listing",
+        "8 apps.apple.com/in/app/digital-invitation-card-maker — maker app, 3.1 from 15 ratings",
+        "9 apps.apple.com/us/app/id1474777620 — duplicate listing",
+        "10 apps.apple.com/ar/app/palkhi-wedding — duplicate listing"
+      ],
+      "top5Read": [
+        "apps.apple.com LuxeCards (404, removed)",
+        "entrepreneur.com MailMyCard release (~1,000 words)",
+        "apps.apple.com Palkhi Wedding (~900)",
+        "wedmegood.com how-to (~700)",
+        "apps.apple.com Digital Invitation Card Maker (~1,270)"
+      ],
+      "weakResults": "Seven of the top 10 are App Store listings, five of them duplicates of one 2017-era viewer app across country stores; the rest are a paid press release and a portal's self-promotional how-to. No page compares kinds of app or tells readers what to check before installing.",
+      "errorsFixed": [
+        "Palkhi Wedding makes every guest 'Login with your mobile number and see your invites'; its version history stops in 2017–2018 and its privacy section reads 'No Details Provided'",
+        "Digital Invitation Card Maker is iPhone-only, 80.8 MB, rated 3.1 from 15 ratings, with 'No Details Provided' for privacy, yet claims 'absolutely free' with no mention of data handling",
+        "The MailMyCard piece is a paid press release, not guidance, and never mentions Hindi, multiple functions or guests abroad",
+        "WedMeGood's how-to funnels readers to its own e-invites and vendor list with no advice on permissions, privacy or what an Indian card must include"
+      ]
+    },
+    "auditReport": {
+      "passed": [
+        "The post contains at least one claim none of the top 5 pages make",
+        "The angle statement is honestly answerable: \"wins by being the only post that ___\"",
+        "No section closely mirrors a competitor page's structure or framing",
+        "Direct answer in the first 150 words, before any context-setting",
+        "Every H2 section answerable standalone in 2–3 sentences",
+        "Paragraphs 2–3 sentences throughout",
+        "At least one specific number, date, price or named source per H2 section",
+        "One comparison table with real values, 3–5 rows",
+        "FAQ with 8–12 naturally phrased questions",
+        "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
+        "H2s map to the fan-out sub-queries identified in Phase 2",
+        "Target keyword in H1, metaTitle, slug, and first 100 words",
+        "metaTitle 50–60 characters, exact keyword in the first five words (hard cap 70)",
+        "metaTitle differs from the H1, uses one separator, and carries a differentiator no competitor could claim",
+        "No banned booster in metaTitle (Best, Top, Ultimate, Complete Guide, Everything You Need to Know)",
+        "No year-stamp on an evergreen title; no brand suffix; one keyword only",
+        "metaDescription 150–160 characters (hard cap 170)",
+        "metaDescription leads with the answer, carries the keyword near the start and at least one number, and has no CTA cliché",
+        "excerpt under 300 characters",
+        "Exactly one H1; no skipped heading levels",
+        "1,500–1,800 words in contentMarkdown excluding FAQs, no padding",
+        "Slug short, hyphenated, lowercase, no stop words",
+        "Slug is not already taken in Strapi",
+        "3–6 outbound links, all fetched and verified to contain the cited fact",
+        "Every outbound fact passes the \"would it stay without the link\" test",
+        "Zero competitor links",
+        "Wikipedia links: 0–2, entities only",
+        "Every internal link is a real URL from TEMPLATE_LINKS",
+        "At least 2 sources pass the **subject test** — about siblings / ritual / distance / the language / the platform behaviour, not merely about India or the internet",
+        "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
+        "At most 1 generic context statistic (PIB / TRAI / Census / MEA)",
+        "No source URL appears in more than 2 posts in this batch; no domain in more than 3. **One exception: the date/festival reference** (e.g. a panchang for the festival date and muhurat). Every post in a festival batch may verify the same date — that is a fact-check, not a citation, and it has no cap. It only earns a place in `citation` where the post actually states the time; a post that merely mentions the date keeps it out of `sources` and `citation` entirely.",
+        "Any paywalled citation records that only the abstract was read",
+        "No figure, chart, table or substantial passage reproduced from a source",
+        "Sources list with publication dates, omitted where the source publishes none",
+        "At least one section naming a downside, limit, or case where SubhSandesh loses",
+        "keyTakeaways present, 3–5 bullets, each standalone with a number where possible",
+        "structuredData contains no type the renderer already builds, except an @id-matched enrichment block on <canonicalURL>#post",
+        "The enrichment block carries citation mirroring batchMeta.sources one-to-one, plus about and mentions",
+        "Every sameAs in about/mentions verified against the Wikipedia API with its Wikidata QID paired",
+        "An ItemList is present if the body ranks or numbers things, mirroring the H3s in the same order",
+        "No AggregateRating, Review or HowTo anywhere in structuredData",
+        "article.faqs drives the FAQPage the renderer builds, and matches it exactly",
+        "categorySlug matches a real Strapi category slug",
+        "templateUrls all exist in TEMPLATE_LINKS",
+        "Batch JSON validates against references/article-json-schema.md"
+      ],
+      "failed": [
+        {
+          "item": "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
+          "why": "Structural: facts.md has no wedding- or app-specific figure. One platform-wide line genuinely answers this reader (38.5% password use, stated as all page types, beside the privacy check); the 48.3% phone line was cut in Phase 8 as forced. Closes when wedding-page usage is measured."
+        },
+        {
+          "item": "At least one table column uses first-party data",
+          "why": "Structural: no first-party figure measures app versus link use; the table compares tool types and template behaviour from wedding-template-spec.md. Closes with a measurement of how wedding links are opened."
+        },
+        {
+          "item": "2–4 internal links with descriptive anchor text, placed after value is established",
+          "why": "Structural, owner rule: PLAN requires 3 mandatory plus 3 related template links and the brief asks for 2–3 blog links, so the body carries 8 internal links by design; closes only if the owner rule changes."
+        },
+        {
+          "item": "At least 1 of those is peer-reviewed or scholarly, and open-access",
+          "why": "Structural after Phase 8: the only paper (Ferraz 2025, PLOS Digital Health, 9 older adults in Surrey on health leaflets) was cut because it is a health-information study, and PLoS One is also at its batch cap. Its replacement is W3C WAI accessibility guidance, which is authoritative but not peer-reviewed. Closes when an open-access peer-reviewed study of app installation versus web links (not health-care) is found."
+        }
+      ],
+      "honestAssessment": "An answer engine has a reason to cite this over App Store listings and a paid press release: it is the only page that separates maker, viewer and link tools by what the guest must do, and it backs that with W3C's guidance on older web users, Android's runtime-permission rules and Apple's privacy-label explanation, all linked inline. After Phase 8 it has no peer-reviewed study (the health-leaflet paper was cut) and one platform-wide first-party figure, so its advantage is clarity and checkable advice, not new evidence, and it will not outrank entrenched app-store pages on authority. Its short Hinglish greetings in the WhatsApp lines have had no native-speaker review."
+    },
+    "generatedAt": "2027-01-01T17:31:03.089Z"
+  }
+}

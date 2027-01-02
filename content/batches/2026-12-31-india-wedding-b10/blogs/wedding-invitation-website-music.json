@@ -1,0 +1,323 @@
+{
+  "kind": "blog-automation/batch-blog",
+  "version": 1,
+  "article": {
+    "title": "Wedding Invitation Website With Music: Pick the Song, Set the Start, Send It",
+    "slug": "wedding-invitation-website-music",
+    "excerpt": "How to make a wedding invitation website with music that works on phones: why sound waits for a tap, what WCAG says about a stop button, how to pick the song and its start time, which SubhSandesh designs hold which tracks, and a WhatsApp sending routine.",
+    "metaTitle": "Wedding Invitation Website With Music: Song, Start, Send",
+    "metaDescription": "A wedding invitation website with music plays after one tap, as phones block autoplay. How to pick the song, set its start time, and which designs hold which.",
+    "keywords": "wedding invitation website with music, wedding invitation with song, musical wedding e-invite, wedding website background music, indian wedding invitation website with song",
+    "canonicalURL": "https://subhsandesh.in/blog/wedding-invitation-website-music",
+    "ogType": "article",
+    "tags": [
+      "wedding invitation",
+      "wedding website",
+      "music",
+      "e-invite",
+      "whatsapp"
+    ],
+    "keyTakeaways": [
+      "Browsers generally block audible autoplay until a tap (MDN, modified 10 September 2026), so good invitation sites start the song on the opening tap.",
+      "WCAG 2.2 criterion 1.4.2: audio that plays automatically for more than 3 seconds needs a pause/stop or separate volume control.",
+      "Set a start time so guests hear the hook, not a 30-second intro.",
+      "SubhSandesh wedding designs offer off, a built-in melody, 9–12 suggested songs or any YouTube link, played as sound only; no MP3 upload.",
+      "48.3% of views of shared SubhSandesh pages of all kinds were on phones (24 September 2026): test on a phone speaker, sound on and off."
+    ],
+    "faqs": [
+      {
+        "question": "Can a wedding invitation website play music?",
+        "answer": "Yes. The song starts after the guest's first tap, because phones block sound on page load. On SubhSandesh wedding designs the options are no music, a gentle built-in tune, a suggested track, or a YouTube address that begins at the second you pick."
+      },
+      {
+        "question": "Why doesn't the music start automatically when guests open the link?",
+        "answer": "Browsers generally block audible autoplay until the visitor taps or clicks, as MDN's autoplay guide explains. A tap-to-open design turns that tap into part of the opening, so the song begins as the door or seal opens."
+      },
+      {
+        "question": "Is there a way to use a song file saved on my phone?",
+        "answer": "Not on SubhSandesh wedding designs. You can paste any YouTube link instead, set the second it starts from, or use a suggested song or the built-in melody."
+      },
+      {
+        "question": "Which song is best for an Indian wedding invitation website?",
+        "answer": "One that every generation recognises and that matches the functions on the page: a familiar filmi wedding song or a shehnai for a multi-function page, an instrumental or soft English track for a reception-only invite."
+      },
+      {
+        "question": "How do I make the song start at the chorus?",
+        "answer": "Play the song on YouTube, note the minute and second where the hook begins, and enter that as the start time when you paste the link. Reopen the published page to check it lands where you want."
+      },
+      {
+        "question": "Can a guest silence the song once it starts?",
+        "answer": "Yes. Every design keeps a small play/stop or mute button on screen. WCAG 2.2 criterion 1.4.2 expects a way to pause, stop or adjust audio that plays for more than 3 seconds."
+      },
+      {
+        "question": "Will the YouTube video show on my invitation?",
+        "answer": "No. Guests hear the track while the YouTube picture stays hidden. A pre-wedding film is a separate YouTube link that guests tap to play."
+      },
+      {
+        "question": "What if my YouTube song won't play on the page?",
+        "answer": "Some uploads cannot play on other sites. Choose a different upload of the same song, or switch to a suggested song or the built-in melody, and test again on your phone."
+      },
+      {
+        "question": "Should there be music on a Nikah or church wedding invitation?",
+        "answer": "That is the family's call. Music is optional on every design and can be switched off, and some families prefer it off for a ceremony page."
+      },
+      {
+        "question": "Is a video invite better than a website with music?",
+        "answer": "A video plays a fixed soundtrack and ends; a website with music keeps the map, RSVP and every function in one link that guests can reopen. Many couples post a short video and send the website to guests."
+      }
+    ],
+    "coverImageQuery": "phone wedding invitation music headphones marigold",
+    "coverImagePrompt": "A photorealistic close-up of an elderly Indian woman's hand tapping a phone showing an ornate wedding invitation with a small play button, marigold petals and a brass diya on a wooden table. Warm evening light, shallow depth of field, clean negative space at the top. No readable text except a small subtle \"subhsandesh.in\" watermark bottom-right.",
+    "contentMarkdown": "# Wedding Invitation Website With Music: Pick the Song, Set the Start, Send It\n\nA wedding invitation website with music is one link that opens your functions, map and RSVP while a song plays. Browsers, phones included, generally block sound until the guest taps, per [MDN's autoplay guide](https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Autoplay) (last modified 10 September 2026), so the best pages start the music on the first tap and keep a stop button visible.\n\nThis guide covers choosing the song, where in the track to begin, which SubhSandesh designs hold which music, and a sending routine for WhatsApp. The sample couple throughout is Mitali and Sourav, marrying in Indore across Friday 21 to Sunday 23 January 2028.\n\n## Why doesn't wedding music play as soon as the link opens?\n\nBecause browsers stop it. MDN says media with sound is generally allowed to autoplay only if it is muted, the visitor has interacted with the site by clicking or tapping, the site is allowlisted, or an autoplay permission has been granted to it.\n\nThat rule protects guests. A page that blasts shehnai in a quiet office or a hospital corridor embarrasses the person who opened it, and [W3C's guidance on audio control](https://www.w3.org/WAI/WCAG22/Understanding/audio-control.html) notes that sound \"distracts some people, and also interferes with screen readers.\"\n\nSo a well-built invitation asks for one tap first. On SubhSandesh designs that tap is part of the show: a door, a window or a seal opens, and the song begins with it.\n\n## What do accessibility rules say about background music?\n\nGive people a way to stop it. WCAG 2.2 success criterion 1.4.2 says that if audio plays automatically for more than 3 seconds, the page must offer a way to pause or stop it, or to change its volume separately from the system volume.\n\nW3C's list of sufficient techniques includes \"playing sounds only on user request\", which is exactly the tap-to-open pattern. Elders who rely on a phone's screen reader are among the guests this protects most.\n\nFor you, the practical rule is simple. Choose a design where music waits for a tap and a play/stop or mute button stays in reach, and test it once with your phone's sound on and once with it off.\n\n## How do you choose the song?\n\nStart with who opens the link, then match the function. Most invites go to every generation at once, so a track that parents and grandparents recognise usually lands better than this month's chart hit.\n\nThere is research behind that instinct, though from outside India. A [2026 PNAS study](https://europepmc.org/article/PMC/PMC13798091) of memories cued by popular songs among 233 college students in the northeastern United States found that of 15 memories mentioning a \"wedding\", 12 were evoked by older songs, which the authors link to music favoured by earlier generations featuring at family celebrations.\n\nA few working rules for Mitali and Sourav's page:\n\n- For a page that covers haldi, sangeet and wedding, pick a song everyone's Nani could hum.\n- For the reception alone, an instrumental or a soft English track suits the evening mood.\n- For a Nikah, Anand Karaj or church ceremony, ask the elders first; some families prefer no background music on a ceremony page.\n- Keep lyrics in mind: a breakup ballad with a pretty tune still has breakup words.\n\n## Where should the song start?\n\nAt the line you want guests to hear first, not at the intro. Many guests tap, read the names and start scrolling within seconds, so a 30-second instrumental intro means most of them never hear the chorus.\n\nEvery design that takes a YouTube link also takes a start time. Play the song yourself, note the minute and second where the hook begins (say 0:42), and enter that, then reopen the published page to check it lands on the beat.\n\nCheck the volume of the track too. Some uploads are mastered loud and some quiet; a wedding song that starts at full blast on a phone speaker feels like an alarm, so preview it through the actual phone, not headphones.\n\n## Which SubhSandesh designs hold which music?\n\nAll of them let you switch music off, use a built-in track (a soft melody or the design's own instrumental), choose from a short list of suggested tracks, or drop in a YouTube address and tell it which second to begin at. Guests hear the audio while the YouTube picture stays out of sight, and nothing lets you upload an MP3 of your own.\n\n| Design | Sound on the opening tap | Built-in option | Suggestion list |\n|---|---|---|---|\n| Elegant Invite with RSVP | Santoor, shutters open | Soft melody | 12 (Mehndi Laga Ke Rakhna, Kesariya, Canon in D among them) |\n| Premium — Every Function | Glass chime, doors swing in | Soft melody | 12, Din Shagna Da by default |\n| Royal — The Palace Experience | Brass bell, then shehnai | Soft melody | 12 (Kudmayi, A Thousand Years among them) |\n| Animated Shaadi Card | Shutters fold, garlands swing | Its own track, \"Ratein\", or soft melody | 10, shehnai by default |\n| Luxury Reception Night | Glass chime, ballroom doors | Its own \"Reception Waltz\" instrumental | 9 (Perfect, Ranjha, Canon in D among them) |\n\nFor a family that wants a filmi favourite behind up to 5 functions, the [Wedding Invitation — Elegant Invite with RSVP](https://subhsandesh.in/wedding-invitation) fits well. The [Wedding Invitation ✦ Premium — Every Function, One Link](https://subhsandesh.in/wedding-invitation-premium) adds story moments and more photos, with the same 12-song picker.\n\nFor a big wedding, the [Royal Wedding Invitation ✦ — The Palace Experience](https://subhsandesh.in/royal-wedding-invitation) holds up to 8 functions and opens with a gateway where the shehnai starts as the elephants bow. The [Palace Door Wedding Invitation ✦ — Doors That Open to Your Shaadi](https://subhsandesh.in/palace-door-wedding-invitation) opens with a knock on a carved haveli door and defaults to \"Saajanji Ghar Aaye\".\n\nIf you want something lighter, the [Animated Shaadi Card](https://subhsandesh.in/shaadi-card) comes with its own track. The [Luxury Reception Night](https://subhsandesh.in/reception) has an instrumental waltz made for an evening party of up to 4 parts.\n\n## How do you set up the page, step by step?\n\nCollect the details first, then spend your time on the song. This order keeps you from republishing over a typo.\n\n1. Gather names, function dates and times, venues with map links, and two family contacts.\n2. Pick the design by function count: up to 5 for Elegant or Premium, up to 8 for Royal or Palace Door, up to 4 for the reception.\n3. Fill the functions and the invitation text; the AI writer can draft it, and you can edit every line.\n4. Choose the music (off, the soft melody, a suggested track or your own YouTube pick) and its starting second.\n5. Add photos, the RSVP deadline and the guest limit per reply.\n6. Publish, open the page on your own phone, tap through the opening and listen.\n7. Make a ?to=Name link for each close relative separately, then send.\n\n## What should you test before sending?\n\nTest on the phone your least technical relative uses. Plenty of them will see it there: nearly half of all traffic to shared SubhSandesh pages, whatever the occasion, arrives on mobiles (48.3% as of 24 September 2026).\n\nOpen the link with the ringer on silent, then with sound; tap the stop button; scroll to the RSVP and back. If your pasted YouTube video refuses to play on the page, pick a different upload of the same song or use a suggested track.\n\nAlso check that the song still suits the page after edits. If you switch the opening language to Hindi for Sourav's grandparents, a Hindi track usually fits better than an English one.\n\n## What should the WhatsApp note say about the sound?\n\nSend the personal links to elders one by one, with a short note that says the page has music and needs one tap. For example: \"Nani, tap the door on this link and Mitali's song will play. Everything is inside, even the map.\"\n\nFor bigger groups, post one general link with a line such as \"Turn your sound on, tap to open.\" Sending order matters too: grandparents and close family first, then friends and colleagues a day later.\n\n## Should you send an MP4 video instead of a musical website?\n\nIt depends on what guests need to do. A video invite plays the same minute for everyone, then ends; a website keeps the map, the RSVP and every function in one place that guests can open again on the day.\n\nA printed card carries no sound and no RSVP. An MP4 video has a fixed soundtrack but no form to reply on, and any change means making a new video, while a website plays its song after one tap and collects replies per function.\n\nSome couples use both: a short video for Instagram and the website link for the people actually coming. If you want to go deeper on the concept first, read [what a digital invitation is](https://subhsandesh.in/blog/what-is-a-digital-invitation).\n\n## What mistakes ruin a musical invitation?\n\nPicking a song for yourself rather than your guests is the most common one. The second is skipping the start time, so everyone hears a long intro and none of the chorus.\n\nOther easy misses: a track that is too loud on a phone speaker, lyrics that don't suit a wedding, and forgetting that a YouTube link can stop working if the uploader removes the video. Check the page again a week before the first function.\n\nFor more on how music controls work on shared pages, see our guide to [links with music controls](https://subhsandesh.in/blog/cute-aesthetic-custom-link-creator-music-controls). If some relatives will miss the day, a [wedding wish page online](https://subhsandesh.in/blog/wedding-wish-page-online) lets them send blessings instead.\n",
+    "readingTime": 7,
+    "structuredData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "@id": "https://subhsandesh.in/blog/wedding-invitation-website-music#post",
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Wedding invitation",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Wedding_invitation",
+              "https://www.wikidata.org/wiki/Q1192278"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Website",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Website",
+              "https://www.wikidata.org/wiki/Q35127"
+            ]
+          }
+        ],
+        "mentions": [
+          {
+            "@type": "Thing",
+            "name": "YouTube",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/YouTube",
+              "https://www.wikidata.org/wiki/Q866"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Web Content Accessibility Guidelines",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Web_Content_Accessibility_Guidelines",
+              "https://www.wikidata.org/wiki/Q5364439"
+            ]
+          }
+        ],
+        "citation": [
+          {
+            "@type": "CreativeWork",
+            "name": "Autoplay guide for media and Web Audio APIs, MDN Web Docs (last modified 10 September 2026)",
+            "url": "https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Autoplay",
+            "datePublished": "2026-09-10",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Mozilla"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Understanding SC 1.4.2: Audio Control (WCAG 2.2), W3C WAI",
+            "url": "https://www.w3.org/WAI/WCAG22/Understanding/audio-control.html",
+            "datePublished": "2023-10-05",
+            "publisher": {
+              "@type": "Organization",
+              "name": "W3C"
+            }
+          },
+          {
+            "@type": "ScholarlyArticle",
+            "name": "Turnbull C, Kubit BM, Jakubowski K, Margulis EH (2026). Music illuminates sociocultural dimensions of autobiographical memory. PNAS",
+            "url": "https://europepmc.org/article/PMC/PMC13798091",
+            "datePublished": "2026-11-16",
+            "publisher": {
+              "@type": "Organization",
+              "name": "National Academy of Sciences"
+            }
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "name": "Set up a wedding invitation website with music",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Gather names, dates, venues and contacts"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Pick the design by function count"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Fill functions and invitation text"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Choose the music and its start time"
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "name": "Add photos, RSVP deadline and guest limit"
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "name": "Publish and test on your phone"
+          },
+          {
+            "@type": "ListItem",
+            "position": 7,
+            "name": "Create personal links and send"
+          }
+        ]
+      }
+    ]
+  },
+  "batchMeta": {
+    "keyword": "wedding invitation website with music",
+    "anchorKeyword": "wedding invitation website with music",
+    "angle": "Wins by being the only post for this query that explains why invitation music must wait for a tap (MDN autoplay rules, WCAG 1.4.2), how to pick a song for every generation (with a 2026 PNAS finding, labelled US), how to set the start time, and exactly which design holds which tracks, where the ranking pages are GitHub code repos, a paid Framer template, video-maker sales pages and a WeddingWire song list for videos.",
+    "categorySlug": "big-fat-weddings",
+    "templateUrls": [
+      "https://subhsandesh.in/wedding-invitation",
+      "https://subhsandesh.in/wedding-invitation-premium",
+      "https://subhsandesh.in/shaadi-card",
+      "https://subhsandesh.in/royal-wedding-invitation",
+      "https://subhsandesh.in/palace-door-wedding-invitation",
+      "https://subhsandesh.in/reception"
+    ],
+    "factsUsed": [
+      "48.3% of shared pages are opened on a phone (27,725 of 57,456 views) — measured 2026-09-24"
+    ],
+    "sources": [
+      {
+        "url": "https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Autoplay",
+        "stat": "Read 1 January 2027: 'you can assume that media will be allowed to autoplay only if at least one of the following is true: The audio is muted or its volume is set to 0; The user has interacted with the site (by clicking, tapping, pressing keys, etc.); If the site has been allowlisted…; If the autoplay Permissions Policy is used to grant autoplay support'.",
+        "publishedDate": "2026-09-10"
+      },
+      {
+        "url": "https://www.w3.org/WAI/WCAG22/Understanding/audio-control.html",
+        "stat": "Read 1 January 2027: 'If any audio on a web page plays automatically for more than 3 seconds, either a mechanism is available to pause or stop the audio, or a mechanism is available to control audio volume independently from the overall system volume level.' 'Sound distracts some people, and also interferes with screen readers.' Sufficient technique G171: 'Playing sounds only on user request'. publishedDate is the WCAG 2.2 Recommendation date.",
+        "publishedDate": "2023-10-05"
+      },
+      {
+        "url": "https://europepmc.org/article/PMC/PMC13798091",
+        "stat": "Full text read 1 January 2027 (Europe PMC XML, CC BY; peer-reviewed; doi 10.1073/pnas.2536885123). Memories cued by popular songs from undergraduates (n = 233 in the song condition), college students in the northeastern United States (outside India; labelled). 'of the 15 individual memories containing the word \"wedding,\" 12 memories were evoked by older songs… while just three were evoked by new songs'; authors link this to music preferred by older generations featuring at family events.",
+        "publishedDate": "2026-11-16"
+      }
+    ],
+    "serp": {
+      "query": "wedding invitation website with music India",
+      "engine": "WebSearch (US index served; India not selectable, so 'India' added)",
+      "date": "2027-01-01",
+      "top10": [
+        "1 github.com/vinitshahdeo/wedding-website — Hindi animated wedding site code (wedding dated 8 June 2022)",
+        "2 filmora.wondershare.com — Indian wedding invite video",
+        "3 github.com/arungop/akhiarya — wedding invitation code",
+        "4 fiverr.com — freelancer gig for an Indian wedding site",
+        "5 paperlesspost.com — Indian wedding cards gallery",
+        "6 flexclip.com — Indian wedding invitation video maker",
+        "7 peerlist.io — invitima project",
+        "8 paperlesspost.com — Indian category",
+        "9 superprofile.bio — MyPatrika (HTTP 429, not read)",
+        "10 weddingwire.in — wedding invitation songs (c11539)"
+      ],
+      "top5Read": [
+        "github.com/vinitshahdeo/wedding-website",
+        "weddingwire.in wedding invitation songs c11539",
+        "framer.com Shaadi Ka Ghar template (position 13; published 27 Nov 2026)",
+        "flexclip.com Indian wedding invitation video",
+        "superprofile.bio MyPatrika attempted: HTTP 429, dropped"
+      ],
+      "weakResults": "No ranking page explains how music behaves on an invitation website: the top 10 is code repositories, freelancer gigs, video-maker sales pages, card galleries and a WeddingWire song list written for video invites.",
+      "errorsFixed": [
+        "WeddingWire's list is for invitation videos and 'musical wedding invitation hampers', and never mentions that browsers block autoplay on a website",
+        "The GitHub repo is a single couple's 2022 site to fork and host yourself, with no guidance for non-coders",
+        "The Framer template page lists 15 sections and an RSVP page but says nothing about music, accessibility or a stop button",
+        "Video makers (FlexClip, Filmora) sell a fixed MP4 soundtrack, not a page guests can reopen with a map and RSVP"
+      ]
+    },
+    "auditReport": {
+      "passed": [
+        "The post contains at least one claim none of the top 5 pages make",
+        "The angle statement is honestly answerable: \"wins by being the only post that ___\"",
+        "No section closely mirrors a competitor page's structure or framing",
+        "Direct answer in the first 150 words, before any context-setting",
+        "Every H2 section answerable standalone in 2–3 sentences",
+        "Paragraphs 2–3 sentences throughout",
+        "At least one specific number, date, price or named source per H2 section",
+        "One comparison table with real values, 3–5 rows",
+        "FAQ with 8–12 naturally phrased questions",
+        "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
+        "H2s map to the fan-out sub-queries identified in Phase 2",
+        "Target keyword in H1, metaTitle, slug, and first 100 words",
+        "metaTitle 50–60 characters, exact keyword in the first five words (hard cap 70)",
+        "metaTitle differs from the H1, uses one separator, and carries a differentiator no competitor could claim",
+        "No banned booster in metaTitle (Best, Top, Ultimate, Complete Guide, Everything You Need to Know)",
+        "No year-stamp on an evergreen title; no brand suffix; one keyword only",
+        "metaDescription 150–160 characters (hard cap 170)",
+        "metaDescription leads with the answer, carries the keyword near the start and at least one number, and has no CTA cliché",
+        "excerpt under 300 characters",
+        "Exactly one H1; no skipped heading levels",
+        "1,500–1,800 words in contentMarkdown excluding FAQs, no padding",
+        "Slug short, hyphenated, lowercase, no stop words",
+        "Slug is not already taken in Strapi",
+        "3–6 outbound links, all fetched and verified to contain the cited fact",
+        "Every outbound fact passes the \"would it stay without the link\" test",
+        "Zero competitor links",
+        "Wikipedia links: 0–2, entities only",
+        "Every internal link is a real URL from TEMPLATE_LINKS",
+        "At least 2 sources pass the **subject test** — about siblings / ritual / distance / the language / the platform behaviour, not merely about India or the internet",
+        "At least 1 of those is peer-reviewed or scholarly, and open-access",
+        "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
+        "At most 1 generic context statistic (PIB / TRAI / Census / MEA)",
+        "No source URL appears in more than 2 posts in this batch; no domain in more than 3. **One exception: the date/festival reference** (e.g. a panchang for the festival date and muhurat). Every post in a festival batch may verify the same date — that is a fact-check, not a citation, and it has no cap. It only earns a place in `citation` where the post actually states the time; a post that merely mentions the date keeps it out of `sources` and `citation` entirely.",
+        "Any paywalled citation records that only the abstract was read",
+        "No figure, chart, table or substantial passage reproduced from a source",
+        "Sources list with publication dates, omitted where the source publishes none",
+        "At least one section naming a downside, limit, or case where SubhSandesh loses",
+        "keyTakeaways present, 3–5 bullets, each standalone with a number where possible",
+        "structuredData contains no type the renderer already builds, except an @id-matched enrichment block on <canonicalURL>#post",
+        "The enrichment block carries citation mirroring batchMeta.sources one-to-one, plus about and mentions",
+        "Every sameAs in about/mentions verified against the Wikipedia API with its Wikidata QID paired",
+        "An ItemList is present if the body ranks or numbers things, mirroring the H3s in the same order",
+        "No AggregateRating, Review or HowTo anywhere in structuredData",
+        "article.faqs drives the FAQPage the renderer builds, and matches it exactly",
+        "categorySlug matches a real Strapi category slug",
+        "templateUrls all exist in TEMPLATE_LINKS",
+        "Batch JSON validates against references/article-json-schema.md"
+      ],
+      "failed": [
+        {
+          "item": "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
+          "why": "Structural: facts.md has no music or wedding-specific figure. One platform-wide line answers this reader (48.3% phone views, stated as all page types) and it is not in the first 150 words. Closes when music-mode usage is measured."
+        },
+        {
+          "item": "At least one table column uses first-party data",
+          "why": "Structural: no first-party figure measures song choice or music use; the table uses template behaviour from the spec. Closes with a music-mode usage measurement."
+        },
+        {
+          "item": "2–4 internal links with descriptive anchor text, placed after value is established",
+          "why": "Structural, owner rule: PLAN requires all 3 mandatory templates plus 3 related ones (6 template links) and the brief asks for 2–3 blog links, so the body carries 9 internal links by design; closes only if the owner rule changes."
+        }
+      ],
+      "honestAssessment": "An answer engine has a reason to cite this over code repos and video-maker sales pages: it explains why invitation music waits for a tap with MDN and WCAG 1.4.2 linked inline, supports the song-choice rule with a 2026 PNAS finding (US undergraduates, labelled), and tabulates which design holds which tracks exactly as built (YouTube or built-in only, no MP3 upload). It has one platform-wide first-party figure, no study of Indian invitation music exists, and its song advice is practical rather than measured, so authority gains will be modest and slow."
+    },
+    "generatedAt": "2027-01-01T16:26:01.228Z"
+  }
+}

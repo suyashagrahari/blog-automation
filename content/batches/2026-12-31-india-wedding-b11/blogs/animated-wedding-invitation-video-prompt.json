@@ -1,0 +1,318 @@
+{
+  "kind": "blog-automation/batch-blog",
+  "version": 1,
+  "article": {
+    "title": "Animated Wedding Invitation Video Prompt: A Shot-by-Shot Kit",
+    "slug": "animated-wedding-invitation-video-prompt",
+    "excerpt": "A five-shot storyboard with copy-ready prompts for an animated Indian wedding invitation, why names and dates should be typed rather than generated, how to label AI art, and a comparison of video clip, still image, printed card and one-link animated page.",
+    "metaTitle": "Animated Wedding Invitation Video Prompt: 5 Shots to Copy",
+    "metaDescription": "An animated wedding invitation video prompt works shot by shot: subject, action, camera, style. 5 copy-ready Indian prompts, a negative prompt, a format table.",
+    "keywords": "animated wedding invitation video prompt, ai wedding invitation video prompt, wedding invitation animation prompt, indian wedding video prompt, veo wedding invitation prompt",
+    "canonicalURL": "https://subhsandesh.in/blog/animated-wedding-invitation-video-prompt",
+    "ogType": "article",
+    "tags": [
+      "ai prompt",
+      "animated invitation",
+      "wedding invitation video",
+      "storyboard",
+      "indian wedding"
+    ],
+    "keyTakeaways": [
+      "Write one prompt per shot naming subject, action, camera movement and style, the elements Google's video prompt guide lists, plus a time effect for short clips.",
+      "A five-beat storyboard (reveal, couple, functions, venue, closing frame) with identical style words keeps separate clips looking like one film.",
+      "Type names and dates yourself: a NeurIPS 2023 paper needed extra glyph conditioning to get accurate text from Stable Diffusion.",
+      "India's IT Rules amendment on AI-generated content was notified on 10 February 2026 and took effect on 20 February 2026; a short AI-art note in the caption is an easy habit.",
+      "48.3% of views across all SubhSandesh page types came from phones (24 September 2026), so prompt for a tall 9:16 frame."
+    ],
+    "faqs": [
+      {
+        "question": "Which elements belong in an animated wedding invitation video prompt?",
+        "answer": "The subject, the action, the camera movement, the art style and, for short clips, a time effect such as slow motion. Google's video prompt guide lists these elements, and a fixed style phrase keeps every shot consistent."
+      },
+      {
+        "question": "Should I write one prompt for the whole invitation video?",
+        "answer": "No. Write one prompt per shot, such as the opening reveal, the couple, the functions, the venue and a closing frame, then join the clips in an editor."
+      },
+      {
+        "question": "Why do AI clips misspell our names?",
+        "answer": "Generated lettering is unreliable. A NeurIPS 2023 paper needed extra glyph information to get accurate text from Stable Diffusion, so type names, dates and venues yourself in an editor."
+      },
+      {
+        "question": "How do I stop random text or logos appearing?",
+        "answer": "Use a negative prompt that simply lists what you do not want, such as text, letters, watermark and logo. Google's guide advises against writing phrases like no text."
+      },
+      {
+        "question": "Which camera moves work best for an invitation video?",
+        "answer": "A slow dolly in for a door reveal, a static shot for the couple and a slow pan for the venue. Changing the move between shots makes the final cut feel edited."
+      },
+      {
+        "question": "What aspect ratio should I use for WhatsApp and Instagram?",
+        "answer": "A tall 9:16 frame fits phone screens and Reels. Set it in every prompt, because cropping a wide clip later cuts off the couple or the mandap."
+      },
+      {
+        "question": "What music should I ask the generator for?",
+        "answer": "Ask the generator for instruments, such as shehnai and tabla, rather than naming a film song. Add music later only from a track you are licensed to use."
+      },
+      {
+        "question": "Do I need to say the invitation was made with AI?",
+        "answer": "Bar & Bench reports that India's February 2026 IT Rules amendment makes platforms label AI-generated content that looks real. For a personal invite, a short note such as illustrations made with AI in the caption is a simple, honest habit; this is not legal advice."
+      },
+      {
+        "question": "Why end the video on an empty closing frame?",
+        "answer": "Because names, dates and venues should be typed by you in an editor, not generated. An empty ivory frame held for a few seconds gives that typed text a clean place to sit."
+      },
+      {
+        "question": "What if the couple's faces change between shots?",
+        "answer": "Keep the couple small in the frame for the reveal, functions and venue shots, and spend your retries on the close shot of the couple. If one shot still drifts, swap in an illustrated still with a gentle zoom in the editor."
+      }
+    ],
+    "coverImageQuery": "animated indian wedding invitation storyboard",
+    "coverImagePrompt": "A flat-lay of five small storyboard frames for an animated Indian wedding invitation, watercolour style: haveli doors opening, an illustrated couple under a flower arch, turmeric bowls and a dhol, a lamp-lit mandap at dusk, and an empty ivory frame, next to a smartphone playing the first frame. Marigold and ivory palette. Clean space at the top for a title. 16:9. No text except a small subtle \"subhsandesh.in\" watermark bottom-right.",
+    "contentMarkdown": "# Animated Wedding Invitation Video Prompt: A Shot-by-Shot Kit\n\nAn animated wedding invitation video prompt works best when it is written one shot at a time, naming the subject, the action, the camera movement and the style. [Google's video generation prompt guide](https://cloud.google.com/vertex-ai/generative-ai/docs/video/video-gen-prompt-guide) lists those parts, and adds \"temporal elements\" such as slow motion or a flower slowly opening for short clips. Each part is one short phrase, so the finished prompt stays readable.\n\nThis kit gives you a five-shot storyboard and a prompt for each shot. It also covers the wording to keep out of the AI entirely, and compares a video clip, a still image, a printed card and a one-link animated page.\n\nOur example couple, Rujuta and Ekansh, marry in Nandurbar on Wednesday, 13 October 2027. A script confirmed the weekday; the date stands in for a real one and is not a muhurat.\n\n## Step 1: Fix the guest details before any prompt\n\nWrite down everything guests need: both names, parents' names if your family prints them, each function with its date, time and venue, a map pin and an RSVP contact. None of this goes into the AI prompt, but you need it fixed before you pick colours and outfits.\n\nThen decide the look in three words, such as \"watercolour, marigold, dusk\". Repeating those exact words in every shot is what makes five separate clips feel like one film.\n\n## Step 2: Plan five shots, not one long prompt\n\nMost generators make short clips, so a single long prompt usually returns a muddle. Break the invite into five beats and write one prompt per beat:\n\n1. **Opening reveal**: a door, curtain or envelope opening.\n2. **The couple**: an illustrated bride and groom, smiling.\n3. **The functions**: a quick montage of haldi, mehendi and sangeet objects.\n4. **The venue**: a wide view of the hall, lawn or haveli at dusk.\n5. **The closing frame**: a calm, empty background for your typed details.\n\nGoogle's guide lists camera moves such as a static shot, pan, tilt, dolly and zoom. Giving each beat a different move, a dolly in for the reveal and a slow pan for the venue, is what makes the finished cut feel edited rather than stitched.\n\n## Step 3: Copy a prompt for each shot\n\nWe drafted all five prompts fresh for Rujuta and Ekansh's palette. Change the colours and outfits, keep the style words identical, and generate three or four versions of every shot so you have choices.\n\n### Shot 1: Opening reveal\n\n> Animated 2D illustration, watercolour texture, marigold and ivory palette. Carved wooden doors of an old haveli slowly swing open toward the camera, revealing soft golden light and drifting rose petals. Slow dolly in. Warm dusk light. Portrait 9:16.\n\n### Shot 2: Bride and groom under the arch\n\n> Animated 2D illustration, watercolour texture, marigold and ivory palette. An Indian bride in a green Paithani-style saree and a groom in a cream kurta with a saffron pheta stand under a flower arch, turning to smile at each other. Static shot, eye level. Gentle breeze moves the dupatta. Portrait 9:16.\n\n### Shot 3: Haldi, mehendi and dhol montage\n\n> Animated 2D illustration, watercolour texture, marigold and ivory palette. A quick sequence: brass bowls of turmeric, hands with fresh mehendi, a dhol beside fairy lights. Each object glides in from the right. Fast-paced, rhythmic movement. Portrait 9:16.\n\n### Shot 4: Courtyard mandap at dusk\n\n> Animated 2D illustration, watercolour texture, marigold and ivory palette. A lamp-lit courtyard with a decorated mandap at dusk, strings of marigolds swaying, the sky gradually deepening from orange to indigo. Slow pan right. Portrait 9:16.\n\n### Shot 5: Empty ivory frame for your text\n\n> Animated 2D illustration, watercolour texture, marigold and ivory palette. A plain ivory background with a thin gold border, a few petals falling slowly at the edges, the centre left completely empty. Static shot. Portrait 9:16.\n\nIf your tool makes sound, Google suggests describing audio in separate sentences. Ask for instruments, such as \"soft shehnai and tabla\", rather than naming a film song, and lay properly licensed music under the edit afterwards.\n\n## Step 4: Keep the words out of the generated video\n\nType every name, date and venue yourself in a video editor, over shot 5. Generated lettering is a known weak spot: a [NeurIPS 2023 paper on GlyphControl](https://proceedings.neurips.cc/paper_files/paper/2023/hash/8951bbdcf234132bcce680825e7cb354-Abstract-Conference.html) set out to make Stable Diffusion render \"accurate visual text\" and needed extra glyph information to do it.\n\nIts authors report that the method beat the DeepFloyd IF model on OCR accuracy, CLIP score and FID. That is a computer-science result on still images, not a study of invitations, but the practical lesson holds: ordinary prompts do not guarantee correct spelling.\n\nFor anything you do not want, Google's guide advises a negative prompt that simply lists it, such as \"text, letters, watermark, logo\", rather than \"no text\". Check every clip at full screen for stray letters before editing.\n\n## Step 5: Label the AI art honestly and share it\n\nIndia amended its IT Rules to cover AI-generated content, notified by MeitY on 10 February 2026 and in force from 20 February 2026, [Bar & Bench reports](https://www.barandbench.com/news/law-policy/centre-amends-it-rules-to-regulate-ai-generated-content-takedown-timelines-reduced). The new definition is aimed at content that \"appears real or authentic\" and could pass for a real person or event, and platforms that enable AI content must label it clearly. A drawn-looking cartoon invite is a different thing from a photo-real clip, but a short \"illustrations made with AI\" line in the caption is honest and takes seconds; this is a news summary, not legal advice.\n\nAvoid generating real relatives, especially elders or children, without their agreement. An illustrated couple that only resembles you is the safer choice.\n\n## Video clip, still image or animated page: which should you send?\n\nThe table compares what each format does well. Times are our own estimates; none of the figures is a SubhSandesh measurement.\n\n| Format | What moves | Words typed, not baked in | RSVP inside | Time to make (EST) |\n|---|---|---|---|---|\n| AI video clip (5 shots) | Everything, once | No, burned into frames | No | 3–6 hours |\n| Still image card | Nothing | No, part of the picture | No | 1–2 hours |\n| Printed card | Nothing | Printed on paper | No | Days, plus printing |\n| One-link animated page | The opening and sections, on every visit | Yes, selectable text | Yes, on most designs | About 1 hour |\n\nThe pattern: a clip looks most cinematic, but the date, venue and map sit frozen inside it. One workable pairing: the clip as a teaser, a link for the details.\n\n## Where an animated invitation page fits\n\nSubhSandesh does not make videos. Its pages are animated web invitations that play their own opening on the guest's phone, so the moving part is built in and the wording stays typed and searchable.\n\nFor Rujuta and Ekansh, a sensible first pick is the [Wedding Invitation — Elegant Invite with RSVP](https://subhsandesh.in/wedding-invitation), the simplest of the set, where guests watch carved jharokha shutters part, then scroll through up to five functions, with an RSVP section you can switch on or off. Replies reach you by email and on your dashboard, where they download as a CSV file.\n\nThe [Wedding Invitation ✦ Premium — Every Function, One Link](https://subhsandesh.in/wedding-invitation-premium) opens gold-framed glass doors onto a lake terrace with flamingos, keeps RSVP always on, and holds up to 20 photos. The [Animated Shaadi Card](https://subhsandesh.in/shaadi-card) reveals the couple through a painted window and can also be downloaded as a 1080×1350 PNG image, which is useful for relatives who prefer a picture.\n\nThe [Mughal Garden Wedding Invitation ✦ — Gazebos, Peacocks & Every Function](https://subhsandesh.in/garden-wedding-invitation) lifts a lotus seal and opens a Mughal garden gate onto its illustrated couple, with room for eight functions. On the [Pampas & Peony Wedding Invitation ✦ — Boho Floral, Every Function](https://subhsandesh.in/floral-wedding-invitation), guests open a wax-sealed envelope, and a \"Watch live\" link appears 30 minutes before the main function.\n\nA city reception after the wedding suits the [Luxury Reception Night](https://subhsandesh.in/reception); it caps the schedule at four events and keeps its RSVP form permanently on. On SubhSandesh pages of every type, 48.3% of recorded views were on phones at the September 2026 count; that share is the reason each prompt here asks for a tall 9:16 frame.\n\nYou can pair the invite with a [countdown to the big day](https://subhsandesh.in/blog/romantic-countdown-link-creator-for-upcoming-wedding-day) and a [wedding wish page](https://subhsandesh.in/blog/wedding-wish-page-online) for blessings. After the wedding, a [beige memory wall](https://subhsandesh.in/blog/aesthetic-beige-wedding-memory-wall-builder) gives the photos a home.\n\n## How many seconds should the five shots add up to?\n\nShort enough to watch twice. Five shots of a few seconds each, plus a closing frame held long enough to read, usually lands between 20 and 40 seconds, which is our estimate rather than a measured norm.\n\nAnything longer tends to get skipped in a family group, and the details guests actually need are better typed on a page. Let the clip set the mood and let the link carry the facts.\n\n## When the generated clips go wrong\n\nFaces changing between shots is the most common problem. Keep the couple small in the frame for shots 1, 3 and 4, and spend your retries on shot 2.\n\nIf a clip keeps adding gibberish lettering, move the words to your negative prompt and generate again. If it still fails after several tries, use an illustrated still for that beat; a gentle zoom in the editor hides the switch well.\n\n## Sources\n\n- Google Cloud, \"Video generation prompt guide\" (Veo on Vertex AI), read 1 January 2027: https://cloud.google.com/vertex-ai/generative-ai/docs/video/video-gen-prompt-guide\n- Yang Y, Gui D, Yuan Y, Liang W, Ding H, Hu H, Chen K (2023). GlyphControl: Glyph Conditional Control for Visual Text Generation. NeurIPS 36: https://proceedings.neurips.cc/paper_files/paper/2023/hash/8951bbdcf234132bcce680825e7cb354-Abstract-Conference.html\n- Bar & Bench, \"Centre amends IT Rules to regulate AI-generated content; takedown timelines reduced\", 10 February 2026: https://www.barandbench.com/news/law-policy/centre-amends-it-rules-to-regulate-ai-generated-content-takedown-timelines-reduced\n",
+    "readingTime": 7,
+    "structuredData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "@id": "https://subhsandesh.in/blog/animated-wedding-invitation-video-prompt#post",
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Text-to-video model",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Text-to-video_model",
+              "https://www.wikidata.org/wiki/Q115517227"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Wedding invitation",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Wedding_invitation",
+              "https://www.wikidata.org/wiki/Q1192278"
+            ]
+          }
+        ],
+        "mentions": [
+          {
+            "@type": "Thing",
+            "name": "Prompt engineering",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Prompt_engineering",
+              "https://www.wikidata.org/wiki/Q108941486"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Stable Diffusion",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Stable_Diffusion",
+              "https://www.wikidata.org/wiki/Q113660857"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Information Technology Rules, 2021",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Information_Technology_(Intermediary_Guidelines_and_Digital_Media_Ethics_Code)_Rules,_2021",
+              "https://www.wikidata.org/wiki/Q85769422"
+            ]
+          }
+        ],
+        "citation": [
+          {
+            "@type": "CreativeWork",
+            "name": "Video generation prompt guide (Veo on Vertex AI)",
+            "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/video/video-gen-prompt-guide",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Google Cloud"
+            }
+          },
+          {
+            "@type": "ScholarlyArticle",
+            "name": "Yang Y, Gui D, Yuan Y, Liang W, Ding H, Hu H, Chen K (2023). GlyphControl: Glyph Conditional Control for Visual Text Generation. Advances in Neural Information Processing Systems 36 (NeurIPS 2023)",
+            "url": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/8951bbdcf234132bcce680825e7cb354-Abstract-Conference.html",
+            "datePublished": "2023",
+            "publisher": {
+              "@type": "Organization",
+              "name": "NeurIPS Proceedings"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Centre amends IT Rules to regulate AI-generated content; takedown timelines reduced",
+            "url": "https://www.barandbench.com/news/law-policy/centre-amends-it-rules-to-regulate-ai-generated-content-takedown-timelines-reduced",
+            "datePublished": "2026-02-10",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Bar & Bench"
+            }
+          }
+        ],
+        "isAccessibleForFree": true
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "name": "Five-shot storyboard for an animated wedding invitation video",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Opening reveal"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Bride and groom under the arch"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Haldi, mehendi and dhol montage"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Courtyard mandap at dusk"
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "name": "Empty ivory frame for your text"
+          }
+        ]
+      }
+    ]
+  },
+  "batchMeta": {
+    "keyword": "animated wedding invitation video prompt",
+    "anchorKeyword": "animated wedding invitation video prompt",
+    "angle": "Wins by being the only result that breaks an animated invite into a five-shot storyboard with one copy-ready Indian prompt per shot, grounded in Google's own Veo prompt guide (camera moves, temporal elements, negative-prompt wording), explains with a NeurIPS paper why names must be typed, and compares clip vs image vs printed card vs one-link animated page honestly.",
+    "categorySlug": "big-fat-weddings",
+    "templateUrls": [
+      "https://subhsandesh.in/wedding-invitation",
+      "https://subhsandesh.in/wedding-invitation-premium",
+      "https://subhsandesh.in/shaadi-card",
+      "https://subhsandesh.in/garden-wedding-invitation",
+      "https://subhsandesh.in/floral-wedding-invitation",
+      "https://subhsandesh.in/reception"
+    ],
+    "factsUsed": [
+      "48.3% of shared pages are opened on a phone (27,725 of 57,456 views) — measured 2026-09-24"
+    ],
+    "sources": [
+      {
+        "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/video/video-gen-prompt-guide",
+        "stat": "Read 1 January 2027: prompt elements include subject, action, camera movements (static, pan, tilt, dolly, truck, pedestal, zoom), visual style, and 'Temporal elements affect the flow of time in a video, which you can use to highlight changes even in short clips' (pacing: 'slow-motion', 'fast-paced action', 'time-lapse'; evolution: 'a flower bud slowly unfurling'; rhythm). Audio: 'Clearly specify if you want audio. Use separate sentences in your prompt to describe the audio.' Negative prompts: avoid 'no' or 'don't'; 'Describe what you don't want to see. For example, \"wall, frame\"'."
+      },
+      {
+        "url": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/8951bbdcf234132bcce680825e7cb354-Abstract-Conference.html",
+        "stat": "Abstract read 1 January 2027 (DOI 10.52202/075280-1912): the approach 'leverages additional glyph conditional information to enhance the performance of the off-the-shelf Stable-Diffusion model in generating accurate visual text'; 'GlyphControl outperforms the recent DeepFloyd IF approach in terms of OCR accuracy, CLIP score, and FID'. Peer-reviewed conference; not an Indian or invitation study (labelled in the post). Abstract only.",
+        "publishedDate": "2023"
+      },
+      {
+        "url": "https://www.barandbench.com/news/law-policy/centre-amends-it-rules-to-regulate-ai-generated-content-takedown-timelines-reduced",
+        "stat": "Full article read 1 January 2027 through the publisher's own AMP edition of the same story (barandbench.com/amp/story/...; the canonical page loads its body by script, no user-agent change). By S N Thyagarajan, published 10 Feb 2026: 'The amendments were notified by the Union Ministry of Electronics and Information Technology (MeitY) on February 10, 2026 and will come into force on February 20.' Definition of synthetically generated information: content created or altered 'in a manner that appears real or authentic and is likely to be perceived as indistinguishable from a natural person or real-world event'. 'Intermediaries that enable the creation or dissemination of AI-generated content are now required to ensure that such content is clearly and prominently labelled as synthetically generated.' Post uses only these points, as a news report, with 'not legal advice'.",
+        "publishedDate": "2026-02-10"
+      }
+    ],
+    "serp": {
+      "query": "animated wedding invitation video prompt",
+      "engine": "WebSearch (US index served; plain query)",
+      "date": "2027-01-01",
+      "top10": [
+        "1 dreamina.capcut.com wedding invitation video tool (banned maker)",
+        "2 vidu.com blog AI wedding invitation video (9 Jun 2026)",
+        "3 morphic.com wedding invitation prompts",
+        "4 magichour.ai wedding invitation video prompt",
+        "5 dreamina.capcut.com Indian wedding invitation video maker",
+        "6 dreamina sv locale",
+        "7 dreamina id locale",
+        "8 fiverr gig",
+        "9 adobe.com express animated invitation",
+        "10 filmora animated wedding invitation (content farm, banned)"
+      ],
+      "alsoSeen": [
+        "more CapCut/Dreamina locales",
+        "YouTube tutorials"
+      ],
+      "top5Read": [
+        "dreamina.capcut.com wedding invitation video",
+        "vidu.com blog",
+        "morphic.com prompts",
+        "magichour.ai prompt page",
+        "dreamina Indian wedding invitation video maker"
+      ],
+      "weakResults": "All tool funnels: Vidu warns of face drift and says to check text first but gives no shot plan; Dreamina says short prompts fail yet offers one-paragraph prompts with 'no watermark' phrasing that Google's own guide advises against; Magic Hour's 5-second 720p stop-motion prompt is Western; Morphic lists art-deco and floral prompts without Indian functions; none covers typed text, disclosure or video-vs-link trade-offs."
+    },
+    "auditReport": {
+      "passed": [
+        "The post contains at least one claim none of the top 5 pages make",
+        "The angle statement is honestly answerable: \"wins by being the only post that ___\"",
+        "No section closely mirrors a competitor page's structure or framing",
+        "Direct answer in the first 150 words, before any context-setting",
+        "Every H2 section answerable standalone in 2–3 sentences",
+        "Paragraphs 2–3 sentences throughout",
+        "At least one specific number, date, price or named source per H2 section",
+        "One comparison table with real values, 3–5 rows",
+        "FAQ with 8–12 naturally phrased questions",
+        "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
+        "H2s map to the fan-out sub-queries identified in Phase 2",
+        "Target keyword in H1, metaTitle, slug, and first 100 words",
+        "metaTitle 50–60 characters, exact keyword in the first five words (hard cap 70)",
+        "metaTitle differs from the H1, uses one separator, and carries a differentiator no competitor could claim",
+        "No banned booster in metaTitle (Best, Top, Ultimate, Complete Guide, Everything You Need to Know)",
+        "No year-stamp on an evergreen title; no brand suffix; one keyword only",
+        "metaDescription 150–160 characters (hard cap 170)",
+        "metaDescription leads with the answer, carries the keyword near the start and at least one number, and has no CTA cliché",
+        "excerpt under 300 characters",
+        "Exactly one H1; no skipped heading levels",
+        "1,500–1,800 words in contentMarkdown excluding FAQs, no padding",
+        "Slug short, hyphenated, lowercase, no stop words",
+        "Slug is not already taken in Strapi",
+        "3–6 outbound links, all fetched and verified to contain the cited fact",
+        "Every outbound fact passes the \"would it stay without the link\" test",
+        "Zero competitor links",
+        "Wikipedia links: 0–2, entities only",
+        "Every internal link is a real URL from TEMPLATE_LINKS",
+        "At least 2 sources pass the **subject test** — about siblings / ritual / distance / the language / the platform behaviour, not merely about India or the internet",
+        "At least 1 of those is peer-reviewed or scholarly, and open-access",
+        "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
+        "At most 1 generic context statistic (PIB / TRAI / Census / MEA)",
+        "No source URL appears in more than 2 posts in this batch; no domain in more than 3. **One exception: the date/festival reference** (e.g. a panchang for the festival date and muhurat). Every post in a festival batch may verify the same date — that is a fact-check, not a citation, and it has no cap. It only earns a place in `citation` where the post actually states the time; a post that merely mentions the date keeps it out of `sources` and `citation` entirely.",
+        "Any paywalled citation records that only the abstract was read",
+        "No figure, chart, table or substantial passage reproduced from a source",
+        "Sources list with publication dates, omitted where the source publishes none",
+        "At least one section naming a downside, limit, or case where SubhSandesh loses",
+        "keyTakeaways present, 3–5 bullets, each standalone with a number where possible",
+        "structuredData contains no type the renderer already builds, except an @id-matched enrichment block on <canonicalURL>#post",
+        "The enrichment block carries citation mirroring batchMeta.sources one-to-one, plus about and mentions",
+        "Every sameAs in about/mentions verified against the Wikipedia API with its Wikidata QID paired",
+        "An ItemList is present if the body ranks or numbers things, mirroring the H3s in the same order",
+        "No AggregateRating, Review or HowTo anywhere in structuredData",
+        "article.faqs drives the FAQPage the renderer builds, and matches it exactly",
+        "categorySlug matches a real Strapi category slug",
+        "templateUrls all exist in TEMPLATE_LINKS",
+        "Batch JSON validates against references/article-json-schema.md"
+      ],
+      "failed": [
+        {
+          "item": "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
+          "why": "Structural: facts.md has no video, AI or wedding-template figure. One platform-wide line (48.3% phone views, stated as all page types) supports the 9:16 advice; other lines do not answer this reader. Closes if wedding-page usage is measured."
+        },
+        {
+          "item": "At least one table column uses first-party data",
+          "why": "Structural: the format table uses format properties and estimates; no first-party figure measures video vs link sends. Closes with a measurement of wedding-link shares vs image downloads."
+        },
+        {
+          "item": "2–4 internal links with descriptive anchor text, placed after value is established",
+          "why": "Structural, owner rule: all six row templates (3 mandatory + 3 related) are linked once each, plus 3 blog links, exceeding 2–4 by design."
+        }
+      ],
+      "honestAssessment": "It is the only result with a five-shot Indian storyboard and per-shot prompts on Google's Veo guidance, a sourced reason to type text, and an accurate summary of India's February 2026 IT Rules amendment (now read in full via the publisher's AMP page, not legal advice). CapCut/Dreamina, Adobe and Vidu dominate on authority, and SubhSandesh makes no video, so the post converts the 'send details' half of the intent rather than the 'make a clip' half."
+    },
+    "generatedAt": "2027-01-01T17:47:52.144Z"
+  }
+}

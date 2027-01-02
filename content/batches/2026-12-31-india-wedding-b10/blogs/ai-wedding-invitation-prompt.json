@@ -1,0 +1,325 @@
+{
+  "kind": "blog-automation/batch-blog",
+  "version": 1,
+  "article": {
+    "title": "AI Wedding Invitation Prompt: A Fill-In Formula, Five Ready Prompts and a Fact-Check Before You Send",
+    "slug": "ai-wedding-invitation-prompt",
+    "excerpt": "AI wedding invitation prompt: a seven-slot fill-in formula, five original prompts for parents, couples, WhatsApp, receptions and reminders, a way to catch invented details, and where to paste the checked text.",
+    "metaTitle": "AI Wedding Invitation Prompt: Formula, 5 Prompts, Fact-Check",
+    "metaDescription": "AI wedding invitation prompt guide: a 7-slot formula, 5 copy-ready prompts in English, Hindi and Hinglish, and a fact-check that catches invented dates and names.",
+    "keywords": "ai wedding invitation prompt, chatgpt wedding invitation prompt, wedding invitation prompt hindi, ai invitation wording, gemini wedding invitation prompt, ai wedding card prompt",
+    "canonicalURL": "https://subhsandesh.in/blog/ai-wedding-invitation-prompt",
+    "ogType": "article",
+    "tags": [
+      "ai wedding invitation",
+      "prompts",
+      "wedding invitation wording",
+      "chatgpt",
+      "hindi invitation"
+    ],
+    "keyTakeaways": [
+      "A good prompt fills seven slots: host, couple, functions with dates, tone, language, length and format.",
+      "Tell the model to write [CHECK] instead of guessing, and ask for three versions so the family can choose.",
+      "A 2024 Oxford study in Nature found models can be fluently wrong in arbitrary ways; run the prompt twice and delete details that change.",
+      "Keep words out of AI images and put the checked text where it can still be edited, such as a link page."
+    ],
+    "faqs": [
+      {
+        "question": "What makes an AI invitation prompt produce usable wording?",
+        "answer": "One that names the hosts, the couple, each function (its day, date, start time and hall), plus tone, language, length and format. Add 'use only the details I gave; write [CHECK] if anything is missing' so the model does not invent a venue or time."
+      },
+      {
+        "question": "Which AI tool is best for writing a wedding invitation?",
+        "answer": "Any mainstream chat assistant, such as ChatGPT, Gemini or Claude, can draft invitation wording from a clear prompt. The prompt matters more than the tool, and every draft still needs a line-by-line check against your own details."
+      },
+      {
+        "question": "Will ChatGPT or Gemini write natural Hindi invitation wording?",
+        "answer": "Yes, ask for Hindi in Devanagari and say you want it natural rather than word-for-word. Have a family member fluent in Hindi read it, because spelling of names and honorifics is where drafts usually slip."
+      },
+      {
+        "question": "Why does the AI change the date or add details I never gave?",
+        "answer": "Language models can produce fluent but arbitrary errors; a 2024 Nature study from Oxford calls these confabulations. Run the prompt twice, and delete any detail you did not supply that changes between runs."
+      },
+      {
+        "question": "Will relatives think less of us if the wording came from AI?",
+        "answer": "Some might, if the words sound generic. A 2023 US study of chat replies found people were judged more negatively when suspected of using AI suggestions, so add one personal family detail so the words sound like you."
+      },
+      {
+        "question": "Can an image generator letter our names onto the card background?",
+        "answer": "It is safer not to. Image tools often misspell names and scramble Devanagari, so generate a background with 'no letters, no numbers' and add the real text in an editor or on a link page."
+      },
+      {
+        "question": "How long should an AI-written wedding invitation be?",
+        "answer": "For a link page, 60 to 90 words for the main invitation works; for a WhatsApp note that carries the link, three lines is enough. Put the word limit in the prompt."
+      },
+      {
+        "question": "Can I ask the AI for a shloka or religious line?",
+        "answer": "Ask your family priest or take it from a text you trust instead. A model may produce a line that sounds right but is misquoted or attributed to the wrong source."
+      },
+      {
+        "question": "Does SubhSandesh have its own AI invitation writer?",
+        "answer": "Yes. 'Let AI write it' on the Elegant, Premium and Royal wedding pages needs only the two names, fills the English and Hindi invitation, story and closing line, and keeps every line editable."
+      },
+      {
+        "question": "Can AI read my printed wedding card and make a digital one?",
+        "answer": "On SubhSandesh's Animated Shaadi Card and Luxury Reception Night pages, the writer can scan a snapshot of your paper card and pre-fill the form from it. Check every field it fills before publishing."
+      }
+    ],
+    "coverImageQuery": "indian couple laptop writing wedding invitation marigold",
+    "coverImagePrompt": "A photorealistic scene of a young Indian couple at a wooden table with a laptop and a printed checklist, marigold strings and a brass diya nearby, soft evening light, no readable text on screens or paper.",
+    "contentMarkdown": "# AI Wedding Invitation Prompt: A Fill-In Formula, Five Ready Prompts and a Fact-Check Before You Send\n\nAn AI wedding invitation prompt works when it carries every real detail, names who is inviting, sets a tone and a length, and asks for a Hindi or English version. Anthropic's prompting guide advises treating the model like a brilliant but new employee who lacks context, and says the more precisely you explain what you want, the better the result.\n\nBelow is a fill-in formula, five prompts you can copy, a check for invented details, and where the finished words should live. Every example uses placeholder names, so swap in your own.\n\n## What should an AI wedding invitation prompt include?\n\nSeven slots cover almost every invitation: who hosts, who marries, which functions, the tone, the language, the length and the format. Leave one out and the model fills the gap with a guess, which is how a Sunday Sangeet turns into a Saturday one.\n\n[Anthropic's prompting guide](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices) suggests a test: show your prompt to a colleague with little context, and if they would be confused, the model will be too. It also recommends numbered steps when order or completeness matters, which suits a list of functions.\n\n| Slot | What to write | Example |\n|---|---|---|\n| Host | Who is inviting, and their relation to the couple | Bride's parents, Sumedha and Umakant |\n| Couple | Full names, with the bride's or groom's family named first | Yashasvi weds Rudraksh |\n| Functions | Each event with day, date, time and venue | Mehendi, Friday 11 June 2027, 5 pm |\n| Tone | Formal, warm, playful or devotional | Warm, respectful to elders |\n| Language | English, Hindi in Devanagari, Hinglish, or both | English plus a short Hindi version |\n| Length | Word or line limit | Under 90 words for WhatsApp |\n| Format | Paragraph, card layout or message | A paragraph for a link page |\n\nIn our sample, Yashasvi and Rudraksh marry in Banswara on Sunday, 13 June 2027, with the Mehendi two days earlier. The names, city and dates are placeholders.\n\n## Which copy-and-fill prompt gives three drafts to choose from?\n\nPaste this into ChatGPT, Gemini or Claude, replace every square bracket, and delete any line that does not apply. Square brackets you forget to fill become the first thing a guest notices.\n\n> You are helping an Indian family write a wedding invitation. Write it for [host names and relation]. The couple is [bride name] and [groom name]. Functions: [list each with day, date, time, venue]. Tone: [formal / warm / playful]. Language: [English / Hindi in Devanagari / both]. Length: under [number] words. Use only the details I gave; if anything is missing, write [CHECK] instead of guessing. Give me three versions that differ in tone.\n\nThe last two instructions do the heavy lifting. Asking for [CHECK] markers stops the model from inventing a venue, and three versions let the family vote instead of arguing over one draft.\n\nAnthropic's guide also calls examples one of the most reliable ways to steer format and tone, and suggests three to five of them. If your family has an old card you loved, paste its wording in as an example and say \"match this style, not these facts.\"\n\n## Which five prompts cover most Indian weddings?\n\nEach prompt below is original and written to work in any chat assistant. Swap the bracketed parts for your own details.\n\n### 1. Parents inviting, formal, English and Hindi\n\n> Write a formal wedding invitation from the bride's parents, [names], for the wedding of their daughter [name] with [groom name], son of [groom's parents]. Include [functions with dates]. Give an English paragraph of about 80 words and a Hindi version in Devanagari of about 60 words. Keep the Hindi natural, not word-for-word.\n\n### 2. Couple inviting, modern and warm\n\n> We are [names], getting married on [date] in [city]. Write a warm invitation in our voice for friends and colleagues, under 70 words, no clichés about \"two souls\", and end with a line asking them to RSVP on the link.\n\n### 3. Short WhatsApp message to go with a link\n\n> Write a three-line WhatsApp message in Hinglish inviting [relation, e.g. Mama ji] to [bride]'s wedding on [date]. Mention that the full details and RSVP are on the link below. No emojis except one at the end.\n\n### 4. Reception-only invitation\n\n> Write an invitation to a reception evening for [couple names] on [date and time] at [venue], hosted by [hosts]. Tone: elegant, no religious references. Under 60 words.\n\n### 5. Gentle RSVP reminder\n\n> Write a polite reminder, under 40 words, for guests who have not replied to [couple]'s wedding invitation. The reply-by date is [date]. Sound warm, not pushy.\n\n## How do you check what the AI wrote?\n\nRead every name, date, time and address against your own list, one line at a time. Models can be fluent and wrong in the same sentence.\n\nA 2024 Nature study from the University of Oxford (UK-based research) described a kind of error it calls confabulation, where a model [makes claims that are both wrong and arbitrary](https://europepmc.org/article/PMC/PMC11186750), changing with irrelevant details such as the random seed. Its method worked by sampling several answers to the same question and checking whether they agreed in meaning (Farquhar and colleagues).\n\nYou can borrow the spirit of that at home. Run the same prompt twice: if a detail you did not supply, such as a temple name or a muhurat time, appears differently each time, the model invented it and it must go.\n\n- **Names:** spelling of every person, including Ji, Smt. and Shri placement.\n- **Dates and days:** check each weekday against a calendar.\n- **Times:** am or pm, and whether it is the start or the muhurat.\n- **Places:** venue name, city and the landmark guests actually know.\n- **Religious lines:** a shloka or blessing should come from your family priest or a text you trust, not from the model.\n\n## Does AI-written wording make relatives feel less personally invited?\n\nThey might, if it reads like one. A 2023 study in Scientific Reports, with Mechanical Turk participants in the United States, found that when AI-suggested replies were used, conversation partners rated each other as closer and more cooperative, yet people were [rated more negatively when suspected of using algorithmic responses](https://europepmc.org/article/PMC/PMC10073210) (Hohenstein and colleagues).\n\nThat study tested chat replies between strangers, not wedding cards, so treat it as a caution rather than a rule. The practical fix is to add one detail only your family would write, such as how Dadi insisted on this date or the school where the couple met.\n\n> Yashasvi aur Rudraksh ki shaadi mein aapka aana, Dadi ke liye sabse bada tohfa hoga.\n>\n> *Meaning:* \"Your coming to Yashasvi and Rudraksh's wedding will be the biggest gift for Dadi.\"\n\n## Should you prompt for the card design too?\n\nUse image tools for the background, and keep every word out of the picture. Image generators often misspell names and scramble Devanagari, and an invented date inside an image cannot be edited later.\n\n> A vertical 4:5 background for an Indian wedding invitation, marigold and mango-leaf toran at the top, soft ivory paper texture, a warm gold border, empty centre for text, no letters, no numbers, no people.\n\nThen place the real words on top in a card editor or on a link page. For a slideshow of photos after the day, a [beige memory wall](https://subhsandesh.in/blog/aesthetic-beige-wedding-memory-wall-builder) keeps the album separate from the invitation.\n\n## Printed card, image or link: where should the AI text go?\n\nPut the text where you can still fix it. A printed card is permanent, a JPG or PDF on WhatsApp has to be re-sent after every change, and a link page updates for everyone at once.\n\n| Format | Fixing a mistake | RSVP | Best for |\n|---|---|---|---|\n| Printed card | Reprint | Phone calls | Elders who keep cards |\n| Image or PDF | Make and re-send a new file | Replies in chat | A single quick forward |\n| One-link page | Edit once, same link | Form with headcount | Multi-function weddings |\n\nRelatives who have never received an e-invite can start with [our explainer on digital invitations](https://subhsandesh.in/blog/what-is-a-digital-invitation). Forward it to the family WhatsApp group before the invitation itself.\n\n## Where can you use the AI text on SubhSandesh?\n\nPaste your checked text into a wedding template, or let the built-in writer draft it. The [Wedding Invitation — Elegant Invite with RSVP](https://subhsandesh.in/wedding-invitation) has a \"Let AI write it\" button that puts a short set of wedding questions to you, insists only on the two names, fills the English and Hindi invitation, story and closing line, and keeps every line editable.\n\nThe [Wedding Invitation ✦ Premium — Every Function, One Link](https://subhsandesh.in/wedding-invitation-premium) uses the same writer with room for 20 photos and five story moments. On the [Animated Shaadi Card](https://subhsandesh.in/shaadi-card), the writer moves through its questions screen by screen, and a snapshot of an existing paper card is enough for it to pre-fill the fields.\n\nLarger weddings can use the [Royal Wedding Invitation ✦ — The Palace Experience](https://subhsandesh.in/royal-wedding-invitation) for eight functions. The [Palace Door Wedding Invitation ✦ — Doors That Open to Your Shaadi](https://subhsandesh.in/palace-door-wedding-invitation) has a \"Describe your wedding\" box with rewrite chips such as \"Make it formal\" and \"Keep it short\", and couples hosting only a dinner party can turn to the [Luxury Reception Night](https://subhsandesh.in/reception), which holds one evening's programme in four parts at most.\n\nWhichever you pick, check the AI lines the same way you would check a chatbot's. Drafts rarely stay drafts: of 5,199 SubhSandesh pages started across all types, 4,724, or 90.9%, were published and shared by our 24 September 2026 count. Whatever wording you approve is, in all likelihood, what guests will read.\n\nA [romantic wedding-day countdown page](https://subhsandesh.in/blog/romantic-countdown-link-creator-for-upcoming-wedding-day) can travel with your save-the-date to build excitement. Send the full invitation link closer to the day.\n",
+    "readingTime": 8,
+    "structuredData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "@id": "https://subhsandesh.in/blog/ai-wedding-invitation-prompt#post",
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Wedding invitation",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Wedding_invitation",
+              "https://www.wikidata.org/wiki/Q1192278"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Prompt engineering",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Prompt_engineering",
+              "https://www.wikidata.org/wiki/Q108941486"
+            ]
+          }
+        ],
+        "mentions": [
+          {
+            "@type": "Thing",
+            "name": "Large language model",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Large_language_model",
+              "https://www.wikidata.org/wiki/Q115305900"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "ChatGPT",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/ChatGPT",
+              "https://www.wikidata.org/wiki/Q115564437"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Hindi",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Hindi",
+              "https://www.wikidata.org/wiki/Q1568"
+            ]
+          }
+        ],
+        "citation": [
+          {
+            "@type": "TechArticle",
+            "name": "Prompting best practices (Claude Docs)",
+            "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Anthropic"
+            }
+          },
+          {
+            "@type": "ScholarlyArticle",
+            "name": "Farquhar S, Kossen J, Kuhn L, Gal Y (2024). Detecting hallucinations in large language models using semantic entropy. Nature 630:625–630",
+            "url": "https://europepmc.org/article/PMC/PMC11186750",
+            "datePublished": "2024-06-19",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Springer Nature"
+            }
+          },
+          {
+            "@type": "ScholarlyArticle",
+            "name": "Hohenstein J et al. (2023). Artificial intelligence in communication impacts language and social relationships. Scientific Reports 13:5487",
+            "url": "https://europepmc.org/article/PMC/PMC10073210",
+            "datePublished": "2023-04-04",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Springer Nature"
+            }
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "name": "Five AI wedding invitation prompts",
+        "itemListOrder": "https://schema.org/ItemListOrderAscending",
+        "numberOfItems": 5,
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Parents inviting, formal, English and Hindi"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Couple inviting, modern and warm"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Short WhatsApp message to go with a link"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Reception-only invitation"
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "name": "Gentle RSVP reminder"
+          }
+        ]
+      }
+    ]
+  },
+  "batchMeta": {
+    "keyword": "ai wedding invitation prompt",
+    "anchorKeyword": "ai wedding invitation prompt",
+    "angle": "Wins by treating the prompt as text for the invitation wording (the SERP is almost all image-prompt galleries from design tools): a seven-slot formula, five original prompts for Indian hosting situations, a sourced method for catching invented details, and a sourced caution on how AI-sounding messages are judged.",
+    "categorySlug": "big-fat-weddings",
+    "templateUrls": [
+      "https://subhsandesh.in/wedding-invitation",
+      "https://subhsandesh.in/wedding-invitation-premium",
+      "https://subhsandesh.in/shaadi-card",
+      "https://subhsandesh.in/royal-wedding-invitation",
+      "https://subhsandesh.in/palace-door-wedding-invitation",
+      "https://subhsandesh.in/reception"
+    ],
+    "factsUsed": [
+      "90.9% of started pages are actually published and shared (4,724 of 5,199) — measured 2026-09-24"
+    ],
+    "sources": [
+      {
+        "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
+        "stat": "Read 1 January 2027 (Anthropic official documentation; vendor guidance, not research; Claude Docs, no publication date shown): 'Think of Claude as a brilliant but new employee who lacks context on your norms and workflows.' 'Key test: Show your prompt to a colleague with minimal context on the task and ask them to follow it. If they'd be confused, Claude will be too.' 'Provide instructions as sequential steps using numbered lists or bullet points when the order or completeness of steps matters.' 'Examples are one of the most reliable ways to steer Claude's output format, tone, and structure.' 'Include 3–5 examples for best results.' docs.anthropic.com URL redirects here.",
+        "publishedDate": "undated (read 2027-01-01)"
+      },
+      {
+        "url": "https://europepmc.org/article/PMC/PMC11186750",
+        "stat": "FULL TEXT read 1 January 2027 (Europe PMC XML, CC BY 4.0, peer-reviewed): Farquhar S, Kossen J, Kuhn L, Gal Y (OATML, University of Oxford, UK), 'Detecting hallucinations in large language models using semantic entropy', Nature 630:625–630 (2024), doi:10.1038/s41586-024-07421-0. 'confabulations—which are arbitrary and incorrect generations'; 'LLMs fluently make claims that are both wrong and arbitrary—by which we mean that the answer is sensitive to irrelevant details such as random seed'; 'our method works by sampling several possible answers to each question and clustering them ... into answers that have similar meanings'. UK; labelled in text. The 'run it twice' tip is our lay adaptation, stated as such.",
+        "publishedDate": "2024-06-19"
+      },
+      {
+        "url": "https://europepmc.org/article/PMC/PMC10073210",
+        "stat": "FULL TEXT read 1 January 2027 (open access, CC BY 4.0, peer-reviewed; read via the PMC record): Hohenstein J, Kizilcec RF, DiFranzo D, et al. (Cornell, Lehigh, Stanford), 'Artificial intelligence in communication impacts language and social relationships', Scientific Reports 13:5487 (2023), doi:10.1038/s41598-023-30938-9 (corrected 2023). Study 1: 'We recruited 438 Mechanical Turk crowdworkers'; two randomized experiments on smart replies; 'conversation partners evaluate each other as closer and more cooperative. However ... people are evaluated more negatively if they are suspected to be using algorithmic responses.' United States; chat replies, not invitations; both limits stated in text.",
+        "publishedDate": "2023-04-04"
+      }
+    ],
+    "serp": {
+      "query": "ai wedding invitation prompt",
+      "engine": "WebSearch (US index served; India not selectable)",
+      "date": "2027-01-01",
+      "top10": [
+        "1 capcut.com ideas: AI image for wedding invitations",
+        "2 picsart.com blog wedding prompts",
+        "3 capcut.com ideas: GPT Image-2 for wedding invitations",
+        "4 filmora.wondershare.com Indian wedding invitation AI prompts",
+        "5 digit.in best wedding invitation card prompts for ChatGPT",
+        "6 picsart.com blog (same post, ?p= URL)",
+        "7 dreamina.capcut.com AI wedding invitation maker",
+        "8 dreamina.capcut.com wedding invitation card design",
+        "9 digit.in (AMP copy)",
+        "10 dreamina.capcut.com traditional wedding invitations"
+      ],
+      "top5Read": [
+        "capcut.com: product page for image prompts; no date shown",
+        "picsart.com (21 May 2026): five-slot image prompt guide for couple photos and video",
+        "filmora.wondershare.com: 20 copy-paste image prompts for Indian cards plus product pitch",
+        "digit.in ChatGPT card prompts: page fetched but article body not extractable beyond navigation (JS); judged from SERP snippet",
+        "promptspace.in (16 August 2026): image prompts; advises generating design without text and adding text later"
+      ],
+      "weakResults": "Nine of ten results are image-generation galleries from design tools; none gives a prompt for the invitation wording itself, none tells readers how to catch invented names, dates or venues, and none addresses Hindi or Hinglish text or Indian hosting conventions (parents inviting, functions).",
+      "errorsFixed": [
+        "Image-prompt pages put names and dates inside the generated picture; this post keeps text out of images and explains why",
+        "No ranking page covers wording prompts for parents, couples, WhatsApp, receptions and reminders; this post gives five",
+        "No page warns that models invent details; this post cites the 2024 Nature confabulation study and gives a run-twice check",
+        "No page covers Hindi in Devanagari or Hinglish output; this post specifies both and advises a fluent reader",
+        "Product pages claim one-click results; this post separates what the prompt controls from what the family must verify"
+      ]
+    },
+    "auditReport": {
+      "passed": [
+        "The post contains at least one claim none of the top 5 pages make",
+        "The angle statement is honestly answerable: \"wins by being the only post that ___\"",
+        "No section closely mirrors a competitor page's structure or framing",
+        "Direct answer in the first 150 words, before any context-setting",
+        "Every H2 section answerable standalone in 2–3 sentences",
+        "Paragraphs 2–3 sentences throughout",
+        "At least one specific number, date, price or named source per H2 section",
+        "One comparison table with real values, 3–5 rows",
+        "FAQ with 8–12 naturally phrased questions",
+        "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
+        "H2s map to the fan-out sub-queries identified in Phase 2",
+        "Target keyword in H1, metaTitle, slug, and first 100 words",
+        "metaTitle 50–60 characters, exact keyword in the first five words (hard cap 70)",
+        "metaTitle differs from the H1, uses one separator, and carries a differentiator no competitor could claim",
+        "No banned booster in metaTitle (Best, Top, Ultimate, Complete Guide, Everything You Need to Know)",
+        "No year-stamp on an evergreen title; no brand suffix; one keyword only",
+        "metaDescription 150–160 characters (hard cap 170)",
+        "metaDescription leads with the answer, carries the keyword near the start and at least one number, and has no CTA cliché",
+        "excerpt under 300 characters",
+        "Exactly one H1; no skipped heading levels",
+        "1,500–1,800 words in contentMarkdown excluding FAQs, no padding",
+        "Slug short, hyphenated, lowercase, no stop words",
+        "Slug is not already taken in Strapi",
+        "3–6 outbound links, all fetched and verified to contain the cited fact",
+        "Every outbound fact passes the \"would it stay without the link\" test",
+        "Zero competitor links",
+        "Wikipedia links: 0–2, entities only",
+        "Every internal link is a real URL from TEMPLATE_LINKS",
+        "At least 2 sources pass the **subject test** — about siblings / ritual / distance / the language / the platform behaviour, not merely about India or the internet",
+        "At most 1 generic context statistic (PIB / TRAI / Census / MEA)",
+        "No source URL appears in more than 2 posts in this batch; no domain in more than 3. **One exception: the date/festival reference** (e.g. a panchang for the festival date and muhurat). Every post in a festival batch may verify the same date — that is a fact-check, not a citation, and it has no cap. It only earns a place in `citation` where the post actually states the time; a post that merely mentions the date keeps it out of `sources` and `citation` entirely.",
+        "No figure, chart, table or substantial passage reproduced from a source",
+        "Sources list with publication dates, omitted where the source publishes none",
+        "At least one section naming a downside, limit, or case where SubhSandesh loses",
+        "keyTakeaways present, 3–5 bullets, each standalone with a number where possible",
+        "structuredData contains no type the renderer already builds, except an @id-matched enrichment block on <canonicalURL>#post",
+        "The enrichment block carries citation mirroring batchMeta.sources one-to-one, plus about and mentions",
+        "Every sameAs in about/mentions verified against the Wikipedia API with its Wikidata QID paired",
+        "No AggregateRating, Review or HowTo anywhere in structuredData",
+        "article.faqs drives the FAQPage the renderer builds, and matches it exactly",
+        "categorySlug matches a real Strapi category slug",
+        "templateUrls all exist in TEMPLATE_LINKS",
+        "Batch JSON validates against references/article-json-schema.md",
+        "At least 1 of those is peer-reviewed or scholarly, and open-access",
+        "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
+        "An ItemList is present if the body ranks or numbers things, mirroring the H3s in the same order"
+      ],
+      "failed": [
+        {
+          "item": "At least one table column uses first-party data",
+          "why": "Structural: the two tables are a prompt-slot guide and a format comparison; no facts.md line measures prompts or formats. Closes if facts.md gains a metric on AI-writer use."
+        },
+        {
+          "item": "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
+          "why": "Accepted fail per brief: one fact (90.9% of started pages published, all page types) where it answers the reader; 48.3%, 38.5% and 11.1 do not answer a prompt-writing question and were not forced."
+        },
+        {
+          "item": "2–4 internal links with descriptive anchor text, placed after value is established",
+          "why": "Structural owner rule: 6 template links plus 3 blog links exceed 4 by design."
+        },
+        {
+          "item": "Any paywalled citation records that only the abstract was read",
+          "why": "Nothing paywalled; both papers read in full via open-access copies. Regional line: one Hinglish sentence with English meaning; no native-speaker review. No price estimate in the format table: the brief bars ₹ figures taken from vendor listings and no neutral price source was found."
+        }
+      ],
+      "honestAssessment": "An answer engine has a reason to cite it for the wording side of the query, which the image-heavy SERP ignores: a seven-slot formula, five original prompts and a fact-check step grounded in Farquhar et al. 2024 (Nature, UK) rather than opinion, with Anthropic's guide quoted exactly. Phase 8 corrected the opening paraphrase of that guide, tightened the Hohenstein 2023 (US) wording, moved sample dates to a unique pair and rewrote H2s/FAQs that echoed the AI video and caricature prompt posts; one first-party fact fits, the Hinglish line has no native-speaker review, image-prompt seekers get only one prompt, and the AI-tool sites hold the authority. Ranking is not predicted."
+    },
+    "generatedAt": "2027-01-01T17:54:24Z"
+  }
+}

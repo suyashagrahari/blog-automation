@@ -1,0 +1,310 @@
+{
+  "kind": "blog-automation/batch-blog",
+  "version": 1,
+  "article": {
+    "title": "Marriage Invitation Video Prompt for Gemini: Shot-by-Shot Prompts Built Around What Gemini Can Make",
+    "slug": "marriage-invitation-video-prompt-gemini",
+    "excerpt": "Original Gemini prompts for a marriage invitation video, one per function, built around Google's January 2027 documentation: 3–15 second clips, a single-shot instruction, English-only evaluation, limits on uploading faces, and why the date and venue belong on a typed card and a link.",
+    "metaTitle": "Marriage Invitation Video Prompt for Gemini, Shot by Shot",
+    "metaDescription": "A marriage invitation video prompt for Gemini should cover one 3–15 second scene: setting, camera, light, sound and 'no text'. Prompts for Haldi to Pheras.",
+    "keywords": "marriage invitation video prompt for gemini, gemini wedding invitation video prompt, ai wedding invitation video prompt, gemini omni wedding video, haldi mehendi sangeet video prompt",
+    "canonicalURL": "https://subhsandesh.in/blog/marriage-invitation-video-prompt-gemini",
+    "ogType": "article",
+    "tags": [
+      "wedding",
+      "invitations",
+      "ai",
+      "video",
+      "gemini"
+    ],
+    "keyTakeaways": [
+      "Google's Gemini Omni Flash documentation (read 1 January 2027) gives clips of 3 to 15 seconds, 10 by default, extendable to 30 seconds in total.",
+      "Write one scene per prompt in six parts: scene, subject, camera, light and colour, sound, and exclusions such as 'no text, no faces'.",
+      "Add 'single continuous shot, no scene cuts', because Google says the model otherwise tries to make a few different shots.",
+      "Only English prompts are fully evaluated, so keep Hindi names and dates out of the AI clip and type them on a closing card and the invitation link.",
+      "A 2026 experiment with 720 TikTok users aged 18–24 (China-based researchers) found AI labels lowered content trust: let AI clips carry mood, not facts."
+    ],
+    "faqs": [
+      {
+        "question": "Can Gemini make a wedding invitation video?",
+        "answer": "It can make short clips. Google's developer documentation for Gemini Omni Flash gives 3 to 15 seconds per clip, extendable to 30 seconds, so a full invitation means joining several clips."
+      },
+      {
+        "question": "Can every Gemini account make videos?",
+        "answer": "Not necessarily. Google's Gemini Omni page, read on 1 January 2027, asks some visitors to upgrade their plan for access, so check your own account before planning around it."
+      },
+      {
+        "question": "What should a Gemini video prompt for a wedding include?",
+        "answer": "Scene, subject, one camera movement, light and colour, sound, and what must not appear. Keep it to one scene and add 'single continuous shot' so the clip does not cut around."
+      },
+      {
+        "question": "Can I write the prompt in Hindi?",
+        "answer": "You can try, but Google says only English is fully supported and other languages have not been evaluated. Writing the prompt in English and adding Hindi wording later is more predictable."
+      },
+      {
+        "question": "Can Gemini put our names and wedding date on the video?",
+        "answer": "Google says prompted text can render correctly, but check every frame, especially for Devanagari or numbers. Many couples prompt 'no text' and type names and dates in an editor."
+      },
+      {
+        "question": "Can I upload our photos so we appear in the video?",
+        "answer": "Not always. Google's documentation says uploading images of certain recognisable people is not supported, and images with minors are blocked in the EEA, Switzerland and the UK."
+      },
+      {
+        "question": "How many Gemini clips make one invitation film?",
+        "answer": "Four or five clips of about 10 seconds make a 40 to 50 second film, long enough for mood and a typed closing card with the date and venue."
+      },
+      {
+        "question": "Is there a watermark on Gemini videos?",
+        "answer": "Google says every generated clip carries an invisible SynthID watermark that software can detect. It does not show on screen."
+      },
+      {
+        "question": "Does an AI label make viewers trust a video less?",
+        "answer": "In one 2026 experiment with 720 young TikTok users, yes: the label lowered content trust even as it raised curiosity. Keep the facts on a typed card or link so nobody doubts the date."
+      },
+      {
+        "question": "Where do I send guests for the full details?",
+        "answer": "To an invitation link that holds every function, the map and RSVP. Your finished film can sit on that page too, added as a YouTube link."
+      }
+    ],
+    "coverImageQuery": "marigold doorway indian wedding cinematic",
+    "coverImagePrompt": "A cinematic still of a carved wooden doorway hung with a fresh marigold toran at dawn, petals drifting in warm saffron light, a brass diya glowing on the threshold. Shallow depth of field, film-like grain, clean negative space at the top for a title. 16:9. No people and no text except a small subtle \"subhsandesh.in\" watermark bottom-right.",
+    "contentMarkdown": "# Marriage Invitation Video Prompt for Gemini: Shot-by-Shot Prompts Built Around What Gemini Can Make\n\nA marriage invitation video prompt for Gemini works best as one scene per prompt: setting, camera move, light, sound, and what must not appear. Google's Gemini Omni Flash documentation, read on 1 January 2027, says each clip runs 3 to 15 seconds (10 by default) and that only English prompts are fully evaluated.\n\nBelow are a six-part prompt formula, original prompts for each function, and the honest limits: faces, text on screen, and trust. The sample couple is Anvita and Shlok, marrying in Muzaffarpur on Friday, 18 June 2027, a date chosen only for illustration.\n\n## What can Gemini's video tool make as of January 2027?\n\nShort clips, not a finished invitation. Google's [Gemini Omni page](https://gemini.google/overview/video-generation/?hl=en) describes making and editing videos by conversation, and it asks some visitors to upgrade their Google plan before they get access. Check what your own account shows before you plan an evening around it.\n\nThe developer notes for the model behind it, [Gemini Omni Flash](https://ai.google.dev/gemini-api/docs/omni), list the working limits. Clips run 3 to 15 seconds, can be extended up to 30 seconds in total, can be set to portrait 9:16, and can use up to 6 reference images to keep a character consistent. On 1 January 2027 that page named the model Gemini Omni 1.2 Flash and marked the 1.1 version deprecated, so guides written for an earlier Google video model may not match what you see.\n\nTwo caveats before you write a word. Those figures come from the developer documentation, and the controls inside the Gemini app may differ; every generated clip also carries an invisible SynthID watermark that software can detect.\n\n## How should a Gemini wedding video prompt be built?\n\nWrite six short parts in one paragraph: scene, subject, camera, light and colour, sound, and exclusions. Google's guide says prompts should carry \"scene description, camera movement, lighting and mood\", and that negatives go inside the prompt itself, as in \"Do not do X\".\n\n| Prompt part | What to write | Sample wording | Why it matters |\n|---|---|---|---|\n| Scene | Place and time of day | \"A courtyard strung with marigold garlands at dusk\" | Sets the look before anything moves |\n| Subject | Objects or anonymous figures, not real faces | \"A bride's hands, henna-patterned, holding a brass diya\" | Uploads of some recognisable people are refused |\n| Camera | One movement only | \"Slow push-in, single continuous shot, no scene cuts\" | By default the model cuts between a few shots |\n| Light and colour | Two or three colours | \"Warm saffron light, deep red and gold\" | Keeps four clips looking like one film |\n| Sound | Music style, no lyrics | \"Soft shehnai, no dialogue\" | The model generates its own audio |\n| Exclusions | What must not appear | \"No text, no logos, no people's faces\" | Stops garbled writing and stray figures |\n\nThe \"single continuous shot\" line matters more than it looks. Google's prompt guide notes that the model \"will try to create a video with a few different shots\" unless told otherwise, which can turn a calm haldi scene into a jumpy montage.\n\n## Which prompts work for each wedding function?\n\nUse one prompt per function and keep the same colours and music style across all of them. These prompts are written for this guide and are in English, because that is the language Google says is fully supported.\n\n**Opening card (about 8 seconds):**\n\n> A carved wooden doorway hung with a fresh marigold toran at dawn, petals drifting down, slow push-in toward the closed doors, single continuous shot, warm saffron and cream light, soft shehnai, no dialogue, no text, no people.\n\n**Haldi (about 10 seconds):**\n\n> A brass urli filled with bright turmeric paste on a low wooden stool, yellow marigold petals scattered around it, morning sunlight through a window, gentle overhead tilt, single continuous shot, cheerful dholak rhythm, no dialogue, no text, no faces.\n\n**Mehendi (about 10 seconds):**\n\n> Close-up of two hands with fresh, intricate henna patterns resting on a green silk cushion, a henna cone beside them, soft afternoon light, slow sideways glide, single continuous shot, light folk melody, no dialogue, no text, faces out of frame.\n\n**Sangeet (about 10 seconds):**\n\n> A dholak and a pair of ghungroo on a rug under strings of warm fairy lights at night, confetti settling, slow orbit around the drum, single continuous shot, upbeat dholak and clapping, no dialogue, no text, no people.\n\n**Pheras (about 10 seconds):**\n\n> A mandap draped in red and gold fabric with a small sacred fire in a brass havan kund at its centre, smoke curling upward, evening light, slow push-in toward the flame, single continuous shot, calm instrumental, no dialogue, no text, no people.\n\nPlanning a nikah, Anand Karaj or church wedding instead? Keep the six-part structure and change only the ritual objects. Ask an elder which objects are appropriate to show; a prompt cannot know your family's practice.\n\n## Should names and the date appear inside the Gemini clip?\n\nUsually not. Google says Omni can render prompted text \"correct and readable\", but it also says languages other than English \"have not been evaluated\", so Devanagari names, Hindi dates and even numbers deserve a frame-by-frame check.\n\nThe safer route is to prompt \"no text\" and add the wording yourself in any phone editor. If you do want English text in the clip, quote it exactly and ask for one word at a time, for example: \"The words 'Anvita', 'and', 'Shlok' appear one at a time, each for one second.\" Then watch every frame, because a single wrong letter in a name is worse than no name.\n\nThe date and venue belong somewhere a guest can check and copy. Put them on a closing card you type yourself, and on the invitation link.\n\n## Can you upload your own photos to make the couple appear?\n\nSometimes, but do not count on it. Google's documentation says \"uploading and editing images containing certain recognizable people is not supported\", and images with minors are blocked for users in the European Economic Area, Switzerland and the UK, which affects relatives abroad who try to help.\n\nEven where an upload works, ask the people in the photo first. An AI version of your nani dancing at the sangeet may delight her, or it may not; a silhouette or a pair of hennaed hands avoids the question.\n\n## Will guests trust an invitation made with AI?\n\nSome will trust it a little less. An online experiment with 720 TikTok users aged 18–24, run by researchers in China and published in 2026, found that an AI-content label [raised perceived risk and lowered trust in the content](https://europepmc.org/article/PMC/PMC13405702), even while it made people curious.\n\nThat study was about short videos in a feed, not wedding invitations, and it was not done in India. The practical reading is simple: let the AI clips carry the mood, and let plain, typed details carry the facts.\n\n## How do you turn the clips into one invitation?\n\nJoin four or five clips of about 10 seconds each into a 40–50 second film, add a typed closing card with the date and venue, and upload it to YouTube. Then place that YouTube link inside an invitation page so the film sits next to the timings, map and RSVP.\n\nSubhSandesh does not generate videos, but each of its wedding pages has a slot for a pre-wedding film from YouTube. Inside the [Wedding Invitation — Elegant Invite with RSVP](https://subhsandesh.in/wedding-invitation), your film plays just before the photo gallery; the page holds up to 5 functions and sends every RSVP to your inbox and a guest dashboard. The [Wedding Invitation ✦ Premium — Every Function, One Link](https://subhsandesh.in/wedding-invitation-premium) gives a choice of four ornaments (Ganesha, Lotus, Rings or none), which helps when your AI clips are not tied to one faith.\n\nFor a longer celebration, the [Royal Wedding Invitation ✦ — The Palace Experience](https://subhsandesh.in/royal-wedding-invitation) fits 8 functions and 40 photos, and the [Palace Door Wedding Invitation ✦ — Doors That Open to Your Shaadi](https://subhsandesh.in/palace-door-wedding-invitation) lets guests save a picture card of the events. To echo your clip colours, the [Animated Shaadi Card](https://subhsandesh.in/shaadi-card) comes in Marigold, Haldi, Rani and Mehendi palettes, and the [Luxury Reception Night](https://subhsandesh.in/reception) suits a film made only for the evening party, with room for 4 events.\n\nYou cannot upload an MP3 to any of the six, so keep Gemini's generated audio inside the film itself. Switch the page's own music off if the two would clash.\n\n## Where Gemini is the wrong tool\n\nIf you only need guests to know when and where, skip the video. A link with the functions, a map button and RSVP reaches a 70-year-old relative faster than a 45-second film that must buffer first.\n\nGemini is also the wrong choice when you need the couple's real faces, exact Hindi text, or four clips that look identical in style, since each generation varies. For ideas on what else a digital invitation can hold, read [what a digital invitation is](https://subhsandesh.in/blog/what-is-a-digital-invitation); for collecting wishes after the wedding, this [beige memory wall](https://subhsandesh.in/blog/aesthetic-beige-wedding-memory-wall-builder) is a gentle option.\n",
+    "readingTime": 7,
+    "structuredData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "@id": "https://subhsandesh.in/blog/marriage-invitation-video-prompt-gemini#post",
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Wedding invitation",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Wedding_invitation",
+              "https://www.wikidata.org/wiki/Q1192278"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Google Gemini",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Google_Gemini",
+              "https://www.wikidata.org/wiki/Q116698014"
+            ]
+          }
+        ],
+        "mentions": [
+          {
+            "@type": "Thing",
+            "name": "Text-to-video model",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Text-to-video_model",
+              "https://www.wikidata.org/wiki/Q115517227"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Prompt engineering",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Prompt_engineering",
+              "https://www.wikidata.org/wiki/Q108941486"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Hindu wedding",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Hindu_wedding",
+              "https://www.wikidata.org/wiki/Q945237"
+            ]
+          }
+        ],
+        "citation": [
+          {
+            "@type": "CreativeWork",
+            "name": "Gemini Omni: Create & edit videos as easy as having a conversation (Google)",
+            "url": "https://gemini.google/overview/video-generation/?hl=en",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Google"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Generate and edit videos with Gemini Omni Flash, Google AI for Developers",
+            "url": "https://ai.google.dev/gemini-api/docs/omni",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Google"
+            }
+          },
+          {
+            "@type": "ScholarlyArticle",
+            "name": "AI-Generated Content Disclosure and Prolonged Short-Video Engagement: A Heuristic-Systematic Risk-Trust Model Among Late-Adolescent and Emerging-Adult TikTok Users. Behavioral Sciences (2026)",
+            "url": "https://europepmc.org/article/PMC/PMC13405702",
+            "datePublished": "2026-07",
+            "publisher": {
+              "@type": "Organization",
+              "name": "MDPI"
+            }
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "name": "Gemini prompts by wedding function",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Opening card"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Haldi"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Mehendi"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Sangeet"
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "name": "Pheras"
+          }
+        ]
+      }
+    ]
+  },
+  "batchMeta": {
+    "keyword": "marriage invitation video prompt for gemini",
+    "anchorKeyword": "marriage invitation video prompt for gemini",
+    "angle": "Wins by being the only post that writes Gemini wedding-video prompts around Google's own January 2027 documentation (3–15 second clips, single-shot instruction, English-only evaluation, face-upload limits) and says where the date and venue should live instead.",
+    "categorySlug": "big-fat-weddings",
+    "templateUrls": [
+      "https://subhsandesh.in/wedding-invitation",
+      "https://subhsandesh.in/wedding-invitation-premium",
+      "https://subhsandesh.in/shaadi-card",
+      "https://subhsandesh.in/royal-wedding-invitation",
+      "https://subhsandesh.in/palace-door-wedding-invitation",
+      "https://subhsandesh.in/reception"
+    ],
+    "factsUsed": [],
+    "sources": [
+      {
+        "url": "https://gemini.google/overview/video-generation/?hl=en",
+        "stat": "Read 1 January 2027: 'Gemini Omni makes creating videos as easy as having a conversation.' the page asks visitors on lower plans to 'Upgrade to unlock access to Gemini Omni and more.' No publication date shown."
+      },
+      {
+        "url": "https://ai.google.dev/gemini-api/docs/omni",
+        "stat": "Read 1 January 2027: duration 'any whole second from 3 to 15 seconds … defaults to 10 seconds'; extension 'up to a total length of 30 seconds'; 9:16 portrait aspect ratio; 'up to 6 reference images'; 'All generated videos include SynthID watermarking'; 'English (EN) is fully supported, but other languages have not been evaluated'; 'Uploading and editing images containing certain recognizable people is not supported'; minors not supported in EEA, Switzerland, UK; 'By default Omni Flash will try to create a video with a few different shots'; prompted text 'correct and readable'. Model named 'Gemini Omni 1.2 Flash (gemini-omni-1.2-flash)'; 'gemini-omni-1.1-flash' marked deprecated. (Phase 8: an earlier Veo 3.1 shutdown claim was cut because it came from an uncited page.) No prices quoted."
+      },
+      {
+        "url": "https://europepmc.org/article/PMC/PMC13405702",
+        "stat": "Full text read 1 January 2027 (DOAJ-listed journal). 'An online between-subjects experiment was conducted with 720 valid participants aged 18–24'; 'disclosure increased perceived risk and reduced content trust'; disclosure also raised prolonged watching intention as a curiosity cue. TikTok users recruited online by researchers in China; labelled as outside India and not about invitations.",
+        "publishedDate": "2026-07"
+      }
+    ],
+    "serp": {
+      "query": "marriage invitation video prompt for gemini",
+      "engine": "WebSearch tool (US/non-Indian index, noted)",
+      "date": "2027-01-01",
+      "top10": [
+        "filmora.wondershare.com ai-prompt indian-wedding-prompts",
+        "entri.app gemini-prompts-for-marriage-image-generation",
+        "dreamina.capcut.com/ja-jp indian-wedding-invitation-video-maker",
+        "dreamina.capcut.com/ko-kr same",
+        "promptsrush.com indian-wedding-save-the-date-poster",
+        "fluxnote.io how-to-make-ai-video-wedding-invitation",
+        "media.io gemini-ai-wedding-invitation-card-prompts",
+        "dreamina.capcut.com indian-wedding-invitation-video-maker",
+        "dreamina.capcut.com/zh-tw same",
+        "dreamina.capcut.com/ro-ro same"
+      ],
+      "top5Read": [
+        "filmora.wondershare.com ai-prompt",
+        "entri.app",
+        "dreamina.capcut.com (English)",
+        "fluxnote.io",
+        "media.io"
+      ],
+      "weakResults": "Six of ten are one Dreamina page in different locales; the Gemini pages are about still images.",
+      "errorsFixed": "No page describes Gemini's actual video limits; image prompts passed off as video prompts; stale sample date and US pricing frame in FluxNote; 'ready-to-print' in a video guide; no face-upload, text-rendering or trust caveats; no per-function shot prompts."
+    },
+    "auditReport": {
+      "passed": [
+        "The post contains at least one claim none of the top 5 pages make",
+        "The angle statement is honestly answerable: \"wins by being the only post that ___\"",
+        "No section closely mirrors a competitor page's structure or framing",
+        "Direct answer in the first 150 words, before any context-setting",
+        "Every H2 section answerable standalone in 2–3 sentences",
+        "Paragraphs 2–3 sentences throughout",
+        "At least one specific number, date, price or named source per H2 section",
+        "One comparison table with real values, 3–5 rows",
+        "FAQ with 8–12 naturally phrased questions",
+        "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
+        "H2s map to the fan-out sub-queries identified in Phase 2",
+        "Target keyword in H1, metaTitle, slug, and first 100 words",
+        "metaTitle 50–60 characters, exact keyword in the first five words (hard cap 70)",
+        "metaTitle differs from the H1, uses one separator, and carries a differentiator no competitor could claim",
+        "No banned booster in metaTitle (Best, Top, Ultimate, Complete Guide, Everything You Need to Know)",
+        "No year-stamp on an evergreen title; no brand suffix; one keyword only",
+        "metaDescription 150–160 characters (hard cap 170)",
+        "metaDescription leads with the answer, carries the keyword near the start and at least one number, and has no CTA cliché",
+        "excerpt under 300 characters",
+        "Exactly one H1; no skipped heading levels",
+        "1,500–1,800 words in contentMarkdown excluding FAQs, no padding",
+        "Slug short, hyphenated, lowercase, no stop words",
+        "Slug is not already taken in Strapi",
+        "3–6 outbound links, all fetched and verified to contain the cited fact",
+        "Every outbound fact passes the \"would it stay without the link\" test",
+        "Zero competitor links",
+        "Wikipedia links: 0–2, entities only",
+        "Every internal link is a real URL from TEMPLATE_LINKS",
+        "At least 2 sources pass the **subject test** — about siblings / ritual / distance / the language / the platform behaviour, not merely about India or the internet",
+        "At least 1 of those is peer-reviewed or scholarly, and open-access",
+        "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
+        "At most 1 generic context statistic (PIB / TRAI / Census / MEA)",
+        "No source URL appears in more than 2 posts in this batch; no domain in more than 3. **One exception: the date/festival reference** (e.g. a panchang for the festival date and muhurat). Every post in a festival batch may verify the same date — that is a fact-check, not a citation, and it has no cap. It only earns a place in `citation` where the post actually states the time; a post that merely mentions the date keeps it out of `sources` and `citation` entirely.",
+        "Any paywalled citation records that only the abstract was read",
+        "No figure, chart, table or substantial passage reproduced from a source",
+        "Sources list with publication dates, omitted where the source publishes none",
+        "At least one section naming a downside, limit, or case where SubhSandesh loses",
+        "keyTakeaways present, 3–5 bullets, each standalone with a number where possible",
+        "structuredData contains no type the renderer already builds, except an @id-matched enrichment block on <canonicalURL>#post",
+        "The enrichment block carries citation mirroring batchMeta.sources one-to-one, plus about and mentions",
+        "Every sameAs in about/mentions verified against the Wikipedia API with its Wikidata QID paired",
+        "An ItemList is present if the body ranks or numbers things, mirroring the H3s in the same order",
+        "No AggregateRating, Review or HowTo anywhere in structuredData",
+        "article.faqs drives the FAQPage the renderer builds, and matches it exactly",
+        "categorySlug matches a real Strapi category slug",
+        "templateUrls all exist in TEMPLATE_LINKS",
+        "Batch JSON validates against references/article-json-schema.md"
+      ],
+      "failed": [
+        {
+          "item": "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
+          "why": "Structural: facts.md has no line on video, AI tools or wedding pages; none of the platform-wide figures answers a prompt-writing reader, so none is forced in. Closes when film-slot or wedding-page usage is measured."
+        },
+        {
+          "item": "At least one table column uses first-party data",
+          "why": "Structural: the table is a prompt formula drawn from Google's documentation; no first-party figure measures prompts or AI video. Closes with a measurement of film embeds on wedding pages."
+        },
+        {
+          "item": "2–4 internal links with descriptive anchor text, placed after value is established",
+          "why": "Structural, owner rule: all six related wedding templates are linked (3 mandatory + 3 related) plus 2 blog links, exceeding 2–4 by design."
+        }
+      ],
+      "honestAssessment": "The SERP offers image-prompt lists and vendor pages; this is the only result that builds wedding-video prompts around Google's own January 2027 limits and explains what to keep out of the AI clip. Its facts depend on fast-changing Google documentation that will date within months, it has no first-party data, and its one study is not Indian, so it needs a refresh whenever Gemini's video model changes."
+    },
+    "generatedAt": "2027-01-01T17:05:00.848Z"
+  }
+}

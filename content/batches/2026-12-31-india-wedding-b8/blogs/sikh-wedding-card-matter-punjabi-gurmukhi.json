@@ -1,0 +1,310 @@
+{
+  "kind": "blog-automation/batch-blog",
+  "version": 1,
+  "article": {
+    "title": "Sikh Wedding Card Matter in Punjabi Gurmukhi: A Fill-In Card, Checked Terms and a No-Dowry Line From Gurbani",
+    "slug": "sikh-wedding-card-matter-punjabi-gurmukhi",
+    "excerpt": "Sikh wedding card matter in Punjabi Gurmukhi: the five standard blocks with checked Gurmukhi terms, a fill-in card with transliteration and meaning, function names, a Gurbani no-dowry line from Ang 79, and typing pitfalls.",
+    "metaTitle": "Sikh Wedding Card Matter in Punjabi Gurmukhi: Fill-In Card",
+    "metaDescription": "Sikh wedding card matter in Punjabi Gurmukhi: ੴ, the Fateh, ਸੱਦਾ ਪੱਤਰ and ਅਨੰਦ ਕਾਰਜ blocks, a fill-in card with meanings, and the Ang 79 no-dowry line.",
+    "keywords": "sikh wedding card matter in punjabi gurmukhi, punjabi wedding card matter, gurmukhi wedding card text, anand karaj card matter punjabi, sikh shadi card matter",
+    "canonicalURL": "https://subhsandesh.in/blog/sikh-wedding-card-matter-punjabi-gurmukhi",
+    "ogType": "article",
+    "tags": [
+      "sikh wedding",
+      "gurmukhi",
+      "punjabi",
+      "wedding card matter",
+      "anand karaj"
+    ],
+    "keyTakeaways": [
+      "Gurmukhi card matter runs in 5 blocks: ੴ, the Fateh, the ਸੱਦਾ ਪੱਤਰ (invitation), the ਅਨੰਦ ਕਾਰਜ details and the ਲੰਗਰ line.",
+      "ੴ is one Unicode character, U+0A74 'GURMUKHI EK ONKAR'; type it, never assemble it or paste an image.",
+      "Ang 79 gives a Gurbani line asking for the Lord's Name as the only dowry, and the Dowry Prohibition Act, 1961 sets at least five years' imprisonment for giving or taking dowry.",
+      "Gurmukhi is the script of Punjabi in India, where Punjabi is one of the 22 Scheduled Languages (Hussain, 2020).",
+      "The Anand Karaj template's Punjabi box holds 700 characters, so trim printed-card matter to the key sentences."
+    ],
+    "faqs": [
+      {
+        "question": "How do I start a Sikh wedding card in Gurmukhi?",
+        "answer": "With ੴ at the top, then the Fateh, ਵਾਹਿਗੁਰੂ ਜੀ ਕਾ ਖ਼ਾਲਸਾ · ਵਾਹਿਗੁਰੂ ਜੀ ਕੀ ਫ਼ਤਹਿ, and a Gurbani line copied exactly with its Ang number."
+      },
+      {
+        "question": "What is 'ਸੱਦਾ ਪੱਤਰ' on a Punjabi card?",
+        "answer": "Sadda pattar means letter of invitation. It is the heading the Anand Karaj template shows over the invitation card in Punjabi mode, and a common title on printed cards."
+      },
+      {
+        "question": "How do I write 'Anand Karaj' in Gurmukhi?",
+        "answer": "ਅਨੰਦ ਕਾਰਜ. Check the tippi (ੰ) over the first word; without it the spelling is wrong."
+      },
+      {
+        "question": "Is there a Gurbani line about not taking dowry?",
+        "answer": "Yes. Ang 79 carries 'ਹਰਿ ਪ੍ਰਭ ਮੇਰੇ ਬਾਬੁਲਾ ਹਰਿ ਦੇਵਹੁ ਦਾਨੁ ਮੈ ਦਾਜੋ ॥੪॥', translated 'O my father, please give me the Name of the Lord God as my wedding gift and dowry.'"
+      },
+      {
+        "question": "Is giving dowry illegal in India?",
+        "answer": "Yes. Section 3(1) of the Dowry Prohibition Act, 1961 provides imprisonment \"which shall not be less than five years\" and a fine \"which shall not be less than fifteen thousand rupees or the amount of the value of such dowry, whichever is more\", though the court may record special reasons for a shorter term. General information only, not legal advice."
+      },
+      {
+        "question": "Why does Ik Onkar show as a box on my computer?",
+        "answer": "The font you chose has no Gurmukhi support. ੴ is a single Unicode character, U+0A74; switch to a Gurmukhi-capable font instead of pasting an image."
+      },
+      {
+        "question": "Should I write the card in Gurmukhi or Shahmukhi?",
+        "answer": "Gurmukhi is the script for Punjabi in India; Shahmukhi, based on the Perso-Arabic script, is mainly used in Pakistan's Punjab. Use Gurmukhi with English, and a separate Shahmukhi version only for relatives who read that script."
+      },
+      {
+        "question": "How long can my Punjabi text be on the Sikh template?",
+        "answer": "Its optional Punjabi field is capped at 700 characters, so trim a full printed card's matter to the key sentences and let the function cards carry the details."
+      },
+      {
+        "question": "Will the template convert my English names into Gurmukhi?",
+        "answer": "No. Just the template's own labels change script. Type names, venues and function titles in Gurmukhi yourself if you want them in Punjabi."
+      },
+      {
+        "question": "Who should proofread Gurmukhi card matter?",
+        "answer": "A fluent Punjabi reader, ideally an elder or your gurdwara's granthi. Check every addak, tippi and vowel sign before printing or publishing."
+      }
+    ],
+    "coverImageQuery": "punjabi gurmukhi wedding invitation card",
+    "coverImagePrompt": "A photorealistic flat lay of a cream Sikh wedding card with a large gold ੴ and neat lines of Gurmukhi script, a phulkari-edged envelope, a pair of reading glasses and a red pen resting on a proof sheet, and a phone showing the same card as a web page. Soft daylight, no people.",
+    "contentMarkdown": "# Sikh Wedding Card Matter in Punjabi Gurmukhi: A Fill-In Card, Checked Terms and a No-Dowry Line From Gurbani\n\nSikh wedding card matter in Punjabi Gurmukhi usually opens with ੴ, the Fateh and a Gurbani line with its Ang, then names the hosts, the ਅਨੰਦ ਕਾਰਜ at the ਗੁਰਦੁਆਰਾ, and each function. Even the opening symbol is standardised: Unicode encodes ੴ as its own character, U+0A74, named \"GURMUKHI EK ONKAR\".\n\nSet the matter for a phone as carefully as for the printer. Handsets produced 48.3% of all views of SubhSandesh's shared pages in our most recent tally, dated 24 September 2026, and Gurmukhi vowel signs blur first on a small screen. Below: the standard blocks, a fill-in card, function names, a Gurbani line against dowry, typing pitfalls and the digital version.\n\n## What are the standard blocks of Gurmukhi card matter?\n\nFive blocks carry almost every Sikh card, each with a fixed Gurmukhi term. The table gives each term in Gurmukhi, in transliteration and in English, so a relative who reads only one script can still check it.\n\n| Block | Gurmukhi | Transliteration | Meaning |\n|---|---|---|---|\n| Invocation | ੴ | Ik Onkar | \"God is One\", the annotation in the Unicode chart |\n| Greeting | ਵਾਹਿਗੁਰੂ ਜੀ ਕਾ ਖ਼ਾਲਸਾ · ਵਾਹਿਗੁਰੂ ਜੀ ਕੀ ਫ਼ਤਹਿ | Waheguru Ji Ka Khalsa, Waheguru Ji Ki Fateh | The Sikh greeting |\n| Card title | ਸੱਦਾ ਪੱਤਰ | Sadda Pattar | Letter of invitation |\n| Ceremony | ਅਨੰਦ ਕਾਰਜ | Anand Karaj | The Sikh marriage ceremony |\n| Meal | ਲੰਗਰ | Langar | The shared meal after the ceremony |\n\nThese are standard terms, which is why they can safely appear in Gurmukhi here. Full sentences follow below in transliteration with meanings, because a whole paragraph of Gurmukhi should be set and proofread by a fluent Punjabi reader, not copied from a blog.\n\n## Is there a fill-in Gurmukhi card you can copy?\n\nKeep the fixed terms in Gurmukhi and let a Punjabi reader set your sentences. This original skeleton marks every blank in square brackets.\n\n> ੴ\n> ਵਾਹਿਗੁਰੂ ਜੀ ਕਾ ਖ਼ਾਲਸਾ · ਵਾਹਿਗੁਰੂ ਜੀ ਕੀ ਫ਼ਤਹਿ\n> [Gurbani line, exactly as printed, with its Ang]\n> ਸੱਦਾ ਪੱਤਰ\n> *Sardar [father] ate Sardarni [mother] aapni suputri [bride] da ਅਨੰਦ ਕਾਰਜ [groom] naal [date] nu ਗੁਰਦੁਆਰਾ [name] vikhe hona nishchit hoia hai.*\n> *Aap ji nu parivar sahit pahunch ke ashirvaad den di benti hai.*\n> ਲੰਗਰ [time]\n\nIn English, the two sentences mean: \"Sardar [father] and Sardarni [mother] announce that the Anand Karaj of their daughter [bride] with [groom] is fixed for [date] at Gurdwara [name].\" Then: \"Please bring your family and bless the couple in person.\"\n\nFor the groom's side, swap *suputri* (daughter) for *suputar* (son) and name the bride as the partner. Honorifics are a family choice: some cards drop Sardar and Sardarni, and others add *ji* after each elder's name. No native speaker has reviewed these sentences yet; an elder's read-through is essential before printing.\n\n## Which functions go on the card, and what are they called in Gurmukhi?\n\nGive every function a line of its own, carrying its day, time and venue. Six of the common names appear below in Gurmukhi, with the rest in transliteration until your proofreader sets them.\n\n- ਅਖੰਡ ਪਾਠ (Akhand Path) — give the start time and the bhog time separately.\n- ਮਾਈਆਂ (Maiyan) and ਮਹਿੰਦੀ (Mehndi) — often one insert, hosted by the women of the family.\n- Jaggo — usually the night before, in the cousins' voice.\n- ਚੂੜਾ (Chooda) — the bride's bangle ceremony, often on the wedding morning.\n- ਮਿਲਣੀ (Milni) and ਅਨੰਦ ਕਾਰਜ — the meeting of the families and the ceremony, on the main panel.\n- ਡੋਲੀ (Doli) and the reception — the farewell and the party, last on the card.\n\nThe Anand Karaj template uses the same sequence in its nine quick-add presets, from Roka & Kurmai and Sri Akhand Path Sahib to Doli and Reception. Its preset names are in English; the Gurmukhi above is for your printed card or your own Punjabi text.\n\n## Which Gurbani line says \"no dowry\" on the card?\n\nAng 79 of Sri Guru Granth Sahib carries a line in which the bride asks her father for the Lord's Name as her only dowry. On [SikhiToTheMax's Ang 79](https://www.sikhitothemax.org/ang?ang=79&source=G) it reads ਹਰਿ ਪ੍ਰਭ ਮੇਰੇ ਬਾਬੁਲਾ ਹਰਿ ਦੇਵਹੁ ਦਾਨੁ ਮੈ ਦਾਜੋ ॥੪॥, transliterated *har prabh mere baabulaa har dhevahu dhaan mai dhaajo*.\n\nThe English translation shown there reads: \"O my father, please give me the Name of the Lord God as my wedding gift and dowry.\" It belongs to Guru Raam Daas's verses in Siree Raag, and it suits a family that wants its card to say plainly that no gifts in cash or kind are expected.\n\nThe law says the same in harder words. Under section 3(1) of the [Dowry Prohibition Act, 1961](https://indiacode.gov.in/handle/123456789/496002), anyone who gives, takes or abets dowry faces imprisonment \"which shall not be less than five years\" and a fine \"which shall not be less than fifteen thousand rupees or the amount of the value of such dowry, whichever is more\". A proviso lets the court impose a shorter term \"for adequate and special reasons to be recorded in the judgment\"; this summary is not legal advice.\n\n## How do you type Gurmukhi card matter without errors?\n\nType in Unicode on a Gurmukhi keyboard, then check three small marks. The [Unicode Gurmukhi chart](https://www.unicode.org/charts/PDF/U0A00.pdf) lists ੴ at U+0A74, the tippi (ੰ) at U+0A70 and the addak (ੱ) at U+0A71, and those last two are the nasal and doubling marks most often dropped in a rush.\n\nAn addak changes sound and sometimes meaning: ਸੱਦਾ (sadda, invitation) needs it, and without it the word reads differently. A missing tippi in ਅਨੰਦ turns the ceremony's name into a spelling mistake every elder will notice.\n\nType ੴ as the single character, not as ੧ plus ਓ plus a drawn line. If your design app shows a box instead of the symbol, the font lacks Gurmukhi support; switch fonts rather than pasting an image.\n\n## Gurmukhi, Shahmukhi or English: which should the card use?\n\nUse Gurmukhi for Punjabi in India, and add English for everyone else. Qandeel Hussain's 2020 language snapshot in [Language Documentation and Description](https://www.lddjournal.org/article/id/1239/), a peer-reviewed open-access journal, explains that Punjabi is written in Gurmukhi and Shahmukhi, with Shahmukhi based on the Perso-Arabic script and mainly used in Pakistan's Punjab.\n\nThe same paper notes that in India, Punjabi \"has religious and official status\" and is one of the 22 Scheduled Languages of the Constitution. That is a good reason to give Gurmukhi the top of the card, where elders look first.\n\nIf you have relatives in Pakistan's Punjab who read only Shahmukhi, they will need a separate version set by someone fluent in that script. Many Sikh families in India simply pair Gurmukhi with English.\n\n## How do you put Gurmukhi matter on the Anand Karaj template?\n\nPaste your proofread Gurmukhi into the template's Punjabi box. The [Anand Karaj Wedding Invitation ☬ — Sikh Wedding, Every Function](https://subhsandesh.in/sikh-wedding-invitation) has an optional box labelled ਪੰਜਾਬੀ ਵਿੱਚ that holds up to 700 characters, shown beside your English invitation.\n\nThe page's own headings switch to Gurmukhi at a tap, including ਸੱਦਾ ਪੱਤਰ for the invitation card and ਮੋਹਰ ਤੋੜੋ on the seal. Everything you enter, from names to venues, is displayed untouched; key it in Gurmukhi if the whole page should read in Punjabi.\n\nA full printed card's matter will often run past 700 characters. Trim it to the sentences above and let the function cards, gurdwara card and RSVP carry the rest.\n\nOther pages suit other plans. The [Wedding Invitation ✦ Premium — Every Function, One Link](https://subhsandesh.in/wedding-invitation-premium) and the [Wedding Invitation — Elegant Invite with RSVP](https://subhsandesh.in/wedding-invitation) switch to Hindi rather than Gurmukhi, [Luxury Reception Night](https://subhsandesh.in/reception) is built for a party split into at most four segments, and the [Pampas & Peony Wedding Invitation ✦ — Boho Floral, Every Function](https://subhsandesh.in/floral-wedding-invitation) needs its default Shri Ganesh line switched off for a Sikh Mehndi.\n\n## What will a digital Gurmukhi card not check for you?\n\nSubhSandesh checks neither your spelling nor your Gurbani. Its AI writer can draft a Punjabi paragraph, but nothing guarantees perfect Gurmukhi, so every word still needs a fluent reader.\n\nPrinting is out too: no SubhSandesh wedding template, of all 21, gives you a PDF or a file for the press. If your elders want a printed Gurmukhi card, send the proofread matter to a printer and use the link for RSVPs and directions.\n\nThink about who can open the page, too. A gurdwara address is public, but a Jaggo insert with your home address is not; SubhSandesh's 24 September 2026 data shows 38.5% of creators adding a password, and that password is best shared on a call.\n\n## How should the Gurmukhi link reach each household?\n\nThe studio's \"Guests & sharing\" step creates a separate link for every household. Put a short Gurmukhi greeting first, such as the Fateh, and keep the rest of the message in simple Roman-script Punjabi or English.\n\nForwarding strips the household's name from the greeting, so never recycle a link. Planning more? A [romantic wedding-day countdown](https://subhsandesh.in/blog/romantic-countdown-link-creator-for-upcoming-wedding-day) keeps relatives counting, and a [wedding wish page](https://subhsandesh.in/blog/wedding-wish-page-online) gathers blessings afterwards.\n",
+    "readingTime": 7,
+    "structuredData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "@id": "https://subhsandesh.in/blog/sikh-wedding-card-matter-punjabi-gurmukhi#post",
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Anand Karaj",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Anand_Karaj",
+              "https://www.wikidata.org/wiki/Q30595"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Gurmukhi",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Gurmukhi",
+              "https://www.wikidata.org/wiki/Q689894"
+            ]
+          }
+        ],
+        "mentions": [
+          {
+            "@type": "Thing",
+            "name": "Punjabi language",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Punjabi_language",
+              "https://www.wikidata.org/wiki/Q58635"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Shahmukhi",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Shahmukhi",
+              "https://www.wikidata.org/wiki/Q133800"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Ik Onkar",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Ik_Onkar",
+              "https://www.wikidata.org/wiki/Q58611"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Guru Granth Sahib",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Guru_Granth_Sahib",
+              "https://www.wikidata.org/wiki/Q203249"
+            ]
+          }
+        ],
+        "citation": [
+          {
+            "@type": "CreativeWork",
+            "name": "Sri Guru Granth Sahib, Ang 79 (Siree Raag), SikhiToTheMax",
+            "url": "https://www.sikhitothemax.org/ang?ang=79&source=G",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Khalis Foundation (SikhiToTheMax / BaniDB)"
+            }
+          },
+          {
+            "@type": "ScholarlyArticle",
+            "name": "Hussain Q (2020). Punjabi (India and Pakistan) – Language Snapshot. Language Documentation and Description 19:144-153",
+            "url": "https://www.lddjournal.org/article/id/1239/",
+            "datePublished": "2020-12-31",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Language Documentation and Description (Aperio)"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "The Unicode Standard 18.0, Gurmukhi code chart (U+0A00–U+0A7F)",
+            "url": "https://www.unicode.org/charts/PDF/U0A00.pdf",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Unicode Consortium"
+            }
+          },
+          {
+            "@type": "Legislation",
+            "name": "The Dowry Prohibition Act, 1961, section 3",
+            "url": "https://indiacode.gov.in/handle/123456789/496002",
+            "datePublished": "1961-05-20",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Legislative Department, Ministry of Law and Justice, Government of India"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "batchMeta": {
+    "keyword": "sikh wedding card matter in punjabi gurmukhi",
+    "anchorKeyword": "sikh wedding card matter in punjabi gurmukhi",
+    "angle": "Wins by being the only post for this query that gives Sikh card matter as checked Gurmukhi terms plus a fill-in card with transliteration and meaning, quotes a Gurbani no-dowry line exactly with its Ang alongside the Dowry Prohibition Act, and explains Unicode typing pitfalls, where the ranking pages are card-seller posts with no Gurmukhi text at all.",
+    "categorySlug": "big-fat-weddings",
+    "templateUrls": [
+      "https://subhsandesh.in/sikh-wedding-invitation",
+      "https://subhsandesh.in/wedding-invitation-premium",
+      "https://subhsandesh.in/wedding-invitation",
+      "https://subhsandesh.in/reception",
+      "https://subhsandesh.in/floral-wedding-invitation"
+    ],
+    "factsUsed": [
+      "48.3% of shared pages are opened on a phone (27,725 of 57,456 views) — measured 2026-09-24",
+      "38.5% of creators password-protect their page before sharing it (2,000 of 5,199) — measured 2026-09-24"
+    ],
+    "sources": [
+      {
+        "url": "https://www.sikhitothemax.org/ang?ang=79&source=G",
+        "stat": "Ang 79, Siree Raag, Guru Raam Daas Ji: 'ਹਰਿ ਪ੍ਰਭ ਮੇਰੇ ਬਾਬੁਲਾ ਹਰਿ ਦੇਵਹੁ ਦਾਨੁ ਮੈ ਦਾਜੋ ॥੪॥', transliterated 'har prabh mere baabulaa har dhevahu dhaan mai dhaajo ||4||', translated 'O my father, please give me the Name of the Lord God as my wedding gift and dowry. ||4||'. Verified 1 January 2027 via the BaniDB API (api.banidb.com/v2/angs/79), the Khalis Foundation database SikhiToTheMax displays."
+      },
+      {
+        "url": "https://www.lddjournal.org/article/id/1239/",
+        "stat": "Full text PDF read 1 January 2027: Qandeel Hussain, Language Documentation and Description 19:144-153 (peer reviewed, DOAJ-listed). Punjabi 'is written in two different scripts: Gurmukhi and Shahmukhi'; Shahmukhi 'is based on the Perso-Arabic script and is mainly used in the Western Punjab in Pakistan'; 'In India, Punjabi has religious and official status and it is one of the 22 Scheduled Languages of the Indian Constitution'.",
+        "publishedDate": "2020-12-31"
+      },
+      {
+        "url": "https://www.unicode.org/charts/PDF/U0A00.pdf",
+        "stat": "Unicode 18.0 Gurmukhi chart (range 0A00–0A7F) read 1 January 2027: '0A74 ੴ GURMUKHI EK ONKAR • God is One'; 0A70 GURMUKHI TIPPI; 0A71 GURMUKHI ADDAK. Standard: cap-exempt."
+      },
+      {
+        "url": "https://indiacode.gov.in/handle/123456789/496002",
+        "stat": "India Code DSpace API (section item 123456789/523527) read 1 January 2027: Dowry Prohibition Act, 1961, s.3(1): 'If any person, after the commencement of this Act, gives or takes or abets the giving or taking of dowry, he shall be punishable with imprisonment for a term which shall not be less than five years, and with fine which shall not be less than fifteen thousand rupees or the amount of the value of such dowry, whichever is more'. Statute: cap-exempt. Proviso (re-read Phase 8): 'Provided that the Court may, for adequate and special reasons to be recorded in the judgment, impose a sentence of imprisonment for a term of less than five years.'",
+        "publishedDate": "1961-05-20"
+      }
+    ],
+    "serp": {
+      "query": "sikh wedding card matter in punjabi gurmukhi",
+      "engine": "WebSearch (US index served; India not selectable; plain query is India-relevant)",
+      "date": "2027-01-01",
+      "top10": [
+        "1 blog.indianweddingcard.com ?p=1604 — Punjabi wedding cards (29 Apr 2020)",
+        "2 blog.indianweddingcard.com ?p=2423 (19 Mar 2024)",
+        "3 123weddingcards.com (404)",
+        "4 zazzle.co.uk — Sukhmani Sahib path product",
+        "5 zazzle.com.au — same product",
+        "6 blog.indianweddingcard.com ?p=1623 (13 Jul 2020)",
+        "7 zazzle.co.uk — elegant path product",
+        "8 blog.indianweddingcard.com tag page",
+        "9 123weddingcards AMP",
+        "10 zazzle.co.nz — path product"
+      ],
+      "top5Read": [
+        "blog.indianweddingcard.com ?p=1604 (2020)",
+        "blog.indianweddingcard.com ?p=2423 (2024)",
+        "blog.indianweddingcard.com ?p=1623 (2020)",
+        "sites.google.com hitchedforever (result 15)",
+        "weddingwire.in Sikh cards (result 11)"
+      ],
+      "weakResults": "Not one ranking page contains Gurmukhi card matter: the results are one card seller's blog posts, Zazzle products and a Google Sites promo page.",
+      "errorsFixed": [
+        "No page gives any Gurmukhi text, transliteration or meaning",
+        "Hitchedforever spells the Khanda 'Kandha' and calls the granthi a 'priest'",
+        "IndianWeddingCard 2024 calls 'varnamala' a flower garland",
+        "No page covers Unicode typing (ੴ U+0A74, tippi, addak), Shahmukhi versus Gurmukhi, or a no-dowry line"
+      ]
+    },
+    "auditReport": {
+      "passed": [
+        "The post contains at least one claim none of the top 5 pages make",
+        "The angle statement is honestly answerable: \"wins by being the only post that ___\"",
+        "Direct answer in the first 150 words, before any context-setting",
+        "Every H2 section answerable standalone in 2–3 sentences",
+        "Paragraphs 2–3 sentences throughout",
+        "At least one specific number, date, price or named source per H2 section",
+        "One comparison table with real values, 3–5 rows",
+        "FAQ with 8–12 naturally phrased questions",
+        "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
+        "H2s map to the fan-out sub-queries identified in Phase 2",
+        "Target keyword in H1, metaTitle, slug, and first 100 words",
+        "metaTitle 50–60 characters, exact keyword in the first five words (hard cap 70)",
+        "metaTitle differs from the H1, uses one separator, and carries a differentiator no competitor could claim",
+        "No banned booster in metaTitle (Best, Top, Ultimate, Complete Guide, Everything You Need to Know)",
+        "No year-stamp on an evergreen title; no brand suffix; one keyword only",
+        "metaDescription 150–160 characters (hard cap 170)",
+        "metaDescription leads with the answer, carries the keyword near the start and at least one number, and has no CTA cliché",
+        "excerpt under 300 characters",
+        "Exactly one H1; no skipped heading levels",
+        "1,500–1,800 words in contentMarkdown excluding FAQs, no padding",
+        "Slug short, hyphenated, lowercase, no stop words",
+        "Slug is not already taken in Strapi",
+        "3–6 outbound links, all fetched and verified to contain the cited fact",
+        "Every outbound fact passes the \"would it stay without the link\" test",
+        "Zero competitor links",
+        "Wikipedia links: 0–2, entities only",
+        "Every internal link is a real URL from TEMPLATE_LINKS",
+        "At least 2 sources pass the **subject test** — about siblings / ritual / distance / the language / the platform behaviour, not merely about India or the internet",
+        "At least 1 of those is peer-reviewed or scholarly, and open-access",
+        "At most 1 generic context statistic (PIB / TRAI / Census / MEA)",
+        "No source URL appears in more than 2 posts in this batch; no domain in more than 3. **One exception: the date/festival reference** (e.g. a panchang for the festival date and muhurat). Every post in a festival batch may verify the same date — that is a fact-check, not a citation, and it has no cap. It only earns a place in `citation` where the post actually states the time; a post that merely mentions the date keeps it out of `sources` and `citation` entirely.",
+        "Any paywalled citation records that only the abstract was read",
+        "No figure, chart, table or substantial passage reproduced from a source",
+        "Sources list with publication dates, omitted where the source publishes none",
+        "At least one section naming a downside, limit, or case where SubhSandesh loses",
+        "keyTakeaways present, 3–5 bullets, each standalone with a number where possible",
+        "structuredData contains no type the renderer already builds, except an @id-matched enrichment block on <canonicalURL>#post",
+        "The enrichment block carries citation mirroring batchMeta.sources one-to-one, plus about and mentions",
+        "Every sameAs in about/mentions verified against the Wikipedia API with its Wikidata QID paired",
+        "An ItemList is present if the body ranks or numbers things, mirroring the H3s in the same order",
+        "No AggregateRating, Review or HowTo anywhere in structuredData",
+        "article.faqs drives the FAQPage the renderer builds, and matches it exactly",
+        "categorySlug matches a real Strapi category slug",
+        "templateUrls all exist in TEMPLATE_LINKS",
+        "Batch JSON validates against references/article-json-schema.md",
+        "No section closely mirrors a competitor page's structure or framing"
+      ],
+      "failed": [
+        {
+          "item": "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
+          "why": "Structural: two platform-wide facts appear (48.3% phone views in the first 150 words; 38.5% password use later). facts.md has no wedding, Sikh or Punjabi-language measurement; a third would be forced. Closes if wedding pages are segmented in facts.md."
+        },
+        {
+          "item": "At least one table column uses first-party data",
+          "why": "Structural: the table gives Gurmukhi terms with transliteration and meaning; no first-party figure measures Punjabi use on the Sikh template. Closes if facts.md records how often the Punjabi box is filled."
+        },
+        {
+          "item": "2–4 internal links with descriptive anchor text, placed after value is established",
+          "why": "Structural, owner rule (BRIEF §B): all 5 row templates (3 mandatory + 2 related) plus 2 blog links are linked, above 2–4; none in the opening paragraph."
+        },
+        {
+          "item": "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
+          "why": "Hussain (2020, LDD) is also cited in sibling sikh-wedding-card-format, but Phase 8 left the Gurmukhi/Shahmukhi and Scheduled-Language points only here (the sibling now uses it for Canada and heritage speakers); SikhiToTheMax is also the Gurbani source in sibling sikh-wedding-card-quotes-punjabi for different Angs. Both could still sit in a sibling, so the item stays failed; closes if a Gurmukhi-card-specific source replaces one."
+        }
+      ],
+      "honestAssessment": "It is the only page for this query with checked Gurmukhi terms, a fill-in card with meanings, an exact Gurbani no-dowry line with its Ang (re-verified on BaniDB) and the Dowry Prohibition Act s.3(1) quoted word for word from India Code, against seller posts with no Gurmukhi at all. It may still not outrank them: full sentences are in transliteration because they have had no native-speaker review, the first-party data is platform-wide, and the domain is weaker than the ranking seller blog."
+    }
+  }
+}

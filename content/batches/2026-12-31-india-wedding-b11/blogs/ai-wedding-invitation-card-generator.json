@@ -1,0 +1,309 @@
+{
+  "kind": "blog-automation/batch-blog",
+  "version": 1,
+  "article": {
+    "title": "AI Wedding Invitation Card Generator: What It Gets Right, Where It Garbles Hindi, and a 6-Step Way to Use One",
+    "slug": "ai-wedding-invitation-card-generator",
+    "excerpt": "AI image tools paint names and Hindi as pixels and often garble them, a 2025 Journal of Imaging review confirms. A 6-step method: AI art without text, AI-drafted wording, your own checks, typed words.",
+    "metaTitle": "AI Wedding Invitation Card Generator: 6 Steps, Honest Limits",
+    "metaDescription": "AI wedding invitation card generator guide: why image models garble names and Hindi (2025 review), a 3-way comparison, and 6 steps to a card you can still edit.",
+    "keywords": "ai wedding invitation card generator, ai wedding card maker india, ai shaadi card generator, ai wedding invitation hindi, wedding invitation ai prompt, ai invitation card with names",
+    "canonicalURL": "https://subhsandesh.in/blog/ai-wedding-invitation-card-generator",
+    "ogType": "article",
+    "tags": [
+      "ai",
+      "wedding invitation",
+      "shaadi card",
+      "hindi",
+      "digital invitation"
+    ],
+    "keyTakeaways": [
+      "AI invitation tools do two jobs, painting art and writing words, and fail differently at each.",
+      "A 2025 Journal of Imaging review reports weak multilingual text rendering in DALL·E 3, Imagen 3 and Stable Diffusion 3.",
+      "Stable Diffusion XL's own model card says it cannot render legible text and may distort faces.",
+      "Generate art with no text, draft wording with AI, check it against your fact list, then type the words.",
+      "Typed text on a link page can be corrected after sending; a name baked into an image cannot."
+    ],
+    "faqs": [
+      {
+        "question": "Do newer image models still garble text on cards?",
+        "answer": "Less, by their makers' account, but test before trusting. Stability AI's card for Stable Diffusion 3.5 Large claims improved typography, while a 2025 review still lists its predecessor among weak multilingual text renderers. Generate a test card with your real names first."
+      },
+      {
+        "question": "Can AI make a Hindi wedding invitation card?",
+        "answer": "AI can draft Hindi wording, but image models often misdraw Devanagari inside pictures. A 2025 review found major models weak at non-English text. Have a fluent reader check the draft, then type it."
+      },
+      {
+        "question": "What prompt should I use for AI wedding card art?",
+        "answer": "Describe the motif, colours and layout, and ask for no text, for example: a marigold border, ivory background, empty centre, no words. Add names and dates yourself afterwards."
+      },
+      {
+        "question": "What is a fact list, and why write it before using AI?",
+        "answer": "It is one note with both full names, the date with its weekday, each function's time and venue, and the hosts. Check every AI draft against it and delete anything that is not on the list."
+      },
+      {
+        "question": "Which is better: an AI image card or a link invitation?",
+        "answer": "A picture spreads fast on WhatsApp, yet every copy keeps its mistakes. A link page holds typed text you can still change, takes RSVPs, and shows the latest version to each guest."
+      },
+      {
+        "question": "Can I use AI-made art as the background of a SubhSandesh page?",
+        "answer": "No. Each design has its own fixed artwork, and none takes a custom background. You can add AI-made art as one of your photos in the gallery, but the couple's own pictures usually serve guests better."
+      },
+      {
+        "question": "Will an AI get the order of family names and honorifics right?",
+        "answer": "Not reliably. It does not know your family's custom, such as whose parents are named first or which elders are honoured. Put the exact order in your fact list and have an elder read the draft."
+      },
+      {
+        "question": "How do I check an AI-made wedding card before sending?",
+        "answer": "Check five things on a phone: both names letter by letter, the date with its weekday, the exact venue and map link, Devanagari matras, and any detail your family did not give."
+      },
+      {
+        "question": "Can I fix a spelling mistake after sending an AI card?",
+        "answer": "Only if it is a link page. An image stays wrong in every chat it reached, while a link page shows the corrected text to everyone who opens it afterwards."
+      },
+      {
+        "question": "Do AI-made faces look right on wedding cards?",
+        "answer": "Not reliably. Stable Diffusion XL's model card warns that faces and people may not be generated properly. Use your own photos for the couple and AI only for borders and motifs."
+      }
+    ],
+    "coverImageQuery": "indian wedding invitation design laptop marigold",
+    "coverImagePrompt": "A photorealistic image of a young Indian couple at a wooden table comparing a laptop screen showing an ornate marigold wedding card design with a phone showing a typed invitation page, soft daylight, pine trees visible through the window.",
+    "contentMarkdown": "# AI Wedding Invitation Card Generator: What It Gets Right, Where It Garbles Hindi, and a 6-Step Way to Use One\n\nAn AI wedding invitation card generator does two jobs: painting art and writing words. A 2025 review in the Journal of Imaging reports that leading image models, Stable Diffusion 3 and DALL·E 3 among them, perform poorly at rendering text in many languages. So let AI paint and draft, then type names, dates and Hindi yourself.\n\nThis guide walks through one invented wedding, Chitrangada and Rajdeep's in Dharamshala on Saturday 27 November 2027. It shows where an AI tool saves hours and where it quietly gets the names, dates or Devanagari wrong.\n\n## What does an AI invitation generator actually make? (2 kinds of output)\n\n**Two things, and they fail in different ways: a picture and a piece of writing.** Image generators turn a prompt into pixels, while text assistants turn your answers into wording.\n\nWhen a picture tool \"writes\" \"Chitrangada weds Rajdeep\" on a card, it is drawing letter shapes, not typing letters. A drawn letter can come out with a missing stroke or an extra loop, and fixing one character usually means regenerating or hand-editing the whole picture.\n\nA text assistant makes different mistakes. It usually copies names correctly when you give them, but it can invent details you never supplied, such as a venue, a time or a relative.\n\n## Why do AI images garble names and Hindi? (what a 2025 review found)\n\n**Because most research on drawing text inside images has concentrated on English, and drawing text is a hard task in the first place.** The evidence comes from both researchers and model makers.\n\nThe [2025 review by Zou, Zhang and Zhao in the Journal of Imaging](https://europepmc.org/article/PMC/PMC12470571), a peer-reviewed survey of AI in graphic design, notes that most existing research \"concentrated on the precise visual rendering of text in English\". It adds that commercial models including DALL·E 3, Imagen 3 and Stable Diffusion 3 \"have demonstrated underwhelming performance in multilingual text rendering tasks\". The review does not test Hindi specifically, so read it as a warning about non-English text in general.\n\nModel makers say the same about their own tools. The [model card for Stable Diffusion XL 1.0](https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0) lists \"The model cannot render legible text\" among its limitations, and adds that \"Faces and people in general may not be generated properly\".\n\nNewer models claim progress. The [Stable Diffusion 3.5 Large model card](https://huggingface.co/stabilityai/stable-diffusion-3.5-large) describes \"improved performance in image quality, typography\", yet the review above still places its predecessor among the weak multilingual performers.\n\n## Which AI tool suits which job? (3 approaches compared)\n\n**Use each kind of AI for what it does well, and keep the facts in your own hands.** The table compares three ways couples use AI for an invitation.\n\n| Approach | What the AI does | Where it goes wrong | Best use |\n|---|---|---|---|\n| Image generator with a prompt | Paints the whole card, text included, as one picture | Names and Devanagari can be misdrawn; one typo means regenerating; faces may distort | Background art, motifs and colour ideas, with no text inside |\n| Chat assistant writing wording | Drafts the invitation lines from your prompt | May invent a time, venue or relative you never gave | First drafts of English and Hindi wording, which you then check |\n| Invitation studio with an AI writer | Fills typed form fields from your answers; the design is ready-made | Drafts still need reading; a Hindi draft needs a fluent reader | A link invitation with RSVP, where every word stays editable |\n\nThe third row is the approach SubhSandesh uses. Its AI fills text boxes, so a spelling slip in a name takes a few seconds to fix instead of a fresh image.\n\n## How do you make an AI wedding card in 6 steps?\n\n**Separate the art from the facts, and check the facts twice.** Here is the order Chitrangada and Rajdeep could follow.\n\n1. **Write the facts first.** List both full names, the date \"Saturday 27 November 2027\", each function's time and venue, and the hosts' names. Every AI step will be checked against this list.\n2. **Generate art without words.** Ask the image tool for \"a marigold and pine-forest border, empty centre, no text\". Text-free art avoids every misdrawn letter.\n3. **Draft the wording with AI.** Give a chat assistant your fact list and request a warm English invitation, four or five lines long, plus a Hindi counterpart.\n4. **Check the draft against the list.** Delete anything the AI added that is not on your list, such as an invented time or a relative.\n5. **Have the Hindi read by a fluent reader.** An elder or friend who reads Devanagari should read it aloud once before it goes anywhere.\n6. **Type the words onto the card or page.** Typed text stays sharp on every screen and can be corrected after you send it.\n\nStep 6 is where many AI-made cards fail. A name baked into an image cannot be fixed once families have forwarded it around WhatsApp.\n\nSteps 2 and 3 can run in parallel, because the art and the words no longer depend on each other. Expect the wording, not the art, to take most of your checking time.\n\n## What does an AI writer inside an invitation template do? (6 designs)\n\n**It asks a few questions, then fills the form; the design, fonts and Devanagari are handled by the page.** You check each field before publishing.\n\nThe [Wedding Invitation — Elegant Invite with RSVP](https://subhsandesh.in/wedding-invitation) opens its AI helper with \"Let AI write it\", a short quiz where only the two names are compulsory. It fills the English and Hindi invitation, the story, dress codes and the closing line, and every line stays editable. The [Wedding Invitation ✦ Premium — Every Function, One Link](https://subhsandesh.in/wedding-invitation-premium) runs the same helper and takes five functions and twenty pictures.\n\nThe [Mughal Garden Wedding Invitation ✦ — Gazebos, Peacocks & Every Function](https://subhsandesh.in/garden-wedding-invitation) and the [Pampas & Peony Wedding Invitation ✦ — Boho Floral, Every Function](https://subhsandesh.in/floral-wedding-invitation) start from a \"Describe your wedding\" box. They add rewrite chips such as \"Make it formal / warm\", \"Add Hindi\", \"Mention our families\" and \"Keep it short\", and both hold eight functions.\n\nTwo designs go further with a \"read my printed card\" option: the [Animated Shaadi Card](https://subhsandesh.in/shaadi-card) and, for the evening party, the [Luxury Reception Night](https://subhsandesh.in/reception). Snap your paper card and the AI copies its names, venue and dates into the fields, and guests of both can save a 1080×1350 PNG built from that checked text.\n\n## Which 5 details does an AI card most often get wrong?\n\n**Names, date, weekday, venue and script: five checks catch most AI mistakes.** Run them on your own mobile and again on a laptop.\n\n- **Names:** every letter of both names and both families, including the middle names and surnames.\n- **Date and weekday:** 27 November 2027 is a Saturday; an AI sometimes pairs a right date with a wrong day.\n- **Venue:** the exact hall name and a working map link, not a similar-sounding place.\n- **Script:** Devanagari matras and half-letters in place; a misplaced matra changes a word.\n- **Invented extras:** no function, time or relative that your family did not give.\n\nReading on a phone matters, and the size of the screen changes what you notice. Phones accounted for a shade under half of the views our pages drew (48.3%, or 27,725 views across every page type) in the snapshot we took on 24 September 2026. Many of your guests will therefore meet the card on a small screen, and the rest on a larger one.\n\n## Can you edit an AI card after sending it? (image vs link)\n\n**Not if it is an image; yes if it is a link page.** This one difference decides how costly an AI mistake is.\n\nAn image forwarded to 300 people stays wrong in every chat it reached. A link page updates for everyone who opens it, because each guest loads the current version.\n\nIf the card carries private details such as home addresses, lock it. Plenty of people already lock theirs: the same September 2026 check found a password on 38.5% of creators' pages, roughly two in five, across every kind of page we host.\n\n## Is AI wording safe for a religious invitation? (what to leave to family)\n\n**Let AI draft, but let your family or priest decide what is appropriate.** An AI can get a shloka, an honorific or the order of names wrong.\n\nReligious lines such as the Ganesh invocation, a verse or the family's customary wording are best copied from a card your family has used before. Ask an elder rather than trusting a generated version.\n\nOn the shaadi card design, the Ganesh line can be switched on or off, and the saved PNG keeps the invocation in every case. The reception design has no religious elements at all.\n\n## What should you do after the card goes out? (3 follow-ups)\n\n**Keep one link as the single source of truth, add a countdown, and collect memories afterwards.** These three habits stop confusion as the date nears.\n\nRelatives like a reason to reopen the link, and a [ticking countdown to 27 November](https://subhsandesh.in/blog/romantic-countdown-link-creator-for-upcoming-wedding-day) gives them one. Once the pheras are over, an [aesthetic beige memory wall](https://subhsandesh.in/blog/aesthetic-beige-wedding-memory-wall-builder) gathers everyone's pictures and notes.\n\nIf elders ask how a link card differs from a printed one, our plain guide, [digital invitations explained](https://subhsandesh.in/blog/what-is-a-digital-invitation), covers it. Send it a day before the invitation so the link does not surprise anyone.\n",
+    "readingTime": 7,
+    "structuredData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "@id": "https://subhsandesh.in/blog/ai-wedding-invitation-card-generator#post",
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Wedding invitation",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Wedding_invitation",
+              "https://www.wikidata.org/wiki/Q1192278"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Text-to-image model",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Text-to-image_model",
+              "https://www.wikidata.org/wiki/Q113940039"
+            ]
+          }
+        ],
+        "mentions": [
+          {
+            "@type": "Thing",
+            "name": "Devanagari",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Devanagari",
+              "https://www.wikidata.org/wiki/Q38592"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Hindi",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Hindi",
+              "https://www.wikidata.org/wiki/Q1568"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Hindu wedding",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Hindu_wedding",
+              "https://www.wikidata.org/wiki/Q945237"
+            ]
+          }
+        ],
+        "citation": [
+          {
+            "@type": "ScholarlyArticle",
+            "name": "From Fragment to One Piece: A Review on AI-Driven Graphic Design",
+            "url": "https://europepmc.org/article/PMC/PMC12470571",
+            "datePublished": "2025-08-25",
+            "author": [
+              {
+                "@type": "Person",
+                "name": "Xingxing Zou"
+              },
+              {
+                "@type": "Person",
+                "name": "Wen Zhang"
+              },
+              {
+                "@type": "Person",
+                "name": "Nanxuan Zhao"
+              }
+            ],
+            "isPartOf": {
+              "@type": "Periodical",
+              "name": "Journal of Imaging"
+            },
+            "sameAs": "https://doi.org/10.3390/jimaging11090289"
+          },
+          {
+            "@type": "TechArticle",
+            "name": "SD-XL 1.0-base Model Card",
+            "url": "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Stability AI"
+            }
+          },
+          {
+            "@type": "TechArticle",
+            "name": "Stable Diffusion 3.5 Large Model Card",
+            "url": "https://huggingface.co/stabilityai/stable-diffusion-3.5-large",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Stability AI"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "batchMeta": {
+    "keyword": "ai wedding invitation card generator",
+    "anchorKeyword": "ai wedding invitation card generator",
+    "angle": "This post wins by being the only page for this query that explains why AI image cards garble names and Hindi, with evidence (a 2025 peer-reviewed Journal of Imaging review and Stability AI's own model cards), compares three ways to use AI honestly, and gives a 6-step art-versus-facts method, against vendor pages and prompt lists that promise perfect text.",
+    "categorySlug": "big-fat-weddings",
+    "templateUrls": [
+      "https://subhsandesh.in/wedding-invitation",
+      "https://subhsandesh.in/wedding-invitation-premium",
+      "https://subhsandesh.in/shaadi-card",
+      "https://subhsandesh.in/garden-wedding-invitation",
+      "https://subhsandesh.in/floral-wedding-invitation",
+      "https://subhsandesh.in/reception"
+    ],
+    "factsUsed": [
+      "48.3% of shared pages are opened on a phone (27,725 of 57,456 views) — measured 2026-09-24",
+      "38.5% of creators password-protect their page before sharing it (2,000 of 5,199) — measured 2026-09-24"
+    ],
+    "sources": [
+      {
+        "url": "https://europepmc.org/article/PMC/PMC12470571",
+        "stat": "Zou X, Zhang W, Zhao N. 'From Fragment to One Piece: A Review on AI-Driven Graphic Design.' J Imaging 2025;11(9):289, doi:10.3390/jimaging11090289, published 25 August 2025, CC BY, peer-reviewed (DOAJ). A literature review, no participants. Quotes: most research 'concentrated on the precise visual rendering of text in English'; 'DALL·E3, Imagen3, Stable Diffusion 3 ... have demonstrated underwhelming performance in multilingual text rendering tasks'. Does not test Hindi.",
+        "publishedDate": "2025-08-25"
+      },
+      {
+        "url": "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0",
+        "stat": "Stability AI, SD-XL 1.0-base model card, Limitations, read 2 January 2027: 'The model cannot render legible text'; 'Faces and people in general may not be generated properly.'"
+      },
+      {
+        "url": "https://huggingface.co/stabilityai/stable-diffusion-3.5-large",
+        "stat": "Stability AI, Stable Diffusion 3.5 Large model card, read 2 January 2027: 'features improved performance in image quality, typography, complex prompt understanding, and resource-efficiency.' Vendor claim."
+      }
+    ],
+    "serp": {
+      "query": "AI wedding invitation card generator India",
+      "engine": "WebSearch (US index served; India not selectable)",
+      "date": "2027-01-02",
+      "top10": [
+        "1 filmora.wondershare.com Indian wedding invitation AI prompts",
+        "2 dreamina.capcut.com (tl-ph) Indian wedding invitation maker",
+        "3 magichour.ai Indian wedding invitation card template",
+        "4 dreamina.capcut.com (ro-ro) same page",
+        "5 dreamina.capcut.com (th-th) same page",
+        "6 pixa.com Indian wedding card generator",
+        "7 dreamina.capcut.com (en) same page",
+        "8 dreamina.capcut.com wedding invitation card design",
+        "9 digit.in best wedding invitation card prompts for ChatGPT",
+        "10 dreamina.capcut.com traditional wedding invitations"
+      ],
+      "top5Read": [
+        "Filmora (~2,500 words incl. nav): 20 copy-paste prompts; claims bilingual Hindi matter and 'eco-friendly digital sharing'; no word on text-rendering errors or checking",
+        "Dreamina (en, ~2,300 words incl. nav): prompt gallery and generator; no guidance on names, Hindi or editing",
+        "Magic Hour (~650 words): upload photo, enter names and date, generate, download image; nothing on errors or corrections",
+        "Pixa: HTTP 404",
+        "Digit (read as 5th distinct page, ~2,100 words): long ChatGPT prompts with [NAME] placeholders and typography instructions; assumes the model renders text correctly"
+      ],
+      "weakResults": "Seven of ten results are one vendor's localised copies of the same prompt page; none mentions that image models misdraw names or non-English text, none separates art from wording, and none explains corrections after sending.",
+      "errorsFixed": [
+        "Prompt pages imply names and dates will render correctly inside the image; the model makers' own card says SD-XL 'cannot render legible text'",
+        "Bilingual Hindi claims go untested; the 2025 review reports weak multilingual text rendering in major models",
+        "No page separates AI art from AI wording; this post gives a 3-way comparison table",
+        "No page warns that text assistants invent details; this post adds a fact-list check",
+        "No page covers fixing a mistake after sending; this post contrasts image vs link",
+        "No page advises on religious lines; this post says to take them from family, not AI"
+      ]
+    },
+    "auditReport": {
+      "passed": [
+        "The post contains at least one claim none of the top 5 pages make",
+        "The angle statement is honestly answerable: \"wins by being the only post that ___\"",
+        "Direct answer in the first 150 words, before any context-setting",
+        "Every H2 section answerable standalone in 2–3 sentences",
+        "Paragraphs 2–3 sentences throughout",
+        "At least one specific number, date, price or named source per H2 section",
+        "One comparison table with real values, 3–5 rows",
+        "FAQ with 8–12 naturally phrased questions",
+        "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
+        "H2s map to the fan-out sub-queries identified in Phase 2",
+        "Target keyword in H1, metaTitle, slug, and first 100 words",
+        "metaTitle 50–60 characters, exact keyword in the first five words (hard cap 70)",
+        "metaTitle differs from the H1, uses one separator, and carries a differentiator no competitor could claim",
+        "No banned booster in metaTitle (Best, Top, Ultimate, Complete Guide, Everything You Need to Know)",
+        "No year-stamp on an evergreen title; no brand suffix; one keyword only",
+        "metaDescription 150–160 characters (hard cap 170)",
+        "metaDescription leads with the answer, carries the keyword near the start and at least one number, and has no CTA cliché",
+        "excerpt under 300 characters",
+        "Exactly one H1; no skipped heading levels",
+        "1,500–1,800 words in contentMarkdown excluding FAQs, no padding",
+        "Slug short, hyphenated, lowercase, no stop words",
+        "Slug is not already taken in Strapi",
+        "3–6 outbound links, all fetched and verified to contain the cited fact",
+        "Every outbound fact passes the \"would it stay without the link\" test",
+        "Zero competitor links",
+        "Wikipedia links: 0–2, entities only",
+        "Every internal link is a real URL from TEMPLATE_LINKS",
+        "At most 1 generic context statistic (PIB / TRAI / Census / MEA)",
+        "No source URL appears in more than 2 posts in this batch; no domain in more than 3. **One exception: the date/festival reference** (e.g. a panchang for the festival date and muhurat). Every post in a festival batch may verify the same date — that is a fact-check, not a citation, and it has no cap. It only earns a place in `citation` where the post actually states the time; a post that merely mentions the date keeps it out of `sources` and `citation` entirely.",
+        "No figure, chart, table or substantial passage reproduced from a source",
+        "Sources list with publication dates, omitted where the source publishes none",
+        "At least one section naming a downside, limit, or case where SubhSandesh loses",
+        "keyTakeaways present, 3–5 bullets, each standalone with a number where possible",
+        "structuredData contains no type the renderer already builds, except an @id-matched enrichment block on <canonicalURL>#post",
+        "The enrichment block carries citation mirroring batchMeta.sources one-to-one, plus about and mentions",
+        "Every sameAs in about/mentions verified against the Wikipedia API with its Wikidata QID paired",
+        "An ItemList is present if the body ranks or numbers things, mirroring the H3s in the same order",
+        "No AggregateRating, Review or HowTo anywhere in structuredData",
+        "article.faqs drives the FAQPage the renderer builds, and matches it exactly",
+        "categorySlug matches a real Strapi category slug",
+        "templateUrls all exist in TEMPLATE_LINKS",
+        "Batch JSON validates against references/article-json-schema.md",
+        "No section closely mirrors a competitor page's structure or framing",
+        "Any paywalled citation records that only the abstract was read",
+        "At least 1 of those is peer-reviewed or scholarly, and open-access"
+      ],
+      "failed": [
+        {
+          "item": "At least 2 sources pass the **subject test** — about siblings / ritual / distance / the language / the platform behaviour, not merely about India or the internet",
+          "why": "Partial: the J Imaging review and the two model cards are about the platform behaviour (AI text rendering), but none tests Hindi or wedding cards; the review's multilingual point covers Chinese, Japanese and Korean."
+        },
+        {
+          "item": "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
+          "why": "The SD-XL model card could sit in b11 wedding-card-photo-prompt or the caricature prompt posts; the review appears in no other post of this run (checked 2 January 2027)."
+        },
+        {
+          "item": "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
+          "why": "Structural: facts.md has no AI or wedding measurement; 48.3% phone views and 38.5% password use answer real reader questions and are labelled all-page-type. Neither fits the opening naturally."
+        },
+        {
+          "item": "At least one table column uses first-party data",
+          "why": "Structural: the comparison table is about AI approaches; facts.md has nothing on AI tools."
+        },
+        {
+          "item": "2–4 internal links with descriptive anchor text, placed after value is established",
+          "why": "Structural, owner rule (BRIEF §B): all 6 row templates are linked once each by full name plus 3 blog links, so the body carries 9 internal links, above 2–4. None sits in the opening paragraph."
+        }
+      ],
+      "honestAssessment": "Phase 8 review (2 January 2027): it is the only page for this query that explains, with a peer-reviewed 2025 review and the model makers' own cards, why AI image cards garble names and non-English text, and gives a 6-step art-versus-facts method with a 3-way comparison. No source tests Hindi directly, the SD 3.5 typography claim is the vendor's own, the first-party figures are platform-wide, and it makes no claim about any AI tool's price."
+    },
+    "generatedAt": "2027-01-01T20:14:48.780Z"
+  }
+}

@@ -1,0 +1,312 @@
+{
+  "kind": "blog-automation/batch-blog",
+  "version": 1,
+  "article": {
+    "title": "Mobile Se Shadi Card Kaise Banaye: Details, Wording, a Hindi Font Check and WhatsApp Sending",
+    "slug": "mobile-se-shadi-card-kaise-banaye",
+    "excerpt": "Mobile se shadi card kaise banaye: nine details to collect, image vs PDF vs one-link card, original Hindi and English wording, a fix for broken Hindi letters, and a seven-step way to send it on WhatsApp.",
+    "metaTitle": "Mobile Se Shadi Card Kaise Banaye: 9 Details, 7 Steps",
+    "metaDescription": "Mobile se shadi card kaise banaye: collect 9 details, pick image, PDF or link, paste Hindi-English wording, fix broken Hindi letters, send on WhatsApp in 7 steps.",
+    "keywords": "mobile se shadi card kaise banaye, shadi card kaise banaye, mobile se wedding card banaye, shadi card on phone, digital shadi card whatsapp, hindi shadi card wording",
+    "canonicalURL": "https://subhsandesh.in/blog/mobile-se-shadi-card-kaise-banaye",
+    "ogType": "article",
+    "tags": [
+      "shadi card",
+      "wedding invitation",
+      "mobile",
+      "whatsapp",
+      "hindi"
+    ],
+    "keyTakeaways": [
+      "Collect nine details first (hosts, names, every function with date, time, venue and map link, contacts, reply-by date) before opening any app.",
+      "An image suits one function; for three or more functions or a head count, a one-link card keeps one address even when a time changes.",
+      "If Hindi shows a stray virama stroke or a misplaced matra, the font lacks conjuncts: Unicode 16.0 describes this fallback, so switch fonts.",
+      "Across all SubhSandesh page types, 48.3% of shared-page views came from phones (27,725 of 57,456, 24 September 2026), so design for a small screen."
+    ],
+    "faqs": [
+      {
+        "question": "How do I make a shadi card on my phone without a laptop?",
+        "answer": "Write down each function with its day, hour, hall and map pin in a notes app, pick a format (image, PDF or one web link), paste your English and Hindi wording, check the Hindi letters at full zoom, and send it on WhatsApp. A one-link card is built in the phone's browser, so no laptop is needed."
+      },
+      {
+        "question": "Which is better for WhatsApp, a shadi card image or a link?",
+        "answer": "An image works for one function and local guests. A link is easier for three or more functions, relatives abroad or a head count, because it keeps one address even when a time changes and can collect RSVPs per function."
+      },
+      {
+        "question": "Why does Hindi text look broken in my card app?",
+        "answer": "The app's font is missing the joined letter shapes Hindi uses. The Unicode Standard says software then falls back to half-forms or a visible virama stroke, so words like shri can look split. Switch to a font that joins the letters properly."
+      },
+      {
+        "question": "What should a shadi card include?",
+        "answer": "An optional invocation line, the hosts, both full names, every function with date and start time, venue with address and map link, dress code if any, two contact numbers, a reply-by date when the caterer wants numbers, and a closing blessing."
+      },
+      {
+        "question": "Can I write the shadi card in both Hindi and English?",
+        "answer": "Yes. Write them as two separate blocks. On SubhSandesh's Elegant wedding page the English invitation takes up to 900 characters and the Hindi invitation up to 700, and guests switch between them with an EN/Hindi toggle."
+      },
+      {
+        "question": "Can I change the shadi card after sending it?",
+        "answer": "An image or PDF cannot change, so you must resend a corrected file. SubhSandesh's Elegant, Premium and Royal pages stay editable once published, so guests simply reopen the same link and see the corrected time."
+      },
+      {
+        "question": "How do guests reply to a digital shadi card?",
+        "answer": "On SubhSandesh wedding templates with RSVP, each guest taps an answer, sets a head count and ticks the functions they plan to attend. The couple's inbox receives every answer (grouped into one summary mail when a rush comes in), and the studio lists them for CSV download. Nothing arrives through WhatsApp."
+      },
+      {
+        "question": "Can I send each relative a card with their own name?",
+        "answer": "Yes, though only individually. Add ?to= and a family name to the page address and the opening greets them personally. You cannot upload a contact list, so each household gets its link separately."
+      },
+      {
+        "question": "Can I print a shadi card made on SubhSandesh?",
+        "answer": "Not directly, because the wedding pages give no PDF or press-ready output. Guests of the Animated Shaadi Card, Palace Door and Reception pages can save a 1080 by 1350 PNG image, yet paper cards still mean a separate order with a local press."
+      },
+      {
+        "question": "How many functions can a phone-made wedding link hold?",
+        "answer": "On SubhSandesh, Elegant and Premium take five functions each, the Animated Shaadi Card and Royal take eight, and the Luxury Reception Night, meant for one evening, allows four segments."
+      }
+    ],
+    "coverImageQuery": "indian family making wedding card on smartphone",
+    "coverImagePrompt": "A photorealistic close-up of a young Indian woman at home holding a smartphone showing a colourful wedding card design, marigold garlands and a notebook with handwritten function dates on a wooden table, warm evening light, no readable text.",
+    "contentMarkdown": "# Mobile Se Shadi Card Kaise Banaye: Details, Wording, a Hindi Font Check and WhatsApp Sending\n\nMobile se shadi card kaise banaye: note every function's date, time and venue, choose an image, PDF or one-link format, write the wording in English and Hindi, check the Hindi letters, then send on WhatsApp. Plan for small screens, because phones delivered 48.3% of the 57,456 views that SubhSandesh shared pages of every type had logged by 24 September 2026.\n\nThis guide is for whoever is making the card on a phone tonight. It runs from the details to collect to the message you send.\n\n## What nine details should you collect before making a shadi card on mobile?\n\nPut every detail in a notes app before opening any design tool, because fixing a wrong date after a hundred forwards hurts. A 2019 study of 15 printed wedding invitations from Central Java, Indonesia, dated 1980 to 2017, found a [consistent regularity in rhetorical structure](https://jurnal.ugm.ac.id/jurnal-humaniora/article/view/38222) across those decades (Kristina and Saptaningsih, Humaniora; abstract read). That evidence is Indonesian, but keeping the order your relatives expect is a sensible default.\n\n1. An invocation line if your family wants one, or none at all.\n2. The hosts: both sets of parents, grandparents, or the couple themselves.\n3. The bride's and groom's full names, and whose name your family puts first.\n4. Every function with its name, date and start time: Haldi, Mehendi, Sangeet, Baraat, Pheras, Reception.\n5. Where each function happens: hall name, street address, and its pin shared from Google Maps.\n6. A dress code or colour for each function, if you have one.\n7. Two contact numbers, one from each side.\n8. A reply-by date, when the caterer wants numbers.\n9. A closing line of blessing or welcome.\n\nThe sample used in this guide is Tanvika weds Shreyansh, with Haldi on Wednesday, 10 March 2027 and the wedding on Friday, 12 March 2027, at a banquet hall in Hapur. These are placeholder names and dates; your real date comes from the family pandit or your panchang.\n\n## Which is better on a phone: an image, a PDF or a one-link card?\n\nFor a one-function wedding with local guests, a single image is enough. For three or more functions, relatives abroad or a head count, a one-link page is easier to manage, and a PDF sits in between.\n\n| Format | What you make it with | Many functions? | Change after sending? | Replies and head count |\n|---|---|---|---|---|\n| Printed card | A printer or designer; the phone only checks proofs | Yes, with inserts | No, a reprint is needed | Phone calls |\n| Image (JPG or PNG) | Any design app on the phone | Crowded beyond two | No, you resend a new image | Chat replies you count by hand |\n| PDF | A design app's export option | Yes, one page each | No, you resend the file | Chat replies you count by hand |\n| One-link SubhSandesh page | The phone's browser | 5 on Elegant and Premium, 8 on the Animated Shaadi Card and Royal | Yes on the Elegant, Premium and Royal pages | RSVP per function, emailed, listed in a dashboard, exportable as CSV |\n\nAn image is fastest, but every correction means a new forward while the old one keeps circulating. A link keeps one URL even when the Sangeet time moves.\n\n## How do you write shadi card wording on mobile in Hindi and English?\n\nWrite the English and Hindi versions as separate blocks in your notes app, then paste each into its own box. Several templates keep them apart: the Elegant page allows 900 characters for English and 700 more in its own Hindi box.\n\n**Parents inviting, formal (English):**\n\n> Keshav and Madhulika, seeking the blessings of the elders of both families, request your company as their daughter Tanvika marries Shreyansh, son of Devendra and Alka, on Friday, 12 March 2027, in Hapur. Your presence will complete our celebration.\n\n**Parents inviting, formal (Hindi, transliterated):**\n\n> Poojya bujurgon ke aashirwad se, beti Tanvika ke shubh vivah par aapko parivaar sahit bulana chahte hain. Aap aayenge to hamara utsav poora hoga.\n\nMeaning: \"With the blessings of our respected elders, we wish to call you and your family to our daughter Tanvika's wedding. If you come, our celebration will be whole.\"\n\n**Couple inviting, warm (English):**\n\n> We are getting married, and the day is not complete without you. Tanvika and Shreyansh, 12 March 2027, Hapur. Every function, map and RSVP sits in the link below.\n\n**Couple inviting (Hindi, transliterated):**\n\n> Hamari nayi shuruaat mein aapka saath chahiye. Shaadi ke saare function, time aur location is ek link mein hain.\n\nMeaning: \"We want you with us as we begin our new life. All the wedding functions, timings and locations are in this one link.\"\n\n**Short WhatsApp line for an elder:**\n\n> Namaste Chacha ji, Tanvika ki shaadi ka card bhej rahe hain. Haldi 10 March se shuru hai, aap sab zaroor padharein.\n\nMeaning: \"Namaste Uncle, we are sending Tanvika's wedding card. Haldi starts on 10 March, please do come, all of you.\"\n\n## Why do Hindi letters look broken in some phone apps, and how do you check?\n\nThey break when the app's font lacks the joined letter shapes Hindi needs. The Unicode Standard 16.0 says that when a font has no conjunct glyph, software should [fall back to half-forms and then to a visible virama](https://www.unicode.org/versions/Unicode16.0.0/core-spec/chapter-12/), the small slanted stroke, so a word like \"श्री\" can appear split apart.\n\nThe same chapter notes that a visible virama also stops the short \"i\" vowel sign from moving to its usual place, so it can land after the wrong letter. Type \"शुभ विवाह\" and both names into the card, zoom in, and look for a stray stroke or a misplaced matra before you export; if you see one, switch fonts.\n\nCheck colour too, since pale gold text on cream is a common phone-card choice. Under WCAG 2.2, body-size text needs [4.5:1 contrast against its background](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html), while headings at roughly 18 point (14 point if bold) may drop to 3:1, so the tiny venue line is what fails first.\n\nKeep the layout simple as well. In a 2023 design study from Indonesia, the [92 questionnaire respondents aged 25 to 35](https://journal.binus.ac.id/index.php/ijvcdc/article/view/10756) preferred a simple modern style for digital wedding invitations (Siregar and Haswanto, IJVCDC; abstract read).\n\n## How do you make a one-link shadi card on SubhSandesh from your phone?\n\nPick a template, let the AI writer fill a first draft or type it yourself, add each function with its Google Maps link, then publish and send personal links. There is no app to install; the guest opens one web link with no login.\n\nStart simple: on the [Wedding Invitation — Elegant Invite with RSVP](https://subhsandesh.in/wedding-invitation), a jharokha window swings open, and behind it sit room for five functions and a dozen photos. Guests flip between English and Hindi, the Shri Ganesh line stays off unless you turn it on, and per-function RSVP can be disabled.\n\nStep up to the [Wedding Invitation ✦ Premium — Every Function, One Link](https://subhsandesh.in/wedding-invitation-premium) when you have more pictures: still five functions, but twenty photos and five story moments. Its top ornament is yours to pick (Ganesha, Lotus, Rings, or none), and the Hindi half can be hidden if your guests read English only.\n\nPhone makers will like the [Animated Shaadi Card](https://subhsandesh.in/shaadi-card) most: snap the printer's proof and its AI fills the form from that picture. Eight functions fit, and every guest may keep a 1080×1350 PNG image, QR included, plus a Save-the-date calendar file.\n\nBig five-day shaadis fit the [Royal Wedding Invitation ✦ — The Palace Experience](https://subhsandesh.in/royal-wedding-invitation), with eight functions and forty photos. Guests of the [Palace Door Wedding Invitation ✦ — Doors That Open to Your Shaadi](https://subhsandesh.in/palace-door-wedding-invitation) get a share bar and a PNG to save, and the [Luxury Reception Night](https://subhsandesh.in/reception) handles just the evening party, in four parts at most.\n\n1. Open the template in your phone's browser and start a draft.\n2. Tap \"Let AI write it\" (only the names are required) or type your own text.\n3. Add each function: date, start and end time, venue, address, Google Maps link and dress code.\n4. Add photos and pick music: the built-in melody or a YouTube link, since there is no MP3 upload.\n5. Sign in and publish.\n6. Set a password if you want the page private.\n7. Type a family's name, copy its personal link, send it, then repeat for the next name.\n\nEach of these pages already ticks down to the main function on a flip clock. For a standalone timer in the run-up, read how a [wedding-day countdown link](https://subhsandesh.in/blog/romantic-countdown-link-creator-for-upcoming-wedding-day) is set up and shared.\n\n## How should you send the shadi card on WhatsApp?\n\nGive each household a link of its own plus two lines of greeting, never a naked forward. A personal link ends in ?to=Name, greets that family as \"Dear <name>\" and fills their name into the RSVP form; there is no guest-list upload, so links are made one at a time.\n\n> Namaste Bua ji, Tanvika aur Shreyansh ki shaadi ka nimantran aapke naam se bheja hai. Link kholiye, har function ka time aur location usmein hai.\n\nMeaning: \"Namaste Aunt, we have sent Tanvika and Shreyansh's wedding invitation in your name. Open the link; every function's time and location is in it.\"\n\nA password belongs on a phone call or in a one-to-one message, never in text that can travel further. Locks are common: 38.5% of creators across every SubhSandesh page type had set one (2,000 of 5,199, as of 24 September 2026), so warn elders a lock screen may appear.\n\nYes, no and maybe answers reach the couple by email and on the guest dashboard, never through WhatsApp, so make one cousin the daily checker. Forwarding an Animated Shaadi Card strips the first family's name from the greeting, which is another reason for one link per home.\n\n## When is a phone-made card the wrong choice?\n\nA phone card is weak where your family needs paper. You will not get a PDF or anything print-ready out of a SubhSandesh wedding page. When Dadi and Nana want a card they can hold, order a short print run elsewhere and let the link serve the rest.\n\nA link also needs mobile data, so a guest in a low-signal village may wait where an image would already sit in the chat. For one small function, a ten-minute image may simply be the better tool.\n\nAfter the wedding, the link can stay on as a keepsake of the day. If you want a page built for photos and milestones instead, this [beige memory wall builder for wedding milestones](https://subhsandesh.in/blog/aesthetic-beige-wedding-memory-wall-builder) shows what that can look like.\n",
+    "readingTime": 9,
+    "structuredData": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "@id": "https://subhsandesh.in/blog/mobile-se-shadi-card-kaise-banaye#post",
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Wedding invitation",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Wedding_invitation",
+              "https://www.wikidata.org/wiki/Q1192278"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Devanagari",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Devanagari",
+              "https://www.wikidata.org/wiki/Q38592"
+            ]
+          }
+        ],
+        "mentions": [
+          {
+            "@type": "Thing",
+            "name": "WhatsApp",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/WhatsApp",
+              "https://www.wikidata.org/wiki/Q1049511"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Unicode",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Unicode",
+              "https://www.wikidata.org/wiki/Q8819"
+            ]
+          },
+          {
+            "@type": "Thing",
+            "name": "Google Maps",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Google_Maps",
+              "https://www.wikidata.org/wiki/Q12013"
+            ]
+          }
+        ],
+        "citation": [
+          {
+            "@type": "ScholarlyArticle",
+            "name": "Kristina D, Saptaningsih N (2019). Evolution in Visual Communication of the Javanese Printed Wedding Invitations. Humaniora 31(3)",
+            "url": "https://jurnal.ugm.ac.id/jurnal-humaniora/article/view/38222",
+            "datePublished": "2019",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Universitas Gadjah Mada"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "The Unicode Standard, Version 16.0, Chapter 12: South and Central Asia-I",
+            "url": "https://www.unicode.org/versions/Unicode16.0.0/core-spec/chapter-12/",
+            "datePublished": "2024-09-10",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Unicode Consortium"
+            }
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Understanding WCAG 2.2 Success Criterion 1.4.3: Contrast (Minimum)",
+            "url": "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html",
+            "publisher": {
+              "@type": "Organization",
+              "name": "W3C Web Accessibility Initiative"
+            }
+          },
+          {
+            "@type": "ScholarlyArticle",
+            "name": "Siregar P, Haswanto N (2023). Designing User Interface (UI) & User Experience (UX) Mobile Website Templates Digital Wedding Invitations. IJVCDC 2(2)",
+            "url": "https://journal.binus.ac.id/index.php/ijvcdc/article/view/10756",
+            "datePublished": "2023",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Universitas Bina Nusantara"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "batchMeta": {
+    "keyword": "mobile se shadi card kaise banaye",
+    "anchorKeyword": "mobile se shadi card kaise banaye",
+    "angle": "Wins by being the only post for this query that gives a phone-only method end to end: a nine-detail checklist, an honest image vs PDF vs link table, original Hindi and English lines with meanings, and a Unicode-based test for broken Hindi letters in phone apps, which no ranking app page or tool blog mentions.",
+    "categorySlug": "big-fat-weddings",
+    "templateUrls": [
+      "https://subhsandesh.in/wedding-invitation",
+      "https://subhsandesh.in/wedding-invitation-premium",
+      "https://subhsandesh.in/shaadi-card",
+      "https://subhsandesh.in/royal-wedding-invitation",
+      "https://subhsandesh.in/palace-door-wedding-invitation",
+      "https://subhsandesh.in/reception"
+    ],
+    "factsUsed": [
+      "48.3% of shared pages are opened on a phone (27,725 of 57,456 views) — measured 2026-09-24",
+      "38.5% of creators password-protect their page before sharing it (2,000 of 5,199) — measured 2026-09-24"
+    ],
+    "sources": [
+      {
+        "url": "https://jurnal.ugm.ac.id/jurnal-humaniora/article/view/38222",
+        "stat": "ABSTRACT read 1 January 2027 (Jurnal Humaniora, Universitas Gadjah Mada; DOAJ-listed, double anonymous peer review; CC BY-SA): Kristina D, Saptaningsih N (2019), Humaniora 31(3), doi:10.22146/jh.38222. '15 invitation texts were selected ranging from 1980 – 2017 used in Tawangmangu, Wonogiri and Sukoharjo, the eastern part of Central Java, Indonesia. There was a consistent regularity in terms of rhetorical structure.' Study from outside India; labelled Indonesia in text.",
+        "publishedDate": "2019"
+      },
+      {
+        "url": "https://www.unicode.org/versions/Unicode16.0.0/core-spec/chapter-12/",
+        "stat": "Read 1 January 2027. Unicode 16.0 §12.1.1: 'If the coded character sequence would normally render with a full conjunct, but such a conjunct is not available, the fallback rendering is to use half-forms. If those are not available, the fallback rendering should use an explicit (visible) virama.' §12.1.2 R16: an explicit virama 'blocks this reordering, and the dependent vowel Ivs is rendered after the rightmost such explicit virama.' Standards document (cap-exempt host).",
+        "publishedDate": "2024-09-10"
+      },
+      {
+        "url": "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html",
+        "stat": "Read 1 January 2027. WCAG 2.2 SC 1.4.3: 'a contrast ratio of at least 4.5:1' for text; large-scale text 'at least 3:1'; '18 point text or 14 point bold text is judged to be large enough to require a lower contrast ratio.' Standards document (cap-exempt host)."
+      },
+      {
+        "url": "https://journal.binus.ac.id/index.php/ijvcdc/article/view/10756",
+        "stat": "ABSTRACT read 1 January 2027 (IJVCDC, Universitas Bina Nusantara, 2023; CC BY-NC-SA; journal NOT in DOAJ, so not counted as the scholarly item): Siregar P, Haswanto N, doi:10.21512/ijvcdc.v2i2.10756. 'Respondents to the questionnaire were 92 people with an age range of 25 to 35 years'; 'respondents preferred the simple modern invitation design style.' Indonesia; labelled in text.",
+        "publishedDate": "2023"
+      }
+    ],
+    "serp": {
+      "query": "mobile se shadi card kaise banaye",
+      "engine": "WebSearch (US index served; India not selectable; Hinglish query is India-specific by itself)",
+      "date": "2027-01-01",
+      "top10": [
+        "1 canva.com/hi_in/banaye/shadi-invitation-cards (Canva Hindi landing page)",
+        "2 apps.apple.com Digital Invitation Card Maker (US store)",
+        "3 apps.apple.com Wedding card invitation maker",
+        "4 apps.apple.com/in Digital Invitation Card Maker (India store)",
+        "5 apps.apple.com Wedding Cards Maker",
+        "6 apps.apple.com eCARD Maker (Kenya store)",
+        "7 apps.apple.com eCARD Maker (Senegal store)",
+        "8 superprofile.bio animated wedding invite (paid seller page)",
+        "9 apps.apple.com eCARD Maker (UK store)",
+        "10 samaro.ai/blogs/how-to-make-marriage-invitation-online"
+      ],
+      "top5Read": [
+        "canva.com Hindi page: HTTP 403 to a plain fetch; not read (recorded, no workaround)",
+        "apps.apple.com/in Digital Invitation Card Maker: app description, printable and laser-cut designs, 3.1 rating from 15 ratings",
+        "superprofile.bio animated invite: HTTP 429; not read",
+        "samaro.ai blog (short tool guide): 4-step mobile method (download app, pick template, edit, save JPG/PNG and share)",
+        "filmora.wondershare.com Christian invitation video on mobile (off-intent video editor tutorial)"
+      ],
+      "weakResults": "Seven of the top 10 are App Store listings (several duplicate country stores of one app) and one is a paid seller page; the only article (Samaro) is a generic four-step tool pitch. Nobody gives wording, a details checklist, a format comparison or a Hindi-font check.",
+      "errorsFixed": [
+        "Samaro's mobile steps end at 'save as JPG or PNG and share', with no warning that every correction means a new forward; this post compares formats on change-after-sending in a table",
+        "No ranking page lists what details to collect; this post gives a nine-item checklist including map links and a reply-by date",
+        "No ranking page offers Hindi or Hinglish wording despite a Hinglish query; this post gives original lines with transliteration and meaning",
+        "No page warns that phone apps can break Hindi conjuncts; this post cites the Unicode fallback rule and gives a zoom test",
+        "App listings promise 'free' without naming limits; this post names where a phone card is the wrong choice (print needs, low signal)"
+      ]
+    },
+    "auditReport": {
+      "passed": [
+        "The post contains at least one claim none of the top 5 pages make",
+        "The angle statement is honestly answerable: \"wins by being the only post that ___\"",
+        "No section closely mirrors a competitor page's structure or framing",
+        "Direct answer in the first 150 words, before any context-setting",
+        "Every H2 section answerable standalone in 2–3 sentences",
+        "Paragraphs 2–3 sentences throughout",
+        "At least one specific number, date, price or named source per H2 section",
+        "One comparison table with real values, 3–5 rows",
+        "FAQ with 8–12 naturally phrased questions",
+        "FAQs appear ONLY in article.faqs and the FAQPage JSON-LD, never in contentMarkdown",
+        "H2s map to the fan-out sub-queries identified in Phase 2",
+        "Target keyword in H1, metaTitle, slug, and first 100 words",
+        "metaTitle 50–60 characters, exact keyword in the first five words (hard cap 70)",
+        "metaTitle differs from the H1, uses one separator, and carries a differentiator no competitor could claim",
+        "No banned booster in metaTitle (Best, Top, Ultimate, Complete Guide, Everything You Need to Know)",
+        "No year-stamp on an evergreen title; no brand suffix; one keyword only",
+        "metaDescription 150–160 characters (hard cap 170)",
+        "metaDescription leads with the answer, carries the keyword near the start and at least one number, and has no CTA cliché",
+        "excerpt under 300 characters",
+        "Exactly one H1; no skipped heading levels",
+        "1,500–1,800 words in contentMarkdown excluding FAQs, no padding",
+        "Slug short, hyphenated, lowercase, no stop words",
+        "Slug is not already taken in Strapi",
+        "3–6 outbound links, all fetched and verified to contain the cited fact",
+        "Every outbound fact passes the \"would it stay without the link\" test",
+        "Zero competitor links",
+        "Wikipedia links: 0–2, entities only",
+        "Every internal link is a real URL from TEMPLATE_LINKS",
+        "At least 2 sources pass the **subject test** — about siblings / ritual / distance / the language / the platform behaviour, not merely about India or the internet",
+        "At most 1 generic context statistic (PIB / TRAI / Census / MEA)",
+        "No source URL appears in more than 2 posts in this batch; no domain in more than 3. **One exception: the date/festival reference** (e.g. a panchang for the festival date and muhurat). Every post in a festival batch may verify the same date — that is a fact-check, not a citation, and it has no cap. It only earns a place in `citation` where the post actually states the time; a post that merely mentions the date keeps it out of `sources` and `citation` entirely.",
+        "Any paywalled citation records that only the abstract was read",
+        "No figure, chart, table or substantial passage reproduced from a source",
+        "Sources list with publication dates, omitted where the source publishes none",
+        "At least one section naming a downside, limit, or case where SubhSandesh loses",
+        "keyTakeaways present, 3–5 bullets, each standalone with a number where possible",
+        "structuredData contains no type the renderer already builds, except an @id-matched enrichment block on <canonicalURL>#post",
+        "The enrichment block carries citation mirroring batchMeta.sources one-to-one, plus about and mentions",
+        "Every sameAs in about/mentions verified against the Wikipedia API with its Wikidata QID paired",
+        "No AggregateRating, Review or HowTo anywhere in structuredData",
+        "article.faqs drives the FAQPage the renderer builds, and matches it exactly",
+        "categorySlug matches a real Strapi category slug",
+        "templateUrls all exist in TEMPLATE_LINKS",
+        "Batch JSON validates against references/article-json-schema.md"
+      ],
+      "failed": [
+        {
+          "item": "At least 3 first-party facts appear, and at least 2 are in the first 150 words",
+          "why": "Accepted structural fail (BRIEF §C): only 2 facts.md lines genuinely answer a phone-card reader (48.3% phone views, in the opening; 38.5% password use, in the sending section), both all-page-type figures and labelled so. facts.md has no wedding-specific or per-format measurement. Closes if facts.md gains a wedding-page device or format metric."
+        },
+        {
+          "item": "At least one table column uses first-party data",
+          "why": "Structural: the table compares printed, image, PDF and link formats by capability; no facts.md line measures formats. Closes if facts.md gains a per-format metric."
+        },
+        {
+          "item": "2–4 internal links with descriptive anchor text, placed after value is established",
+          "why": "Structural owner rule: every mandatory and related wedding template is linked once (6 template links) plus 2 blog links, so internal links exceed 4 by design."
+        },
+        {
+          "item": "At least 1 of those is peer-reviewed or scholarly, and open-access",
+          "why": "Partly: the Humaniora paper is open access in a DOAJ-listed, double-anonymous peer-reviewed journal, but only its abstract was read and it studies Indonesian printed invitations, not Indian ones; the IJVCDC paper is not in DOAJ and was also abstract-only. Both are labelled Indonesia and abstract-read inline. (Separate note: no native-speaker review of the Hindi lines; they are original transliterations, and only श्री and शुभ विवाह appear in Devanagari.) Closes if an open-access Indian study of phone-made invitations is found."
+        },
+        {
+          "item": "No source passes the **swap test** — none could sit unchanged in a different keyword's post in this batch",
+          "why": "Unicode chapter 12 is also cited by sibling hindi-wedding-invitation-video-maker-free (for conjunct mapping); this post uses a different clause (the half-form and visible-virama fallback and rule R16). WCAG contrast is a reference standard reused across sister batches. The Humaniora abstract is also used by sibling shadi-card-google-map-location for its map finding, not the rhetorical-structure finding used here."
+        },
+        {
+          "item": "An ItemList is present if the body ranks or numbers things, mirroring the H3s in the same order",
+          "why": "Not applicable in the strict sense: the body has numbered checklists but no ranked H3 items, so no ItemList was added."
+        }
+      ],
+      "honestAssessment": "An answer engine has a reason to cite it: it is the only page for this Hinglish query with a nine-detail checklist, a format table, original Hindi lines with meanings and a Unicode 16.0-backed test for broken Hindi letters, where the SERP is mostly app-store listings. Phase 8 softened an inference drawn from the Indonesian Humaniora abstract and moved the sample dates to a unique pair; its scholarly support is still two Indonesian abstracts, only two first-party facts fit, and it cannot overcome the big design apps' domain authority. Ranking takes months and is not predicted."
+    },
+    "generatedAt": "2027-01-01T17:29:41Z"
+  }
+}
